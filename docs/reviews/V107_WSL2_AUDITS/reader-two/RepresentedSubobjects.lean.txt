@@ -1,0 +1,124 @@
+module
+
+public import CategoricalEssentialIncompleteness.V46RestrictionSubobjects
+public import CategoricalEssentialIncompleteness.V46SplitRangeFactorization
+public import CategoricalEssentialIncompleteness.V46MonicSpanValues
+
+/-! The two scopes of the subobject correspondence in §2.1. -/
+
+@[expose] public section
+
+noncomputable section
+
+open CategoryTheory CategoryTheory.RestrictionCategory
+open CategoricalEssentialIncompleteness.LocalConnectedness
+open CategoricalEssentialIncompleteness.V46
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+
+universe v u
+namespace IndependentV107
+
+variable {C : Type u} [Category.{v} C] [RestrictionCategory C]
+
+abbrev Represented (X : RestrictionSubobjects.Tot C) :=
+  {A : Subobject X // RangeOperation.restrictionMonics A.arrow}
+
+theorem represented_mk {X Y : RestrictionSubobjects.Tot C} (m : Y ⟶ X) [Mono m] :
+    RangeOperation.restrictionMonics (Subobject.mk m).arrow ↔
+      RangeOperation.restrictionMonics m := by
+  let := RangeOperation.restrictionMonics_respectsIso (C := C)
+  rw [← Subobject.underlyingIso_hom_comp_eq_mk m]
+  exact (RangeOperation.restrictionMonics (C := C)).cancel_left_of_respectsIso _ m
+
+variable {X : RestrictionSubobjects.Tot C}
+
+def domain (A : Represented X) : Idem X.obj := Idem.ofRestrict A.property.choose
+
+theorem domain_eq (A : Represented X) :
+    (domain A).hom = A.property.choose ≫ A.val.arrow.hom :=
+  A.property.choose_spec.2.symm
+
+theorem inclusion_domain (A : Represented X) :
+    A.val.arrow.hom ≫ (domain A).hom = A.val.arrow.hom := by
+  rw [domain_eq, ← Category.assoc, A.property.choose_spec.1, Category.id_comp]
+
+theorem fixed_iff (A : Represented X) (e : Idem X.obj) :
+    domain A ≤ e ↔ A.val.arrow.hom ≫ e.hom = A.val.arrow.hom := by
+  constructor
+  · intro h
+    calc
+      _ = (A.val.arrow.hom ≫ (domain A).hom) ≫ e.hom := by rw [inclusion_domain]
+      _ = A.val.arrow.hom ≫ (domain A).hom := by rw [Category.assoc, Idem.le_def.mp h]
+      _ = _ := inclusion_domain A
+  · intro h
+    apply Idem.le_def.mpr
+    rw [domain_eq, Category.assoc, h]
+
+theorem domain_le (A B : Represented X) : domain A ≤ domain B ↔ A ≤ B := by
+  rw [fixed_iff]
+  constructor
+  · intro h
+    let k := A.val.arrow.hom ≫ B.property.choose
+    have hk : k ≫ B.val.arrow.hom = A.val.arrow.hom := by
+      simpa only [k, Category.assoc, ← domain_eq] using h
+    have ht : isTotal k := by
+      have hr := congrArg rst hk
+      rw [rst_comp_of_isTotal _ B.val.arrow.property] at hr
+      exact hr.trans A.val.arrow.property
+    exact Subobject.le_of_comm (⟨k, ht⟩ : (A.val : RestrictionSubobjects.Tot C) ⟶
+      (B.val : RestrictionSubobjects.Tot C)) (WideSubcategory.hom_ext _ hk)
+  · intro h
+    have hk := congrArg (fun f => f.hom) (Subobject.ofLE_arrow (show A.val ≤ B.val from h))
+    change (Subobject.ofLE A.val B.val h).hom ≫ B.val.arrow.hom = A.val.arrow.hom at hk
+    rw [← hk, Category.assoc, inclusion_domain]
+
+theorem represented_surjective [Splits C] (e : Idem X.obj) :
+    ∃ A : Represented X, domain A = e := by
+  obtain ⟨Z, m, r, ht, hmr, hrm⟩ := Splits.splitting e
+  let Z' : RestrictionSubobjects.Tot C := ⟨Z⟩
+  let j : Z' ⟶ X := ⟨m, ht⟩
+  have hj : RangeOperation.restrictionMonics j :=
+    ⟨r, hmr, hrm.trans (RangeOperation.splitter_restriction ht hrm).symm⟩
+  have : Mono j := RangeOperation.restrictionMonics_mono hj
+  let A : Represented X := ⟨Subobject.mk j, (represented_mk j).mpr hj⟩
+  let i := Subobject.underlyingIso j
+  have hi : i.hom.hom ≫ m = A.val.arrow.hom :=
+    congrArg (fun f => f.hom) (Subobject.underlyingIso_hom_comp_eq_mk j)
+  have hi' : i.inv.hom ≫ A.val.arrow.hom = m :=
+    congrArg (fun f => f.hom) (Subobject.underlyingIso_arrow j)
+  have hm : m ≫ e.hom = m := by rw [← hrm, ← Category.assoc, hmr, Category.id_comp]
+  have hle : domain A ≤ e := by
+    apply (fixed_iff A e).mpr
+    rw [← hi, Category.assoc, hm]
+  have hfix : m ≫ (domain A).hom = m := by
+    rw [← hi', Category.assoc, inclusion_domain]
+  exact ⟨A, le_antisymm hle (Idem.le_def.mpr (by rw [← hrm, Category.assoc, hfix]))⟩
+
+/-- In a split restriction category, only the represented subobjects enter this order isomorphism. -/
+def representedOrderIso [Splits C] (X : RestrictionSubobjects.Tot C) :
+    Represented X ≃o Idem X.obj where
+  toEquiv := Equiv.ofBijective domain ⟨fun A B h =>
+    le_antisymm ((domain_le A B).mp h.le) ((domain_le B A).mp h.ge), represented_surjective⟩
+  map_rel_iff' := domain_le _ _
+
+/-- At a fixed target, all subobjects are represented exactly when its monomorphisms admit partial inverses. -/
+theorem onto_iff (X : RestrictionSubobjects.Tot C) :
+    Function.Surjective (Subtype.val : Represented X → Subobject X) ↔
+      ∀ (Y : RestrictionSubobjects.Tot C) (m : Y ⟶ X) [Mono m],
+        RangeOperation.restrictionMonics m := by
+  constructor
+  · intro h Y m _
+    obtain ⟨A, he⟩ := h (Subobject.mk m)
+    apply (represented_mk m).mp
+    rw [← he]
+    exact A.property
+  · intro h A
+    exact ⟨⟨A, h _ A.arrow⟩, rfl⟩
+
+#print axioms representedOrderIso
+#print axioms onto_iff
+#check @MonicSpanValues.partial_inverse_unique
+
+end IndependentV107

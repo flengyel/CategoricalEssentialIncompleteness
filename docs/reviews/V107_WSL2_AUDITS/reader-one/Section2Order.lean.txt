@@ -1,0 +1,107 @@
+module
+
+public import CategoricalEssentialIncompleteness.V46RestrictionSubobjects
+public import CategoricalEssentialIncompleteness.V46SplitRangeFactorization
+public import CategoricalEssentialIncompleteness.V46MonicSpanValues
+
+/-! The subobjects represented by restriction monomorphisms in §2.1 of v107. -/
+@[expose] public section
+
+noncomputable section
+
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+
+open CategoryTheory CategoryTheory.Limits CategoryTheory.RestrictionCategory
+open CategoricalEssentialIncompleteness.LocalConnectedness
+open CategoricalEssentialIncompleteness.V46.RangeOperation
+open CategoricalEssentialIncompleteness.V46.RestrictionSubobjects (Tot)
+open CategoricalEssentialIncompleteness.V46.MonicSpanValues (partial_inverse_unique)
+
+universe v u
+namespace FirstReading.Section2
+variable {C : Type u} [Category.{v} C] [RestrictionCategory C]
+variable {X : Tot C}
+
+abbrev Represented (X : Tot C) := {A : Subobject X // restrictionMonics A.arrow}
+
+def support (A : Represented X) : Idem X.obj := Idem.ofRestrict A.property.choose
+
+private theorem support_eq (A : Represented X) :
+    (support A).hom = A.property.choose ≫ A.val.arrow.hom := A.property.choose_spec.2.symm
+
+private theorem fixes (A : Represented X) : A.val.arrow.hom ≫ (support A).hom = A.val.arrow.hom := by
+  rw [support_eq, ← Category.assoc, A.property.choose_spec.1, Category.id_comp]
+
+theorem support_le_iff (A : Represented X) (e : Idem X.obj) :
+    support A ≤ e ↔ A.val.arrow.hom ≫ e.hom = A.val.arrow.hom := by
+  constructor
+  · intro h
+    calc _ = (A.val.arrow.hom ≫ (support A).hom) ≫ e.hom := by rw [fixes]
+         _ = A.val.arrow.hom := by rw [Category.assoc, Idem.le_def.mp h, fixes]
+  · intro h
+    apply Idem.le_def.mpr
+    rw [support_eq, Category.assoc, h]
+
+theorem supports_compare (A B : Represented X) : support A ≤ support B ↔ A ≤ B := by
+  rw [support_le_iff]
+  constructor
+  · intro h
+    let k := A.val.arrow.hom ≫ B.property.choose
+    have fac : k ≫ B.val.arrow.hom = A.val.arrow.hom := by
+      simpa only [k, Category.assoc, ← support_eq] using h
+    let l : (A.val : Tot C) ⟶ (B.val : Tot C) :=
+      ⟨k, total_of_comp_total k B.val.arrow.hom (by rw [fac]; exact A.val.arrow.property)⟩
+    exact Subobject.le_of_comm l (WideSubcategory.hom_ext _ fac)
+  · intro h
+    have fac : (Subobject.ofLE A.val B.val h).hom ≫ B.val.arrow.hom = A.val.arrow.hom :=
+      congrArg (fun f => f.hom) (Subobject.ofLE_arrow h)
+    rw [← fac, Category.assoc, fixes]
+
+theorem represented_mk {Y : Tot C} (m : Y ⟶ X) [Mono m] :
+    restrictionMonics (Subobject.mk m).arrow ↔ restrictionMonics m := by
+  let := restrictionMonics_respectsIso (C := C)
+  rw [← Subobject.underlyingIso_hom_comp_eq_mk m]
+  exact MorphismProperty.cancel_left_of_respectsIso _ _ _
+
+theorem all_represented_iff :
+    (∀ A : Subobject X, restrictionMonics A.arrow) ↔
+    (∀ {Y : Tot C} (m : Y ⟶ X) [Mono m], restrictionMonics m) := by
+  constructor
+  · intro h Y m hm
+    exact (represented_mk m).mp (h (Subobject.mk m))
+  · intro h A
+    exact h A.arrow
+
+theorem support_surjective [Splits C] : Function.Surjective (support (X := X)) := by
+  intro e
+  obtain ⟨Z, m, r, ht, hmr, hrm⟩ := Splits.splitting e
+  let j : (⟨Z⟩ : Tot C) ⟶ X := ⟨m, ht⟩
+  have hj : restrictionMonics j := ⟨r, hmr, hrm.trans (splitter_restriction ht hrm).symm⟩
+  have : Mono j := restrictionMonics_mono hj
+  let A : Represented X := ⟨Subobject.mk j, (represented_mk j).mpr hj⟩
+  let i := Subobject.underlyingIso j
+  have hi : i.hom.hom ≫ m = A.val.arrow.hom :=
+    congrArg (fun f => f.hom) (Subobject.underlyingIso_hom_comp_eq_mk j)
+  have hi' : i.inv.hom ≫ A.val.arrow.hom = m := by
+    have hp := congrArg (fun f => f.hom) i.inv_hom_id
+    change i.inv.hom ≫ i.hom.hom = 𝟙 Z at hp
+    rw [← hi, ← Category.assoc, hp, Category.id_comp]
+  have hm : m ≫ e.hom = m := by rw [← hrm, ← Category.assoc, hmr, Category.id_comp]
+  refine ⟨A, le_antisymm ((support_le_iff A e).mpr ?_) (Idem.le_def.mpr ?_)⟩
+  · rw [← hi, Category.assoc, hm]
+  · have hf : m ≫ (support A).hom = m := by rw [← hi', Category.assoc, fixes]
+    rw [← hrm, Category.assoc, hf]
+
+/-- The order isomorphism of §2.1 requires splitting but no assumption about all monos. -/
+def representedOrderIso [Splits C] (X : Tot C) : Idem X.obj ≃o Represented X :=
+  OrderIso.symm { toEquiv := Equiv.ofBijective support
+                    ⟨fun A B h => le_antisymm ((supports_compare A B).mp h.le)
+                      ((supports_compare B A).mp h.ge), support_surjective⟩
+                  map_rel_iff' := supports_compare _ _ }
+
+#print axioms representedOrderIso
+#print axioms all_represented_iff
+#print axioms CategoricalEssentialIncompleteness.V46.MonicSpanValues.partial_inverse_unique
+#print axioms CategoricalEssentialIncompleteness.V46.RestrictionSubobjects.orderIso
+end FirstReading.Section2
