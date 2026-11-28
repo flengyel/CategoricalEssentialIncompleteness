@@ -1,0 +1,3 @@
+6
+2026-11-28T23:47:08.550857+00:00
+One draw using Python secrets.randbelow(11) + 1; list fixed in protocol.md.

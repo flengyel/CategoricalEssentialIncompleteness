@@ -1,0 +1,904 @@
+\subsection{The total restriction splitting}
+\label{subsec:syntactic-total-splitting}
+
+To construct syntax and theories in
+$\mathcal B_T=\Tot(\Split(S_T))$, we present its objects by
+arithmetic predicates. Robinson and Rosolini~\cite[pp.~108--109]{RobinsonRosolini}
+present syntactic partial maps by functional $\Sigma_1$ formulas
+up to provable graph equality.
+
+Let $\mathcal P_T$ have as objects the $\Sigma_1$ arithmetic formulas
+$C(x)$ with free variable $x$. A morphism from $C$ to $D$
+is represented by a $\Sigma_1$ formula $\Gamma(x,y)$ for which $T$
+proves
+\begin{align}
+ &\forall x\forall y\,
+   \bigl(\Gamma(x,y)\longrightarrow C(x)\land D(y)\bigr),
+                                               \label{eq:syntactic-support}\\
+ &\forall x\,
+   \bigl(C(x)\longrightarrow\exists!y\,\Gamma(x,y)\bigr).
+                                               \label{eq:syntactic-totality}
+\end{align}
+Two representing formulas define the same morphism when $T$ proves
+their universal equivalence. The identity on $C$ is represented by
+$C(x)\land y=x$, and composition is represented by
+$(\Delta\Gamma)(x,z)\equiv
+\exists y\,(\Gamma(x,y)\land\Delta(y,z))$.
+These formulas are $\Sigma_1$ and satisfy
+\eqref{eq:syntactic-support}--\eqref{eq:syntactic-totality}; first-order
+logic proves the identity and associativity equations. We write
+$\Gamma:C\to D$ for the morphism represented by $\Gamma(x,y)$.
+Identity relations give isomorphisms between provably equivalent
+carrier predicates.
+
+\begin{lemma}\label{lem:syntactic-functional-search}
+For every $\Sigma_1$ formula $\Gamma(x,y)$ there is an index
+$a_\Gamma$ such that PA proves
+\begin{gather*}
+ \forall x\forall y\,
+   \bigl(G_{a_\Gamma}(x,y)\longrightarrow\Gamma(x,y)\bigr),\\
+ \forall x\,
+   \bigl(\exists y\,G_{a_\Gamma}(x,y)
+          \longleftrightarrow\exists y\,\Gamma(x,y)\bigr).
+\end{gather*}
+If $T$ proves that $\Gamma$ is functional, then
+\[
+ T\vdash\forall x\forall y\,
+       \bigl(G_{a_\Gamma}(x,y)\longleftrightarrow\Gamma(x,y)\bigr).
+\]
+\end{lemma}
+\begin{proof}
+Write $\Gamma(x,y)$ in the PA-provably equivalent form
+$\exists w\,R(x,y,w)$, with $R$ primitive recursive. Search the
+codes $n=0,1,\ldots$ in increasing order for
+$R(x,\pi_0n,\pi_1n)$, and return $\pi_0n$ at the first $n$ satisfying
+this predicate. Here $\pi_0,\pi_1$ are the projections of the fixed numerical
+pairing.
+
+PA proves by induction on the number of tests that a halting run
+returns $\pi_0n$ for the least $n$ satisfying $R(x,\pi_0n,\pi_1n)$. Conversely,
+if such an $n$ exists, its least value supplies a finite
+halting computation. Formalized least-number search and the
+computation coding therefore prove the first two assertions.
+If $T$ also proves functionality, any pair satisfying $\Gamma$
+has the same output as this search. Hence $T$ proves the universal equivalence of $G_{a_\Gamma}(x,y)$ and
+$\Gamma(x,y)$.
+\end{proof}
+
+\begin{lemma}\label{lem:syntactic-total-category}
+There is an equivalence $\mathcal P_T\simeq\mathcal B_T$.
+The category $\mathcal B_T$ is regular, with finite coproducts
+that are disjoint and stable under pullback. Every monomorphism
+of $\mathcal B_T$ has a partial inverse in $\Split(S_T)$.
+For $\Gamma:C\to D$ in the predicate presentation, its regular
+image is represented by the inclusion
+\[
+ R_\Gamma(y)\equiv\exists x\,\Gamma(x,y)
+ \quad\hookrightarrow\quad D(y).
+\]
+In particular, every subobject of a predicate $D$ is isomorphic
+over $D$ to an inclusion of a $\Sigma_1$ predicate.
+\end{lemma}
+\begin{proof}
+Send a carrier $C$ to $(\omega,[C]_T)$ and a represented morphism
+$\Gamma:C\to D$ to $[a_\Gamma]_T$. By
+Lemma~\ref{lem:syntactic-functional-search}, its graph is
+$T$-provably equivalent to $\Gamma$. Conditions
+\eqref{eq:syntactic-support}--\eqref{eq:syntactic-totality} imply
+\[
+ [a_\Gamma]_T=[D]_T[a_\Gamma]_T[C]_T,
+ \qquad\overline{[a_\Gamma]_T}=[C]_T.
+\]
+These are the support and totality equations for a morphism
+$(\omega,[C]_T)\to(\omega,[D]_T)$ in $\mathcal B_T$.
+The arithmetized composition equation proves functoriality.
+
+Conversely, a total morphism from $(\omega,[C]_T)$ to
+$(\omega,[D]_T)$ has a graph satisfying
+\eqref{eq:syntactic-support}--\eqref{eq:syntactic-totality} in $T$.
+Equality of these morphisms is universal $T$-provable graph
+equivalence. The functor is therefore full and faithful.
+For an object $(X,e)$ of $\Split(S_T)$, let $j:X\to\omega$ be
+the coding isomorphism and put $e'=jej^{-1}$. The morphism
+$je:(X,e)\to(\omega,e')$ is an isomorphism with inverse $ej^{-1}$.
+If $b$ represents $e'$, put $C(x)\equiv\exists y\,G_b(x,y)$.
+The equation $e'=\bar e'$ says that $T$ proves
+\[
+ G_b(x,y)\longleftrightarrow(C(x)\land y=x)
+\]
+universally. Hence $e'=[C]_T$, proving the equivalence.
+
+We prove the remaining claims in $\mathcal P_T$.
+The predicate $x=0$ is terminal: the unique morphism to it from
+$C$ has graph $C(x)\land y=0$.
+A product of $C$ and $D$ is represented by
+$C(\pi_0z)\land D(\pi_1z)$ with its numerical projections.
+If $\Gamma:A\to C$ and
+$\Delta:A\to D$, their pairing has graph
+\[
+ \exists x\exists y\,
+   \bigl(\Gamma(a,x)\land\Delta(a,y)\land z=\langle x,y\rangle\bigr).
+\]
+The PA-provable pairing identities give its universal property.
+For parallel morphisms $\Gamma,\Delta:C\to D$, the equalizer is
+the inclusion into $C$ of
+\[
+ E(x)\equiv C(x)\land
+             \exists y\,(\Gamma(x,y)\land\Delta(x,y)).
+\]
+If $\Lambda:A\to C$ equalizes $\Gamma$ and $\Delta$,
+equality of the composite graphs and functionality of $\Lambda$
+give a $T$-proof that $\Lambda(a,x)$ implies $E(x)$.
+The same graph therefore defines its unique factorization through
+$E$. This proves finite completeness. In particular, the pullback
+of $\Gamma:C\to E$ and $\Delta:D\to E$ is represented by
+\[
+ P(w)\equiv C(\pi_0w)\land D(\pi_1w)\land
+       \exists y\,(\Gamma(\pi_0w,y)\land\Delta(\pi_1w,y)),
+\]
+with the two numerical projections.
+
+Call a represented morphism $\varepsilon:C\to D$
+\emph{provably surjective} when
+\[
+ T\vdash\forall y\,
+       \bigl(D(y)\longrightarrow\exists x\,\varepsilon(x,y)\bigr).
+\]
+Every such morphism has a section. Apply the first two assertions
+of Lemma~\ref{lem:syntactic-functional-search} to the relation
+$\varepsilon(x,y)$ with input $y$ and output $x$. The program returns the preimage from the first witness it finds.
+Its graph is PA-provably functional. In $T$, surjectivity and
+support give domain $D$ and values in $C$, so the program
+defines $\sigma:D\to C$. The correctness of
+the search and functionality of $\varepsilon$ give
+$\varepsilon\sigma=1_D$.
+
+Such a split epimorphism is the coequalizer of its kernel pair.
+Let $k_0,k_1:K\rightrightarrows C$ be the kernel-pair
+projections, and let $\beta:C\to Z$ satisfy
+$\beta k_0=\beta k_1$. Since
+$\varepsilon=\varepsilon\sigma\varepsilon$, the pair
+$(1_C,\sigma\varepsilon)$ induces a morphism $C\to K$.
+Thus $\beta=\beta\sigma\varepsilon$, so
+$\beta\sigma:D\to Z$ is the required factorization. If
+$\lambda\varepsilon=\beta$, then
+$\lambda=\lambda\varepsilon\sigma=\beta\sigma$, proving
+uniqueness.
+
+Every $\Gamma:C\to D$ factors through $R_\Gamma$ by the same
+graph, followed by the identity inclusion of $R_\Gamma$ into $D$.
+The first morphism is provably surjective, hence regular epic by
+the preceding argument, and the inclusion is monic.
+Conversely, a regular epimorphism factors through its predicate
+image as above; extremality of regular epimorphisms forces the
+image inclusion to be an isomorphism, which implies its provable
+surjectivity. Thus regular epimorphisms are precisely the provable
+surjections, and they all split. A pullback of a split epimorphism
+$\varepsilon:C\to D$ along $\Gamma:Z\to D$ has the section
+$\langle\sigma\Gamma,1_Z\rangle:Z\to C\times_D Z$.
+Consequently regular epimorphisms are stable under pullback.
+This proves regularity and the asserted image formula.
+
+The false predicate is initial. If $C$ admits a morphism to it,
+totality gives $T\vdash\forall x\,\neg C(x)$, so $C$ is
+isomorphic to the false predicate; thus the initial object is
+strict. A coproduct is represented by the predicate
+\[
+ (C+D)(z)\equiv
+   \exists x\,(z=2x\land C(x))\;\lor\;
+   \exists y\,(z=2y+1\land D(y)),
+\]
+with the even and odd injections. Copairing selects the first graph
+on even inputs and the second on odd inputs. The parity identities prove
+the coproduct equations and disjointness of its injections.
+For $\Gamma:A\to C+D$, put
+\[
+ A_C(a)\equiv\exists x\,\Gamma(a,2x),\qquad
+ A_D(a)\equiv\exists y\,\Gamma(a,2y+1).
+\]
+These are the pullback carriers of the two injections, up to the
+isomorphism that forgets the uniquely determined output coordinate.
+Totality and functionality of $\Gamma$ prove in $T$ that
+\[
+ A(a)\longleftrightarrow A_C(a)\lor A_D(a),\qquad
+ \neg(A_C(a)\land A_D(a)).
+\]
+The morphism $A_C+A_D\to A$ sends both summand representatives
+to their underlying element of $A$.
+Its inverse has graph
+\[
+ (A_C(a)\land z=2a)\;\lor\;(A_D(a)\land z=2a+1).
+\]
+The partition equations prove both inverse identities. Hence finite
+coproducts are disjoint and stable under pullback.
+
+Let $\Gamma:C\to D$ be monic and form its kernel pair. Its carrier is
+\[
+ K(w)\equiv C(\pi_0w)\land C(\pi_1w)\land
+    \exists y\,(\Gamma(\pi_0w,y)\land\Gamma(\pi_1w,y)).
+\]
+Monicity implies equality of the two kernel-pair projections.
+Consequently, $T$ proves $K(w)\to\pi_0w=\pi_1w$ universally.
+Using the numerical pairing, this gives
+\[
+ T\vdash\forall x\forall x'\forall y\,
+  \bigl(\Gamma(x,y)\land\Gamma(x',y)\longrightarrow x=x'\bigr).
+\]
+Regard the monomorphism in $\Split(S_T)$ through the preceding
+equivalence. The transposed relation $\Gamma(x,y)$, with input $y$ and
+output $x$, is therefore $T$-provably functional. By
+Lemma~\ref{lem:syntactic-functional-search} it defines a partial
+morphism $r:D\rightharpoonup C$ in $\Split(S_T)$ whose domain
+predicate is $R_\Gamma$. Totality and functionality of $\Gamma$,
+together with the displayed injectivity statement, prove
+\[
+ r\Gamma=1_C,\qquad
+ \Gamma r=[R_\Gamma]_T=\bar r.
+\]
+Here $[R_\Gamma]_T$ denotes the partial identity on the predicate
+$R_\Gamma$, regarded as a partial endomorphism of the split object
+presented by $D$. The corestriction $C\to R_\Gamma$ is an isomorphism,
+with the same transposed relation as its total inverse.
+\end{proof}
+
+In particular, there is a restriction equivalence
+\[
+ \Par(\mathcal B_T,\Mono)\simeq\Split(S_T).
+\]
+A span $C\xleftarrow{m}E\xrightarrow{g}D$ is sent
+to $gm^{-1}$, where $m^{-1}$ is the partial inverse.
+Conversely, a partial morphism is represented by its domain
+inclusion and its total restriction to that domain. For a program index $e$ representing the partial morphism, its domain
+predicate is $\exists y\,G_e(x,y)$. By the pullback calculation in Section~\ref{sec:theory-extensions},
+composition of spans agrees with composition in $\Split(S_T)$.
+
+By Lemma~\ref{lem:syntactic-total-category}, $\mathcal B_T$ is regular
+with disjoint stable finite coproducts, and its monomorphisms have
+partial inverses in $\Split(S_T)$. Lemma~\ref{lem:partial-slice-turing}
+therefore makes $\Split(S_T)$ a Turing category with Turing object
+$(\omega,1_\omega)$ and Turing morphism represented by $\tau_T=[u]_T$.
+The restriction equivalence supplies a restriction
+terminal object, represented by the singleton predicate $x=0$.
+Binary restriction products are
+$(X,e)\times(Y,d)=(X\times Y,e\times d)$.
+For every object $(X,e)$, the total morphism
+$e:(X,e)\to(X,1_X)$ has retraction
+$e:(X,1_X)\rightharpoonup(X,e)$, and $(X,1_X)\cong(\omega,1_\omega)$
+by the coding isomorphism.
+
+Ranges extend to $\Split(S_T)$ by the same representatives.
+For a morphism $f:(X,e)\rightharpoonup(Y,d)$, the equation
+$df=f$ implies $\ran_{S_T}(f)\leq d$. This range is therefore
+a restriction idempotent on $(Y,d)$, with the same leastness
+and agreement properties. Lemma~\ref{lem:range-regular-image}
+applies because every monomorphism of $\mathcal B_T$ has a
+partial inverse.
+
+\subsection{Syntax and lists}
+\label{sec:st-parameterized-syntax}
+
+We use primitive-recursive codes for finite sequences with length,
+entry, and concatenation operations whose defining equations are
+provable in $\PA$. Each finite sequence has one code; the empty
+sequence and adjoining an entry are injective constructors with
+disjoint images. For example, encode the empty sequence by $0$
+and $(a,w)$ by $1+\langle a,w\rangle$. The tail code is smaller
+than the nonempty sequence code, so bounded traversal defines the
+sequence operations and induction in $\PA$ proves their equations.
+All arithmetical implications and equivalences in this subsection
+are understood to be universally quantified.
+
+\begin{lemma}[Finite membership conditions]
+\label{lem:st-finite-sigma1}
+Let $C(x)$ be $\Sigma_1$, and let $a$ code a finite sequence with
+entries $a_i$. The assertion that all entries satisfy $C$ is equivalent
+in $\PA$ to a $\Sigma_1$ formula. Let $m$ be a positive integer and let
+$D_0(x),\ldots,D_{m-1}(x)$ be $\Sigma_1$ formulas. Fix a $\Sigma_1$
+graph formula $L(x,w)$ for a primitive-recursive program whose values on
+$\N$ lie in $\{0,\ldots,m-1\}$. Define the entry condition
+\[
+ C_L(x)\equiv\bigvee_{j=0}^{m-1}\bigl(L(x,\bar j)\land D_j(x)\bigr).
+\]
+The assertion that all entries satisfy $C_L$ is also equivalent in $\PA$
+to a $\Sigma_1$ formula.
+\end{lemma}
+\begin{proof}
+Write $C(x)$ as $\exists v\,C_0(x,v)$ with $C_0$ primitive recursive.
+For a sequence code $a$, use a coded sequence of witnesses:
+\[
+ \exists b\,\bigl(\operatorname{len}(b)=\operatorname{len}(a)
+   \land\forall i<\operatorname{len}(a)\,
+                  C_0(a_i,b_i)\bigr).
+\]
+Reading the entries proves the reverse implication. For the forward implication,
+induction in $\PA$ on the length constructs a sequence of witnesses by
+appending one witness at a time.
+The finite disjunction defining $C_L$ is $\Sigma_1$, so the first
+assertion applies to $C_L$.
+\end{proof}
+
+Fix a nonnegative integer $d$ and objects
+$V,\Sigma_0,\ldots,\Sigma_d,\Pi_0,\ldots,\Pi_d$
+of $\mathcal B_T$, represented by $\Sigma_1$ carrier formulas with
+the same letters. Numerical equality gives decidable equality on
+$V$: on the source $V\times V$, the Boolean test is true precisely
+when its two numerical coordinates are equal. The diagonal and its
+complement are therefore represented by the predicates
+$V(x)\land V(y)\land x=y$ and
+$V(x)\land V(y)\land x\ne y$, respectively.
+
+Assign distinct natural numbers to the constructors for variables,
+$k$-ary function and relation symbols ($0\leq k\leq d$), equality,
+negation, implication, and universal quantification.
+Encode a node by its constructor number and, when required, its
+numerical symbol or variable label, using the fixed finite-sequence
+coding. The word for a tree consists of the words for its children, in order,
+followed by one entry for the root.
+
+Recover the tree by primitive recursion through this sequence,
+maintaining a finite sequence of completed subtrees. At a constructor
+of arity $k$, replace the last $k$ subtrees by the tree obtained by
+applying that constructor, in their order. The operation is defined
+only when these subtrees have the required term or formula sorts.
+A nullary constructor appends a one-node tree. A sequence represents
+a tree exactly when this recursion is defined and ends with one tree.
+A variable has arity zero, a $k$-ary function or relation has arity $k$,
+equality and implication have arity two, and negation and universal
+quantification have arity one. A universal quantifier also has a
+variable label.
+
+The sequence operations are primitive recursive. They recover each
+constructor's ordered children uniquely. Sequence length is a
+primitive-recursive size function, and every child has smaller size.
+Induction on sequence length proves these assertions in $\mathrm{PA}$.
+
+The predicate $\operatorname{Tm}(t)$ requires that $t$ parse as a term,
+that its variable labels satisfy $V$, and that each function label of
+arity $k$ satisfy $\Sigma_k$. The formula
+$\operatorname{Fm}(a)$ has the analogous conditions for formulas,
+including membership in $\Pi_k$ for relation labels and in $V$ for
+quantifier labels. Lemma~\ref{lem:st-finite-sigma1} makes these
+formulas $\Sigma_1$ by existentially quantifying membership witnesses.
+For example, let $w$ be a word whose parse tree has a relation
+symbol $r$ of arity $k$ at its root and ordered term subtrees
+with words $t_1,\ldots,t_k$. Then $\PA$ proves, under this
+parsing hypothesis,
+\[
+  \operatorname{Fm}(w)\ \longleftrightarrow\
+  \Pi_k(r)\land\bigwedge_{j=1}^k\operatorname{Tm}(t_j).
+\]
+Indeed, the label test at the root is $\Pi_k(r)$, and every
+remaining label lies in exactly one of the parsed children.
+The same argument gives the carrier equations for the other
+constructors. Conversely, concatenating words that each parse
+as a tree of the required sort, then appending the root node,
+recovers those children in order.
+Write
+\[
+ \Tm=(\omega,[\operatorname{Tm}]_T),\qquad
+ \Fm=(\omega,[\operatorname{Fm}]_T)
+\]
+for the corresponding objects of $\mathcal B_T$.
+
+\begin{proposition}[Syntax initiality with parameters]
+\label{prop:st-syntax-initiality}
+Let $d$ be a nonnegative integer and let $V,\Sigma_k,\Pi_k$ be
+objects of $\mathcal B_T$ for $0\leq k\leq d$. Powers below
+denote finite products. The endofunctor
+$K:\mathcal B_T^2\to\mathcal B_T^2$ defined by
+\[
+ K(X,Y)=\left(
+ V+\coprod_{k=0}^{d}\Sigma_k\times X^k,
+ X^2+\coprod_{k=0}^{d}\Pi_k\times X^k+Y+Y^2+V\times Y
+ \right)
+\]
+has an initial algebra in $\mathcal B_T^2$, with carriers
+$\Tm$ and $\Fm$. This algebra is stable
+under parameters in the sense of Appendix~\ref{app:syntax-theories}: for every object $P$,
+its pullback to $(\mathcal B_T/P)^2$ is initial for $K_P$.
+\end{proposition}
+\begin{proof}
+On a pair of morphisms $(f:X\to X',g:Y\to Y')$, the functor $K$
+acts by the identity on the symbol and variable coefficients, by $f$
+on term factors, and by $g$ on formula factors. At $(\Tm,\Fm)$, the
+constructor decomposition equivalences give the carrier conditions for
+the primitive-recursive operations on these summands. These operations
+are therefore morphisms of $\mathcal B_T$ and define a $K$-algebra.
+
+Fix an object $P$ and a $K_P$-algebra with
+carriers $\xi:X\to P$ and $\upsilon:Y\to P$. Choose graph indices for their projections and for the
+finitely many algebra operations. Write
+$\Xi(x,p)$ and $\Upsilon(y,p)$ for the projection graphs. The source of a function operation is represented, for example, by
+the predicate
+\[
+       P(p)\land\Sigma_k(s)\land
+       \bigwedge_{i=1}^k\bigl(X(x_i)\land\Xi(x_i,p)\bigr).
+\]
+The algebra operation
+is $T$-provably total on this predicate and has values $x$ satisfying
+$X(x)\land\Xi(x,p)$. The other operations have the corresponding
+fiber-product sources and preserve their projection to $P$.
+
+Define relations $\operatorname{Ev}_{\mathrm{Tm}}(p,t,x)$ and
+$\operatorname{Ev}_{\mathrm{Fm}}(p,a,y)$ by finite sequences with
+one entry for each node. Each entry consists of a value in $X$ or
+$Y$, according to the node's sort, and a code of a halting computation
+of the algebra operation at that node. Its inputs
+are its label, the values already assigned to its children, and
+the fixed parameter $p$. At a term node with value $u$, require
+$X(u)\land\Xi(u,p)$; at a formula node with value $v$, require
+$Y(v)\land\Upsilon(v,p)$. For $\operatorname{Ev}_{\mathrm{Tm}}(p,t,x)$
+require $P(p)\land\operatorname{Tm}(t)$ and root value $x$.
+For $\operatorname{Ev}_{\mathrm{Fm}}(p,a,y)$ require
+$P(p)\land\operatorname{Fm}(a)$ and root value $y$.
+
+The carrier and projection conditions are $\Sigma_1$, and the tests on
+halting traces are primitive recursive. By Lemma~\ref{lem:st-finite-sigma1},
+existential quantification over the evaluation sequence gives a $\Sigma_1$
+formula for each relation.
+
+Simultaneous induction in $T$ on node count $n$ proves that every
+valid input of size at most $n$, with every parameter satisfying $P$,
+has exactly one evaluation value of the required sort over that
+parameter. At a variable or nullary constructor,
+the corresponding algebra operation is total on the input
+predicate. At any other constructor, its unique decomposition gives
+children of smaller size. The induction hypothesis supplies their
+values with the required common projection. They therefore form
+an input in the source of the algebra operation at the root.
+Its totality supplies an output in the correct fiber. Concatenating
+the child sequences and appending the root computation supplies
+the required evaluation sequence. Functionality of the operation graphs,
+together with the induction hypothesis, proves uniqueness of the
+value.
+
+This induction takes place in $T$, using PA induction and the totality and
+projection equations of the algebra. By Lemma~\ref{lem:syntactic-functional-search}
+the two evaluation relations define total morphisms over $P$
+\[
+ h_{\mathrm{Tm}}:P\times\Tm\longrightarrow X,
+ \qquad
+ h_{\mathrm{Fm}}:P\times\Fm\longrightarrow Y.
+\]
+Decomposing an
+evaluation sequence at its root proves, in $T$, their algebra-morphism
+equations: evaluation of a constructor is the corresponding algebra
+operation applied to the evaluated children. Thus these morphisms form
+a $K_P$-algebra morphism in the slice.
+
+Let $(h'_{\mathrm{Tm}},h'_{\mathrm{Fm}})$ be any other such algebra
+morphism. Its totality and its algebra-morphism equations are
+theorems of $T$. A second simultaneous induction on size proves
+that its values equal the evaluation values. At a constructor,
+use its algebra-morphism equation, replace the child values by the
+induction hypothesis, and use functionality of the algebra
+operation. Both pairs of graphs are supported on the same source
+predicates. The resulting universal graph equivalences are
+therefore equality of the two pairs of morphisms in
+$\mathcal B_T$. This proves uniqueness for every $P$. Taking $P$
+to be terminal proves initiality in $\mathcal B_T^2$.
+\end{proof}
+
+\begin{proposition}[List initiality with parameters]
+\label{prop:st-list-initiality}
+For every object $V$ of $\mathcal B_T$, the endofunctor
+$Z\mapsto1+V\times Z$ has an initial algebra stable under
+parameters.
+\end{proposition}
+\begin{proof}
+Use the codes of finite sequences and the predicate
+\[
+ \operatorname{List}_V(w)\quad\longleftrightarrow\quad
+ w\text{ is a sequence code}\ \land\
+       \forall i<\operatorname{len}(w)\,V(w_i).
+\]
+Lemma~\ref{lem:st-finite-sigma1} gives a $\Sigma_1$ presentation.
+The empty sequence and the operation of prepending an entry are
+primitive recursive, and $\mathrm{PA}$ proves their carrier
+conditions and the unique nil-or-cons decomposition.
+
+For an algebra in $\mathcal B_T/P$ on an arbitrary projection
+$\xi:X\to P$, its nil operation is a morphism $P\to X$ over
+$P$, and its cons operation has source
+$(P\times V)\times_P X$. Evaluate a list from its final entry
+back to its first entry, starting with the nil value in the fiber
+over $p$. A finite sequence records these values and the
+codes of halting computations of the two algebra operations. Lemma~\ref{lem:st-finite-sigma1} combines the finitely many carrier and
+computation conditions into a $\Sigma_1$ condition on the evaluation sequence.
+Existential quantification over its code gives a $\Sigma_1$ evaluation
+relation. Induction in $T$ on length proves
+its totality, functionality, and preservation of the projection to
+$P$. Lemma~\ref{lem:syntactic-functional-search} makes it a morphism.
+The nil and cons equations follow by splitting the evaluation sequence,
+and induction in $T$ on length proves uniqueness of any morphism
+satisfying these equations.
+\end{proof}
+
+\subsection{Free variables and substitution}
+\label{sec:st-substitution-realization}
+
+\begin{proposition}
+\label{prop:st-substitution-realization}
+On the preceding codes, the list operations, free-variable morphisms,
+term substitution, and the formula-substitution morphism with codomain
+$1+\Fm$ of Appendix~\ref{app:syntax-theories} are represented by algorithms whose
+defining equations and preservation of the specified carriers are
+provable in $\PA$. Restricting each graph to its source predicate
+gives a morphism of $\mathcal B_T$. These are the morphisms
+constructed there by parameterized initiality. In particular, the
+subobject $\Adm$ is the free-for substitution domain on
+these named-variable codes, represented by a complemented
+subobject in $\mathcal B_T$.
+\end{proposition}
+\begin{proof}
+Concatenation, membership, and deletion on sequence codes are
+primitive recursive. Membership compares numerical variable labels;
+deletion removes every entry equal to the specified label.
+Induction in $\mathrm{PA}$ on sequence length proves their nil and
+cons equations and the two membership identities displayed in
+Appendix~\ref{app:syntax-theories}. Concatenation and deletion return
+lists of variables, and membership returns a Boolean value.
+By Proposition~\ref{prop:st-list-initiality}, these equations determine
+the three list operations.
+
+Write $L_V$ for the list object of Proposition~\ref{prop:st-list-initiality}.
+The free-variable maps $\FV_{\Tm}:\Tm\to L_V$ and
+$\FV_{\Fm}:\Fm\to L_V$ read the nodes in children-before-parent order. A variable contributes
+the singleton list. Function symbols, relation symbols, equality, and
+implication concatenate the child lists in argument order. Negation
+retains its child list, and quantification deletes the bound variable. This is a primitive-recursive traversal
+on finite codes. Induction in $\mathrm{PA}$ on node count proves
+that its output satisfies $\operatorname{List}_V$ and proves the
+constructor equations. These are the equations of the
+$K$-algebra on lists, so
+Proposition~\ref{prop:st-syntax-initiality} identifies this algorithm
+with $\FV_{\Tm}$ and $\FV_{\Fm}$.
+
+For substitution, use a traversal which retains at each node both
+its original subtree and its computed result. Its parameters are
+a variable code $x$ satisfying $V(x)$ and a term code $t$
+satisfying $\operatorname{Tm}(t)$. Put $E=V\times\Tm$.
+The result maps, with the expression first, have types
+\[
+ a_T:\Tm\times E\longrightarrow\Tm,\qquad
+ b_F:\Fm\times E\longrightarrow1+\Fm .
+\] Write
+$\fail_{\Fm}:1\to1+\Fm$ and $\ok_{\Fm}:\Fm\to1+\Fm$ for the
+coproduct injections. The first summand represents inadmissible
+substitution. The second contains the substituted formulas.
+Negation uses $1_1+\neg:1+\Fm\to1+\Fm$.
+For implication, define
+$\widehat{\Rightarrow}:(1+\Fm)^2\to1+\Fm$ to restrict to
+$\ok_{\Fm}\mathord{\Rightarrow}$ on the $\Fm\times\Fm$ summand
+and to $\fail_{\Fm}$ composed with the unique morphism to $1$
+on each of the other three summands.
+For quantification, define
+$\widehat\forall:V\times(1+\Fm)\to1+\Fm$ to restrict to
+$\ok_{\Fm}\forall$ on $V\times\Fm$ and to $\fail_{\Fm}$ composed
+with the unique morphism to $1$ on $V\times1$.
+These are the morphisms used in Appendix~\ref{app:substitution}.
+At a term variable $v$, the result is $t$ if $v=x$ and is the
+original variable term otherwise. At a function symbol, apply the
+constructor to the substituted children. At an atomic formula,
+apply its constructor to the substituted terms, followed by
+$\ok_{\Fm}$. At negation and implication, apply the morphisms
+just defined to the values computed for the immediate subformulas.
+
+At a quantified formula $\forall y\,\varphi$, let $z$ be the
+computed value in $1+\Fm$ for its body. The algorithm returns
+\[
+ \begin{cases}
+  \ok_{\Fm}(\forall y\,\varphi),&y=x,\\
+  \widehat\forall(y,z),&y\ne x\text{ and }
+       \bigl(x\notin\operatorname{FV}(\varphi)
+             \text{ or }y\notin\operatorname{FV}(t)\bigr),\\
+  \fail_{\Fm},&\text{otherwise}.
+ \end{cases}
+\]
+Here $x\notin\FV(\varphi)$ means that the numerical list
+contains no entry equal to $x$, and the other occurrence assertions have the
+same meaning. The first branch uses the original body, even if
+the value computed for that body lies in the first summand. These branches give
+the quantified-constructor equation in Appendix~\ref{app:syntax-theories}.
+
+The traversal is primitive recursive: it runs through the finite
+node sequence, retaining finite lists of original subtrees and
+computed values, using only primitive-recursive coding operations.
+Induction in $\mathrm{PA}$ proves that the term result is a valid
+term and that every value in the second summand is the image of a valid formula.
+The same induction proves that the first component is the original
+subtree and verifies all the constructor equations of the
+$K_{V\times\Tm}$-algebra used in Appendix~\ref{app:syntax-theories}.
+Uniqueness in Proposition~\ref{prop:st-syntax-initiality} identifies
+the result morphisms with $a_T$ and $b_F$.
+
+Let $D(\varphi,x,t)$ be the source predicate
+$\operatorname{Fm}(\varphi)\land V(x)\land\operatorname{Tm}(t)$.
+Let $b(\varphi,x,t)$ be the numerical tag of the result of the
+traversal, with $1$ for success and $0$ for failure. Set $b=0$ if $\varphi$ does not parse as a formula or $t$ as a term. The traversal
+parses constructor tags and tests equality of numerical labels, so
+$b$ is primitive recursive independently of signature membership. On the source $D$, induction in $\PA$
+identifies success with the free-for condition. Thus the two
+inverse images of the summands of $1+\Fm$ are represented by
+\[
+ \operatorname{Adm}(\varphi,x,t)\equiv D(\varphi,x,t)\land b(\varphi,x,t)=1,
+ \qquad D(\varphi,x,t)\land b(\varphi,x,t)=0 .
+\]
+They are complements in the subobject order of $\Fm\times V\times\Tm$.
+For a quantified formula on this source the free-for condition is
+\[
+ y=x\quad\text{or}\quad
+ \bigl(y\ne x\ \land\
+   (x\notin\operatorname{FV}(\varphi)
+        \text{ or }y\notin\operatorname{FV}(t))\ \land\
+   \operatorname{Adm}(\varphi,x,t)\bigr).
+\]
+The formula in the second summand satisfies the substitution equation on
+each such branch.
+
+Restricting these graph morphisms as in Appendix~\ref{app:substitution}
+gives the identity- and absent-variable substitution equations.
+\end{proof}
+
+
+\subsection{Derivations and theories}
+\label{subsec:syntactic-theories}
+
+Let $\operatorname{fv}_{\Fm}(z)$ denote the numerical free-variable
+list function. Since $0$ codes the empty list,
+the predicate
+$\operatorname{Sent}(z)\equiv
+\operatorname{Fm}(z)\land\operatorname{fv}_{\Fm}(z)=0$
+presents the sentence object
+$S=(\omega,[\operatorname{Sent}]_T)$. Its inclusion into $\Fm$
+is represented by the identity on sentence codes. This is the
+pullback of the empty-list morphism along $\FV_{\Fm}$ required
+by Definition~\ref{def:sentence-object}.
+
+\Needspace{10\baselineskip}
+\begin{lemma}\label{lem:syntactic-derivation-initiality}
+Let $T\supseteq\PA$, let $F$ be an object of $\mathcal B_T$, and
+fix morphisms
+\[
+ p_n:R_n\longrightarrow F^n,\qquad
+ q_n:R_n\longrightarrow F\qquad(0\leq n\leq N),
+\]
+where $N$ is a fixed nonnegative integer.
+The inference endofunctor $H$ of
+Appendix~\ref{app:closed-subobjects} has an initial algebra in
+$\mathcal B_T/F$.  Its underlying object and conclusion morphism
+are represented by $\Sigma_1$ formulas.
+\end{lemma}
+\begin{proof}
+By Lemma~\ref{lem:syntactic-total-category}, choose isomorphisms
+$i:F'\to F$ and $j_n:R'_n\to R_n$ from objects represented by
+$\Sigma_1$ formulas $F(z)$ and $R_n(r)$. Take program indices
+$u_n,v_n$ for the morphisms
+\[
+ (i^{-1})^n p_n j_n:R'_n\longrightarrow (F')^n,\qquad
+ i^{-1}q_n j_n:R'_n\longrightarrow F',
+\]
+respectively. Postcomposition with $i$ identifies $\mathcal B_T/F'$
+with $\mathcal B_T/F$. Under this identification, the $j_n$ induce
+a natural isomorphism between the inference endofunctor for the
+transported rules and $H$. We use these representatives below. The
+nullary product is represented by the singleton code $0$.
+
+Fix codes for finite ordered trees in which a node of arity
+$n\leq N$ has a numerical label $r$. Write
+$\operatorname{node}_n(r,d_1,\ldots,d_n)$ for the constructor.
+These constructors can be chosen injective,
+with pairwise disjoint images, and so that each $d_j$ is smaller
+than the resulting code.  For example, use
+$1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)
+\rangle\rangle$, with fixed-length tuple codes, taking the empty
+tuple code to be $0$.  The pairing of Section~\ref{sec:syntactic}
+is at least each of its components, so this inequality is provable
+in $\PA$.
+Course-of-values primitive recursion then defines a
+primitive-recursive predicate $\operatorname{Tree}(d)$ and a
+primitive-recursive list of the node occurrences of a tree.  At
+each occurrence the list records the arity, numerical label, and
+indices of its immediate children.  The list is ordered so that
+children precede their parent.  Its constructor equations and
+the unique decomposition of a tree are provable in $\PA$ by
+induction on its numerical code.
+
+Let $P(d)$ assert that $d$ is a tree and that each node, with label $r$,
+arity $n$, and immediate subtrees $d_1,\ldots,d_n$, satisfies $R_n(r)$
+and admits an $n$-tuple $(z_1,\ldots,z_n)$ such that
+\[
+ G_{u_n}(r,\langle z_1,\ldots,z_n\rangle)
+ \quad\text{and}\quad
+ G_{v_{m_j}}(r_j,z_j)\quad(1\leq j\leq n).
+ \tag{\(*\)}
+\]
+Here $m_j$ and $r_j$ are the arity and label of the root of
+$d_j$.  For $n=0$, the condition in \((*)\) is
+$G_{u_0}(r,0)$.
+Lemma~\ref{lem:st-finite-sigma1} makes $P$ a $\Sigma_1$
+formula, with witnesses for node membership and computations existentially
+quantified.
+
+For a tree $d$ whose root has arity $n$ and label $r$, put
+$C(d,z)\equiv P(d)\land G_{v_n}(r,z)$.
+This abbreviates the finite disjunction over $0\leq n\leq N$
+using the primitive-recursive root projections.
+The $T$-provable totality of $q_n$ on $R_n$ shows that
+$T$ proves $P(d)\to\exists!z\,C(d,z)$ and
+$C(d,z)\to F(z)$.
+The formula $C$ is $\Sigma_1$ and its functionality is already
+provable in $\PA$, by the functionality of the deterministic
+program graphs.  Witness search therefore supplies an index
+$e_c$ for which
+\[
+ \PA\vdash\forall d\forall z\,
+             \bigl(G_{e_c}(d,z)\leftrightarrow C(d,z)\bigr).
+\]
+Its class represents a morphism $c:(\omega,[P]_T)\to F$ in
+$\mathcal B_T$.
+
+The constructor equations for the node list give, in $T$,
+\begin{align}
+ &P\bigl(\operatorname{node}_n(r,d_1,\ldots,d_n)\bigr)
+                                                        \label{eq:syntactic-derivation-domain}\\
+ &\quad\longleftrightarrow
+ R_n(r)\land\bigwedge_{j=1}^{n}P(d_j)\land
+ \exists z_1\cdots z_n\,
+ \left(G_{u_n}(r,\langle z_1,\ldots,z_n\rangle)
+       \land\bigwedge_{j=1}^{n}C(d_j,z_j)\right).
+ \notag
+\end{align}
+For $n=0$, the last conjunct means $G_{u_0}(r,0)$.
+The right-hand side is a predicate presenting
+$B_n(P,c)$.  Consequently the constructors define a total
+morphism $\delta:H(P,c)\to(P,c)$ in $\mathcal B_T/F$:
+its conclusion is $q_n(r)$ on this summand.
+
+Let $\alpha:H(Q,q)\to(Q,q)$ be any algebra in this slice.
+Represent $Q$ by $Q(y)$, $q$ by an index $b$, and $\alpha$ by
+an index $a$. The graph $G_a$ is $T$-provably total on the
+carrier of $H(Q,q)$.
+
+For $0\leq n\leq N$, let $\operatorname{tag}_n:\N^{n+1}\to\N$
+be the primitive-recursive function obtained from the fixed tuple
+and coproduct encodings for the $n$th summand of $H(Q,q)$.
+Define $E_a(d,y)$ to assert that $d$ is a tree and there is a
+finite list of values, one for each node occurrence, whose root
+value is $y$, with the following property.  At a node of arity
+$n$ and label $r$, if its children's values are
+$y_1,\ldots,y_n$ and its own value is $y'$, then
+\[
+ G_a\bigl(\operatorname{tag}_n(r,y_1,\ldots,y_n),y'\bigr).
+\]
+This definition is $\Sigma_1$ by
+the argument for finite sequences above.  The functionality of $G_a$
+proves the functionality of $E_a$ in $\PA$: compare two value
+lists in their children-before-parent order and use induction on
+the position in the list.
+Decomposing and concatenating value lists proves in $\PA$ that,
+for trees $d_1,\ldots,d_n$,
+\begin{align}
+ &E_a\bigl(\operatorname{node}_n(r,d_1,\ldots,d_n),y\bigr)
+                                                        \label{eq:syntactic-derivation-fold}\\
+ &\quad\longleftrightarrow
+ \exists y_1\cdots y_n\,
+ \left(\bigwedge_{j=1}^{n}E_a(d_j,y_j)
+       \land G_a(\operatorname{tag}_n(r,y_1,\ldots,y_n),y)
+ \right).
+ \notag
+\end{align}
+
+Induction on the numerical tree code now proves in $T$ that
+each $d$ satisfying $P(d)$ has an evaluation $y$ in $Q$, and
+that its image under $q$ equals its conclusion under $c$.
+For the induction step, the induction hypotheses give values
+$y_j$ for the immediate subtrees, with
+$q(y_j)=c(d_j)$.  Equation~\eqref{eq:syntactic-derivation-domain}
+therefore places $(r,y_1,\ldots,y_n)$ in $B_n(Q,q)$, and hence
+its code $\operatorname{tag}_n(r,y_1,\ldots,y_n)$ in $H(Q,q)$,
+the domain of $\alpha$. Its $T$-provable totality supplies
+$y$, and its equation as a slice morphism supplies
+$q(y)=q_n(r)=c(d)$.  Equation~\eqref{eq:syntactic-derivation-fold}
+supplies the evaluation at $d$.  The same argument covers
+$n=0$, with no induction hypotheses.
+Thus $T$ proves
+\[
+ P(d)\longrightarrow\exists!y\,E_a(d,y),
+ \qquad
+ P(d)\land E_a(d,y)\longrightarrow Q(y),
+\]
+and, for all $d,y,z$, proves
+\[
+ P(d)\land E_a(d,y)
+ \longrightarrow\bigl(G_b(y,z)\leftrightarrow C(d,z)\bigr).
+\]
+Witness search for the $\Sigma_1$ relation
+$P(d)\land E_a(d,y)$ gives a partial-recursive graph uniformly
+equivalent to it in $\PA$.  It defines a total slice morphism
+$h:(P,c)\to(Q,q)$.  Equation~\eqref{eq:syntactic-derivation-fold}
+gives the algebra-morphism equation
+$h\delta=\alpha H(h)$.
+
+If $g:(P,c)\to(Q,q)$ is another algebra morphism, its
+algebra-morphism equation gives the same recursion equation
+on the domain in~\eqref{eq:syntactic-derivation-domain}.
+Induction on $d$, using the unique root decomposition, proves
+in $T$ that its graph on $P(d)$ is equivalent to $E_a(d,y)$.
+Outside $P$ both morphisms have empty domain, by their source
+restriction equations.  Their graphs are therefore uniformly
+$T$-provably equivalent.  Hence $g=h$, proving initiality.
+\end{proof}
+
+\begin{theorem}\label{thm:syntactic-generated-theory}
+Let $T$ be a consistent extension of $\PA$ and put
+$\mathcal B_T=\Tot(\Split(S_T))$. Fix a nonnegative integer $d$
+and variable and signature objects $V,\Sigma_k,\Pi_k$ of
+$\mathcal B_T$ for $0\leq k\leq d$.
+The syntax, list, and substitution constructions above realize
+the first-order structure of Appendix~\ref{app:syntax-theories}
+in $\mathcal B_T$. For every axiom subobject $i_A:A\hookrightarrow S$
+of its sentence object, the inference endofunctor $H_A$ has an
+initial algebra with conclusion morphism $c_A:P_A\to\Fm$.
+Its image is the least subobject of $\Fm$ containing the logical
+and nonlogical axioms and closed under generalization and modus
+ponens. The sentence pullback of this image is the least sentence
+theory containing $A$.
+
+Use the sentence predicate above, and choose the derivation
+predicate $P_A(p)$ and conclusion index $e_A$ furnished by the
+construction. Put $\operatorname{Th}_A(z)\equiv\exists p\,G_{e_A}(p,z)$.
+Then the restriction idempotent
+\[
+ t_A=[\operatorname{Sent}(z)\land\operatorname{Th}_A(z)]_T:
+                  \omega\rightharpoonup\omega
+\]
+belongs to $S_T$, and its splitting represents that sentence theory.
+\end{theorem}
+\begin{proof}
+Lemma~\ref{lem:syntactic-total-category} supplies regularity,
+disjoint stable finite coproducts, and partial inverses for
+monomorphisms. Numerical equality gives decidable equality on $V$.
+Propositions~\ref{prop:st-syntax-initiality} and
+\ref{prop:st-list-initiality} give the required initial algebras,
+stable under every parameter object.
+Proposition~\ref{prop:st-substitution-realization} identifies
+their free-variable and substitution morphisms with the specified
+numerical operations.
+
+Every rule object in Appendix~\ref{app:first-order-derivations}
+is a finite product, coproduct, or pullback of these objects and
+$A$. Its premise and conclusion morphisms are composites of the
+realized constructors and substitution morphisms. They are
+therefore morphisms of $\mathcal B_T$.
+Lemma~\ref{lem:syntactic-derivation-initiality} applies with $N=2$.
+Theorem~\ref{thm:first-order-theory} and the sentence-theory
+construction following it give the two leastness assertions.
+
+The morphism $[e_A]_T:\omega\rightharpoonup\omega$
+has restriction $[P_A]_T$ and range $[\operatorname{Th}_A]_T$.
+The graph $G_{e_A}(p,z)\land\operatorname{Sent}(z)$
+is $\Sigma_1$ and PA-provably functional. By
+Lemma~\ref{lem:syntactic-functional-search} it has a program
+index $e_{A,S}$ with PA-provably equivalent graph.
+Put $D_{A,S}(p)\equiv\exists z\,
+(G_{e_A}(p,z)\land\operatorname{Sent}(z))$.
+The program $e_{A,S}$ represents the total conclusion map
+$c_{A,S}:(\omega,[D_{A,S}]_T)\to
+(\omega,[\operatorname{Sent}]_T)=S$.
+The range of $[e_{A,S}]_T:\omega\rightharpoonup\omega$ in $S_T$ is $t_A$.
+Since $t_A\leq[\operatorname{Sent}]_T$, the same program class
+for this partial identity defines $\ran(c_{A,S}):S\rightharpoonup S$
+in $\Split(S_T)$. By Lemma~\ref{lem:range-regular-image}, it
+splits through the regular image of $c_{A,S}$.
+Thus its splitting is the asserted sentence theory.
+\end{proof}
+
+For a c.e.\ axiomatization of $T$ in the arithmetic signature, choose
+a $\Sigma_1$ formula $\operatorname{Ax}_T(z)$ whose solutions in
+$\N$ are the codes of its axioms. Then
+$\operatorname{Sent}(z)\land\operatorname{Ax}_T(z)$ presents an
+axiom subobject $A\hookrightarrow S$ in $\mathcal B_T$.
+The idempotent $t_A$ of Theorem~\ref{thm:syntactic-generated-theory}
+represents the sentence theory generated by this presentation.
+

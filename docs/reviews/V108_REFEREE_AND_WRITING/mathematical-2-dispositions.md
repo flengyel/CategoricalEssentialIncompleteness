@@ -1,0 +1,5 @@
+# Mathematical referee 2 — dispositions, v108
+
+**writing-1/C1 on mathematical-2/F1 — narrow.** Retain Lemma 6.4 as printed. The stronger statement for any Σ₁ tag relation follows formally from the first assertion. The finite-range program hypothesis specifies the tagged parsing application on pp. 36–40 and does not enter the finite-witness proof. I accept the distinction between unused proof hypotheses and deliberate application-specific hypotheses. The generalization belongs in the review record as an optional strengthening and calls for no edit. I rechecked the proof types: `finite_membership_PA` at `V46FiniteSigmaOne.lean:171` takes any carrier, `selectedCondition` at `V46PrimitiveRecursiveTags.lean:404` forms the specific disjunction, the right-hand side of `selectedList_eval` at line 423 explicitly requires a finite matching tag at every entry, and `selected_membership_PA` at 434 applies the universal theorem. No Lean replay is claimed.
+
+Mathematical-1 concurred with F1 and submitted no challenge. My mathematical recommendation remains accept as submitted.

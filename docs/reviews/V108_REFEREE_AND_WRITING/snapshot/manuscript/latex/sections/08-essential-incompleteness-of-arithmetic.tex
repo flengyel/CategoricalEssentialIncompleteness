@@ -1,0 +1,500 @@
+\section{Essential incompleteness of arithmetic}\label{sec:arithmetic}
+
+\subsection{Comparison in the fixed syntactic category}
+\label{subsec:arithmetic-internal-comparison}
+
+Fix the arithmetic signature and its realization in
+$\mathcal B_{\PA}=\Tot(\Split(S_{\PA}))$ from
+Theorem~\ref{thm:syntactic-generated-theory}.
+Let $S=J_{\PA}(\operatorname{Sent})\in\mathcal B_{\PA}$ be
+the sentence object, and let
+$\nu:S\to S$ be syntactic negation.
+We regard an object $X$ of $S_{\PA}$ as its identity splitting
+$(X,1_X)$ when it occurs in $\mathcal B_{\PA}$.
+
+Let $\Gamma$ be a computably enumerable set of arithmetic
+sentences. Choose a $\Sigma_1$ formula
+$\operatorname{Ax}_\Gamma(z)$ whose solutions in $\N$ are their codes.
+The predicate
+$\operatorname{Sent}(z)\land\operatorname{Ax}_\Gamma(z)$
+defines an axiom subobject $A_\Gamma\hookrightarrow S$ in
+$\mathcal B_{\PA}$. Write
+\[
+ P_\Gamma=P_{A_\Gamma,S},\qquad
+ c_\Gamma=c_{A_\Gamma,S}:P_\Gamma\to S,\qquad
+ t_\Gamma=\ran(c_\Gamma):S\rightharpoonup S.
+\]
+Here $c_\Gamma$ is the pullback of the conclusion morphism for all
+formulas along $S\hookrightarrow\Fm$, and $t_\Gamma$ is its range in
+$\Split(S_{\PA})$.
+Choose an index $e_{\Gamma,S}$ representing $c_\Gamma$
+as in Theorem~\ref{thm:syntactic-generated-theory}, and put
+$\operatorname{Prov}_\Gamma(z)\equiv\exists p\,G_{e_{\Gamma,S}}(p,z)$.
+This predicate is $\Sigma_1$ and implies
+$\operatorname{Sent}(z)$ in PA. The morphism on $\omega$
+representing $t_\Gamma$ is $[\operatorname{Prov}_\Gamma]_{\PA}$.
+The identity of $S$ is $[\operatorname{Sent}]_{\PA}$.
+
+Under the standard interpretation, the set
+$G_{\N}P_\Gamma$ consists of the codes of finite derivations from $\Gamma$
+whose conclusions are sentences. Consequently
+\[
+ \mathsf{Th}_\Gamma
+   =\{s\in G_{\N}S:\N\models\operatorname{Prov}_\Gamma(s)\}
+\]
+is the set of sentence codes derivable from $\Gamma$.
+Its refutation set is
+$\mathsf{Ref}_\Gamma=(G_{\N}\nu)^{-1}(\mathsf{Th}_\Gamma)$.
+The partial identities on these sets are
+$\widehat F_{\N}(t_\Gamma)$ and
+$(\widehat F_{\N}\nu)^*\widehat F_{\N}(t_\Gamma)$,
+respectively.
+
+Use the Turing morphism
+$\tau_{\PA}=[u]_{\PA}:\omega\times\omega\rightharpoonup\omega$
+and the coproduct isomorphism
+$b:\omega\to\omega+\omega$ given by the even and odd codings.
+In numerical coordinates the graph of $b$ is $y=x$; its standard
+interpretation sends $2m$ to the first copy of $m$ and $2m+1$
+to the second. Put
+\[
+ h=b\tau_{\PA}\Delta_\omega:\omega\rightharpoonup\omega+\omega,
+ \qquad
+ a_0=h^*(1_\omega+0_\omega),\qquad
+ a_1=h^*(0_\omega+1_\omega).
+\]
+Thus $a_0,a_1:\omega\rightharpoonup\omega$ are restriction
+idempotents in $S_{\PA}$.
+Choose an index $e_d$ representing
+$\tau_{\PA}\Delta_\omega$ and define
+\[
+ \alpha(x)\equiv\exists m\,G_{e_d}(x,2m),\qquad
+ \beta(x)\equiv\exists m\,G_{e_d}(x,2m+1).
+\]
+By the PA-provable coproduct coding equations, the inverse images
+of the two summands under $h$ have predicates $\alpha$ and $\beta$.
+Thus $a_0=[\alpha]_{\PA}$ and $a_1=[\beta]_{\PA}$ in $S_{\PA}$.
+The partial identities $F_{\N}(a_0),F_{\N}(a_1)$ have domains
+$D_0=\{n:\N\models\alpha(n)\}$ and
+$D_1=\{n:\N\models\beta(n)\}$.
+Let $\Theta:\N\to\N$ be the primitive-recursive function
+$\Theta(n)=\ulcorner\alpha(\bar n)\urcorner$, and choose a
+primitive-recursive extension $\operatorname{Neg}:\N\to\N$
+of negation on formula codes. On a formula code $s$,
+$\operatorname{Neg}(s)$ adjoins the fixed unary negation constructor
+at the root. The values of $\Theta$ belong to the sentence-code
+subset $G_{\N}S$.
+In arithmetic formulas,
+these functions abbreviate their PA-provably total graph definitions.
+
+\Needspace{11\baselineskip}
+\begin{lemma}[Representation of the diagonal restriction idempotents]
+\label{lem:arithmetic-diagonal-representation}
+There is a total morphism
+$\theta:\omega\to S$ in $\mathcal B_{\PA}$ such that
+$(G_{\N}\theta)(n)=\ulcorner\alpha(\bar n)\urcorner$.
+Suppose that every axiom of PA is derivable from the c.e.\
+sentence set $\Gamma$. For every $M\equiv\N$, the following
+inequalities hold in $\Pfn$:
+\begin{align*}
+ F_M(a_0)&\le
+   (\widehat F_M\theta)^*\widehat F_M(t_\Gamma),\\
+ F_M(a_1)&\le
+   (\widehat F_M\theta)^*(\widehat F_M\nu)^*
+                   \widehat F_M(t_\Gamma).
+\end{align*}
+\end{lemma}
+\begin{proof}
+Numeral construction and substitution in the fixed formula
+$\alpha(x)$ compute $\Theta$ primitive-recursively.
+PA proves that the numeral is a closed term, so it is admissible
+for substitution, and that the resulting formula is a sentence.
+The substitution realization of
+Proposition~\ref{prop:st-substitution-realization} therefore gives
+the stated total morphism $\theta$.
+
+PA-provable functionality of $G$ and disjointness of even and odd
+numbers give $\PA\vdash\forall x\,\neg(\alpha(x)\land\beta(x))$.
+If $n\in D_0$, a finite computation trace ending in an even
+output can be verified by a finite PA-proof. Introducing its
+existential witnesses gives $\PA\vdash\alpha(\bar n)$.
+If $n\in D_1$, the same argument gives a PA-proof of
+$\beta(\bar n)$; the disjointness theorem then gives
+a PA-proof of $\neg\alpha(\bar n)$.
+Replacing each PA-axiom in either proof by its derivation from
+$\Gamma$ gives a proof from $\Gamma$.
+By the description of $\operatorname{Prov}_\Gamma$, the
+universal closures of
+\[
+ \alpha(x)\longrightarrow\operatorname{Prov}_\Gamma(\Theta(x)),
+ \qquad
+ \beta(x)\longrightarrow
+       \operatorname{Prov}_\Gamma(\operatorname{Neg}(\Theta(x)))
+\]
+are true in $\N$.
+These two sentences hold in every $M\equiv\N$.
+Interpreting their predicates gives the two inequalities, because $\widehat F_M$ preserves the range of
+$c_\Gamma$ and inverse images.
+\end{proof}
+
+\begin{lemma}[A lift constructed by proof search]
+\label{lem:arithmetic-proof-search}
+For every c.e.\ sentence set $\Gamma$, there is a morphism
+$\ell_\Gamma:\omega\rightharpoonup\omega+\omega$ in
+$S_{\PA}$ with the following property. In any $M\models\PA$
+for which
+\[
+ C(x)=\operatorname{Prov}_\Gamma(\Theta(x)),\qquad
+ C'(x)=\operatorname{Prov}_\Gamma(\operatorname{Neg}(\Theta(x)))
+\]
+have disjoint truth sets, the partial function
+\[
+ s_\Gamma=\chi_{\omega,\omega}^{-1}F_M(\ell_\Gamma):
+       F_M\omega\rightharpoonup F_M\omega+F_M\omega
+\]
+in $\Pfn$ satisfies
+\[
+ s_\Gamma^*(1_{F_M\omega}+0_{F_M\omega})=[C'(M)],\qquad
+ s_\Gamma^*(0_{F_M\omega}+1_{F_M\omega})=[C(M)].
+\]
+Here $[C(M)]$ denotes the partial identity on
+$\{x\in M:M\models C(x)\}$, and $[C'(M)]$ is defined in the
+same way.
+\end{lemma}
+\begin{proof}
+The formula
+\[
+ R(x,z)\equiv
+   (C(x)\land z=2x+1)\lor(C'(x)\land z=2x)
+\]
+is $\Sigma_1$. Lemma~\ref{lem:syntactic-functional-search}
+gives an index $a_R$ for which PA proves
+\[
+ G_{a_R}(x,z)\longrightarrow R(x,z),\qquad
+ \exists z\,G_{a_R}(x,z)\longleftrightarrow C(x)\lor C'(x).
+\]
+Set $\ell_\Gamma=[a_R]_{\PA}:\omega\rightharpoonup\omega+\omega$.
+
+In a model where $C,C'$ are disjoint, $R$ is functional. If
+$M\models R(x,z)$, the second equivalence supplies
+an output $z'$ of the interpreted program. The first implication
+gives $M\models R(x,z')$, so $z'=z$. Thus the interpreted graph
+is $R$. Decoding the even and odd outputs gives the
+two inverse-image equations.
+\end{proof}
+
+\begin{theorem}[Incompleteness of an internal arithmetic theory]
+\label{thm:arithmetic-internal-comparison}
+Let $\Gamma$ be a consistent c.e.\ set of arithmetic sentences
+from which every PA-axiom is derivable. Its sentence theory
+$t_\Gamma$ in $\Split(S_{\PA})$ is incomplete.
+Its interpretations under $\widehat F_{\N}$ and under every
+$\widehat F_M$, where $M=\N^I/\mathcal U$ for a proper ultrafilter
+$\mathcal U$ on a nonempty set $I$, are incomplete.
+For the standard interpretation, there is a total morphism
+$g:\omega\to\omega$ in $S_{\PA}$ such that, writing
+$\gamma=F_{\N}(g):\N\to\N$, every sentence
+$\alpha(\overline{\gamma(n)})$ is undecidable from $\Gamma$.
+\end{theorem}
+\begin{proof}
+By first-order completeness there is a model $K\models\Gamma$.
+The sentences of $\Gamma$ are interpreted in $K$. Their codes and
+the codes of their derivations are interpreted in $\N$ or in an ultrapower
+of $\N$.
+Proposition~\ref{prop:standard-code-soundness} supplies the
+soundness factorization for $c_\Gamma$ under $G_{\N}$.
+Its validity subobject is disjoint from its negated inverse
+image, so Proposition~\ref{prop:interpreted-theory} gives
+\[
+ \widehat F_{\N}(t_\Gamma)
+    (\widehat F_{\N}\nu)^*\widehat F_{\N}(t_\Gamma)=0.
+\]
+For an ultrapower $M=\N^I/\mathcal U$, the same conclusion
+follows from Theorem~\ref{thm:ultrapower-soundness}.
+
+Apply Theorem~\ref{thm:logical-comparison} with
+$\mathscr R=S_{\PA}$, $\mathcal A=\Pfn$ and $F=F_M$.
+The target is split, its inverse images along total morphisms preserve binary
+joins, and $F_M(1_\omega)\ne0$ because $M$ is nonempty.
+Lemma~\ref{lem:arithmetic-diagonal-representation} gives the
+two reduction inequalities. Lemma~\ref{lem:arithmetic-proof-search}
+gives the partial conditional and its source lift.
+Theorem~\ref{thm:logical-comparison} shows that the interpreted theorem domain
+and its inverse image under interpreted negation have join strictly below the
+identity. In the source it gives $t_\Gamma\vee\nu^*t_\Gamma\ne1_S$.
+For $M=\N$, it supplies a total morphism $g:\omega\to\omega$
+in $S_{\PA}$. With $\gamma=F_{\N}(g)$, the two inverse-image
+equalities in that theorem become
+\[
+ \bigl((G_{\N}\theta)\gamma\bigr)^{-1}(\mathsf{Th}_\Gamma)
+ =\varnothing,
+ \qquad
+ \bigl((G_{\N}\theta)\gamma\bigr)^{-1}(\mathsf{Ref}_\Gamma)
+ =\varnothing.
+\]
+Thus neither $\alpha(\overline{\gamma(n)})$ nor its negation
+is derivable from $\Gamma$, for any $n\in\N$.
+\end{proof}
+
+Di Paola and Heller record the following implication for a consistent
+arithmetical theory $H$ \cite[p.~595, (3)]{DPH}. Suppose that for
+each recursive set $B\subseteq\N$ there is a formula $\beta_B(x)$
+such that $H\vdash\beta_B(\bar n)$ whenever $n\in B$ and
+$H\vdash\neg\beta_B(\bar n)$ whenever $n\notin B$.
+Then the sets of codes of the provable and the refutable sentences
+of $H$ are recursively inseparable
+\cite[Chapter~III, \S16, Theorem~22, p.~59]{Smullyan}.
+Under this definability hypothesis,
+every consistent computably enumerable extension of $H$ in the same language
+is incomplete
+\cite[Chapter~III, \S15, corollary to Theorem~21, p.~58]{Smullyan}.
+
+Smullyan also proves that if a consistent system strongly separates a
+recursively inseparable pair, then its sets of theorem and refutation
+codes are recursively inseparable
+\cite[Chapter~III, \S17, Theorem~23(b), pp.~59--60]{Smullyan}.
+In each consistent c.e.\ extension of PA, $\alpha(x)$ strongly separates
+$D_0$ from $D_1$ because the sentence with code $\Theta(n)$ is provable
+for $n\in D_0$ and refutable for $n\in D_1$
+(Lemma~\ref{lem:arithmetic-diagonal-representation}).
+
+\begin{corollary}[Essential incompleteness of arithmetic]
+\label{cor:arithmetic}
+\label{thm:arithmetic-comparison-inseparability}
+For every consistent c.e.\ extension of PA, its theorem and
+refutation sets of sentence codes are recursively inseparable.
+Consequently every consistent c.e.\ extension of it is incomplete.
+\end{corollary}
+\begin{proof}
+Choose a c.e.\ sentence presentation $\Gamma$ of the extension.
+Suppose a recursive set $R\subseteq\N$ contains
+$\mathsf{Th}_\Gamma$ and is disjoint from
+$\mathsf{Ref}_\Gamma$. The recursive set
+$C=\{n\in\N:\Theta(n)\in R\}$
+contains $D_0$ and is disjoint from $D_1$, by
+Lemma~\ref{lem:arithmetic-diagonal-representation}.
+Let $P,N$ be the complementary partial identities on $C$ and
+$\N\setminus C$. The total recursive function that sends
+$n\in C$ to the second copy of $n$ and $n\notin C$ to the
+first is their conditional in $\Pfn$.
+Choose an index for this function, using the fixed numerical
+coproduct coding. Its class is a morphism
+$\ell:\omega\rightharpoonup\omega+\omega$ of $S_{\PA}$,
+and its standard interpretation is this conditional.
+Corollary~\ref{cor:separator}, applied to $F_{\N}$ with the
+partial lift $\ell$, gives a contradiction.
+
+Let $\Delta$ present a consistent c.e.\ extension of the theory of
+$\Gamma$. Then $\mathsf{Th}_\Gamma\subseteq\mathsf{Th}_\Delta$ and
+$\mathsf{Ref}_\Gamma\subseteq\mathsf{Ref}_\Delta$. If $\Delta$ were
+complete, its two disjoint c.e.\ sets would cover the recursive set of
+sentence codes. Parallel enumeration would decide which set contains
+each sentence code. Assigning false to nonsentence codes would make
+$\mathsf{Th}_\Delta$ a recursive separator of
+$\mathsf{Th}_\Gamma$ and $\mathsf{Ref}_\Gamma$.
+\end{proof}
+
+\input{sections/08a-uniform-theories.tex}
+\input{sections/08b-uniform-independent-sentences.tex}
+
+\input{sections/08c-numerical-realization.tex}
+\input{sections/08d-numerical-incompleteness.tex}
+
+\subsection{Numeral instances and theory extension}
+
+Use the numerical objects of Section~\ref{subsec:numerical-incompleteness}.
+For a consistent c.e.\ extension $T$ of $\PA$, define
+\[
+ \mathsf{Th}_T^\alpha=\{n:T\vdash\alpha(\bar n)\},\qquad
+ \mathsf{Ref}_T^\alpha=\{n:T\vdash\neg\alpha(\bar n)\}.
+\]
+These are the domains of $\theta^*t_T$ and $\theta^*\nu^*t_T$.
+They are disjoint c.e.\ sets and increase under theory extension.
+Let $\operatorname{Pair}(\mathrm{Rec})$ have objects $(X,A,B)$,
+where $X\in\mathsf O$ and $A,B\subseteq J_{\mathrm{rec}}(X)$
+are disjoint computably enumerable subsets.
+A morphism $(X,A,B)\to(Y,P,N)$ is a total morphism $f:X\to Y$
+of $\mathrm{Rec}$ satisfying $J_{\mathrm{rec}}(f)(A)\subseteq P$ and
+$J_{\mathrm{rec}}(f)(B)\subseteq N$. Identities and composition are inherited
+from $\mathrm{Rec}$. The assignment
+$T\mapsto(\omega,\mathsf{Th}_T^\alpha,\mathsf{Ref}_T^\alpha)$, with the identity function for theory
+inclusions, is a covariant functor from the poset of consistent
+computably enumerable extensions of $\PA$ to
+$\operatorname{Pair}(\mathrm{Rec})$.
+The inclusions in \eqref{eq:arithmetic-domain-inclusions} give the morphism
+\[
+ 1_\omega:(\omega,D_0,D_1)\to
+                (\omega,\mathsf{Th}_T^\alpha,\mathsf{Ref}_T^\alpha).
+\]
+A recursive separator pulls back along a total recursive function;
+consequently $\mathsf{Th}_T^\alpha,\mathsf{Ref}_T^\alpha$ are recursively inseparable.
+
+Bernardi's numerical argument uses a precomplete equivalence
+relation $R$ on $\N$: for every partial recursive function $f$
+there is a total recursive function $g$ such that
+$f(n)\mathord\downarrow$ implies $f(n)\,R\,g(n)$.
+Distinct $R$-classes are recursively inseparable
+\cite[p.~126, Proposition~2(b)]{Bernardi}. A separator of two disjoint
+nonempty unions of classes would separate a class from each union.
+Bernardi gives PA-provable equality of partial recursive functions as
+an example of precompleteness \cite[p.~125]{Bernardi}. On numerical
+program indices, \eqref{eq:uniform} expresses this equality as
+PA-provable equivalence of the two program graphs.
+The argument above obtains the inseparability of $D_0,D_1$ from
+Corollary~\ref{cor:source-conditionals} and uses finite PA-proofs to
+establish $D_0\subseteq \mathsf{Th}_T^\alpha$ and $D_1\subseteq \mathsf{Ref}_T^\alpha$.
+
+\subsection{The associated recursion categories}
+\label{subsec:arithmetic-associated-categories}
+
+Put $\mathscr C_{\PA}=\Split(S_{\PA})$, with total category
+$\mathcal B_{\PA}$. In $\mathcal B_{\PA}$ take the first-order language
+whose variable object is $\omega$ and whose only nonlogical symbols
+are the propositional atoms specified by $\omega$.
+Let $\Fm^{\pm}$ and $S^{\pm}$ be its formula and sentence objects, and
+let $\nu^{\pm}:S^{\pm}\to S^{\pm}$ be negation. The atomic sentence
+constructor $\theta^{\pm}:\omega\to S^{\pm}$ sends a generalized element
+$x:W\to\omega$ to the sentence $P_x=\theta^{\pm}x:W\to S^{\pm}$
+over $W$. Theorem~\ref{thm:syntactic-generated-theory} constructs
+this syntax and its finite derivations in
+$\mathcal B_{\PA}$.
+
+The splitting objects $A_i=(\omega,a_i)$ of the syntactic idempotents
+$a_i$ are $J_{\PA}(\alpha)$ for $i=0$ and $J_{\PA}(\beta)$ for $i=1$.
+The inclusions $m_i:A_i\hookrightarrow\omega$ retain the numerical index.
+The nonlogical axioms have the presentation
+\[
+ j=[\theta^{\pm}m_0,\nu^{\pm}\theta^{\pm}m_1]:
+ A_0+A_1\longrightarrow S^{\pm}.
+\]
+Its image is $\im(\theta^{\pm}m_0)\vee\im(\nu^{\pm}\theta^{\pm}m_1)$.
+In the chosen syntax codes the outer constructor distinguishes
+$P_n$ from $\neg P_n$, and the atom supplies its index $n$.
+This decoding inverts $j$ on its image, so a nonlogical axiom
+leaf carries an index in the indicated summand.
+Let $t_{\pm}:T_{\pm}\hookrightarrow S^{\pm}$ be the theory
+generated by $\im(j)$.
+For $x:W\to\omega$, the sentence $P_x$ factors through $t_{\pm}$
+if $x$ factors through $m_0$, and $\nu^{\pm}P_x$ factors through
+$t_{\pm}$ if $x$ factors through $m_1$.
+
+\begin{lemma}[The theory generated by the diagonal pair]
+\label{lem:arithmetic-signed-theory}
+Assume that $\PA$ is consistent. The pair $a_0,a_1$ is inseparable
+in $\mathscr C_{\PA}$, and the internal theory $t_{\pm}$ is
+consistent and essentially incomplete.
+\end{lemma}
+\begin{proof}
+Apply Corollary~\ref{cor:model-pair} with $T=\PA$, $M=\N$, and the
+chosen $\tau_{\PA},b$. On $(\omega,1_\omega)$ the restriction
+idempotents, their order and their complements are those of $S_{\PA}$.
+Thus $a_0,a_1$ remain inseparable in $\mathscr C_{\PA}$.
+
+For internal consistency of $t_{\pm}$, use the numerical
+finite-derivation presentation of
+Theorem~\ref{thm:syntactic-generated-theory}. PA proves
+$\forall n\,\neg(\alpha(n)\land\beta(n))$, as in
+Lemma~\ref{lem:arithmetic-diagonal-representation}.
+Use the tagged numerical presentation of the nullary rules, so that a
+positive nonlogical leaf records the number $n$ of its atom $P_n$.
+Consider two derivations whose conclusions are a sentence
+$\varphi$ and its negation. Collect into a finite list $L$ all
+labels of positive nonlogical axiom leaves occurring in either
+derivation. Every member of $L$ satisfies $\alpha$.
+Assign the propositional atom $P_n$ the Boolean value true exactly
+when $n$ occurs in $L$. Assign every equality the value true,
+interpret negation and implication by their Boolean operations,
+and give $\forall v\,\psi$ the value of $\psi$.
+
+Extracting $L$, testing membership in $L$, and evaluating a formula
+are primitive recursive on codes. In PA, every positive axiom leaf
+has value true by the choice of $L$. A negative leaf has label
+satisfying $\beta$, hence outside $L$, so it too has value true.
+Substitution preserves the value of a formula because it fixes each
+propositional atom and every equality has value true. The logical schemes
+therefore have value true, and both inference rules preserve truth.
+Induction in PA on the two coded derivations gives value true to
+both $\varphi$ and its negation. Thus PA proves that no such pair of
+derivations exists. In the predicate presentation this gives
+\[
+ t_{\pm}\wedge(\nu^{\pm})^*t_{\pm}=0.
+\]
+Corollary~\ref{cor:signed-first-order-incompleteness} gives essential
+incompleteness of $t_{\pm}$ from the inseparability of $a_0,a_1$.
+\end{proof}
+
+\begin{corollary}[Arithmetic instance of the extension theorem]
+\label{cor:arithmetic-associated-categories}
+Assume that $\PA$ is consistent. Let
+$u:U\hookrightarrow S^{\pm}$ be any consistent internal sentence
+theory containing $t_{\pm}$, and write $t_{\pm}=ui$.
+Then
+\[
+ \Sigma_i:
+ \Par(\mathcal B_{\PA}/T_{\pm})
+ \longrightarrow
+ \Par(\mathcal B_{\PA}/U)
+\]
+is fully faithful, and is not essentially surjective when $i$ is
+proper. Both categories are split Turing categories, and the
+theory
+\[
+ 1_U\times u:U\times U\hookrightarrow U\times S^{\pm}
+\]
+in the latter category is essentially incomplete. Its partial
+Boolean morphism, true on the theorem domain and false on the
+refutation domain, has no total extension.
+
+Let $\mathscr R_{\PA}[U]$ be the full restriction subcategory of
+$\Par(\mathcal B_{\PA}/U)$ on the objects
+$U\times X\to U$, for $X$ in $S_{\PA}$.
+It is a recursion category, with
+$\Split(\mathscr R_{\PA}[U])\simeq\Par(\mathcal B_{\PA}/U)$.
+The functor
+\[
+ S_{\PA}\longrightarrow\mathscr R_{\PA}[U],\qquad
+ X\longmapsto(U\times X\to U),\qquad
+ f\longmapsto1_U\times f
+\]
+is faithful and sends $\tau_{\PA}$ to $1_U\times\tau_{\PA}$,
+a Turing morphism in $\mathscr R_{\PA}[U]$.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{lem:syntactic-total-category} supplies regularity,
+disjoint stable finite coproducts, and the partial inverses of
+monomorphisms. The syntax of Theorem~\ref{thm:syntactic-generated-theory}
+is stable under parameters. Fix $P\in\mathcal B_{\PA}$ and an axiom
+subobject $A\hookrightarrow P\times S^{\pm}$ over $P$. Write $F=P\times\Fm^{\pm}$
+for the formula object with projection $\pi:F\to P$.
+An object over $F$ in $\mathcal B_{\PA}/P$ is determined by its
+morphism $q:Q\to F$, since its projection to $P$ must be $\pi q$.
+Morphisms over $F$ likewise commute with these projections. Thus the
+iterated slice is equivalent to $\mathcal B_{\PA}/F$.
+
+For a rule object $\rho_n:R_n\to P$ of arity $n>0$, write
+$p_{nj}:R_n\to F$ for its $j$th premise and $c_n:R_n\to F$ for
+its conclusion. These morphisms are over $P$, so
+$\pi p_{nj}=\rho_n=\pi c_n$. A morphism into the pullback
+$R_n\times_{F^n}Q^n$ consists of $b:Z\to R_n$ and
+$d_j:Z\to Q$ with $qd_j=p_{nj}b$ for every $j$. Then
+$\pi qd_j=\rho_n b$, so the same cone is a cone in the slice over $P$.
+For arity zero the absolute and relative summands both reduce to
+the axiom object $R_0\cong(P\times L)+A$, where $L$ is the object of logical axiom
+instances. These identifications preserve the conclusion and commute
+with postcomposition on the $d_j$. Their coproduct identifies the two
+inference endofunctors under the slice equivalence.
+Lemma~\ref{lem:syntactic-derivation-initiality} therefore gives an
+initial derivation algebra for $A$ in the parameter slice.
+
+Let $v_0$ be the variable
+with code $0$. The fixed sentence
+$\forall v_0\,(v_0=v_0)$ is a logical theorem, so its morphism
+$1\to S^{\pm}$ factors through every $u$ under consideration.
+Lemma~\ref{lem:arithmetic-signed-theory} and
+Corollary~\ref{cor:domain-incompleteness} give inseparability of
+the theorem and refutation domains of $u$.
+The conclusions follow from
+Theorems~\ref{thm:theory-extension} and
+\ref{thm:associated-incompleteness}.
+\end{proof}
+

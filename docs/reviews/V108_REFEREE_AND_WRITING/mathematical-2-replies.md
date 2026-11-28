@@ -1,0 +1,3 @@
+# Mathematical referee 2 — reply to peer disposition, v108
+
+**mathematical-2/C1 on writing-1/F3 — accepted and closed.** The two sentences in writing-1-dispositions.md explicitly identify the same disjoint c.e. pair in both constructions, retain consistency of the generated theory as a premise, and state the equivalence of the two essential properties. Proposition 8.8 suffices for the fixed numerical signature. For each atom, dovetailing a complete consistent c.e. extension's opposite proof searches decides a separator, and a recursive separator gives a decidable singleton valuation. This also verifies the consequence without assuming uniform syntax for arbitrary generator objects. The revised recommendation satisfies the challenge.
