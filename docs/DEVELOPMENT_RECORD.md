@@ -1,6 +1,6 @@
 # Development of the manuscript
 
-The manuscript has reached its 107th numbered edition. Six changes explain the scope of the comparison theorem, the free-theory adjunction and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The manuscript has reached its 108th numbered edition. Six changes explain the scope of the comparison theorem, the free-theory adjunction and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
@@ -24,3 +24,5 @@ Manuscript v105 revises the preface and introduction. The author placed Palomar 
 In v106 the preface introduces the three examples and identifies the prototype in Heller’s comparison. [v106 edition](CODEX_MANUSCRIPT_V106_HANDOFF.md)
 
 In v107, §1.1 introduces the formula and sentence objects before stating the universal property of the generated first-order theory. Section 1.2 specifies what would separate the diagonal domains, and §1.3 explains derivations with a fixed parameter. Sections 1, 2 and 4 distinguish restriction idempotents from the subobjects represented by their splittings and state when all subobjects arise this way. [v107 edition](CODEX_MANUSCRIPT_V107_HANDOFF.md)
+
+Manuscript v108 compares the inverse image in the proof of Proposition 10.8 with the Boolean description of sentences over $\mathsf{Jan}$, conservative translations into classical propositional logic, and grounding on a one-element domain. [§1.5.3](../manuscript/latex/sections/01-introduction.tex#L377-L416)
