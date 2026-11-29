@@ -1,0 +1,168 @@
+diff --git a/manuscript/latex/appendices/a-syntax-and-theories.tex b/manuscript/latex/appendices/a-syntax-and-theories.tex
+--- a/manuscript/latex/appendices/a-syntax-and-theories.tex
++++ b/manuscript/latex/appendices/a-syntax-and-theories.tex
+@@ -164,15 +164,17 @@
+ edge by its formula and hence along the path by iteration.
+ Consequently $e_B:T\to B$ preserves the rule operations.
+
+-To prove uniqueness, expand a list of paths in $T$ by a fold in
+-premise order. The accumulator ranges over all paths with source
+-$[]$, with target map to $\List F$, and starts at the identity of $[]$.
+-Given the accumulated path $p:[]\to s$ and the next path $u:[]\to[f]$,
+-follow $p$ by $u$ prefixed by $s$, obtaining a path to $s[f]$.
++To prove uniqueness, let $Z$ be the pullback of the source morphism
++of the path category along $[]:1\to\List F$. Its target morphism
++$Z\to\List F$ sends each path from $[]$ to its target list.
++Define $E:\List T\to Z$ by list recursion in premise order.
++Set $E([])=1_{[]}$.
++If $E(w):[]\to s$ and $u:[]\to[f]$, define $E(w[u]):[]\to s[f]$
++by following $E(w)$ with $u$ prefixed by $s$.
+ This recursion by right append is list recursion after reversal.
+-After one rule step, the expansion is the
+-old expansion followed by that edge, by the definition of the operation
+-on $T$. Hence after acting along $t$ from the empty list, the
++If an edge $e$ acts on $w$ to give $w'$, then $E(w')=eE(w)$
++by the definition of the rule operation on $T$.
++Hence after acting along $t$ from the empty list, the
+ expansion is $t$. Expanding the resulting singleton gives
+ $e_T(t)=t$. If $h:T\to B$ is an algebra morphism, then $\List h$
+ commutes with each rule step and hence with evaluation on paths.
+@@ -201,11 +203,13 @@
+ algebra is an isomorphism by Lambek's lemma, so its constructors
+ are monic with disjoint images. Encode the empty list by $*$ and a
+ list with head $x$ and tail encoded by $v$ by $I(\ell(x),v)$.
+-A formula fold $F\to(1+A)\times\Two$ recognizes these encodings.
+-Its first component tags $\ell(x)$ by $x$ and takes the value in
+-the first summand on every other constructor. Its second component
+-is true on $*$ and on $I(u,v)$ when $u$ has a letter tag and $v$
+-has second component true. It is false in all other cases.
++A formula fold $(\alpha,\beta):F\to(1+A)\times\Two$ recognizes these encodings.
++Write $i_0:1\to1+A$ and $i_1:A\to1+A$ for the coproduct injections.
++Then $\alpha\ell=i_1$ and $\alpha\circ *=i_0$. On each remaining summand
++in the constructor decomposition, $\alpha$ factors through $i_0$.
++The component $\beta$ is true on $*$ and on
++$I(u,v)$ when $\alpha(u)$ lies in the second summand and $\beta(v)$
++is true. It is false in all other cases.
+ By the disjoint constructor decomposition, this true fiber is the
+ coproduct of the image of $*$ and the formulas $I(\ell(x),v)$
+ with $v$ in the true fiber. Writing $\List A$ for the fiber gives
+diff --git a/manuscript/latex/sections/03b-internal-adjunctions.tex b/manuscript/latex/sections/03b-internal-adjunctions.tex
+--- a/manuscript/latex/sections/03b-internal-adjunctions.tex
++++ b/manuscript/latex/sections/03b-internal-adjunctions.tex
+@@ -48,9 +48,12 @@
+ Axiom introduction gives $A\leq\operatorname{Gen}(A)$, and
+ leastness of $C(A)$ gives monotonicity. The deductively closed subobject
+ $C(A)$ contains $j_!\operatorname{Gen}(A)$, whence
+-$C(\operatorname{Gen}(A))\leq C(A)$. Pullback along $j$ and
+-extensivity prove idempotence. For a theory $T$, monotonicity and $\operatorname{Gen}(T)=T$ give
+-$\operatorname{Gen}(A)\leq T$ if $A\leq T$. Extensivity gives the converse. If $k:(a:A\to S)\to(b:B\to S)$ lies over $S$, then $a=bk$,
++$C(\operatorname{Gen}(A))\leq C(A)$. Pullback along $j$ gives
++$\operatorname{Gen}(\operatorname{Gen}(A))\leq\operatorname{Gen}(A)$,
++and axiom introduction gives the reverse inequality. For a theory $T$, monotonicity gives
++$\operatorname{Gen}(A)\leq\operatorname{Gen}(T)=T$ if $A\leq T$.
++The converse follows from $A\leq\operatorname{Gen}(A)$.
++If $k:(a:A\to S)\to(b:B\to S)$ lies over $S$, then $a=bk$,
+ so $\im a\leq\im b$. Applying generation gives $\Gamma(k)$.
+ A morphism in $\mathcal D/S$ from $a$ to $J(T)$ exists uniquely
+ exactly when $\im a\leq T$.
+@@ -507,9 +510,14 @@
+ $f=\sigma_S\theta_X$. The extension satisfies $\widehat f_S\theta_X=f$,
+ and uniqueness gives
+ $\widehat{\sigma_S\theta_X}=\sigma$. These equations make $\sigma\mapsto\sigma_S\theta_X$
+-and $f\mapsto\widehat f$ mutually inverse. For a morphism of pairs $k$ with underlying
+-morphism $X'\to X$ and a theory translation $\rho:(P,T)\to(Q,U)$,
+-both sides of
++and $f\mapsto\widehat f$ mutually inverse. For a morphism of pairs
++$k:(X',a',b')\to(X,a,b)$, the signed axioms give
++\[
++ a'\leq k^*a\leq(\theta_X k)^*T_{a,b},\qquad
++ b'\leq k^*b\leq(\theta_X k)^*(\nu_X^*T_{a,b}).
++\]
++Thus the extension of $\theta_X k$ is a theory morphism.
++For a theory translation $\rho:(P,T)\to(Q,U)$, both sides of
+ \[
+  \widehat{\rho_S f k}=\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k)
+ \]
+diff --git a/manuscript/latex/sections/04-theory-extensions.tex b/manuscript/latex/sections/04-theory-extensions.tex
+--- a/manuscript/latex/sections/04-theory-extensions.tex
++++ b/manuscript/latex/sections/04-theory-extensions.tex
+@@ -290,7 +290,8 @@
+  \widetilde\delta_u\text{ has no total extension in }\mathscr C[U].
+ \end{aligned}
+ \]
+-If a consistent theory $t:T\hookrightarrow S$ admits a total reduction
++Under this hypothesis on $\lambda$, if a consistent theory
++$t:T\hookrightarrow S$ admits a total reduction
+ of an inseparable pair to the theorem and refutation subobjects of $t$, every
+ consistent extension $u\geq t$ has an essentially incomplete theory
+ $\widetilde u$ in its associated category. For each such extension $u$,
+diff --git a/manuscript/latex/sections/05a-internal-syntax.tex b/manuscript/latex/sections/05a-internal-syntax.tex
+--- a/manuscript/latex/sections/05a-internal-syntax.tex
++++ b/manuscript/latex/sections/05a-internal-syntax.tex
+@@ -643,13 +643,19 @@
+ $d_j$ is smaller than the displayed code. Primitive recursion therefore
+ lists the rule applications by processing the premise derivations in
+ order and then recording the final rule application.
+-Define $P(d)$ to hold when $d$ is a tree code and, at each node of
+-arity $n$ and label $r$, $C_n(r)$ holds and program $u_n$ on $r$
+-returns the tuple of conclusions of the premise derivations in that order. Program $v_n$ on $r$
+-returns the node conclusion.
+-At a nullary node the premise test is $G_{u_0}(r,0)$.
+-Lemma~\ref{lem:st-finite-sigma1} collects the computation witnesses
+-for these tests into a $\Sigma_1$ formula for $P$.
++Let $P(d)$ assert that $d$ is a tree code and that there exists a
++sequence assigning one conclusion code to each node in this traversal.
++At a node of arity $n$ and label $r$, let $z$ be its assigned code and
++let $z_1,\ldots,z_n$ be the codes assigned to its premise derivations
++in order. Require
++\[
++ C_n(r)\land G_{v_n}(r,z)\land
++        G_{u_n}(r,\operatorname{tuple}_n(z_1,\ldots,z_n)).
++\]
++At a nullary node the premise tuple is $0$. The last entry of the sequence
++is the conclusion code assigned to the root.
++Lemma~\ref{lem:st-finite-sigma1} collects the membership and computation
++witnesses for these tests into a $\Sigma_1$ formula for $P$.
+
+ For a tree $d$ with root label $r$ of arity $n$,
+ put $C(d,z)\equiv P(d)\land G_{v_n}(r,z)$, using the finite
+diff --git a/manuscript/latex/sections/08a-uniform-theories.tex b/manuscript/latex/sections/08a-uniform-theories.tex
+--- a/manuscript/latex/sections/08a-uniform-theories.tex
++++ b/manuscript/latex/sections/08a-uniform-theories.tex
+@@ -316,11 +316,11 @@
+ \end{proof}
+
+ Choose a $\Sigma_1$ predicate $P_0(d)$ and an
+-isomorphism $w:J(P_0)\xrightarrow{\cong}D^{S}$ in $\mathcal B$.
++isomorphism $b:J(P_0)\xrightarrow{\cong}D^{S}$ in $\mathcal B$.
+ By fullness of $J$, there is a morphism
+ $\gamma_c:P_0\to D$ in $\mathcal P_{\PA}$ satisfying
+ \[
+- J(\gamma_c)=v^{-1}cw:J(P_0)\longrightarrow J(D).
++ J(\gamma_c)=v^{-1}cb:J(P_0)\longrightarrow J(D).
+ \]
+ Choose a program index $a_c\in\N$ whose graph
+ $G_{a_c}(d,w)$ represents $\gamma_c$, as in
+diff --git a/manuscript/latex/sections/08b-uniform-independent-sentences.tex b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+--- a/manuscript/latex/sections/08b-uniform-independent-sentences.tex
++++ b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+@@ -81,13 +81,12 @@
+ $q=\theta \iota_{\PA}(g):E\to S$ belongs to $\mathcal B$.
+
+ Fix $e\in\N$ with $\Gamma_e$ consistent, and put
+-$n=F_{\N}(g)(e)\in\N$. Choose a first-order structure
+-$K\models\Gamma_e$ by completeness.
+-By Propositions~\ref{prop:standard-code-soundness} and
+-\ref{prop:arithmetic-theory-fibers}, if both $C(e,x)$ and $C'(e,x)$
+-held in $\N$, the sentence with code $\Theta(x)$ and its negation
+-would both hold in $K$. Hence the two predicates have disjoint truth
+-sets in $\N$.
++$n=F_{\N}(g)(e)\in\N$. By Proposition~\ref{prop:arithmetic-theory-fibers}
++and the description of standard derivations in
++Section~\ref{subsec:arithmetic-internal-comparison}, $C(e,x)$ holds in $\N$ exactly
++when $\Gamma_e$ proves the sentence with code $\Theta(x)$, and $C'(e,x)$
++holds exactly when $\Gamma_e$ proves its negation. Consistency of
++$\Gamma_e$ therefore makes their truth sets disjoint.
+ Let $s=F_{\N}(\ell):\N\times\N\rightharpoonup\N\amalg\N$ and
+ let $i_0,i_1$ be the coproduct injections. For every $x\in\N$ the
+ graph and domain equations for $a_\ell$, together with disjointness, give

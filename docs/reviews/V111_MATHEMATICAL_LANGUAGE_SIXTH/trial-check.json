@@ -1,0 +1,75 @@
+{
+  "baseline": "a4a9903398da0333c08ebb604e10f059c9ee395b",
+  "tex_files": 26,
+  "changed_files": [
+    "appendices/a-syntax-and-theories.tex",
+    "sections/03b-internal-adjunctions.tex",
+    "sections/04-theory-extensions.tex",
+    "sections/05a-internal-syntax.tex",
+    "sections/08a-uniform-theories.tex",
+    "sections/08b-uniform-independent-sentences.tex"
+  ],
+  "baseline_named_statements": 82,
+  "draft_named_statements": 82,
+  "identical_statement_bodies": 81,
+  "statement_body_changes": {
+    "thm:associated-incompleteness": "--- \n+++ \n@@ -20,7 +20,8 @@\n  \\widetilde\\delta_u\\text{ has no total extension in }\\mathscr C[U].\n \\end{aligned}\n \\]\n-If a consistent theory $t:T\\hookrightarrow S$ admits a total reduction\n+Under this hypothesis on $\\lambda$, if a consistent theory\n+$t:T\\hookrightarrow S$ admits a total reduction\n of an inseparable pair to the theorem and refutation subobjects of $t$, every\n consistent extension $u\\geq t$ has an essentially incomplete theory\n $\\widetilde u$ in its associated category. For each such extension $u$,"
+  },
+  "statements_removed": [],
+  "statements_added": [],
+  "source_ref_delta": {
+    "removed": {
+      "prop:standard-code-soundness": 1
+    },
+    "added": {
+      "subsec:arithmetic-internal-comparison": 1
+    }
+  },
+  "source_cite_delta": {
+    "removed": {},
+    "added": {}
+  },
+  "published_pdf": {
+    "pages": 109,
+    "bookmarks": 89,
+    "valid_named_destinations": 388,
+    "links": {
+      "external": 72,
+      "internal": 797
+    },
+    "numbered_labels": 172,
+    "unique_cited_keys": 47,
+    "warnings_or_overfull": [],
+    "underfull": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "pdf_sha256": "82dbb3cfbcc9d888df757b39cde8198dc59096ba2332215837922cd771d4c5ad"
+  },
+  "trial_pdf": {
+    "pages": 109,
+    "bookmarks": 89,
+    "valid_named_destinations": 388,
+    "links": {
+      "external": 72,
+      "internal": 797
+    },
+    "numbered_labels": 172,
+    "unique_cited_keys": 47,
+    "warnings_or_overfull": [],
+    "underfull": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "pdf_sha256": "3eb9668ce9bcd1745c2568d6f042edee882e09db22ceafced8e39fa8d992069a"
+  },
+  "removed_labels": [],
+  "added_labels": [],
+  "changed_label_numbers": {},
+  "changed_label_pages": {},
+  "cited_key_delta": {
+    "removed": {},
+    "added": {}
+  },
+  "unified_diff_hunks": 8,
+  "patch_sha256": "807d2737363f42d06886034ac9757eed6ea1c8ca1fb224b8559806d0f052f2eb",
+  "reconstructed_sources_match_compiled_sources": true
+}
