@@ -1,0 +1,16 @@
+{
+  "CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexample": {
+    "strict_compile_exit": 0,
+    "kernel_exit": 0,
+    "source_sha256": "ba87921ff9d061ca32e536d9cdf71149b9fbf569f21708502604738d06db32c1",
+    "axiom_report": "",
+    "kernel_log": "replaying CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexample\n"
+  },
+  "CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexampleChecks": {
+    "strict_compile_exit": 0,
+    "kernel_exit": 0,
+    "source_sha256": "9bce4e69d315c971a2f78a13cfc7bf218d9c343431258c35390159891a551a4d",
+    "axiom_report": "'FFL.FirstOrder.Arithmetic.consistent_unprovable' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.guardExtension_consistent' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_nat' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_ext' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.standard_guard_zero' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.map_predicate' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.predicate_top' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.extension_guard_top' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.guarded_inseparable' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.empty_image_inseparable' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.conjunction_idem' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.StandardSeparability.standard_separability_counterexample' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "kernel_log": "replaying CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexampleChecks\n"
+  }
+}

@@ -23,6 +23,11 @@ lists from all-signature syntax and the finite truth-table algebra on signed
 derivations. Audit the resulting proof at the printed hypotheses before
 recording a complete formal reading.
 
+Proposition D.3 adds a pair of PA-provably disjoint predicates with empty
+standard domains whose idempotents are inseparable in S_PA. Check PA+G for
+the ordinary proof predicate G for a contradiction, the two guarded
+predicates and their quotient images, and both standard domains.
+
 Lemma 6.4 allows every binary Σ₁ formula L and every fixed finite family
 of unary Σ₁ formulas, including the empty family. Each entry must admit a
 tag for which L and the corresponding condition both hold. The syntax

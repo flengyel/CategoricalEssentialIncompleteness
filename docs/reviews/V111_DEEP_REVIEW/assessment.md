@@ -12,9 +12,11 @@ Here is a proof. Sequential colimits in each slice are created in $\mathcal D$. 
 
 The review suggests list-arithmetic pretoposes and parameterized lists as possible routes; it gives no theorem or proof that list recursion alone gives every indexed derivation algebra needed here. Nor does the sequential-colimit argument require asserting this. The three concrete computability categories have their own proofs in the manuscript.
 
+The sequential-colimit criterion is recorded here for comparison. The printed examples continue to use their own constructions.
+
 ## 2. Reflection of standard separability
 
-**Accept the question and give a counterexample with internally disjoint domains.** Assume PA is consistent and let $G=\operatorname{Pr}_{\mathrm{PA}}(\ulcorner 0=1\urcorner)$ be the usual $\Sigma_1$ provability sentence. It is false in $\mathbb N$, and $T'=\mathrm{PA}+G$ is consistent. Indeed, an inconsistency in this extension would prove $\mathrm{Con}(\mathrm{PA})$ in PA, contrary to the second incompleteness theorem. This argument requires only the unprovability of consistency. [Gödel's theorem for PA, Theorem 1.1](https://plato.stanford.edu/archives/sum2017/entries/independence-large-cardinals/index.html)
+[Proposition D.3](../../../manuscript/latex/appendices/d-faithful-family.tex) now gives a counterexample with internally disjoint domains. Section 1.4 states the conclusion and retains the question for individual presentations. The [Lean proof](../../../Lean/CategoricalEssentialIncompleteness/V46StandardSeparabilityCounterexample.lean) gives two unary formulas and proves disjointness in PA, emptiness of both standard domains and inseparability of the represented pair. [Kernel receipt](standard-separability-kernel.json). Assume PA is consistent and let $G=\operatorname{Pr}_{\mathrm{PA}}(\ulcorner 0=1\urcorner)$ be the usual $\Sigma_1$ provability sentence. It is false in $\mathbb N$, and $T'=\mathrm{PA}+G$ is consistent. Indeed, an inconsistency in this extension would prove $\mathrm{Con}(\mathrm{PA})$ in PA, contrary to the second incompleteness theorem. This argument requires only the unprovability of consistency. [Gödel's theorem for PA, Theorem 1.1](https://plato.stanford.edu/archives/sum2017/entries/independence-large-cardinals/index.html)
 
 Let $\alpha,\beta$ be the even- and odd-output diagonal predicates defined in §8.1. The formulas
 \[

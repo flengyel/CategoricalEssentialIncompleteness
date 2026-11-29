@@ -1,5 +1,9 @@
 # Consecutive reviews of v111
 
+## Standard separability and Proposition D.3
+
+The edition with Proposition D.3 includes a counterexample to reflection of recursive separability by the standard-model functor. Its [two-module Lean verification](../V111_DEEP_REVIEW/standard-separability-kernel.json) checks both unary formulas in the existential conclusion. The full formal count on this revision starts at 0/2. [Dispositions of the Deep Review](../V111_DEEP_REVIEW/assessment.md).
+
 ## Copyediting panel and Proposition 4.9
 
 The [three Claude filings and 179 dispositions](../V111_CLAUDE_COPY_CHECK/README.md) address typing, antecedents, pronouns and notation. The new edition also includes the finite-support consistency result as Proposition 4.9, with the general proof in Appendix §A.7. The [correspondence](../../../FORMALIZATION_STATUS_V111.md#section-4) describes the outstanding Lean obligations. The count of complete formal audits begins at 0/2 for the new edition.

@@ -37,9 +37,9 @@
     },
     {
       "path": "manuscript/latex/appendices/d-faithful-family.tex",
-      "git_blob": "3aab984d3fbced1967e34228707bbf47f2c8416f",
-      "sha256": "661f9646d36182da78bdb6b3de28e9b5a0bcaa0548ab00878b0fcbaba0816e1b",
-      "size": 9486
+      "git_blob": "dd3936d0886317c925b397b2562b783cb8107f9f",
+      "sha256": "d80cce30bd8ce7b2019ad70d1f3ceafc06ae4d22c4c8595596d79c3cf8b4316a",
+      "size": 11241
     },
     {
       "path": "manuscript/latex/appendices/e-reading-lean-proofs.tex",
@@ -49,15 +49,15 @@
     },
     {
       "path": "manuscript/latex/bibliography.tex",
-      "git_blob": "498361e095f9f2a1ad3ccb5fe70faa4db6d8ef1d",
-      "sha256": "4baad8d3fe9cc928a3e856226206275c16371c38334257ca9b6dfd8dee26e4d4",
-      "size": 10703
+      "git_blob": "8dd1da9d672d22026005565038e04ccb5a4f89a7",
+      "sha256": "c221116d63e6c3383ca8d58460e7b5131e2b6a945f0d180ae9f107422f713069",
+      "size": 10952
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "a8a30c7f67aaf874b1e29f1b476c68aff2b97e2a",
-      "sha256": "f3e256361fdfe883efe87b4d900b344130692d8015d1e8c8087ebee8bc17f9b1",
-      "size": 1215140
+      "git_blob": "dba66eb77c3915dd490414ac0c7bc6df1bc5a0d5",
+      "sha256": "f0a75dac93f0767fac3d9715bdc769a6b04602bdd2c5075f04abf07698d12822",
+      "size": 1218888
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -79,9 +79,9 @@
     },
     {
       "path": "manuscript/latex/sections/01-introduction.tex",
-      "git_blob": "4f722ffcb645edaabcb66c39a9f32c6c22cbf85f",
-      "sha256": "3f9d1fac01611e05f1010166407e8908ff836d65f01666a8199d9c35410de8ca",
-      "size": 28296
+      "git_blob": "488fd03456566cd978203a16b72bd65a8b7ce45a",
+      "sha256": "65266054a6b3f6eac4693e098bc0e654ce04385c2fb34b5d0d71eb0c1b007fbf",
+      "size": 28502
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "a8a30c7f67aaf874b1e29f1b476c68aff2b97e2a",
-      "sha256": "f3e256361fdfe883efe87b4d900b344130692d8015d1e8c8087ebee8bc17f9b1",
-      "size": 1215140
+      "git_blob": "dba66eb77c3915dd490414ac0c7bc6df1bc5a0d5",
+      "sha256": "f0a75dac93f0767fac3d9715bdc769a6b04602bdd2c5075f04abf07698d12822",
+      "size": 1218888
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "b4549b8a7d4a66076f86ba6f5d733ef1dc2a9f09",
-      "sha256": "6209c0a42846b41b7b1c15eea0d7a346ee0f8f2045853b4da6f4649eac89eab9",
-      "size": 160849
+      "git_blob": "7c6c9ee22423a2c5b2e56620d3317db1f7eff981",
+      "sha256": "fcdc50a3ff51ef19b21255c4db8aade33421b496784c1e2173b99958faaebaab",
+      "size": 161629
     }
   ]
 }

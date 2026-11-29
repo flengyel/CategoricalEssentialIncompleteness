@@ -8,7 +8,7 @@
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 78 numbered results and three numbered definitions. Proposition 4.9 has a paper proof in Appendix §A.7 and a partial Lean formalization. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. Proposition 4.9 has a paper proof in Appendix §A.7 and a partial Lean formalization. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 

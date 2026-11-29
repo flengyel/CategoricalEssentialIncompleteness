@@ -6,12 +6,14 @@ In the syntax application, $L$ is the graph of the primitive-recursive program t
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `f3e256361fdfe883efe87b4d900b344130692d8015d1e8c8087ebee8bc17f9b1` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `6209c0a42846b41b7b1c15eea0d7a346ee0f8f2045853b4da6f4649eac89eab9` |
+| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `f0a75dac93f0767fac3d9715bdc769a6b04602bdd2c5075f04abf07698d12822` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `fcdc50a3ff51ef19b21255c4db8aade33421b496784c1e2173b99958faaebaab` |
 
-Two clean builds, one from the source archive, reproduced the 112-page PDF byte for byte. All 165 earlier labels retain their numbers. The two new labels identify Proposition 4.9 (p. 25) and Appendix §A.7 (p. 93). All 45 bibliography entries and 761 internal PDF links resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Galley checks](reviews/V111_CLAUDE_COPY_CHECK/galley.json) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
+Two clean builds, one from the source archive, reproduced the 112-page PDF byte for byte. The edition has 168 LaTeX labels. All earlier result numbers are preserved. Proposition 4.9 is on p. 25, its proof begins on p. 93, and Proposition D.3 is on p. 105. All 46 bibliography entries and 767 internal PDF links resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Galley checks](reviews/V111_DEEP_REVIEW/galley.json) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
 ## WSL2 verification
+
+Proposition D.3 constructs a PA-provably disjoint pair of unary $\Sigma_1$ predicates whose standard interpretations are empty and whose restriction idempotents in $S_{\rm PA}$ are inseparable. Check in the same theorem the syntactic disjointness assertion in PA, both empty standard domains, and inseparability in the source. Check the ordinary Gödel second-incompleteness input, consistency of the extension adjoining the assertion that PA proves a contradiction, and the two quotient images of the signed pair. The exact existential statement and the empty-image formulation both passed kernel replay. [Two-module receipt, 12 axiom checks](reviews/V111_DEEP_REVIEW/standard-separability-kernel.json) · [Deep Review and proof](reviews/V111_DEEP_REVIEW/assessment.md)
 
 Proposition 4.9 is a new numbered result. Appendix §A.7 proves it at the hypotheses of Theorem 4.7 with decidable equality on the atom object. The two production modules `V46FiniteSupportConsistency` and `V46FiniteSupportDerivation` collect signed supports, construct a single valuation for two derivations, prove the negative-label membership equations, and deduce consistency and the essential-incompleteness equivalence assuming finite-support soundness. Regular descent is included. The derivation of parameter-stable list objects from the syntax for every atom object, and the construction of supports by the finite truth-table argument, remain formal obligations. Complete these at the printed hypotheses. A change to production Lean or other audited inputs requires a replay of the successor commit. [Numbered correspondence](../FORMALIZATION_STATUS_V111.md#section-4) · [Focused kernel receipt](reviews/V111_CLAUDE_COPY_CHECK/finite-support-kernel.json)
 

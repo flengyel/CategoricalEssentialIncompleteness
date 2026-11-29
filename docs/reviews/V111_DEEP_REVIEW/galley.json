@@ -1,0 +1,72 @@
+{
+  "pdf": "f0a75dac93f0767fac3d9715bdc769a6b04602bdd2c5075f04abf07698d12822",
+  "archive": "fcdc50a3ff51ef19b21255c4db8aade33421b496784c1e2173b99958faaebaab",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 112,
+  "old_pages": 112,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 168,
+  "labels_added": [
+    "prop:standard-separability-counterexample"
+  ],
+  "moved_labels": {
+    "eq:observation": [
+      [
+        "36",
+        105
+      ],
+      [
+        "36",
+        106
+      ]
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 46,
+  "visually_changed_pages": [
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    19,
+    23,
+    31,
+    32,
+    33,
+    48,
+    52,
+    56,
+    67,
+    76,
+    85,
+    86,
+    90,
+    91,
+    101,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "diagnostics": [
+    [],
+    []
+  ],
+  "baseline": "ac4faf8c50c0a9bba94b79222c46695bcf8d229d",
+  "internal_links": 767,
+  "proposition_4_9_page": 25,
+  "appendix_A_7_page": 93,
+  "proposition_D_3_page": 105
+}

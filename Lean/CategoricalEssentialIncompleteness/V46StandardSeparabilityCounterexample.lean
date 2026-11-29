@@ -1,0 +1,158 @@
+/-
+Copyright (c) 2026 Florian Lengyel. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Florian Lengyel
+-/
+module
+public import CategoricalEssentialIncompleteness.V46ArithmeticDiagonalSplitting
+public import CategoricalEssentialIncompleteness.V46SyntacticExtension
+public import FailureOfComposition.GodelGraph
+
+/-! # Failure of reflection of standard separability in the PA syntactic category -/
+
+@[expose] public section
+noncomputable section
+
+open FFL FFL.FirstOrder FFL.FirstOrder.Arithmetic FFL.Entailment
+open CategoryTheory CategoryTheory.RestrictionCategory
+open FailureOfComposition FailureOfComposition.TypedProgramCategory
+open CategoricalEssentialIncompleteness.LocalConnectedness
+open CategoricalEssentialIncompleteness.LocalConnectedness.PartialFunctions
+open CategoricalEssentialIncompleteness.V46
+open CategoricalEssentialIncompleteness.V46.SyntacticPredicates
+
+namespace CategoricalEssentialIncompleteness.V46.StandardSeparability
+set_option backward.isDefEq.respectTransparency false
+set_option backward.isDefEq.respectTransparency.types false
+abbrev guardExtension : ArithmeticTheory := insert (∼𝗣𝗔.consistent.val) 𝗣𝗔
+instance : 𝗣𝗔 ⪯ guardExtension := Entailment.WeakerThan.ofSubset (Set.subset_insert _ _)
+theorem guardExtension_consistent : Consistent guardExtension :=
+  unprovable_iff_consistent_adjoin.mp (consistent_unprovable 𝗣𝗔)
+
+/-- The unary predicate true at every input exactly when PA proves falsity. -/
+def guard : Carrier := .mkSigma “x. ∃ p, !(ProofSearch.proofTarget 𝗣𝗔 ⊥).sigma p”
+
+theorem guard_nat (n : ℕ) : ¬guard.val.Evalb ![n] := by
+  simp [guard]
+  intro p
+  have hp := consequence_iff.mp (Theory.Proof.sound (numeral_nonproof_of_consistency 𝗣𝗔 p)) ℕ inferInstance
+  simpa [models_iff, ProofSearch.notProofTarget, ProofSearch.proofTarget] using hp
+
+theorem guard_ext (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* guardExtension] (x : M) :
+    guard.val.Evalb ![x] := by
+  have hPA : M↓[ℒₒᵣ] ⊧* 𝗣𝗔 := models_of_subtheory (U := guardExtension) inferInstance
+  have h := consequence_iff.mp (Theory.Proof.sound (proofBot_consistency_bridge 𝗣𝗔)) M hPA
+  have hnot : M↓[ℒₒᵣ] ⊧ ∼𝗣𝗔.consistent.val := models_of_mem (T := guardExtension) (Set.mem_insert _ _)
+  simp [models_iff] at h hnot
+  simpa [guard] using not_forall.mp (fun hs => hnot (h.mp hs))
+
+theorem standard_guard_zero :
+    (SyntacticModel.modelRangeFunctor 𝗣𝗔 ℕ).mapIdem (predicateIdem 𝗣𝗔 guard) = ⊥ := by
+  apply Idem.ext
+  funext x
+  apply Part.ext
+  intro y
+  change y ∈ (SyntacticModel.modelFunctor 𝗣𝗔 ℕ).map (predicateIdem 𝗣𝗔 guard).hom x ↔ _
+  rw [ArithmeticDiagonalCodes.mem_model_relation]
+  change SyntacticModel.programRelation 𝗣𝗔 ℕ (predicateClass 𝗣𝗔 guard) x y ↔ _
+  simp [predicateClass_model, guard_nat]
+
+/-- An extension of arithmetic theories keeps the program of a predicate unchanged. -/
+theorem map_predicate (T U : ArithmeticTheory) [𝗣𝗔 ⪯ T] [𝗣𝗔 ⪯ U] [T ⪯ U]
+    (C : Carrier) : (SyntacticExtension.rangeFunctor T U).mapIdem (predicateIdem T C) =
+      predicateIdem U C := by
+  apply Idem.ext
+  apply CodedHom.ext
+  rfl
+
+theorem predicate_top (T : ArithmeticTheory) [𝗣𝗔 ⪯ T] (C : Carrier)
+    (h : ∀ (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T] (x : M), C.val.Evalb ![x]) :
+    predicateIdem T C = ⊤ := by
+  apply Idem.ext
+  apply CodedHom.ext
+  apply programClass_ext T
+  intro M _ _ x y
+  change SyntacticModel.programRelation T M (predicateClass T C) x y ↔
+    SyntacticModel.programRelation T M (objectIdempotent T .omega) x y
+  rw [SyntacticModel.object_relation, predicateClass_model]
+  let : M↓[ℒₒᵣ] ⊧* 𝗣𝗔 := models_of_subtheory (U := T) inferInstance
+  simp [h M x, FailureOfComposition.CodedObjectMembership.memberFormula_omega_eval]
+
+theorem extension_guard_top :
+    (SyntacticExtension.rangeFunctor 𝗣𝗔 guardExtension).mapIdem (predicateIdem 𝗣𝗔 guard) = ⊤ :=
+  (map_predicate 𝗣𝗔 guardExtension guard).trans (predicate_top guardExtension guard guard_ext)
+
+open ArithmeticDiagonalCodes
+local notation "g" => predicateIdem 𝗣𝗔 guard
+local notation "Q" => SyntacticExtension.rangeFunctor 𝗣𝗔 guardExtension
+local notation "N" => SyntacticModel.modelRangeFunctor 𝗣𝗔 ℕ
+
+/-- A complementary separator would descend to a separator of the diagonal pair. -/
+theorem guarded_inseparable : Inseparable (g ⊓ a0) (g ⊓ a1) := by
+  have hi := SyntacticExtension.extension_arbitrary_pair_inseparable_v46 𝗣𝗔 guardExtension
+    guardExtension_consistent sourceTau sourceTau_isTuring (FailureOfComposition.TypedRecursionCategory.omegaCoprodIso 𝗣𝗔).symm
+  change Inseparable ((Q).mapIdem a0) ((Q).mapIdem a1) at hi
+  constructor
+  · apply bot_unique
+    calc
+      (g ⊓ a0) ⊓ (g ⊓ a1) ≤ a0 ⊓ a1 := inf_le_inf inf_le_right inf_le_right
+      _ = ⊥ := source_pair_inseparable.disjoint
+  · rintro ⟨c, c', hc, h0, h1⟩
+    have m0 := (Q).map_mono h0
+    have m1 := (Q).map_mono h1
+    rw [(Q).map_inf, extension_guard_top, top_inf_eq] at m0 m1
+    exact hi.no_separator ⟨_,_,(Q).map_complementary hc,m0,m1⟩
+
+
+/-- Both interpreted partial identities are empty. -/
+theorem empty_image_inseparable : ∃ a b : Idem (omegaObject 𝗣𝗔),
+    Inseparable a b ∧ (N).mapIdem a = ⊥ ∧ (N).mapIdem b = ⊥ := by
+  refine ⟨g ⊓ a0, g ⊓ a1, guarded_inseparable, ?_, ?_⟩ <;>
+    rw [(N).map_inf, standard_guard_zero, bot_inf_eq]
+
+def conjunction (C D : Carrier) : Carrier := .mkSigma “x. !C.val x ∧ !D.val x”
+
+theorem conjunction_eval {M : Type} [ORingStructure M] (C D : Carrier) (x : M) :
+    (conjunction C D).val.Evalb ![x] ↔ C.val.Evalb ![x] ∧ D.val.Evalb ![x] := by
+  simp [conjunction]
+
+theorem conjunction_idem (C D : Carrier) :
+    predicateIdem 𝗣𝗔 (conjunction C D) = predicateIdem 𝗣𝗔 C ⊓ predicateIdem 𝗣𝗔 D := by
+  apply Idem.ext
+  apply CodedHom.ext
+  apply programClass_ext 𝗣𝗔
+  intro M _ _ x y
+  change SyntacticModel.programRelation 𝗣𝗔 M (predicateClass 𝗣𝗔 (conjunction C D)) x y ↔
+    SyntacticModel.programRelation 𝗣𝗔 M (predicateClass 𝗣𝗔 D * predicateClass 𝗣𝗔 C) x y
+  rw [predicateClass_model, conjunction_eval, SyntacticModel.programRelation_mul]
+  simp only [predicateClass_model]
+  constructor
+  · rintro ⟨⟨hC, hD⟩, rfl⟩
+    exact ⟨_, ⟨hC, rfl⟩, hD, rfl⟩
+  · rintro ⟨z, ⟨hC, rfl⟩, hD, rfl⟩
+    exact ⟨⟨hC, hD⟩, rfl⟩
+
+def disjointSentence (C D : Carrier) : ArithmeticSentence := ∀¹ (∼(C.val ⋏ D.val))
+
+/-- Proposition D.3, including the full PA proof and both empty standard domains. -/
+theorem standard_separability_counterexample :
+    ∃ C D : Carrier, (𝗣𝗔 ⊢ disjointSentence C D) ∧
+      (∀ n : ℕ, ¬ C.val.Evalb ![n]) ∧ (∀ n : ℕ, ¬ D.val.Evalb ![n]) ∧
+      Inseparable (predicateIdem 𝗣𝗔 C) (predicateIdem 𝗣𝗔 D) := by
+  refine ⟨conjunction guard alpha, conjunction guard beta, ?_, ?_, ?_, ?_⟩
+  · apply complete.{0} 𝗣𝗔
+    intro M _ _
+    simp only [models_iff, disjointSentence, Semiformula.eval_all,
+      LogicalConnective.HomClass.map_neg, LogicalConnective.HomClass.map_and,
+      LogicalConnective.Prop.neg_eq, LogicalConnective.Prop.and_eq, conjunction_eval]
+    intro x hx
+    exact output_disjoint x ⟨hx.1.2, hx.2.2⟩
+  · intro n hn
+    exact guard_nat n ((conjunction_eval _ _ n).mp hn).1
+  · intro n hn
+    exact guard_nat n ((conjunction_eval _ _ n).mp hn).1
+  · rw [conjunction_idem, conjunction_idem, ArithmeticDiagonalSplitting.alpha_idem,
+      ArithmeticDiagonalSplitting.beta_idem]
+    exact guarded_inseparable
+
+end CategoricalEssentialIncompleteness.V46.StandardSeparability

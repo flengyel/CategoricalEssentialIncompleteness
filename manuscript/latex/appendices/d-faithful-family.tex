@@ -147,6 +147,40 @@ of a disjoint source pair has a separator. Lemma~\ref{lem:switch}
 supplies lifts for sections associated with complementary restriction
 idempotents of $S_T$.
 
+\begin{proposition}\label{prop:standard-separability-counterexample}
+Assume that $\PA$ is consistent. There are $\Sigma_1$ formulas
+$C_0(x),C_1(x)$ such that $\PA\vdash\forall x\,\neg(C_0(x)\land C_1(x))$
+and neither formula has a solution in $\N$, yet the restriction
+idempotents $[C_0]_{\PA},[C_1]_{\PA}$ on $\omega$ are inseparable
+in $S_{\PA}$.
+\end{proposition}
+\begin{proof}
+Fix a contradiction $\bot$ of arithmetic. Let $G$ be the $\Sigma_1$
+sentence asserting that $\PA$ proves $\bot$, using the usual
+arithmetized proof predicate.
+Consistency gives $\N\models\neg G$. By G\"odel's second
+incompleteness theorem \cite[Satz~XI, p.~196]{Goedel1931},
+$\PA\nvdash\neg G$. Hence $T'=\PA+G$ is consistent.
+
+For the diagonal predicates $\alpha,\beta$ of
+Section~\ref{subsec:arithmetic-internal-comparison}, put
+$C_0(x)\equiv G\land\alpha(x)$ and $C_1(x)\equiv G\land\beta(x)$.
+Witness search for $C_i(x)$, returning $x$ on success, represents
+the partial identity $[C_i]_{\PA}$ for $i=0,1$.
+The $\PA$-provable disjointness of $\alpha,\beta$ gives the asserted
+disjointness of $C_0,C_1$. Both standard domains are empty since
+$\N\models\neg G$.
+
+Since $T'\vdash G$, the quotient $\mathsf{quot}_{\PA,T'}$ sends
+$[C_0]_{\PA},[C_1]_{\PA}$ to $[\alpha]_{T'},[\beta]_{T'}$,
+respectively. These are the images of the diagonal pair for
+$\tau_{\PA}$ and $\zeta$ of Section~\ref{subsec:arithmetic-internal-comparison},
+so Corollary~\ref{cor:pair} makes them inseparable in $S_{T'}$.
+By \eqref{eq:domain-order} the quotient preserves order. Conjunction
+and disjunction represent meets and joins in both categories, so it
+also preserves complementary pairs. A separator of $[C_0]_{\PA},[C_1]_{\PA}$
+would therefore separate $[\alpha]_{T'},[\beta]_{T'}$.
+\end{proof}
 
 \subsection{Provability of numeral instances}
 
