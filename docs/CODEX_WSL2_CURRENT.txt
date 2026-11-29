@@ -20,8 +20,9 @@ of unary Σ₁ formulas, including the empty family. Each entry must admit a
 tag for which L and the corresponding condition both hold. The syntax
 application uses the graph of its primitive-recursive constructor-tag reader.
 
-The production statement audit includes the recoding for Lemma 9.1 and its
-finite cylinder images. After Proposition 10.8 it includes soundness
+The production statement audit includes the ordinary pullback and join comparison
+of §4.1, existence for the chosen Miller coding, both cut preimages, and the
+incompleteness and associated-category conclusions for that coding. After Proposition 10.8 it includes soundness
 of the signed endpoint derivations, nonmembership of universal equality,
 strictness at each endpoint and the strict subobject inequality.
 
@@ -42,8 +43,9 @@ verification section of docs/reviews/V111_COPYEDITS.md.
 The v109 focused run covered the comparison and represented-subobject
 modules and their checks. The last
 full WSL2 replay and official Comparator preflight tested v107 at
-569f67d655e9c7024a0b6637ca707d43ac745bd4. The v111 full replay, two
-independent whole-paper readings and official Comparator preflight are pending.
+569f67d655e9c7024a0b6637ca707d43ac745bd4. The full v111 WSL2 replay, two independent assertion-by-assertion formal
+audits of the revision tested on WSL2, and official Comparator preflight
+are pending. The editorial reading ledger is docs/reviews/V111_CONSECUTIVE/README.md.
 
 Earlier release procedures and verification records
 ---------------------------------------------------

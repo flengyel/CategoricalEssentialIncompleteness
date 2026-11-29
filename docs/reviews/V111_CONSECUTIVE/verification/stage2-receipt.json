@@ -1,0 +1,242 @@
+{
+  "scope": "Focused Linux compilation and kernel replays of the staged production sources, with transitive axiom inspection. Full formal audits and WSL2 replay have distinct scope.",
+  "manuscript_source_parent": "7fee4131b5655083d0993cf0cdc7a835a9567098",
+  "staged_git_tree": "1d00f408463ec299b88edbf6185166e8b6061984",
+  "staged_git_patch_sha256": "e9b7e0c4ce12541af565786156c92a9784e962f0b932f149ccc8c519ad82aa8a",
+  "manuscript_version": 111,
+  "manuscript_only_verifier": "pass",
+  "pinned_lean_version": "Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "verified_dependency_revisions_and_clean_worktrees": 16,
+  "measured_inputs": 2782,
+  "measured_inputs_sha256": "e133546253cd9fe9ae485cbfde00d3dffcbf2a6c5cf2c1b6ad3c131b6a5e6abb",
+  "production_root_and_audit_imports": [
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness.lean",
+      "project_imports": 1291
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/CurrentAxiomAudit.lean",
+      "project_imports": 1205
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/CurrentStatementAudit.lean",
+      "project_imports": 954
+    }
+  ],
+  "full_verifier_selection": {
+    "strict_V46_source_files": 2129,
+    "current_production_modules": 1205
+  },
+  "package_build": {
+    "argv": [
+      "lake",
+      "build",
+      "+CategoricalEssentialIncompleteness.V46MillerCodingConsequencesChecks",
+      "+CategoricalEssentialIncompleteness.V46RepresentedSubobjectOperationsChecks"
+    ],
+    "jobs": 4489,
+    "exit": 0,
+    "new_source_lint_warnings": 0,
+    "upstream_unchanged_sources_have_existing_warnings": true,
+    "output_sha256": "a5242cc66dde669f9d0b84f0645739e94f98be2b591ec6969ee919b5f95551f2"
+  },
+  "strict_args": [
+    "--memory=4096",
+    "-Dlinter.mathlibStandardSet=true",
+    "-DwarningAsError=true"
+  ],
+  "kernel_command": "leanchecker -v <production module>",
+  "new_production_modules": 15,
+  "new_independent_statement_modules": 2,
+  "strict_and_kernel_results": [
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingApplications",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 8.22,
+      "source_sha256": "096d86b20d437c87513c368078e4e44c85cc0164cac7ff07562fa798a56b8fcf",
+      "git_blob": "49c2f2fcb76b00a3e4c80c9d494d1f404a861df2",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "5ca8875e8a8e75087caa765a462078d8f7bda70ad38dbe6857c07e6e2cb90e49"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingAssociated",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 8.91,
+      "source_sha256": "6a78fe5bb7811198219e80d1bf89643894c5007428f5062805411f79ac05306e",
+      "git_blob": "cdb641dfbb0987e0b0b4b5df9f6042b829ee3ca7",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "08f1309429e4e36e94b60ed72c9840ffaee7194dbeb65bdc73bc80b9703c58bd"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingConsequencesChecks",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 8.69,
+      "source_sha256": "283a8d10c76c2934e51989a3ad44c1cefb2419316a89bbaa25b7cfb6fbeb5a15",
+      "git_blob": "d734f71d9728d4208ecdd949f73247d8ef5ab3c0",
+      "strict_output_sha256": "4476a21a3278d9914cc2c2a6276cedeb920195c8a91f14c9c595c09392299520",
+      "kernel_output_sha256": "5e6045799e9d1d535c380c3eb64af8fc2768e3e02184e47223c903c32a3bb391"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingCuts",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.86,
+      "source_sha256": "a9b21ebfd85f512f42c8959a4d2fde1d27c3d16b5c23d7e8782320ac89481742",
+      "git_blob": "1c90d201589c4a7f37f5866093f07dc0c104e270",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "b75ff41ff85038cc4db8ab381f76071ef1b2a776efeb1c1d6d8687cfe7633742"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingEnumerable",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.54,
+      "source_sha256": "64e0f8e9331443b193766e5e246e8d5d20253d7fb53d28b4de79874c278af0d3",
+      "git_blob": "5396404236189157707b9dd740ff9a735fec9317",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "a647213123dc72461159d5cc0864ecae71cd67948a8d9bff7bb9cd614b20a96b"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingEquivalence",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.65,
+      "source_sha256": "c325d54509f143771e8be4c0fc1c772140cbc35277cb724f04ffb9a8e3aa79cc",
+      "git_blob": "04afda11f4ec7bdd69c5ad3a9e0b973ef8f2547c",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "f886a4670c20f97c71b07cc37b369e7a86bc815b364e1aa57eb3d14d77e28bab"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingExistence",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 8.29,
+      "source_sha256": "e6448f55fc10b7de406e87581fe2e8acbe49a080635afa05c40ffabdf999607b",
+      "git_blob": "c0e68d1f0878213935c44e48cb9fd0f4168cb845",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "22c9eec539121b3f3fb9a01cb78f0bd7c9f6d91a5d876b87b4b8796bb6abed27"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingFixedNames",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.99,
+      "source_sha256": "da6a1a6db190025bb00ea1cb45cd989bea0de1a49c7f7ab6b261e25617db4d13",
+      "git_blob": "63c1ae6945ed37de31bcd76f6243900e97872913",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "4f73c654c867db96f33040a87b4e4dafdd2b8df971024fc148189730263f712a"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingHoms",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 5.81,
+      "source_sha256": "3dc107ba01b90e6d5c7b83f5d02ac2fa6809699174a3e6c6383cd5e57d91a0db",
+      "git_blob": "a916bce9b2406f89f9a8d19cda136e32d659248b",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "549b1d2116243420892e20fc34e406facc694690dd7d9f21f4e40ca7afc46b79"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingIndices",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.99,
+      "source_sha256": "214603c084930e84b9819f9948e76269c179ce581cc54d41f57b127087adb06e",
+      "git_blob": "a80cdbf83e031ff2053adcfedb8c23f3a3d31d6d",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "498eb8cf8418aa0af82f5cee53669d88b00fdf34f2519d2e508e0848fff2575d"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingParameterization",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.5,
+      "source_sha256": "6bf0cbb4859f90565e30be701aaa8823a72d60bd4f0ce2fcc4c7e59b8a7019e3",
+      "git_blob": "0c4465d73a7c0546e7a2a81eec2c177ee4b8031f",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "ffa58326841e0a3870c90c48a59bfcbe44b7686120e39f2a55c7183a5be8d9a4"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingRationals",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.85,
+      "source_sha256": "db4cdd2da8b97478ab666b0fba055b7c62bd1705c36376e0d72d2eb8143eb390",
+      "git_blob": "464f4f3675b76ccfff97837bf1df7d2dd763db7e",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "9e7b97d5230c81fc41725c67cf614e2e8c6bc726c2dac63a997eae499f0cc6bc"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingTheorem",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.32,
+      "source_sha256": "9aaba2bdf17e7320547f9fea6bda1f786ba329cc00270232834661169f0eec64",
+      "git_blob": "4e5a2fa1f54babb82639b75d284672d95746a0f5",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "b6dc26ca2da6ecbaa3e6acbfd2ab556ddae162fb2a22a3a6638f4a2d8eae2efc"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingTuring",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.84,
+      "source_sha256": "ecdc1cd9a276a809748cd04934da629c4ba4a24fd57a55d32f84af6a008daa41",
+      "git_blob": "3a98038d9f0ce1c149c9520b9ff5a5dba78d253d",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "123060f59099ce7cd7f7e68e7ce90bc92038009b91ee90174073abc86830e43f"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingTypedHoms",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.73,
+      "source_sha256": "7cec970b7dd1078e1e0d45e164297153faf70dc03bc252d7c57688b473f8c613",
+      "git_blob": "1c86ca3fda44c2635c03b789ab8ae35f69ff7b0c",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "ce8a0aa4b47fc25ffe39a1e0d722d0315bd409b5c0dc7e8e621bb585a736d098"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46RepresentedSubobjectOperations",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.17,
+      "source_sha256": "d0b3413a9f92cb83e24902268a58f8a94918b1e1344b501f4cd1eceff1651ecb",
+      "git_blob": "cd7c803fbf1b4bc154b667ebf54522e1af793325",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "d5542a75a57864ac4ce1e0801357a3885b58b86a3fe429ae94bcba1db5d49b91"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46RepresentedSubobjectOperationsChecks",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 5.8,
+      "source_sha256": "dcbf61758dff5308ba75b41c9cab810a9d14379a95307dd20a33f557a7c5dd7e",
+      "git_blob": "a3fafcc60a92f1de9e2a953b2adc7b59afecce30",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "6408896d4fe4071972440c5ba95b2b7f148f6e4cbe5beebf23da2e8d21fd3b51"
+    }
+  ],
+  "focused_axioms": {
+    "method": "Pinned CurrentAxiomAudit declaration traversal with a direct import all for each newly introduced production module, including private and generated declarations.",
+    "declarations": 137,
+    "axiom_free": 21,
+    "permitted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "by_axiom": {
+      "Classical.choice": 106,
+      "Quot.sound": 108,
+      "propext": 115
+    },
+    "unexpected": [],
+    "log_sha256": "d8893e6121035549d1e8e6965f89d3134ec67ec0798477183f07feb9a10a52e6"
+  },
+  "axiom_parser_tests_passed": 6,
+  "full_WSL2_receipt": "pending on final substantive commit"
+}

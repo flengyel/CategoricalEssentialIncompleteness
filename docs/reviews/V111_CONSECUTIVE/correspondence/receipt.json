@@ -22,8 +22,8 @@
   "same_numbered_proof_source_paths_at_both_editions": 320,
   "numbered_anchors": 65,
   "declarations": {
-    "Lean #check passed": 392,
-    "current source header located": 353
+    "Lean #check passed": 570,
+    "current source header located": 175
   },
   "review_groups": 44,
   "tagged_coverage": {

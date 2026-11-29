@@ -92,6 +92,34 @@
       "olean_sha256": "b870d39e8a66c919327239a4bb11b6ebd7ad3f8704bbff4401d5568a6f9e3279",
       "separate_leanchecker_group": "miller-fixednames-independent.log",
       "reported_exit_code": 0
+    },
+    {
+      "module": "MillerCodingApplications",
+      "source_sha256": "130b32e23b235a013254b6b7997a1afe5a2365f36db90b7e8679b00842ecb7dc",
+      "olean_sha256": "02dcac3bfe94aec312e29037328afcb010778b718b456041c31c49f02115dc95",
+      "separate_leanchecker_group": "miller-applications-independent.log",
+      "reported_exit_code": 0
+    },
+    {
+      "module": "MillerCodingTheorem",
+      "source_sha256": "9e48bd986f51a769db1a91742efb8ad99be0c87411d54ce4e267ae75d20d689a",
+      "olean_sha256": "446a5b08e022f12609badee2f2107543525b15cf957e8c184024234235aee65e",
+      "separate_leanchecker_group": "miller-applications-independent.log",
+      "reported_exit_code": 0
+    },
+    {
+      "module": "MillerCodingAssociated",
+      "source_sha256": "fca37e4323a48276ed3546791662a10abc8be7d8d7904bd6718a8cea9da83049",
+      "olean_sha256": "2347e465c18b0e31af15321fb282b7d675d229b9bdb49fc0c235657e40813b5e",
+      "separate_leanchecker_group": "miller-applications-independent.log",
+      "reported_exit_code": 0
+    },
+    {
+      "module": "MillerCodingParameterization",
+      "source_sha256": "1250543dfa09571c0e995360f6b5e816f77beaebddf48884614421e80fe83988",
+      "olean_sha256": "f52f0020d4d637d4f63000cac1eea6941d8e39d8747b8a7b417abfaf5ea3c368",
+      "separate_leanchecker_group": "miller-parameterization-independent.log",
+      "reported_exit_code": 0
     }
   ]
 }
