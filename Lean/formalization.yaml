@@ -3,25 +3,30 @@ version: v0.4
 project:
   name: Logical consequence and essential incompleteness in recursion categories
   description: >-
-    Di Paola and Heller gave an element-free algebraic formulation of
-    recursion theory and sought an algebraization of Gödel's generalized
-    incompleteness theorem in the recursion categories they defined. We
-    provide such an algebraization. The usual approach represents computable
-    functions in a given formal theory. We reverse this order and begin with
-    a recursion category, where Di Paola and Heller's diagonal construction
-    can produce an inseparable pair of restriction idempotents from a Turing
-    morphism. A disjoint pair on one object specifies which propositional
-    atoms to assert and which to refute. Under additional hypotheses these
-    axioms generate a first-order theory in the restriction idempotent
-    completion. On pairs generating consistent theories, this construction is
-    left adjoint to the functor assigning to each consistent theory its
-    subobjects of provable and refutable sentences. A consistent theory so
-    generated is essentially incomplete (has no complete consistent internal
-    extension in its language) exactly when its pair is inseparable. The
-    applications concern Montagna's syntactic category for Peano arithmetic
-    (assuming its consistency), uniform computation from all binary
-    representations of a Miller sequence, and diagrams of computably
-    enumerable sets presenting cosheaves on a three-point space.
+    In their 1987 paper Dominical categories: recursion theory without
+    elements, Robert A. Di Paola and Alex Heller introduced recursion
+    categories as the setting for an algebraization of generalized
+    incompleteness. They reserved the algebraization for subsequent work.
+    This monograph aims to realize their objective. Instead of beginning
+    with a theory and representing its computable functions, we begin with a
+    recursion category and construct, under additional hypotheses,
+    first-order theories internal to its restriction idempotent completion.
+    Suppose a disjoint pair of restriction idempotents generates a
+    consistent theory. That theory is essentially incomplete, meaning that
+    it has no complete consistent internal extension in its language,
+    exactly when the pair is inseparable. It is also initial among
+    consistent theories with a sentence assignment sending the pair into
+    theorems and refutations, and these initial theories assemble into a
+    left adjoint to the functor taking a theory to its theorem and
+    refutation subobjects. For each of three recursion categories, we
+    construct a consistent, essentially incomplete theory. The first example
+    uses Montagna's syntactic category for Peano arithmetic and assumes that
+    Peano arithmetic is consistent. The other two illustrate Heller's call
+    for examples “substantially different in spirit from the prototype,” the
+    recursion category of partial recursive functions. The second example,
+    built from a Miller sequence, concerns what a single oracle computation
+    can determine from every binary representation of a fixed sequence of
+    real numbers. The third uses cosheaves on a three-point space.
 
 
     The three statements selected for this entry are the inseparability
@@ -42,7 +47,7 @@ sources:
     type: manuscript
     relationship: formalizes
     id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/main/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
-    location: Version 111, 28 November 2026. Theorem 4.7 (pp. 23–24, initiality clause p. 23). Corollary 4.8 (p. 24) and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 64).
+    location: Version 111, 28 November 2026. Theorem 4.7 (pp. 23–24, initiality clause p. 24). Corollary 4.8 (p. 25) and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 65).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories
     authors: [Juvenal Murwanashyaka, Fedor Pakhomov, Albert Visser]
@@ -107,7 +112,7 @@ review:
   status: agent-reviewed
   reviewers: [OpenAI Codex and ChatGPT]
   notes: >-
-    The manuscript guide covers 77 numbered results. Comparator checks three
+    The correspondence table covers 79 numbered results. Comparator checks three
     theorems and the definition IsNullaryCalculus. The axiom and placeholder
     counts under status refer to the Solution. The four source files in
     Lean/CEIPalomar differ from those registered in version 3
@@ -117,7 +122,7 @@ review:
 alignment:
   namespace: CEIPalomar
   statements:
-    - source: Corollary 4.8 of manuscript v111 (p. 24), subobject formulation
+    - source: Corollary 4.8 of manuscript v111 (p. 25), subobject formulation
       lean: CEIPalomar.essential_incomplete_iff_inseparable
       module: CEIPalomar.Solution
       note: CEIPalomar.ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains derives the restriction-idempotent equivalence from this declaration.
@@ -125,7 +130,7 @@ alignment:
       lean: CEIPalomar.boolean_assignment
       module: CEIPalomar.Solution
       note: The closed, consistent, complete theory depends only on the assignment. It contains the signed theory of each pair assigned true on the first subobject and false on the second.
-    - source: Existential consequence of Lemma 8.9 of manuscript v111 (p. 64)
+    - source: Existential consequence of Lemma 8.9 of manuscript v111 (p. 65)
       lean: CEIPalomar.exists_inseparable_example
       module: CEIPalomar.Solution
       note: The category, the variable and index objects, the calculus, and the two subobjects are existentially quantified.

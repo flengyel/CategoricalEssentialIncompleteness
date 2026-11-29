@@ -21,8 +21,10 @@ in an arbitrary starting slice and its transport by every parameter map.
 Check the statement for the actual inference functor, including nullary
 rules. In the Appendix D.2 example after Proposition D.3 check separately
 the failure of reflection of disjointness in the standard model.
-The synchronized abstract restores the Di Paola–Heller program. Check
-its 1987 attribution independently of the diagonal comparison in §3.
+The author’s revised abstract states the initiality of the generated theory
+and the three applications. Check Theorem 4.7, Corollary 4.8, Lemma 8.9,
+Theorem 9.7, and Proposition 10.8. Check the Di Paola–Heller and Montagna
+attributions against the primary sources cited by the Preface.
 
 Proposition 4.9 and Appendix §A.7 are now part of the formal audit.
 Under Theorem 4.7 and decidable equality on X, the signed theory of each

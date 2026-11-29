@@ -1,5 +1,9 @@
 # Consecutive reviews of v111
 
+## Author’s revised abstract and Preface
+
+The two full editorial readings below apply to the manuscript at `b9315859`. The author revised the front matter in `324d820` and `cb69c33`. The review of that revision covers those two passages. The full formal-audit count for the revised sources is 0/2. [Front-matter galley](../V111_FRONT_MATTER/galley.json) · [WSL2 handoff](../../CODEX_MANUSCRIPT_V111_HANDOFF.md)
+
 ## Restored abstract and completed Deep Review revisions
 
 Two consecutive editorial readings accepted the [revised v111 at `b9315859`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/b9315859302e68c2d90ca8f22aff52d6cca783ac). Both readers and models, the order of filing, the exact PDF and archive, and the earlier findings and corrections are in the [review record](../V111_DEEP_REVIEW/final/README.md). Two full formal audits remain pending. The local check covered ten proof and statement-check modules and 48 transitive axiom reports. [Kernel receipt](../V111_DEEP_REVIEW/initial-algebra-and-separability-kernel.json)
