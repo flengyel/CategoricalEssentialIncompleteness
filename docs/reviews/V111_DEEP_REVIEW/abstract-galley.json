@@ -1,0 +1,26 @@
+{
+  "pdf": "96869d9eda38a766ecc78e6e305971f7745294417028a60df7e397b7303d2d1b",
+  "archive": "27029f3d0bec8c4c7e7b78a81caf984de50db81389567ced4938ed67130cd8a6",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 112,
+  "old_pages": 112,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 169,
+  "labels_added": [],
+  "moved_labels": {},
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    1
+  ],
+  "diagnostics": [
+    [],
+    []
+  ],
+  "baseline": "72b24651956e9e12cce0d9779de162eb5c4f34f5",
+  "internal_links": 780,
+  "proposition_4_9_page": 25,
+  "appendix_A_7_page": 93,
+  "proposition_D_3_page": 106
+}
