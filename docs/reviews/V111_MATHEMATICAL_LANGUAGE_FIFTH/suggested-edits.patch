@@ -1,0 +1,171 @@
+diff --git a/manuscript/latex/appendices/b-three-point-cosheaves.tex b/manuscript/latex/appendices/b-three-point-cosheaves.tex
+--- a/manuscript/latex/appendices/b-three-point-cosheaves.tex
++++ b/manuscript/latex/appendices/b-three-point-cosheaves.tex
+@@ -111,18 +111,19 @@
+ pullbacks and images in $\mathcal E$ are computed componentwise and
+ images in $\mathcal C_{\mathrm{rec}}$ are stable under pullback. They give regularity of $\mathcal E$.
+
+-The three objects of $\mathcal E$
++For the objects
+ \[
+  H_0=(\mathbf 1\leftarrow\mathbf 1\to\mathbf 1),\qquad
+  H_1=(\mathbf 1\leftarrow\varnothing\to\varnothing),\qquad
+  H_2=(\varnothing\leftarrow\varnothing\to\mathbf 1)
+ \]
+-detect component elements: total morphisms $H_j\to Y$ are in bijection
+-with elements of $Y_j$. Each testing morphism $H_j\to Y$ has computable components because every
+-nonempty component of $H_j$ is a singleton.
+-If a morphism of $\mathcal E$ is monic,
+-testing it on these morphisms proves that each component is injective.
+-The converse follows by canceling those component injections.
++of $\mathcal E$, evaluation at the unique element of $(H_j)_j$ gives a
++bijection between morphisms $H_j\to Y$ and elements of $Y_j$.
++The components of these morphisms are computable since each nonempty
++component of $H_j$ is a singleton. If $f:Y\to Z$ is monic and
++$f_j(y)=f_j(y')$, the corresponding morphisms $H_j\to Y$ have equal
++composites with $f$. Monicity makes the morphisms equal, hence $y=y'$.
++Conversely, componentwise injections are monic.
+ An injective morphism of $\mathcal C_{\mathrm{rec}}$ has a partial recursive inverse
+ on its c.e.\ image, obtained by preimage search.
+
+diff --git a/manuscript/latex/sections/03a-internal-theories.tex b/manuscript/latex/sections/03a-internal-theories.tex
+--- a/manuscript/latex/sections/03a-internal-theories.tex
++++ b/manuscript/latex/sections/03a-internal-theories.tex
+@@ -260,9 +260,8 @@
+ the theorem and refutation domains. In the split case, let
+ $w:J\hookrightarrow S$ represent their join $t\vee\nu^*t$.
+ Properness means that $1_S:S\to S$ does not factor through $w$.
+-If the total category has a terminal object $1$, a global point
+-outside the join is a morphism $s:1\to S$ that does not factor
+-through $w$. A proper subobject can contain every global element. For
++In a category with terminal object $1$, there can be a proper subobject
++$A\hookrightarrow Y$ through which every global element $1\to Y$ factors. For
+ example, let a nontrivial group $G$ act on itself by left
+ multiplication. The inclusion $1\hookrightarrow 1+G$ of $G$-sets is
+ proper, but every morphism $1\to 1+G$ factors through it because the
+diff --git a/manuscript/latex/sections/03b-internal-adjunctions.tex b/manuscript/latex/sections/03b-internal-adjunctions.tex
+--- a/manuscript/latex/sections/03b-internal-adjunctions.tex
++++ b/manuscript/latex/sections/03b-internal-adjunctions.tex
+@@ -169,12 +169,15 @@
+ Combining this with Theorem~\ref{thm:first-order-reflection}
+ proves the adjunction.
+
+-Apply closure preservation to
+-$T=\operatorname{Gen}_Q(\sigma_!A)$. The resulting inclusion
+-$\sigma_!\operatorname{Gen}_P(A)
+-\leq\operatorname{Gen}_Q(\sigma_!A)$, together with extensivity
+-and idempotence, proves the generation identity. Composition of
+-images and pullbacks then gives the two composition identities.
++Put $T=\operatorname{Gen}_Q(\sigma_!A)$. Since $\sigma^*T$ is a
++theory containing $A$, we have $\sigma_!\operatorname{Gen}_P(A)\leq T$.
++Applying $\operatorname{Gen}_Q$ and using idempotence gives
++$\sigma_\#\operatorname{Gen}_P(A)\leq\operatorname{Gen}_Q(\sigma_!A)$. Since $A\leq\operatorname{Gen}_P(A)$, monotonicity of
++$\operatorname{Gen}_Q\sigma_!$ gives the reverse inequality.
++For a $P$-theory $U$, the generation identity for $\rho$ gives
++$\rho_\#\sigma_\#(U)=\operatorname{Gen}_R(\rho_!\sigma_!U)$,
++which is $(\rho\sigma)_\#(U)$ by composition of direct images.
++The inverse-image identity is functoriality of pullback.
+ \end{proof}
+
+ Let $\mathsf{Ax}_V(\mathcal D)$ have pairs $(P,A)$ as objects,
+diff --git a/manuscript/latex/sections/04-miller-sequences.tex b/manuscript/latex/sections/04-miller-sequences.tex
+--- a/manuscript/latex/sections/04-miller-sequences.tex
++++ b/manuscript/latex/sections/04-miller-sequences.tex
+@@ -423,9 +423,10 @@
+ $C\xleftarrow{m}B\xrightarrow{g}D$ to $gm^\dagger:C\rightharpoonup D$.
+
+ For every carrier $X$ of $\mathcal D_a$, let $\List X$ consist of the
+-codes of finite lists of elements of $X$. One oracle program checks the
+-code and runs the finitely many tests for membership in $X$. It halts
+-exactly on $\List X$ for every representation of $a$. The recursive operations for nil and cons
++codes of finite lists of elements of $X$. One oracle program diverges on malformed list codes.
++On a list code it runs the semidecision for $X$ on each entry and
++halts when all entries have been accepted. Its halting domain is
++$\List X$ for every representation of $a$. The recursive operations for nil and cons
+ restrict to these carriers. For a list algebra over $P$,
+ first semidecide that the parameter belongs to $P$ and that the list
+ belongs to $\List X$. Starting with the nil value at that parameter,
+@@ -444,11 +445,12 @@
+ Conversely, apply each $n$-ary constructor to the last $n$ trees on the
+ stack in their given order. These inverse recursive
+ conversions preserve the constructors and, for derivations, the
+-rule labels and the conclusion. Formula and term codes for this signature are recursive.
+-Since equality on $V=\N$ is decidable, the occurrence-list and
+-substitution recursions of Proposition~\ref{prop:categorical-substitution}
+-compute the sentence predicate and the free-for test on these codes.
+-Both tests are recursive. To semidecide membership in the derivation carrier, check the rule
++rule labels and the conclusion. The sets of term and formula codes for this signature are recursive.
++Testing whether the computed list of free-variable occurrences is
++empty decides the sentence predicate (Definition~\ref{def:sentence-object}).
++Since equality on $V=\N$ is decidable, the substitution recursion of
++Proposition~\ref{prop:categorical-substitution} decides whether a term
++is free for a variable in a formula. To semidecide membership in the derivation carrier, check the rule
+ instances and semidecide axiom membership at each nonlogical leaf.
+ A single oracle program performs these tests from every representation of
+ $a$. For either
+diff --git a/manuscript/latex/sections/05a-internal-syntax.tex b/manuscript/latex/sections/05a-internal-syntax.tex
+--- a/manuscript/latex/sections/05a-internal-syntax.tex
++++ b/manuscript/latex/sections/05a-internal-syntax.tex
+@@ -324,8 +324,10 @@
+ Fix a nonnegative integer $d$. In $\mathcal B_T$ let $V$ be the
+ variable object and $\mathsf{Fun}_k,\mathsf{Rel}_k$ the objects of
+ $k$-ary function and relation symbols for $0\le k\le d$.
+-Use the same symbols for their $\Sigma_1$ carrier formulas. Numerical equality gives decidable equality on
+-$V$: the Boolean test on $V\times V$ is true at $(x,y)$ exactly when $x=y$. The diagonal and its
++For each of these objects $B$, choose a predicate presentation
++$J_T(C_B)\cong B$ as in Lemma~\ref{lem:syntactic-total-category}.
++In numerical expressions write $B(x)$ for $C_B(x)$.
++Numerical equality gives decidable equality on $V$: the Boolean test on $V\times V$ is true at $(x,y)$ exactly when $x=y$. The diagonal and its
+ complement are therefore represented by the predicates
+ $V(x)\land V(y)\land x=y$ and
+ $V(x)\land V(y)\land x\ne y$, respectively.
+diff --git a/manuscript/latex/sections/08a-uniform-theories.tex b/manuscript/latex/sections/08a-uniform-theories.tex
+--- a/manuscript/latex/sections/08a-uniform-theories.tex
++++ b/manuscript/latex/sections/08a-uniform-theories.tex
+@@ -269,9 +269,9 @@
+  (\Xi_e f)(\Xi_e\delta)\xi_{(Q,q)}^{-1}
+    =(\Xi_e\delta')\xi_{(Q',q')}^{-1} H_\times(\Xi_e f).
+ \]
+-By fullness of $\Xi_e$, every pair of
+-algebra morphisms between the two images lifts uniquely along
+-$\Lambda_e$.
++Full faithfulness of $\Xi_e$ gives each pair of algebra morphisms
++between the two images a unique lift as a slice morphism. By the
++displayed equivalence, the lift is an algebra morphism.
+ For essential surjectivity take a pair
+ of algebras with structure morphism
+ $b_{\mathbf Y}:H_\times\mathbf Y\to\mathbf Y$ in the product of the slices.
+diff --git a/manuscript/latex/sections/08c-numerical-realization.tex b/manuscript/latex/sections/08c-numerical-realization.tex
+--- a/manuscript/latex/sections/08c-numerical-realization.tex
++++ b/manuscript/latex/sections/08c-numerical-realization.tex
+@@ -126,11 +126,11 @@
+ $[f,g](2\kappa_s(d)+1)=g(d)$.
+ For $f:A\to C+D$ in $\mathcal C$, let $A_C,A_D$ be the
+ objects of the same dimension as $A$ whose carriers are the
+-inverse images in $|A|$ of the even and odd summands. Both are c.e.
+-and their inclusions give an isomorphism $A_C+A_D\cong A$:
+-the inverse uses the parity of $f(x)$ to choose the coproduct injection
+-and retains $x$. The sets of even and odd values are disjoint, so these coproducts are disjoint and
+-stable under pullback.
++inverse images in $|A|$ of the even and odd summands. Both are c.e. The even and odd summands have empty intersection,
++so the coproduct injections are disjoint. The copairing
++$A_C+A_D\to A$ of the two pullback inclusions is an isomorphism:
++its inverse sends $x$ to its image under the injection determined
++by the parity of $f(x)$. This proves stability under pullback.
+
+ For $f:C\to D$ in $\mathcal C$, define the image object
+ $\operatorname{Im}(f)$ to have the dimension of $D$ and carrier
+diff --git a/manuscript/latex/sections/09-three-point-space.tex b/manuscript/latex/sections/09-three-point-space.tex
+--- a/manuscript/latex/sections/09-three-point-space.tex
++++ b/manuscript/latex/sections/09-three-point-space.tex
+@@ -726,8 +726,8 @@
+ \]
+ The inclusion $\mathrm{in}_{\mathrm p}$ preserves the signed axioms, the three propositional
+ schemes, and modus ponens, so $T_{\mathrm p}\le \mathrm{in}_{\mathrm p}^*T_{\mathrm f}$.
+-Put $k=r s_{\mathrm f}:S_{\mathrm f}\to S$. Restricting the formula
+-inclusion to sentences gives $T_{\mathrm f}\le k^*T_{\mathrm p}$.
++Put $k=r s_{\mathrm f}:S_{\mathrm f}\to S$. Pulling
++$T_{\mathrm f}^F\le r^*T_{\mathrm p}$ back along $s_{\mathrm f}$ gives $T_{\mathrm f}\le k^*T_{\mathrm p}$.
+ Since $k\mathrm{in}_{\mathrm p}=1_S$, this gives $\mathrm{in}_{\mathrm p}^*T_{\mathrm f}\le T_{\mathrm p}$.
+ Writing $\nu_{\mathrm f}$ for sentence negation, we have
+ $k\nu_{\mathrm f}=\nu k$, and hence

@@ -1,0 +1,16 @@
+{
+  "eligible": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "draws": 1,
+  "method": "secrets.randbelow(4) + 1 after the three original reports",
+  "initial_sha256": {
+    "m": "2248a9b6b764e7e324cd4894eee0a678a39269f62aefe9eb580a80bb5ba16909",
+    "w": "8f3d0a3a5b63911aae52393b1e5c56486d97ffd0f5e54e26c8ff733615978876",
+    "r": "6d14db18c3c142a086c693dbd68e33789e6d0309141448a1724cd87fb98023d2"
+  },
+  "selected": 2
+}

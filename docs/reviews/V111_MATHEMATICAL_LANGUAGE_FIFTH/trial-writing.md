@@ -1,0 +1,9 @@
+# W. Reading of the assembled fifth-review trial
+
+I read the nine source differences against the reviewed manuscript with the surrounding arguments. The changed material occurs on pp. 19, 21, 37, 54, 57, 69–70, 70, 80, and 92.
+
+The first assembled §4.3 redeclared the type of the same inclusion. A subsequent wording removed that repetition but left the reader free to mistake the $G$-set inclusion for a realization of the specific theorem/refutation join. In the final source, $w:J\hookrightarrow S$ still denotes that join, while $A\hookrightarrow Y$ quantifies over arbitrary proper subobjects in the general observation. Fixing that inclusion before quantifying over all $1\to Y$ makes explicit the fact exemplified by the given $G$-set.
+
+The formula inequalities in Theorem 4.5 specify the closure in each category and the reason composition follows. The numerical carrier convention is stated before its first use. Proposition 8.5 explicitly uses faithfulness for uniqueness and refers to the equivalence immediately above it. Proposition 8.7 distinguishes disjointness of the two summands from the isomorphism proving stability. The list semidecision continues grammatically over the page break from 69 to 70, including the halting condition. Definition A.2 and Proposition A.3 are cited beside their respective operations. The §10.3 calculation identifies its source inequality by name and formula. Appendix B.1 distinguishes evaluation of the representing arrows, equality of composites, and cancellation. No residual writing objection in the nine hunks or defect in their rendered paragraphs. The assessment applies to these changes.
+
+I verified the final rendered §4.3 against this last change. All nine revised passages are accepted in the final trial. PDF SHA-256: 82dbb3cfbcc9d888df757b39cde8198dc59096ba2332215837922cd771d4c5ad.
