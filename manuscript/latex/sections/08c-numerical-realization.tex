@@ -360,10 +360,11 @@ The node constructors give an algebra
  \quad\text{in }\mathcal C_{\mathrm{rec}}/\Fm.
 \]
 
-As in Lemma~\ref{lem:syntactic-derivation-initiality}, reading
-the premise derivations recursively in order before recording each
-rule application gives a path,
-computing the premise and conclusion morphisms on the decoded labels.
+As in Lemma~\ref{lem:syntactic-derivation-initiality}, process each
+node after its premise derivations, in their given order. For the
+decoded rule label $u\in |R_n|$, remove the premises $p_n(u)$ from
+the end of the stack, record the edge $(u,s)$ with the remaining
+stack $s$, and append the conclusion $q_n(u)$.
 Conversely, at each edge of arity $n$, apply the rule with its encoded
 label to the last $n$ derivations on the stack, in their given order. These procedures
 are computable on the indicated carriers, inverse by induction on
@@ -406,8 +407,10 @@ $c_T^{\mathrm{syn}}:D_{T,S}^{\mathrm{syn}}\to S^{\mathrm{syn}}$
 for the sentence object and conclusion morphism denoted by $S,c_\Gamma$
 in Section~\ref{subsec:arithmetic-internal-comparison}, at $\Gamma=T$.
 Let $\Fm^{\mathrm{syn}}\in\mathcal B_{\PA}$ be the formula object
-with the syntax codes fixed above. Use the axiom inclusion of the
-chosen sentence-code subset in both constructions. Let
+with the syntax codes fixed above. In the syntactic construction the axiom subobject is defined by
+$\operatorname{Sent}(z)\land\operatorname{Ax}_T(z)$.
+In the numerical construction use the inclusion of its standard truth set
+in $|S|$. Let
 $R_n^{\mathrm{num}}$ and $R_n^{\mathrm{syn}}$ be the resulting
 rule objects in $\mathcal C_{\mathrm{rec}}$ and $\mathcal B_{\PA}$,
 respectively, for $0\le n\le2$. Their rule morphisms are
@@ -468,9 +471,10 @@ $\eta_n^{-1}\rho_n(\kappa_{m_n}^{-1}(r))\in C_n(\N)$ and
 recursively relabel the derivations of its premises in order. The inverse replaces a
 syntactic label $s\in C_n(\N)$ by
 $\kappa_{m_n}\rho_n^{-1}(\eta_n(s))\in\widehat{R_n^{\mathrm{num}}}$.
-Induction on tree size, using the two rule
-comparison equations, proves that these procedures preserve validity
-and conclusions and are inverse on the valid derivation carriers.
+The two rule comparison equations show by induction on tree size
+that each procedure sends a derivation to a derivation with the same
+conclusion. The relabelings are inverse at each node, so the two
+procedures are inverse.
 Restricting to sentence conclusions gives a computable bijection
 \[
  \rho_T:|D_{T,S}^{\mathrm{num}}|\xrightarrow{\cong}\mathcal G_{\N}D_{T,S}^{\mathrm{syn}},

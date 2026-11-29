@@ -375,8 +375,10 @@ Apply the list criterion of
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
 to the one-sorted constructors of $G$. To obtain the path of a formula, read its immediate subformulas recursively
 in order, then record its outermost constructor and, for an atom, its label.
-The inverse reads a path and joins the last $n$ formula trees on its
-stack at each $n$-ary constructor. Both operations are computable on
+Reading the path in order, the inverse appends $\theta_j(x)$ at an
+atom labeled $x$. At a negation or implication it replaces the last
+one or two trees, respectively, by that constructor applied to them
+in their given order. Both operations are computable on
 the component carriers, preserve constructors, and commute with
 relabeling atoms. They identify $\iota$ with the initial algebra.
 \end{proof}
@@ -518,12 +520,10 @@ A compatible family of c.e.\ theory extensions consists of c.e.\ sets
 $T_j\subseteq S_j$, for $j=0,1,2$, containing $(D_{t_{\mathrm p}})_j$ and closed
 under modus ponens, with $\sigma_i(T_0)\subseteq T_i$ for $i=1,2$.
 These sets form a subfunctor $T\subseteq S$.
-The family is consistent if each theory is consistent, that is,
-$T_j\cap\nu_j^{-1}(T_j)=\varnothing$ for every $j$.
-Each compatible family of consistent c.e.\ deductively closed extensions
-determines a restriction idempotent $t_T:S\rightharpoonup S$, the partial
-identity on its theorem subfunctor $T\subseteq S$.
-It satisfies $t_{\mathrm p}\le t_T$ and $t_T\nu^*t_T=0_S$.
+Write $t_T:S\rightharpoonup S$ for its partial identity.
+The component inclusions give $t_{\mathrm p}\le t_T$.
+The family is consistent when $T_j\cap\nu_j^{-1}(T_j)=\varnothing$ for
+every $j$, equivalently when $t_T\nu^*t_T=0_S$.
 All three theories are complete precisely when
 $t_T\vee\nu^*t_T=1_S$, since the $j$th component of $\nu^*t_T$
 is the partial identity on $\nu_j^{-1}(T_j)$.
@@ -555,11 +555,10 @@ and \eqref{eq:atomic-inequalities} gives the hypotheses of
 Corollary~\ref{cor:domain-incompleteness}. Hence $t_T,\nu^*t_T$ are
 inseparable.
 
-The atom morphism $E_i\theta:\N^2\to S_i$ is total recursive.
 The component theorem and refutation sets $|t_T|_i$ and $|\nu^*t_T|_i$
-are c.e.; their inverse images under the total recursive map
-$E_i\theta$ are therefore c.e. Consistency and preservation of meets and
-zero make them disjoint. Applying $E_i$ to
+are c.e. Their inverse images under the total recursive function
+$\theta_i:\N^2\to|S_i|$ are $P_{i,T}$ and $N_{i,T}$, hence both are c.e.
+They are disjoint by consistency. Applying $E_i$ to
 \eqref{eq:atomic-inequalities} and using $t_{\mathrm p}\le t_T$ gives
 the two inclusions. A recursive separator would consequently
 separate $A_i,B_i$, which is impossible.
@@ -628,8 +627,9 @@ At component $j$, terms are variable names and formulas are finite
 trees with atom labels in $D_j$. The transitions fix variable names
 and act on atom labels by $D(0\to i)$. Equality on $N_\Delta$ is
 decidable, so Proposition~\ref{prop:categorical-substitution} gives
-substitution and occurrence lists. The empty occurrence list defines
-the sentence inclusion $S_D\hookrightarrow F_D$.
+substitution. By Definition~\ref{def:sentence-object},
+$S_D\hookrightarrow F_D$ is the inverse image of the empty list under
+the morphism assigning to each formula its list of free-variable occurrences.
 
 For $\Gamma\hookrightarrow Z\times S_D$ work in $\mathcal E/Z$.
 Use the schemes, generalization and modus ponens from

@@ -1,0 +1,72 @@
+{
+  "pdf": "521752e815c8d1084cb40e13f4bedf2be1e91df37917ac77d68c3626ca284f27",
+  "archive": "b7866af1012078c820601e2dddf6f450c4bdd1eda67c40e4fa68aefac37a6ee4",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 172,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {},
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    8,
+    38,
+    41,
+    42,
+    51,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    76,
+    78,
+    79,
+    94
+  ],
+  "baseline": "06290fe65e865ee03dec1ab2bed6a983c02a0152",
+  "internal_links": 795,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "identical_named_statement_environments": 82,
+  "tex_files_match_review_trial": 26,
+  "review_trial_pdf_sha256": "521752e815c8d1084cb40e13f4bedf2be1e91df37917ac77d68c3626ca284f27",
+  "source_archive_reproduced": true,
+  "patch_sha256": "7f5cc1af01fef1b1d4ab824b445fede692f780abe61f6988ed0790208303fe07"
+}

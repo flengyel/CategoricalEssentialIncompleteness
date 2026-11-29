@@ -25,9 +25,9 @@
     },
     {
       "path": "manuscript/latex/appendices/b-three-point-cosheaves.tex",
-      "git_blob": "c4359cf946f13ba72379a01ddcc9b8622225b76d",
-      "sha256": "ae49786cd929d964eb6127d64d3fce84d0609836bfef5c6f195b12bf7139cb40",
-      "size": 27880
+      "git_blob": "a2f24fce2afe3f8e72b4e900f331ed57d0313fc0",
+      "sha256": "3199f26796b870324dde50320c21c77b3bf6bf705ef1c634a059286da16edcee",
+      "size": 27849
     },
     {
       "path": "manuscript/latex/appendices/c-section-lifting.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "488e676a35d58a3e5fe24fd110e50e82a3c19565",
-      "sha256": "c1a85ba035c32df7641ac217d8c4bade6ef15acc9ebf0ec1b74ce26b4b74f677",
-      "size": 1166766
+      "git_blob": "f9c0b4f1ad29141e82ba7dd1faa13e7ec7074393",
+      "sha256": "521752e815c8d1084cb40e13f4bedf2be1e91df37917ac77d68c3626ca284f27",
+      "size": 1167405
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -79,9 +79,9 @@
     },
     {
       "path": "manuscript/latex/sections/01-introduction.tex",
-      "git_blob": "c4a2211f4158172ed4a46a6fc454172e523ab3f0",
-      "sha256": "311505fefd891dfa9c163286744f46b530e03e78779db8593e14c4b728da72ba",
-      "size": 29165
+      "git_blob": "0ea4c72db9bed65b7ceb59310d0777d885c5c37e",
+      "sha256": "b88550199e6ce262a4dcfc87032a7c2863b28cf10255f79ab84bbc3e551cd97e",
+      "size": 29297
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
@@ -127,9 +127,9 @@
     },
     {
       "path": "manuscript/latex/sections/05a-internal-syntax.tex",
-      "git_blob": "b93779bd875e7f11d8cca0fa158ff5186cdae823",
-      "sha256": "8d90e6ed4966f87d05cb42a5a0c9e3187897e40c0880aea45f83645348850fee",
-      "size": 38106
+      "git_blob": "d81f4afd96f6feb16e07ecc7424c046b24687df8",
+      "sha256": "ea02184dde3884db0cf8cb0f1d8f63cc6bb5216108bea3359d246ff65c34b830",
+      "size": 38125
     },
     {
       "path": "manuscript/latex/sections/06-interpretation-in-models.tex",
@@ -139,9 +139,9 @@
     },
     {
       "path": "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex",
-      "git_blob": "5363cbb9adfebe04de635e767161f0f4f4f05718",
-      "sha256": "39f53956424dd32590ffb263959208f4264341ec3929de42353d487003371e56",
-      "size": 21071
+      "git_blob": "a75e74263a3196634a268ab040730c9eab491cf6",
+      "sha256": "da6cb3bc38ab2ed197edeaac86e27a8ae3c6901f643f77253a59c40173f36fff",
+      "size": 21083
     },
     {
       "path": "manuscript/latex/sections/08a-uniform-theories.tex",
@@ -157,9 +157,9 @@
     },
     {
       "path": "manuscript/latex/sections/08c-numerical-realization.tex",
-      "git_blob": "4a1e2901c09ba14e8e675e50a94615dffc98b7ed",
-      "sha256": "78dc759b6aabce4a7b3252335e0a069a6aacf66563d367d1f22252a94f1bda17",
-      "size": 23464
+      "git_blob": "7596546ea497e28ce4fa3a17454ad3f83efd47e9",
+      "sha256": "2ad133d0070d60bf1690f5e2c972918554a28ba66a125597c7fe6844a8c0e36d",
+      "size": 23710
     },
     {
       "path": "manuscript/latex/sections/08d-numerical-incompleteness.tex",
@@ -169,21 +169,21 @@
     },
     {
       "path": "manuscript/latex/sections/09-three-point-space.tex",
-      "git_blob": "f880827e5f3e15b9de49feba7b5f69370426057c",
-      "sha256": "8b0bb61f2693ce96d12e800a7e9ea49bd791338b3e4429452c589464d0198461",
-      "size": 39908
+      "git_blob": "4ed6d5c5b5b6c35e81d99e7ecb1e1e9130bb0430",
+      "sha256": "07de9d41fdd69a05ec581562ad298e98d3fea93820293d4ee564e5b093dd4c19",
+      "size": 39922
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "488e676a35d58a3e5fe24fd110e50e82a3c19565",
-      "sha256": "c1a85ba035c32df7641ac217d8c4bade6ef15acc9ebf0ec1b74ce26b4b74f677",
-      "size": 1166766
+      "git_blob": "f9c0b4f1ad29141e82ba7dd1faa13e7ec7074393",
+      "sha256": "521752e815c8d1084cb40e13f4bedf2be1e91df37917ac77d68c3626ca284f27",
+      "size": 1167405
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "34c3655715af284e0001185af88ae3fda9cb2e0b",
-      "sha256": "4bd4f147a2e8aedf229614745566fd9b76b49ac9406e59cdc8934f2fb58ce291",
-      "size": 159107
+      "git_blob": "c9146e2582e4f814fecce1e552d5e6bdd603aaf8",
+      "sha256": "b7866af1012078c820601e2dddf6f450c4bdd1eda67c40e4fa68aefac37a6ee4",
+      "size": 159311
     }
   ]
 }

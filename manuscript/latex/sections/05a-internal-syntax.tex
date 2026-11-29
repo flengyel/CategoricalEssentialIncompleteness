@@ -378,8 +378,8 @@ parsing hypothesis,
   \operatorname{Fm}(w)\ \longleftrightarrow\
   \mathsf{Rel}_k(r)\land\bigwedge_{j=1}^k\operatorname{Tm}(t_j).
 \]
-Indeed, the root label must satisfy $\mathsf{Rel}_k(r)$, and every
-remaining label lies in exactly one of the term words $t_1,\ldots,t_k$.
+Besides the root condition $\mathsf{Rel}_k(r)$, the label conditions
+are exactly those on the $k$ argument subtrees.
 The same argument gives the carrier equations for the other
 constructors. Conversely, if the argument words parse with the required sorts, the
 parser recovers them in order from their concatenation followed by the
@@ -690,8 +690,9 @@ The finite records of both computations have $\Sigma_1$ graphs by
 Lemma~\ref{lem:st-finite-sigma1}. Each rule program is $T$-provably
 total on its label object. Induction
 in $T$ on the number of entries processed proves that both procedures
-are total on their stated carriers and that after each step the stack
-of tree conclusions equals the stack of formula indices.
+are total on their stated carriers and that after each step the
+conclusions of the trees on the stack, in order, form the target
+list of the corresponding path prefix.
 The ordered subtrees and root label determine the tree, and the
 sequence of rule labels determines each successive edge from the empty
 stack. Thus the same induction proves both inverse equations. The
