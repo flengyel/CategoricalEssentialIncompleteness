@@ -15,6 +15,8 @@ In the syntax application, $L$ is the graph of the primitive-recursive program t
 
 ## WSL2 verification
 
+Use the [current WSL2 prompt](CEI_v111_WSL2_prompt.txt) to recover the interrupted run and select the corrected candidate. It includes the [Lemma 6.8 review](reviews/V111_ADDITIONS/synthesis.md).
+
 In Appendix A.1 formalize the list criterion under regularity, extensivity and parameterized lists for every object. Start with arbitrary coefficients and rule morphisms in the slice over $P$. Check the internal path object, the graph-action extension, evaluation, uniqueness by expansion, and transport along every $P'\to P$. Include nullary rules and the two-sorted syntax over $1+1$. Use the existing arbitrary-object list constructions for arithmetic, Miller, numerical tuples and diagrams. Keep the independent concrete proofs and compare the numerical presentations with the path algebra where the manuscript uses them. For Theorem 4.7, construct the `NullaryPresentations V` package from lists and the variable equality test, and apply the checked adjunction. Prove the converse from the syntax of $P_{1+A}$ for every $A$ by recognizing list formulas and proving the decoding fold and its uniqueness in every parameter slice. Theorem 5.3 retains its fixed-presentation hypothesis. The sequential-colimit result supplies lists; its earlier direct proof of the initiality conclusions remains in Lean. The [Appendix A.1 correspondence](../FORMALIZATION_STATUS_V111.md#verification-of-this-edition) identifies the declarations and unproved steps.
 
 Section 1.5 cites Ramesh, Theorem 4.19, for the guarded fixed-point equation. Check the author’s revised abstract against Theorem 4.7 (initiality and the adjunction), Corollary 4.8 (inseparability), Lemma 8.9, Theorem 9.7 and Proposition 10.8 (consistent, essentially incomplete theories internal to the three respective restriction idempotent completions). Verify the Preface’s use of Heller’s 1990 definition and Montagna’s construction of the syntactic category (p. 105) and its failure of dominicality (p. 106). The Miller ordered-field theorem uses the separation argument in its own signature. Record the comparison with the formalized Löb axiom on pp. 595–596 of Di Paola–Heller as a source-checked attribution. [All three review dispositions](reviews/V111_DEEP_REVIEW/assessment.md) · [Eight sequential-colimit modules and two Appendix D modules, strict compilation and kernel replay](reviews/V111_DEEP_REVIEW/initial-algebra-and-separability-kernel.json)
@@ -25,12 +27,7 @@ Proposition 4.9 is a new numbered result. Appendix §A.7 proves it at the hypoth
 
 In Theorem 5.3, check `AssociatedClosedTheories.essential_incomplete_of_constant` and `PropositionalAssociatedIncompleteness.essential_incomplete_of_constant` at their printed types. Neither declaration takes a point of the theory object. Check the converse with a point of that particular object. The [four-module focused receipt](reviews/V111_CONSECUTIVE/deep-review/slice-kernel.json) records strict elaboration, kernel replay and the axiom checks.
 
-Fetch `origin/main` and run the verifier from a checkout containing the production proofs. The script freezes the latest commit that changed the mathematical sources, correspondence or verification inputs, records the full SHA, and creates a detached worktree. It checks the PDF and ZIP against the manifest before invoking the pinned WSL2 setup. A later report can use an explicit 40-character SHA as its argument. Preserve the worktree and the wrapper receipt.
-
-```sh
-git fetch origin
-git show origin/main:scripts/verify-edition-wsl.sh | bash -s --
-```
+After the correction and focused formalization checks, run the full verifier on the published candidate as specified in the current WSL2 prompt. Preserve its detached worktree and wrapper receipt.
 
 The declarations `FiniteSigmaOne.selected_entries_PA` and `FiniteSigmaOne.selected_entries_model` prove the PA equivalence and its interpretation in every model of PA, respectively. The focused build completed 1,490 Lake jobs. Lean replayed the two proof modules and the statement checks, and verified that for `s = 0` membership is equivalent in every PA model to the sequence code being zero. The five audited declarations used only `propext`, `Classical.choice` and `Quot.sound`. [Proofs](../Lean/CategoricalEssentialIncompleteness/V46SelectorGraph.lean) · [Focused verification](V111_LEMMA_6_4_VERIFICATION.md)
 

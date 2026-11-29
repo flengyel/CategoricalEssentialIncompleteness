@@ -2,18 +2,14 @@ CODEX INSTRUCTIONS — CURRENT MANUSCRIPT AND LEAN FORMALIZATION
 
 CURRENT MANUSCRIPT — v111
 
-Fetch origin and replay the commit containing the final manuscript, Lean proofs,
-correspondence and verification inputs. From the project checkout, run
-
-    git fetch origin
-    git show origin/main:scripts/verify-edition-wsl.sh | bash -s --
-
-The script records the full tested SHA and checks the active manuscript
-artifacts in a clean detached worktree before starting the full verifier.
-For a previously frozen candidate, pass its full 40-character commit as the
-single argument after `--`. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
-FORMALIZATION_STATUS_V111.md. Commit the verification reports to main.
-Palomar submission remains on hold.
+Follow docs/CEI_v111_WSL2_prompt.txt for the current WSL2 run. The replay of
+193398d3 stopped during the Lake build without a recorded exit status.
+Preserve that worktree. The 108-page manuscript at 67dd15b and the review
+at 7239eab are the starting evidence. Resolve the premise-code discrepancy
+in Lemma 6.8 and the open Lean arguments before launching the full verifier
+on the exact corrected substantive commit. The prompt gives the commands,
+receipt paths, audit requirements and Comparator procedure. Palomar
+submission remains on hold.
 
 Appendix A.1 derives the syntax and derivation algebras from parameterized
 lists for every object of a regular extensive category. Formalize the
