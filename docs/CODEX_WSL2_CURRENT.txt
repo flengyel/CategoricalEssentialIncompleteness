@@ -15,11 +15,21 @@ single argument after `--`. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
 FORMALIZATION_STATUS_V111.md. Commit the verification reports to main.
 Palomar submission remains on hold.
 
-Appendix A.1 derives initial syntax, list and derivation algebras from
-sequential colimits commuting with finite limits. Check the construction
-in an arbitrary starting slice and its transport by every parameter map.
-Check the statement for the actual inference functor, including nullary
-rules. In the Appendix D.2 example after Proposition D.3 check separately
+Appendix A.1 derives the syntax and derivation algebras from parameterized
+lists for every object of a regular extensive category. Formalize the
+internal path and graph-action argument for arbitrary rule coefficients
+in a parameter slice. Prove the evaluation equations, uniqueness by
+expanding a list of paths, and preservation along arbitrary base change.
+Check the nullary conclusion, the two-sorted syntax instance, and the
+coded presentations used by the examples. The general criterion is open
+in Lean. Construct NullaryPresentations V from the list hypothesis, apply
+the checked adjunction at that input, and verify the converse from the
+syntax of P_{1+A} for every A by the recognizing and decoding folds.
+Theorem 5.3 retains its fixed-presentation hypothesis. The opening table of FORMALIZATION_STATUS_V111.md identifies the
+list declarations for the examples and the previously checked
+sequential-colimit construction.
+
+In the Appendix D.2 example after Proposition D.3 check separately
 the failure of reflection of disjointness in the standard model.
 The author’s revised abstract states the initiality of the generated theory
 and the existence, in each example, of a consistent, essentially incomplete
@@ -33,11 +43,14 @@ definition and Montagna’s construction (p. 105) and failure of dominicality
 
 Proposition 4.9 and Appendix §A.7 are now part of the formal audit.
 Under Theorem 4.7 and decidable equality on X, the signed theory of each
-disjoint pair is consistent. Check the new production module and its duties
-in FORMALIZATION_STATUS_V111.md. Complete the construction of parameter-stable
-lists from all-signature syntax and the finite truth-table algebra on signed
-derivations. Audit the resulting proof at the printed hypotheses before
-recording a complete formal reading.
+disjoint pair is consistent. Check V46FiniteSupportConsistency and
+V46FiniteSupportDerivation as mapped in FORMALIZATION_STATUS_V111.md.
+Use the list hypothesis of Theorem 4.7.
+Complete the finite truth-table construction giving finite-support
+soundness on all signed derivations with arbitrary parameters. Audit
+the resulting proof at the printed hypotheses before recording a complete
+formal reading. Lemma 8.9 now applies Proposition 4.9 and Corollary 4.8.
+Its existing Lean proof uses the arithmetic derivation argument in Appendix E.3.
 
 Proposition D.3 adds a pair of PA-provably disjoint predicates with empty
 standard domains whose idempotents are inseparable in S_PA. Check PA+G for

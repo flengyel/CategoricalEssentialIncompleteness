@@ -365,6 +365,7 @@ $\operatorname{Split}(\mathcal E_a)$, and there is a restriction equivalence
  \operatorname{Par}(\mathcal D_a,\operatorname{Mono})
        \simeq\operatorname{Split}(\mathcal E_a).
 \]
+The category $\mathcal D_a$ has parameterized list objects.
 For $V=\N$ and a recursive signature of bounded finite arity, the
 syntax and list algebras of Definition~\ref{def:categorical-syntax}
 exist in $\mathcal D_a$ and are stable under parameters.
@@ -427,61 +428,36 @@ under the total restriction of $u$ to $\operatorname{dom}(u)$.
 This is the pullback used to compose the spans. The two assignments
 therefore give the stated restriction equivalence.
 
-Equality on the variable object $V=\N$ is decidable. Encode terms and formulas
-as finite labeled ordered trees with distinct numerical labels for
-the constructors, and lists of variable names as finite sequences. Recursive parsing
-and the recursive symbol carriers make these carriers and their
-constructors recursive. Fix an arbitrary object $P$ of $\mathcal D_a$
-and a $K_P$-algebra $\alpha:K_P(Y,Z)\to(Y,Z)$ on objects $Y,Z$ over $P$. On input $(w,t)$ or
-$(w,\varphi)$, first semidecide $w\in P$ and check the tree, then
-evaluate it from its leaves to its root using the algebra operations
-in the fiber over $w$. Each operation preserves that fiber.
-Induction on the tree proves termination and gives the same result
-for every $p\in P_a$, because each algebra operation has a common
-domain and value. Thus evaluation defines total morphisms
-$P\times\mathsf{Tm}\to Y$ and $P\times\mathsf{Fm}\to Z$ over $P$. They satisfy the algebra
-equations, and induction
-proves uniqueness. This proves syntax initiality in every slice
-over $P$. Evaluation of finite lists, retaining the same parameter
-$w$, proves the corresponding assertion for the list algebra.
+For every carrier $X$ of $\mathcal D_a$, let $\List X$ consist of the
+codes of finite lists of elements of $X$. One oracle program checks the
+code and runs the finitely many tests for membership in $X$. It halts
+exactly on $\List X$ for every representation of $a$. The recursive operations for nil and cons
+restrict to these carriers. For a list algebra over $P$,
+first semidecide that the parameter belongs to $P$ and that the list
+belongs to $\List X$. Starting with the nil value at that parameter,
+apply the cons operation from the last entry to the first.
+Each operation preserves the fiber and has the same value for every
+representation. Induction on length gives totality on $P\times\List X$
+and uniqueness of the algebra morphism.
 
-The free-variable morphism of Appendix~\ref{app:syntax-theories}
-computes finite lists of occurrences. The formula-substitution morphism
-has codomain $1+\mathsf{Fm}$, with injections
-$\fail_{\mathsf{Fm}}:1\to1+\mathsf{Fm}$ and
-$\ok_{\mathsf{Fm}}:\mathsf{Fm}\to1+\mathsf{Fm}$.
-Its value belongs to the first summand when substitution is inadmissible
-and to the second summand otherwise. Its defining recursion
-compares the bound and substituted variables and uses the finite
-membership tests in~\eqref{eq:quantifier-fold}. These computations
-are recursive functions. The pullback in
-Proposition~\ref{prop:categorical-substitution} therefore gives the
-recursive free-for domain and substitution on that domain. The
-sentence carrier, where the free-variable list is empty, is recursive.
-
-Let $A$ be the semidecidable image of an axiom subobject in the
-sentence carrier. Use the seven logical schemes, modus ponens,
-and generalization of Appendix~\ref{app:first-order-derivations}.
-A finite derivation tree records its rule instance and ordered
-children at every node. Tree shape, logical instance conditions,
-and agreement of child conclusions with the required premises are
-recursive tests. Run these tests together with the finitely many
-semidecision procedures for membership of nonlogical axiom leaves.
-These tests semidecide the same carrier $D_A$ of valid derivations
-for every $p\in P_a$. Reading the root gives a total conclusion morphism
-$c_A:D_A\to\mathsf{Fm}$, and adjoining a labeled root gives an
-$H_A$-algebra.
-
-For any $H_A$-algebra, first semidecide that the input is a valid
-derivation, then evaluate it from its leaves to its root. Induction
-shows that each intermediate value has the prescribed conclusion,
-so the next algebra operation is applied on its domain. The
-evaluation terminates on every valid derivation. The operations'
-common domains and values make its domain and result independent
-of $p\in P_a$, so it is a morphism of $\mathcal D_a$ over
-$\mathsf{Fm}$. Its recursive equations make it an algebra morphism;
-induction on derivations proves uniqueness. Thus the derivation
-algebra is initial.
+The list criterion in
+\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+gives the initial algebras for syntax and derivations.
+For a recursive signature use numerical codes of finite
+ordered trees. To convert a tree to the path of the criterion, read
+its child subtrees in order before recording the root constructor.
+Conversely, at each step join the last $n$ trees on the stack as the
+children of the indicated $n$-ary constructor. These inverse recursive
+conversions preserve the constructors and, for derivations, the
+rule labels and the conclusion. Formula and term codes for this signature are recursive.
+Since equality on $V=\N$ is decidable, the occurrence-list and
+substitution recursions of Proposition~\ref{prop:categorical-substitution}
+compute the sentence predicate and the free-for test on these codes.
+Both tests are recursive. For derivations from an axiom subobject,
+checking the rule instances and testing the nonlogical axiom leaves
+gives a semidecision uniform in the representation of $a$. Testing the
+source carrier before either conversion gives its representing program
+exactly that halting domain.
 \end{proof}
 
 \begin{lemma}\label{lem:miller-parameterized-deduction}
@@ -499,69 +475,29 @@ corresponding inference endofunctor on
 $\mathcal D_a/(P\times\mathsf{Fm})$ has an initial algebra.
 \end{lemma}
 \begin{proof}
-Represent $X$ and $P$ by $\mathcal E_a$-semidecidable numerical
-carriers. For this language the term and formula functor of
-Definition~\ref{def:categorical-syntax} reduces to
+In the language with atom object $X$, the term and formula functor is
 \[
  K(Y,Z)=(\N,\;Y^2+X+Z+Z^2+\N\times Z).
 \]
-Its formula constructors are equality, the atom constructor from $X$,
-negation, implication and universal quantification. To recognize a
-formula tree, check its shape and test in parallel whether the labels
-of its propositional atoms belong to $X$. This gives a semidecision
-uniform in $p\in P_a$. Occurrence lists and substitution are computed
-on these trees as in Proposition~\ref{prop:miller-theory-realization}.
+Its constructors have arity at most two, so
+\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+applies with the lists of Proposition~\ref{prop:miller-theory-realization}.
+In the numerical realization, check the shape of a formula tree and
+semidecide membership in $X$ for each atom label.
 
-Let $\iota$ denote the constructor algebra, and let $\iota_P$ be its
-pullback to the slice over $P$. For a $K_P$-algebra
-$\alpha:K_P(Y,Z)\to(Y,Z)$, evaluate each constructor at the given
-parameter $w\in P$. If $t$ is a valid term or formula tree, induction
-on $t$ shows that evaluation terminates in the fiber over $w$ and gives
-the same value for every $p\in P_a$. Testing $w\in P$ and validity
-before evaluation gives a pair of total morphisms over $P$,
-\[
- h:(P\times\Tm,P\times\Fm)\longrightarrow(Y,Z),
- \qquad h\iota_P=\alpha K_P(h).
-\]
-The equation determines $h$ on every constructor, hence on every tree.
-For lists the same recursion on the empty list and on cons gives the
-unique algebra morphism from $P\times\List\N$ in the slice.
-
-For either language put $F_P=P\times\Fm$. Let $L$ be the coproduct of the seven parameter objects for the logical
-axiom schemes. Let $R_1$ and $R_2$ be the objects of generalization and
-modus ponens instances of Appendix~\ref{app:first-order-derivations}. For
-$A\hookrightarrow P\times S$ the rule objects are
+For either language, write $L$ for the coproduct of the seven logical
+axiom-scheme objects and $R_1,R_2$ for the generalization and
+modus-ponens rule objects of Appendix~\ref{app:first-order-derivations}.
+Over $P$, their rule objects, including the additional axioms, are
 \[
  R_0^P=(P\times L)+A,\qquad R_1^P=P\times R_1,\qquad
  R_2^P=P\times R_2.
 \]
-Giving every premise and the conclusion of each rule the same parameter
-$w$ defines the inference endofunctor $H$ on $\mathcal D_a/F_P$. A derivation at $w$ is
-a finite tree of these rule instances in which the ordered child
-conclusions agree with the premises at each node.
-For a nonlogical axiom leaf labeled $\varphi$, the test is
-$(w,\varphi)\in A$. Run all leaf tests, the syntax and rule-instance
-tests, and the test $w\in P$ in parallel. Agreement of codes is
-decidable. Thus the carrier $D_A$ of valid pairs $(w,t)$ is
-$\mathcal E_a$-semidecidable. Reading the root defines
-$c_A:D_A\to F_P$ by $c_A(w,t)=(w,\varphi)$ for root conclusion
-$\varphi$. Adjoining a rule above its premises gives
-$\delta:H(D_A,c_A)\to(D_A,c_A)$.
-
-For an object $\pi_B:B\to F_P$ of the slice and an algebra
-$\beta:H(B,\pi_B)\to(B,\pi_B)$, evaluate each
-valid tree from the leaves to the root using $\beta$. Inductively,
-each child value lies over its premise at $w$, so the rule and its
-child values belong to the domain of the corresponding operation of
-$\beta$. For every $p\in P_a$, that operation returns the same value over the rule
-conclusion. With the test for membership in $D_A$
-this gives a total morphism $e:D_A\to B$ satisfying
-\[
- \pi_B e=c_A,\qquad e\delta=\beta H(e).
-\]
-The second equation forces the value at each leaf and at each node
-once its children have been evaluated. Induction gives uniqueness,
-so $(D_A,c_A,\delta)$ is initial.
+Their premise and conclusion morphisms retain the parameter.
+The list criterion in $\mathcal D_a/P$ gives the initial derivation
+algebra over $P\times\mathsf{Fm}$ and its preservation by change of
+parameter. At a nonlogical axiom leaf with parameter $w$ and sentence
+$\varphi$, the numerical test is $(w,\varphi)\in A$.
 \end{proof}
 
 Consider the language of ordered fields with additional constants

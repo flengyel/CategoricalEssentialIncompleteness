@@ -1,7 +1,7 @@
 # LaTeX sources — version 111
 
 **Logical consequence and essential incompleteness in recursion categories**,
-28 November 2026.
+29 November 2026.
 
 Companion files: `logical_consequence_and_essential_incompleteness_v111.pdf`
 and `logical_consequence_v111_source.zip`.

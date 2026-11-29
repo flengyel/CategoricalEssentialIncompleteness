@@ -49,8 +49,8 @@ restriction idempotent of $r$. Thus $e\mapsto[m]$ is an order isomorphism from t
 idempotents on $X$ in $\mathscr C$ onto the subobjects of $X$ in $\mathcal D$ (Section~\ref{subsec:restriction-idempotents}).
 We use the same letter for a restriction idempotent and its corresponding
 subobject.
-Assume also that $\mathcal D$ is regular with disjoint, pullback-stable
-finite coproducts. Then $\mathscr C$ is restriction equivalent to the
+Assume also that $\mathcal D$ is regular and extensive, so its finite
+coproducts are disjoint and stable under pullback. Then $\mathscr C$ is restriction equivalent to the
 category of partial maps in $\mathcal D$ with monic domain inclusions
 (Section~\ref{sec:theory-extensions}).
 
@@ -67,11 +67,11 @@ that assigns to each formula its list of free variables
 
 For every object $X$ of $\mathcal D$, let $P_X$ be the first-order
 presentation whose only nonlogical symbols are the propositional atoms
-specified by $X$. Assume that its syntax and variable-list algebras are
-initial in every parameter slice (Definition~\ref{def:categorical-syntax}).
-All presentations considered here use the same $V$. For every subobject
-of sentences chosen as axioms, assume an initial algebra of derivations
-from those axioms (Appendix~\ref{app:first-order-derivations}).
+specified by $X$. Assume that every object of $\mathcal D$ has a
+parameterized list object. This gives the initial algebras for syntax
+and derivations in every parameter slice
+(\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}).
+All presentations considered here use the same $V$.
 
 Write $S_X$ for the sentence object of $P_X$ and $\theta_X:X\to S_X$
 for its atomic sentence constructor. For disjoint subobjects $a,b$ of $X$, take as axioms
@@ -286,10 +286,12 @@ Section~\ref{subsec:fork-propositional-theories} proves incompleteness
 at the endpoints in propositional logic. Section~\ref{subsec:fork-first-order}
 constructs a conservative first-order extension of the internal propositional
 theory.
-The last row records the additional hypothesis on parameter-dependent
-axioms used in Theorem~\ref{thm:associated-incompleteness}.
-\hyperref[par:initial-chain]{Appendix~\ref*{app:categorical-hypotheses}}
-gives a sufficient condition for all the initial algebras in the table.
+In each example, the parameterized lists in the last row give the
+initial syntax and derivation algebras of
+Theorem~\ref{thm:free-first-order-adjunction}, as well as the derivation
+algebras for parameter-dependent axioms in
+Theorem~\ref{thm:associated-incompleteness}
+(\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}).
 \begin{table}[htbp]
 \centering
 \caption{Hypotheses for first-order theories in the three examples.}
@@ -312,18 +314,10 @@ Hypothesis & Arithmetic & Miller sequence & Three-point space \\
   & \S\ref{sec:st-parameterized-syntax}
   & Prop.~\ref{prop:miller-theory-realization}
   & Prop.~\ref{prop:fork-first-order-realization} \\
-\raggedright Initial syntax and list algebras in each parameter slice
-  & Props.~\ref{prop:st-syntax-initiality}--\ref{prop:st-list-initiality}
-  & Prop.~\ref{prop:miller-theory-realization}, Lem.~\ref{lem:miller-parameterized-deduction}
-  & Prop.~\ref{prop:fork-first-order-realization} \\
-\raggedright Initial derivation algebra for each axiom subobject
-  & Thm.~\ref{thm:syntactic-generated-theory}
-  & Prop.~\ref{prop:miller-theory-realization}, Lem.~\ref{lem:miller-parameterized-deduction}
-  & Prop.~\ref{prop:fork-first-order-realization} \\
-\raggedright Initial derivations for parameter-dependent axioms
-  & Proof of Cor.~\ref{cor:arithmetic-associated-categories}
-  & Lem.~\ref{lem:miller-parameterized-deduction}
-  & Prop.~\ref{prop:fork-first-order-realization} \\
+\raggedright Parameterized list objects
+  & Prop.~\ref{prop:st-list-initiality}
+  & Prop.~\ref{prop:miller-theory-realization}
+  & Prop.~\ref{prop:fork-syntax-initial} \\
 \hline
 \end{tabular}
 \end{table}

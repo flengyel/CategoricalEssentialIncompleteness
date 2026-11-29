@@ -10,11 +10,6 @@ of the conclusion morphism for derivations ending in sentences.
 \subsection{Categorical hypotheses and notation}
 \label{app:categorical-hypotheses}
 
-For list objects, we use the parameterized recursion property studied by
-Cockett~\cite[Lemma 2.2 and Definition 2.3]{CockettLists}.
-Its formulation by pullback into slices is
-recalled by Maietti~\cite[Definition 2.4 and the following paragraph]{MaiettiLists}.
-
 Let $\mathcal D$ be a regular category with finite coproducts.
 Thus $\mathcal D$ has finite limits, every morphism factors as a
 regular epimorphism followed by a monomorphism, and regular
@@ -117,45 +112,125 @@ for each $K$-algebra $\iota:KA\to A$ with $A\in\mathcal D^r$. An initial $K$-alg
 \emph{stable under parameters} if $\iota_P$ is initial for every
 $P\in\mathcal D$.
 
-\paragraph{Initial algebras from sequential colimits.}
+\paragraph{Initial algebras from parameterized lists.}
+\label{par:initial-lists}
+Suppose every object $X$ of $\mathcal D$ has a parameterized list
+object $\List X$, an initial algebra for $Y\mapsto1+X\times Y$
+stable under parameters
+\cite[Lemma 2.2 and Definition 2.3]{CockettLists}.
+Then the initial syntax and list algebras of
+Definition~\ref{def:categorical-syntax} and the initial derivation algebras of
+Appendix~\ref{app:closed-subobjects} exist in every slice $\mathcal D/P$
+and are preserved by change of parameter. Under the standing regularity
+and coproduct hypotheses, $\mathcal D$ is what Maietti calls a
+\emph{regular locos}. Each slice has the same structure and every
+pullback functor between slices preserves it
+\cite[Definitions 2.4--2.5 and Proposition 2.7]{MaiettiLists}.
+
+Work in $\mathcal D/P$. Fix an object $F$ and an integer $N\geq0$.
+Let $p_n:R_n\to F^n$ and $q_n:R_n\to F$
+give the ordered premises and conclusion of each rule of arity
+$n$, for $0\le n\le N$. At $b:B\to F$ the inference endofunctor
+$H$ has summands $R_n\times_{F^n} B^n\to F$ with conclusion $q_n$
+after projection to $R_n$. Form an internal graph with vertices
+$\List F$ and edges $(r,s)$ in $\coprod_{n=0}^N R_n\times\List F$.
+If $p_n(r)=(f_1,\ldots,f_n)$, the edge is
+\[
+ (r,s):s[f_1,\ldots,f_n]\longrightarrow s[q_n(r)],
+\]
+where juxtaposition denotes concatenation of lists.
+Maietti constructs the free internal category of paths in such a
+graph and proves that every graph action extends uniquely to paths
+\cite[Section 7, Propositions 7.3 and 7.5]{MaiettiLists}.
+
+Let $T\to F$ have as its fiber at $f$ the paths from $[]$ to $[f]$.
+To apply rule $r$ to paths $t_i$ ending at $[f_i]$, concatenate
+them in premise order, prefixing every vertex of $t_i$ by
+$[f_1,\ldots,f_{i-1}]$ and each edge $(r',s')$ by the same list
+in its second coordinate. Append $(r,[])$ to the composite.
+For a nullary rule this last edge is the whole path.
+These operations make $T$ an $H$-algebra.
+
+An algebra $\beta:HB\to B$ over $F$ acts on
+$\List b:\List B\to\List F$. A list over $s[f_1,\ldots,f_n]$ has a
+unique decomposition $v[b_1,\ldots,b_n]$ with $(\List b)(v)=s$ and
+$b(b_i)=f_i$, by the last-entry decomposition of lists. The edge
+$(r,s)$ replaces the last $n$ entries by $\beta(r,b_1,\ldots,b_n)$.
+Acting on the empty list along $t$ in the fiber $T_f$ therefore gives
+a singleton $[e_B(t)]$. Prefixing the initial list by $v$ and the
+path by $(\List b)(v)$ prefixes the result by $v$. This holds for one
+edge by its formula and hence along the path by iteration.
+Consequently $e_B:T\to B$ preserves the rule operations.
+
+To prove uniqueness, expand a list of paths in $T$ into one path
+by concatenating them in order, prefixing each by the conclusions
+of its predecessors. This is list recursion with the path already
+formed as accumulator. After one rule step, the expansion is the
+old expansion followed by that edge, by the definition of the operation
+on $T$. Hence after acting along $t$ from the empty list, the
+expansion is $t$. Expanding the resulting singleton gives
+$e_T(t)=t$. If $h:T\to B$ is an algebra morphism, then $\List h$
+commutes with each rule step and hence with evaluation on paths.
+Thus $h=e_B$, proving initiality.
+
+The path object is the coproduct of the vertices and the nonempty lists
+of composable edges. The latter form an equalizer comparing the lists
+of adjacent targets and sources \cite[Definition 7.2]{MaiettiLists}.
+Pulling back the source-target morphism along $f\mapsto([],[f])$ gives $T$. Change of parameter preserves
+these constructions and the list operations defining the algebra.
+For the term and formula constructors take $F=1+1$. Extensivity
+identifies objects over $F$ with pairs of objects, and the input and
+output sorts in \eqref{eq:term-functor}--\eqref{eq:formula-functor}
+specify the rule maps, with $N=\max(d,2)$. This gives the initial
+two-sorted syntax algebra. The required list algebra is $\List V$.
+
+\paragraph{Lists from syntax.}
+\label{par:lists-from-syntax}
+Conversely, fix the variable object $V$. For each object $A$, take the
+signature whose only nonlogical symbols are nullary predicates indexed
+by $1+A$. Suppose its term and formula endofunctor has an initial
+algebra stable under parameters. We construct a parameterized list
+object for $A$. In the formula object
+$F=\Phi_{1+A}$ write $*:1\to F$ and $\ell:A\to F$ for the two
+families of atoms and $I:F^2\to F$ for implication. The syntax
+algebra is an isomorphism by Lambek's lemma, so its constructors
+are monic with disjoint images. Encode the empty list by $*$ and a
+list with head $x$ and tail encoded by $v$ by $I(\ell(x),v)$.
+A formula fold $F\to(1+A)\times\Two$ recognizes these encodings.
+Its first component tags $\ell(x)$ by $x$ and takes the value in
+the first summand on every other constructor. Its second component
+is true on $*$ and on $I(u,v)$ when $u$ has a letter tag and $v$
+has second component true. It is false in all other cases.
+By the disjoint constructor decomposition, this true fiber is the
+coproduct of the image of $*$ and the formulas $I(\ell(x),v)$
+with $v$ in the true fiber. Writing $\List A$ for the fiber gives
+$\List A\cong 1+A\times\List A$.
+
+For a list algebra $[z,c]:1+A\times Z\to Z$, add a $Z$-component
+to this fold. Give a valid cons with head $x$ the value $c(x,w)$,
+where $w$ is the value of its tail, and give every other formula
+the value $z$. Restriction to $\List A$ gives a list algebra morphism.
+Conversely, any such morphism extends to the $Z$-component on $F$
+by the constant value $z$ on the false fiber. The constructor
+equations and uniqueness of the formula fold give uniqueness on
+$\List A$. Here the term sort of the syntax is $V$ and the term
+component of each fold is $1_V$. Over a parameter
+object $B$, the recognition fold pulls back by uniqueness, so its true
+fiber is $B\times\List A$. Applying the decoding argument to any
+list algebra in $\mathcal D/B$ proves initiality there. Hence $\List A$
+is a list object stable under parameters.
+
+\paragraph{Sequential colimits.}
 \label{par:initial-chain}
-Suppose $\mathcal D$ has sequential colimits and they commute with
-finite limits. Then the initial syntax and list algebras of
-Definition~\ref{def:categorical-syntax} and the initial derivation
-algebras of Appendix~\ref{app:closed-subobjects} exist in every parameter
-slice and are preserved by change of parameter.
-
-Fix a parameter object $P$ and take the coefficients and rule morphisms
-in $\mathcal D/P$. Sequential colimits in a slice are computed on
-underlying objects.
-Since a constant sequence has its constant value as colimit,
-the finite-limit hypothesis implies that pullback along any
-$u:P'\to P$ gives a functor $u^*:\mathcal D/P\to\mathcal D/P'$
-that preserves sequential colimits and that sequential colimits
-commute with finite limits in $\mathcal D/P$. Finite coproducts commute
-with sequential colimits by their universal property. The syntax and
-list endofunctors therefore preserve sequential colimits, since they
-are built from constants, finite products and finite coproducts.
-For rules with premise and conclusion morphisms $p_n:R_n\to F^n$
-and $q_n:R_n\to F$, the summand of arity $n$ at $q:Q\to F$ is the
-pullback of $p_n$ along $q^n:Q^n\to F^n$. Its conclusion morphism is
-$R_n\times_{F^n}Q^n\to R_n\xrightarrow{q_n}F$. For $n=0$ this is
-$q_0:R_0\to F$. Each summand preserves sequential colimits, as does
-their finite coproduct.
-
-For any of these endofunctors $H$, let $L$ be the colimit of the
-initial chain $0\to H0\to H^2 0\to\cdots$
-\cite[pp.~590--593]{Adamek1974}. Since $H$ preserves this colimit,
-the colimit morphisms $j_n:H^n0\to L$ induce an isomorphism
-$\lambda:HL\to L$ with $\lambda\, H j_n=j_{n+1}$, since the tail
-has the same colimit. For an algebra $h:HB\to B$, the unique
-$g_0:0\to B$ and the morphisms $g_{n+1}=h\,H g_n$ form a cocone.
-They induce $g:L\to B$. Precomposition with each $H j_n$ gives
-$g\lambda=h\,H g$, and any algebra morphism $L\to B$ agrees with $g_n$
-on every stage. Finally, pullback preserves finite limits
-and, by extensivity, finite coproducts including $0$. It thus takes
-the initial chain and its colimit to those for the pulled-back
-coefficients and rule morphisms.
+If $\mathcal D$ has sequential colimits commuting with finite limits,
+then it has parameterized list objects. Indeed, $J_X(Y)=1+X\times Y$
+preserves sequential colimits, so the colimit of
+$0\to J_X0\to J_X^2 0\to\cdots$ is an initial $J_X$-algebra
+\cite[pp.~590--593]{Adamek1974}. Sequential colimits in a slice are
+computed on underlying objects. Pullback preserves them by the
+finite-limit hypothesis, and preserves $0$, finite products and finite
+coproducts. It therefore carries the initial chain and its colimit
+to the corresponding chain and colimit in the slice.
 
 \subsection{Terms, formulas, and free variables}
 \label{app:first-order-syntax}
@@ -670,38 +745,7 @@ composite $\nu\theta i_-x:Z\to S$.
 We prove the consistency assertion of
 Proposition~\ref{prop:finite-support-consistency}. Write
 $i_a:a\hookrightarrow X$ and $i_b:b\hookrightarrow X$ for the
-inclusions. We first construct list objects for their sources and
-target.
-
-For every object $A$, Theorem~\ref{thm:free-first-order-adjunction}
-assumes syntax for the atom object $1+A$. In its formula object
-$F=\Phi_{1+A}$ write $*:1\to F$ and $\ell:A\to F$ for the two
-families of atoms and $I:F^2\to F$ for implication. The syntax
-algebra is an isomorphism by Lambek's lemma, so its constructors
-are monic with disjoint images. Encode the empty list by $*$ and a
-list with head $x$ and tail encoded by $v$ by $I(\ell(x),v)$.
-A formula fold $F\to(1+A)\times\Two$ recognizes these encodings.
-Its first component tags $\ell(x)$ by $x$ and takes the value in
-the first summand on every other constructor. Its second component
-is true on $*$ and on $I(u,v)$ when $u$ has a letter tag and $v$
-has second component true. It is false in all other cases.
-The true fiber $\List A$ therefore decomposes as $1+A\times\List A$.
-
-For a list algebra $[z,c]:1+A\times Z\to Z$, add a $Z$-component
-to this fold. Give a valid cons with head $x$ the value $c(x,w)$,
-where $w$ is the value of its tail, and give every other formula
-the value $z$. Restriction to $\List A$ gives a list algebra morphism.
-Conversely, any such morphism extends to the $Z$-component on $F$
-by the constant value $z$ on the false fiber. The constructor
-equations and uniqueness of the formula fold give uniqueness on
-$\List A$. Here the term sort of the syntax is $V$ and the term
-component of each fold may be taken to be $1_V$. Over a parameter
-object $B$, the recognition fold pulls back by uniqueness, so its true
-fiber is $B\times\List A$. Applying the decoding argument to any
-list algebra in $\mathcal D/B$ proves initiality there. Hence $\List A$
-is a list object stable under parameters.
-
-Write $u+\!+v$ for concatenation and apply morphisms to lists
+inclusions. Denote concatenation by $u+\!+v$ and apply morphisms to lists
 entrywise. Decidable equality on $X$ gives membership
 $\mem:X\times\List X\to\Two$ as in Appendix~\ref{app:first-order-syntax}.
 Let $o(\varphi)$ list the atom labels of $\varphi\in\Phi_X$.

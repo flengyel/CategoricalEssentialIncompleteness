@@ -360,24 +360,30 @@ $G(Z)=V+Z+(Z\times Z)$ and $G(f)=1_V+f+(f\times f)$.
 Its constructor algebra is $\iota=[\theta,\nu,\Rightarrow]:G(S)\to S$.
 
 \begin{proposition}\label{prop:fork-syntax-initial}
-The algebra $\iota$ is initial: for every
+The category $\mathcal E$ has parameterized list objects. The algebra
+$\iota$ is initial: for every
 $\alpha:G(Z)\to Z$ in $\mathcal E$, there is a unique morphism
 $u:S\to Z$ in $\mathcal E$ satisfying $u\iota=\alpha G(u)$.
 \end{proposition}
 \begin{proof}
-At component $j$, evaluate a formula tree from its leaves to its root,
-using the operations given by $\alpha_j:V_j+Z_j+Z_j^2\to Z_j$.
-Induction proves termination, membership of the result in $Z_j$, and
-the algebra equation. Evaluation is partial recursive and total on
-$S_j$, so it defines a morphism $u_j:S_j\to Z_j$ of
-$\mathcal C_{\mathrm{rec}}$.
+For a diagram $X$, take $\List X=1+X^\#$, with the first summand
+representing the empty list. Its components are the parameterized lists
+of \hyperref[par:numerical-parameterized-lists]{Section~\ref*{subsec:numerical-realization}},
+and its transitions act on entries. For a list algebra over a diagram
+$Z$, take the component evaluations over $Z_j$. By induction on length
+and naturality of nil and cons, each transition takes the value at
+$z\in Z_0$ to the value of the relabeled list at the image of $z$.
+Thus the evaluations form a morphism over $Z$, unique by componentwise
+uniqueness.
 
-Naturality of $\alpha$ says that $r_i^Z$ commutes with each constructor operation, with
-$r_i^V$ applied to atom labels. Induction therefore gives
-$r_i^Z u_0=u_i\sigma_i$. Thus the $u_j$ form a morphism of
-$\mathcal E$. Any algebra morphism agrees with these evaluations
-on atoms and then on negations and implications by induction,
-proving uniqueness.
+Apply the list criterion of
+\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+to the one-sorted constructors of $G$. A formula tree gives a path by
+reading the children in order before recording the root constructor.
+The inverse reads a path and joins the last $n$ formula trees on its
+stack at each $n$-ary constructor. Both operations are computable on
+the component carriers, preserve constructors, and commute with
+relabeling atoms. They identify $\iota$ with the initial algebra.
 \end{proof}
 
 The logical axiom schemes define morphisms
@@ -430,49 +436,26 @@ $\kappa_h=\pi_2w_h:M(Y,h)\to S$. Define
  \mathsf H(Y,h)=
        (\mathrm{Ax}+M(Y,h),[\lambda,\kappa_h]).
 \]
-For a slice morphism $g:(Y,h)\to(Y',h')$, the pullback gives
-$M(g):M(Y,h)\to M(Y',h')$ with
-$v_{h'}M(g)=(g\times g)v_h$ and $w_{h'}M(g)=w_h$.
-Put $\mathsf H(g)=1_{\mathrm{Ax}}+M(g)$; pullback uniqueness
-proves the functor laws. The rule data of
-Appendix~\ref{app:closed-subobjects} are
-$R_0=\mathrm{Ax}$, $q_0=\lambda$, $R_1=0$, and
-$R_2=S^2$, $p_2=\mu$, $q_2=\pi_2$; the morphism $p_0:R_0\to1$
-is unique. Since $\mathcal E$ is extensive, the unary pullback
-summand is initial, giving the displayed form of $\mathsf H$.
+In the notation of Appendix~\ref{app:closed-subobjects}, the rules
+are $R_0=\mathrm{Ax}$ with $q_0=\lambda$, and $R_2=S^2$ with
+$p_2=\mu$ and $q_2=\pi_2$; $R_1=0$.
 
-At component $j$, a derivation is a finite rooted ordered tree.
-Each leaf is labeled by a member of $\mathrm{Ax}_j$ and concludes
-its image under $\lambda_j$. Each nonleaf represents a modus-ponens
-inference and has two children concluding $\alpha$ and
-$\alpha\Rightarrow_j\beta$; it concludes $\beta$. Let
-$(D_{\mathrm p})_j$ be the carrier of these trees. Tree shape, logical
-parameters, and premise matching are decidable.
-For each positive axiom leaf of the tree, semidecide membership of its label
-in $A_j$, and for each negative axiom leaf, semidecide membership in $B_j$. Dovetailing these tests shows that
-$(D_{\mathrm p})_j$ is c.e. Reading the conclusion gives a morphism
-$c_{\mathrm p,j}:(D_{\mathrm p})_j\to S_j$ of $\mathcal C_{\mathrm{rec}}$.
+At component $j$, write $(D_{\mathrm p})_j$ for the finite ordered
+derivation trees. A leaf labeled $\xi\in\mathrm{Ax}_j$ concludes
+$\lambda_j(\xi)$. A modus-ponens node with children concluding
+$\alpha$ and $\alpha\Rightarrow_j\beta$, in that order, concludes
+$\beta$. Tree shape and premise matching are decidable. Dovetailing
+the membership tests in $A_j$ and $B_j$ for the corresponding atomic
+axiom leaves shows that $(D_{\mathrm p})_j$ is c.e.
 
-For $i=1,2$, relabel formula parameters by $\sigma_i$ and atomic
-axiom labels by $r_i^V$, retaining the rule at each node. Since $A,B$ are
-subfunctors, $r_i^V(A_0)\subseteq A_i$ and
-$r_i^V(B_0)\subseteq B_i$. Relabeling therefore preserves axiom
-leaves. Commutation of $\sigma_i$ with implication preserves premise
-matching at modus-ponens nodes. The resulting morphisms
-$\rho_i:(D_{\mathrm p})_0\to(D_{\mathrm p})_i$ satisfy
-$c_{\mathrm p,i}\rho_i=\sigma_i c_{\mathrm p,0}$, by induction. They define an object
-$D_{\mathrm p}$ of $\mathcal E$, and the $c_{\mathrm p,j}$ define
-$c_{\mathrm p}:D_{\mathrm p}\to S$ in $\mathcal E$.
-
-Forming a leaf and adjoining a modus-ponens root give morphisms
-$\mathsf{leaf}:\mathrm{Ax}\to D_{\mathrm p}$ and
-$\mathsf{mp}:M(D_{\mathrm p},c_{\mathrm p})\to D_{\mathrm p}$ in $\mathcal E$.
-They are recursive on their carriers and commute with relabeling.
-The injective implication constructor makes the consequent at a
-modus-ponens node unique. The equations
-$c_{\mathrm p}\,\mathsf{leaf}=\lambda$ and $c_{\mathrm p}\,\mathsf{mp}=\kappa_{c_{\mathrm p}}$ make
-$\delta=[\mathsf{leaf},\mathsf{mp}]:\mathsf H(D_{\mathrm p},c_{\mathrm p})\to(D_{\mathrm p},c_{\mathrm p})$
-an algebra in $\mathcal E/S$.
+Relabel formula parameters by $\sigma_i$ and atomic labels by $r_i^V$.
+Since $A,B$ are subfunctors and $\sigma_i$ preserves the constructors,
+relabeling preserves rule instances and sends each derivation to one
+with the relabeled conclusion. Thus reading the conclusion gives a
+morphism $c_{\mathrm p}:D_{\mathrm p}\to S$ of $\mathcal E$. Forming
+a leaf and adjoining a modus-ponens root give the algebra
+$\delta:\mathsf H(D_{\mathrm p},c_{\mathrm p})\to(D_{\mathrm p},c_{\mathrm p})$
+over $S$.
 
 \begin{proposition}\label{prop:fork-proof-initial}
 The algebra $\delta$ is initial. For every
@@ -481,24 +464,14 @@ unique morphism $u:D_{\mathrm p}\to Y$ of $\mathcal E$ with
 $hu=c_{\mathrm p}$ and $u\delta=\eta\mathsf H(u)$.
 \end{proposition}
 \begin{proof}
-Evaluate a derivation from its leaves to its root using $\eta_j$.
-At a leaf labeled by $\xi\in\mathrm{Ax}_j$, the value has
-$h_j$-image $\lambda_j(\xi)$ because $\eta$ is a slice morphism.
-If the children of a modus-ponens node conclude $\alpha$ and
-$\alpha\Rightarrow_j\beta$, their evaluated values, together
-with $\alpha,\beta$, belong to $M(Y,h)_j$. The corresponding
-operation of $\eta_j$ returns a value with $h_j$-image $\beta$.
-Induction proves termination and gives a partial recursive function
-$u_j:(D_{\mathrm p})_j\to Y_j$ total on its source carrier, with
-$h_ju_j=c_{\mathrm p,j}$.
-
-Naturality of $\eta$, $\lambda$, and the pullback projections
-makes each evaluation step commute with relabeling. Induction gives
-$Y(0\to i)u_0=u_i\rho_i$, so the $u_j$ form a morphism
-$u:D_{\mathrm p}\to Y$ of $\mathcal E$. Its defining recursion
-is the algebra equation. Any other algebra morphism agrees on
-leaves and then on each modus-ponens node by induction, proving
-uniqueness.
+Apply \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+with judgment object $S$ and the nullary and binary rules above.
+Reading the children before their parent and reconstructing them on
+the stack, as in Proposition~\ref{prop:fork-syntax-initial}, gives
+inverse computable conversions for these labeled rule trees.
+They preserve each axiom label and the conclusion of each rule, and
+commute with the transitions of $D_{\mathrm p}$. Hence they identify
+$\delta$ with the initial algebra in $\mathcal E/S$.
 \end{proof}
 
 For a restriction idempotent $t$ on $S$, let $D_t\subseteq S$
@@ -639,81 +612,39 @@ Appendix~\ref{app:syntax-theories}. The syntax and derivation
 constructions are stable under parameters in $\mathcal E$.
 \end{proposition}
 \begin{proof}
-The formula constructor endofunctor is
+With variable object $N_\Delta$ and atom object $D$, the two-sorted
+syntax endofunctor is
 \[
- K_D(Y)=N_\Delta^2+D+Y+Y^2+N_\Delta\times Y.
+ K(X,Y)=(N_\Delta,\;X^2+D+Y+Y^2+N_\Delta\times Y).
 \]
-For $f:Y\to Y'$, set
-$K_D(f)=1_{N_\Delta^2}+1_D+f+(f\times f)+(1_{N_\Delta}\times f)$.
-Its five summands represent equality, atoms, negation, implication,
-and universal quantification. At each component, finite numerical
-tree codes form a c.e.\ carrier. Membership in the label carrier
-$D_j$ is semidecidable.
-For $i=1,2$, relabel each atomic label by $D(0\to i)$ and retain
-the variable names and constructors. This defines the transition
-morphisms of a formula object $F_D$.
+Proposition~\ref{prop:fork-syntax-initial} supplies the parameterized
+lists. The criterion of
+\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+applies to $K$. Its initial algebra has term object $N_\Delta$ and
+formula object $F_D$. In a target algebra with variable interpretation
+$a:N_\Delta\to X$ and equality $e:X^2\to Y$, the term component is $a$
+and the formula component interprets equality by $e(a\times a)$.
+In a parameter slice the same equation uses the product in that slice.
 
-Given an algebra $\alpha:K_D(Y)\to Y$, evaluate the finite trees of $F_D$
-from the leaves to the root using the components of $\alpha$.
-This is partial recursive and total on each formula carrier.
-Naturality of $\alpha$ makes evaluation commute with transitions,
-and induction on the trees gives the algebra equation and
-uniqueness. If an algebra has a parameter in an object $Z$ of
-$\mathcal E$, retain that parameter at every evaluation step.
-The same induction proves the parameterized initiality equation
-and uniqueness in $\mathcal E/Z$.
+At component $j$, terms are variable names and formulas are finite
+trees with atom labels in $D_j$. The transitions fix variable names
+and act on atom labels by $D(0\to i)$. Equality on $N_\Delta$ is
+decidable, so Proposition~\ref{prop:categorical-substitution} gives
+substitution and occurrence lists. The empty occurrence list defines
+the sentence inclusion $S_D\hookrightarrow F_D$.
 
-In a two-sorted target algebra, let $a:N_\Delta\to X$ interpret variables
-and $e:X^2\to Y$ interpret equality. The term component of an algebra
-morphism must be $a$. With $e\circ(a\times a):N_\Delta^2\to Y$ as the
-equality operation, the $K_D$-algebra fold gives the unique formula
-component. The same argument in $\mathcal E/Z$ uses products over $Z$.
-
-Finite lists of variables and their operations are formed
-componentwise, with identity transitions on variable names.
-For a list algebra in $\mathcal E/Z$ with carrier $Y\to Z$, evaluate a list
-at $z\in Z_j$ using the empty-list and cons operations in the fiber over $z$.
-This recursion is partial recursive and terminates on every parameter and
-list in the carrier. For $z\in Z_0$, induction on list length and naturality
-of the two operations show that $r_i^Y$ sends the value at $z$ to the value
-of the same list at $r_i^Z(z)$. Thus evaluation gives an algebra morphism
-$Z\times\List N_\Delta\to Y$ over $Z$, uniquely determined by the two clauses.
-Equality of variables is decidable because the variable object
-is $N_\Delta$. The occurrence-list and substitution constructions
-of Proposition~\ref{prop:categorical-substitution} therefore apply.
-Their recursive clauses commute with transitions because relabeling
-propositional atoms preserves their empty occurrence lists and the
-transition morphisms fix variable names. In particular, empty occurrence lists
-define the sentence subobject of $F_D$.
-
-Write $S_D\hookrightarrow F_D$ for the sentence inclusion and let
-$\Gamma\hookrightarrow S_D$ be an axiom subobject. Use the seven schemes
-and two rules of Appendix~\ref{app:first-order-derivations}. At component
-$j$, parse a proposed derivation and its rule parameters. Check the
-tree form, premise codes, and substitution and free-variable conditions.
-For each propositional atom in a formula parameter, test whether its
-label $d$ belongs to $D_j$, including at logical axiom leaves. For each
-nonlogical axiom leaf also test its sentence for membership in $\Gamma_j$.
-These finitely many semidecisions succeed together exactly on the
-derivation carrier, so that carrier is computably enumerable. Relabeling preserves
-each logical scheme and rule and carries nonlogical axiom leaves to nonlogical
-axiom leaves because the axioms form a subfunctor.
-
-Evaluation of derivation trees in an algebra for the inference
-endofunctor is total on their carriers. Its algebra equation is
-proved by induction on the last rule. Naturality of the algebra
-operations makes the evaluations a natural transformation.
-Induction also gives uniqueness. For $Z\in\mathcal E$ and an axiom
-subobject $\Gamma\hookrightarrow Z\times S_D$, the conclusion of a tree
-at component $j$ is $(z,\varphi)\in Z_j\times (F_D)_j$. Its nodes
-retain $z$, and its nonlogical leaves test $(z,\psi)\in \Gamma_j$.
-Let $D_{Z,\Gamma}$ be the object of these trees.
-The conclusion morphism $c_{Z,\Gamma}:D_{Z,\Gamma}\to Z\times F_D$
-and the inference algebra lie over $Z\times F_D$. For any other
-algebra with carrier $h:Y\to Z\times F_D$, evaluation is the unique
-algebra morphism $u:D_{Z,\Gamma}\to Y$ with $hu=c_{Z,\Gamma}$. This gives the initial algebra for the inference endofunctor on
-$\mathcal E/(Z\times F_D)$, equivalently on the slice of $\mathcal E/Z$
-over $\pi_1:Z\times F_D\to Z$.
+For $\Gamma\hookrightarrow Z\times S_D$ work in $\mathcal E/Z$.
+Use the schemes, generalization and modus ponens from
+Appendix~\ref{app:first-order-derivations} with their parameters
+in $Z$, and include $\Gamma$ in the nullary rule object.
+The list criterion gives the initial derivation algebra over
+$Z\times F_D$, preserved by change of parameter.
+At component $j$, its codes are recognized by checking tree shape,
+rule instances and premise matching, semideciding membership of each
+atom label in $D_j$, and testing $(z,\varphi)\in\Gamma_j$ at each
+nonlogical axiom leaf. The transitions of $D$ relabel the atoms,
+and the inclusions $\Gamma_j\subseteq Z_j\times(S_D)_j$ form a
+subfunctor, so relabeling preserves the axiom leaves.
 \end{proof}
 
 Take $D=V$. Write $F_{\mathrm f}$ for the formula object,

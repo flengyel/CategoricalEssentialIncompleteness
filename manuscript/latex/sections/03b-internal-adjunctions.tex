@@ -348,14 +348,18 @@ reduces an inseparable pair to the theorem and refutation subobjects
 of the theory
 (Corollary~\ref{cor:domain-incompleteness}).
 
-Fix the decidable variable object $V$ of
-Appendix~\ref{app:categorical-hypotheses}. For each $X\in\mathcal D$,
-take the presentation $P_X$ with $\mathsf{Rel}_0=X$ and all other signature
-objects $\mathsf{Fun}_k,\mathsf{Rel}_k$ initial. Assume that its syntax and
-variable-list algebras of Definition~\ref{def:categorical-syntax}
-are initial in every parameter slice and that it has an initial
-derivation algebra for each axiom subobject of its sentence object
-(Appendix~\ref{app:first-order-derivations}).
+Fix a variable object $V$ with decidable equality. For each
+$X\in\mathcal D$, use the signature with $\mathsf{Rel}_0=X$ and all
+other signature objects initial. Assume that every object of $\mathcal D$
+has a parameterized list object. By
+\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}},
+the initial syntax and derivation algebras for this signature exist and
+are stable under change of parameter. Write $P_X$ for the resulting
+presentation. Conversely, parameter-stable term and formula algebras
+for all these signatures suffice to construct lists on every object $A$.
+The construction encodes a list of elements of $A$ as a formula with
+atom object $1+A$
+(\hyperref[par:lists-from-syntax]{Appendix~\ref*{app:categorical-hypotheses}}).
 
 For the syntax of $P_X$ we abbreviate the subscript $P_X$ to $X$,
 as in $\Tm_X,\Phi_X,S_X,j_X$ and $\nu_X$. The terms of $P_X$ are
@@ -406,17 +410,10 @@ $\sigma:(Q,U)\to(Q',U')$ with $\sigma_S f=f'$.
 
 \begin{theorem}[Free first-order adjunction]
 \label{thm:free-first-order-adjunction}
-Let $\mathcal D=\Tot(\mathscr C)$ be regular with disjoint,
-pullback-stable finite coproducts, where $\mathscr C$ is a split
-restriction category and every monomorphism of $\mathcal D$ has a partial
-inverse in $\mathscr C$. Fix a decidable variable object $V$. For every
-$X\in\mathcal D$, assume that $P_X$ has the syntax and variable-list
-algebras of Definition~\ref{def:categorical-syntax}, initial in every
-parameter slice, and an initial derivation algebra for each axiom
-subobject. In $\mathsf{FO}_V(\mathcal D)$, each presentation $P$
-has an initial derivation algebra for every $A\hookrightarrow S_P$,
-and $T$ in an object $(P,T)$ is a consistent sentence theory of $P$.
-Then
+Let $\mathscr C$ be a split restriction category whose total category
+$\mathcal D$ is regular and extensive and has parameterized list objects.
+Suppose every monomorphism of $\mathcal D$ has a partial inverse in
+$\mathscr C$. Fix a variable object $V$ with decidable equality. Then
 \[
  \Sigma_{\mathrm{FO}}:
  \mathsf{Pair}_c(\mathcal D)\rightleftarrows
@@ -613,7 +610,7 @@ occur as positive nonlogical axioms in either derivation.
 Decidable equality on $X$ gives the membership test for this finite
 list. Disjointness of $a$ and $b$ makes every negative nonlogical
 axiom in either derivation true under the same assignment.
-Appendix~\ref{app:finite-support-consistency} constructs the lists
+Appendix~\ref{app:finite-support-consistency} collects the axiom labels
 and proves soundness for both derivations, including families of
 derivations over an arbitrary parameter object. Hence
 $T_{a,b}\wedge\nu_X^*T_{a,b}=0$. Corollary~\ref{cor:signed-first-order-incompleteness}

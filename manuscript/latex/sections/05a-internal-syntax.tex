@@ -406,82 +406,24 @@ under parameters in the sense of Appendix~\ref{app:syntax-theories}: for every o
 its pullback to $(\mathcal B_T/P)^2$ is initial for $K_P$.
 \end{proposition}
 \begin{proof}
-On a pair of morphisms $(f:X\to X',g:Y\to Y')$, the functor $K$
-acts by the identity on the symbol and variable coefficients, by $f$
-on term factors, and by $g$ on formula factors. At $(\Tm,\Fm)$, the
-constructor decomposition equivalences give the carrier conditions for
-the primitive-recursive operations on these summands. These operations
-are therefore morphisms of $\mathcal B_T$ and define a $K$-algebra.
+Lemma~\ref{lem:syntactic-total-category} gives regularity and extensivity.
+Proposition~\ref{prop:st-list-initiality} below constructs parameterized
+lists for every coefficient object. Apply the
+\hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
+to the constructors of $K$, with sorts for terms and formulas.
 
-Fix an object $P$ and a $K_P$-algebra with carriers $(X,\xi)$ and $(Y,\upsilon)$ in the slice.
-Choose graph indices for the projections $\xi:X\to P$, $\upsilon:Y\to P$ and for the
-finitely many algebra operations. Write
-$\Xi(x,p)$ and $\Upsilon(y,p)$ for the projection graphs. The source of a function operation is represented, for example, by
-the predicate
-\[
-       P(p)\land\mathsf{Fun}_k(s)\land
-       \bigwedge_{i=1}^k\bigl(X(x_i)\land\Xi(x_i,p)\bigr).
-\]
-The algebra operation
-is $T$-provably total on this predicate and has values $x$ satisfying
-$X(x)\land\Xi(x,p)$. The other operations have the corresponding
-fiber-product sources and preserve their projection to $P$.
-
-Define relations $\operatorname{Ev}_{\mathrm{Tm}}(p,t,x)$ and
-$\operatorname{Ev}_{\mathrm{Fm}}(p,a,y)$ by finite sequences with
-one entry for each node. Each entry consists of a value in $X$ or
-$Y$, according to the node's sort, and a code of a halting computation
-of the algebra operation at that node. The computation takes the node label, the values assigned to the child nodes, and the fixed parameter $p$ as inputs. At a term node with value $u$, require
-$X(u)\land\Xi(u,p)$; at a formula node with value $v$, require
-$Y(v)\land\Upsilon(v,p)$. For $\operatorname{Ev}_{\mathrm{Tm}}(p,t,x)$
-require $P(p)\land\operatorname{Tm}(t)$ and root value $x$.
-For $\operatorname{Ev}_{\mathrm{Fm}}(p,a,y)$ require
-$P(p)\land\operatorname{Fm}(a)$ and root value $y$.
-
-The carrier and projection conditions are $\Sigma_1$, and the tests on
-halting traces are primitive recursive. By Lemma~\ref{lem:st-finite-sigma1},
-existential quantification over the evaluation sequence gives a $\Sigma_1$
-formula for each relation.
-
-Simultaneous induction in $T$ on node count $n$ proves that every
-valid input of size at most $n$, with every parameter satisfying $P$,
-has exactly one evaluation value of the required sort over that
-parameter. At a variable or nullary constructor,
-the corresponding algebra operation is total on the input
-predicate. At any other constructor, the unique decomposition of the input gives children of smaller size. The induction hypothesis supplies their
-values with the required common projection. They therefore form
-an input in the source of the algebra operation at the root.
-Its totality supplies an output in the correct fiber. Concatenating
-the child sequences and appending the root computation supplies
-the required evaluation sequence. Functionality of the operation graphs,
-together with the induction hypothesis, proves uniqueness of the
-value.
-
-This induction takes place in $T$, using PA induction and the totality and
-projection equations of the algebra. By Lemma~\ref{lem:syntactic-functional-search}
-the two evaluation relations define total morphisms over $P$
-\[
- h_{\mathrm{Tm}}:P\times\Tm\longrightarrow X,
- \qquad
- h_{\mathrm{Fm}}:P\times\Fm\longrightarrow Y.
-\]
-Decomposing an
-evaluation sequence at its root proves, in $T$, their algebra-morphism
-equations: evaluation of a constructor is the corresponding algebra
-operation applied to the evaluated children. Thus these morphisms form
-a $K_P$-algebra morphism in the slice.
-
-Let $(h'_{\mathrm{Tm}},h'_{\mathrm{Fm}})$ be any other such algebra
-morphism. Its totality and its algebra-morphism equations are
-theorems of $T$. A second simultaneous induction on size proves
-that its values equal the evaluation values. At a constructor,
-use its algebra-morphism equation, replace the child values by the
-induction hypothesis, and use functionality of the algebra
-operation. Both pairs of graphs are supported on the same source
-predicates. The resulting universal graph equivalences are
-therefore equality of the two pairs of morphisms in
-$\mathcal B_T$. This proves uniqueness for every $P$. Taking $P$
-to be terminal proves initiality in $\mathcal B_T^2$.
+The words defining $\Tm$ and $\Fm$ encode paths from the
+empty stack to the corresponding singleton. At each entry record the
+constructor and the stack of sorts left after its premises are removed.
+Erasing those stacks from the resulting path recovers the word.
+Both operations are primitive recursive. Induction in $\PA$ on the word
+length shows that the stacks on a composable path from the empty stack
+are precisely those recovered by the parser. Symbol labels are unchanged,
+so the operations preserve the carrier predicates and define inverse
+morphisms in $\mathcal B_T$. Concatenating the child words and appending
+a constructor corresponds to composing the prefixed child paths with
+its rule edge. This is an algebra isomorphism, and its pullback
+identifies the respective algebras in every parameter slice.
 \end{proof}
 
 \begin{proposition}[List initiality with parameters]
@@ -676,76 +618,39 @@ $\mathcal B_T/F$.  Its underlying object and conclusion morphism
 are represented by $\Sigma_1$ formulas.
 \end{lemma}
 \begin{proof}
-By Lemma~\ref{lem:syntactic-total-category}, choose isomorphisms
-$i:F'\to F$ and $j_n:R'_n\to R_n$ where $F'$ and $R'_n$ are represented by $\Sigma_1$ formulas $F'(z)$ and $C_n(r)$, respectively. In the predicate presentation of $(F')^n$, let
-$\operatorname{tuple}_n$ encode an $n$-tuple by right-associated
-iteration of the numerical pairing of Section~\ref{sec:syntactic}.
-The empty tuple has code $0$, and $\operatorname{tuple}_1(z)=z$.
-Take program indices $u_n,v_n$ for the morphisms
-\[
- (i^{-1})^n p_n j_n:R'_n\longrightarrow (F')^n,\qquad
- i^{-1}q_n j_n:R'_n\longrightarrow F',
-\]
-respectively. Postcomposition with $i$ identifies $\mathcal B_T/F'$
-with $\mathcal B_T/F$. Under this identification, the $j_n$ induce
-a natural isomorphism between the inference endofunctor for the
-transported rules and $H$. We work over $F'$ with the transported
-rules, writing $p_n,q_n$ for their premise and conclusion morphisms and
-$H'$ for their inference endofunctor. The predicate $z=0$ represents
-the nullary product.
+By Lemma~\ref{lem:syntactic-total-category}, choose predicate
+presentations $i:F'\xrightarrow{\cong}F$ and
+$j_n:R'_n\xrightarrow{\cong}R_n$, with carrier formulas
+$F'(z)$ and $C_n(r)$. Choose indices $u_n,v_n$ for
+$(i^{-1})^np_nj_n$ and $i^{-1}q_nj_n$, respectively. Postcomposition
+with $i$ identifies the two slices, and the $j_n$ identify the rule
+summands. Over $F'$ write $p_n,q_n$ for the transported rule morphisms
+and $H'$ for their inference endofunctor. Write $\operatorname{tuple}_n$ for the
+right-associated pairing of $n$ entries, with empty tuple $0$
+and $\operatorname{tuple}_1(z)=z$.
 
-Fix codes for finite ordered trees in which a node of arity
-$n\leq N$ has a numerical label $r$. Write
-$\operatorname{node}_n(r,d_1,\ldots,d_n)$ for the constructor.
-These constructors can be chosen injective,
-with pairwise disjoint images, and so that each $d_j$ is smaller
-than the resulting code.  For example, use
-$1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)
-\rangle\rangle$. Since the numerical pairing is at least each of its
-two entries, $\operatorname{tuple}_n(d_1,\ldots,d_n)\ge d_j$ for
-$1\le j\le n$. Thus $\PA$ proves that the node code is strictly
-greater than each child code.
-Course-of-values primitive recursion then defines a
-primitive-recursive predicate $\operatorname{Tree}(d)$ and a
-primitive-recursive list of the node occurrences of a tree.  At
-each occurrence the list records the arity, numerical label, and
-indices of its immediate children.  The list is ordered so that
-children precede their parent.  Induction in $\PA$ on the tree code proves the constructor equations
-for the node list and the unique decomposition of the tree.
+Code a node with label $r\in R'_n$ and child codes $d_1,\ldots,d_n$ by
+$\operatorname{node}_n(r,d_1,\ldots,d_n)=
+1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)\rangle\rangle$.
+Every child code is smaller than the parent code, and the projections
+recover the label and ordered children. Primitive recursion on the
+code therefore lists its nodes in children-before-parent order.
+Write $P(d)$ for the predicate that $d$ is such a tree, each
+node label $r$ satisfies $C_n(r)$, and the conclusions of its
+ordered children equal the tuple computed by $u_n$ on $r$.
+At a nullary node this last condition is $G_{u_0}(r,0)$.
+Conclusions are computed by the programs $v_n$ on root labels.
+Lemma~\ref{lem:st-finite-sigma1} combines the node checks and their
+computation witnesses into a $\Sigma_1$ formula for $P$.
 
-Let $P(d)$ assert that $d$ is a tree and that each node, with label $r$,
-arity $n$, and immediate subtrees $d_1,\ldots,d_n$, satisfies $C_n(r)$
-and admits an $n$-tuple $(z_1,\ldots,z_n)$ such that
-\[
- G_{u_n}(r,\operatorname{tuple}_n(z_1,\ldots,z_n))
- \quad\text{and}\quad
- G_{v_{m_j}}(r_j,z_j)\quad(1\leq j\leq n).
- \tag{\(*\)}
-\]
-Here $m_j$ and $r_j$ are the arity and label of the root of
-$d_j$.  For $n=0$, the condition in \((*)\) is
-$G_{u_0}(r,0)$.
-Lemma~\ref{lem:st-finite-sigma1} makes $P$ a $\Sigma_1$
-formula, with witnesses for node membership and computations existentially
-quantified.
-
-For a tree $d$ whose root has arity $n$ and label $r$, put
-$C(d,z)\equiv P(d)\land G_{v_n}(r,z)$.
-This abbreviates the finite disjunction over $0\leq n\leq N$
-using the primitive-recursive root projections.
-The $T$-provable totality of $q_n$ on the predicate $C_n(r)$ shows that
-$T$ proves $P(d)\longrightarrow\exists!z\,C(d,z)$ and
-$C(d,z)\longrightarrow F'(z)$.
-The formula $C$ is $\Sigma_1$ and its functionality is already
-provable in $\PA$, by the functionality of the deterministic
-program graphs.  Witness search therefore supplies an index
-$e_c$ for which
-\[
- \PA\vdash\forall d\forall z\,
-             \bigl(G_{e_c}(d,z)\leftrightarrow C(d,z)\bigr).
-\]
-Its class represents the conclusion morphism $c:(\omega,[P]_T)\to F'$ in
-$\mathcal B_T$.
+For a tree $d$ with root label $r$ of arity $n$,
+put $C(d,z)\equiv P(d)\land G_{v_n}(r,z)$, using the finite
+disjunction over possible root arities. This relation is $\Sigma_1$
+and $\PA$ proves its functionality. Witness search gives an index
+$e_c$ with $\PA\vdash\forall d\,\forall z\,
+(G_{e_c}(d,z)\leftrightarrow C(d,z))$. Since $T$ proves the
+totality of each transported $q_n$ on $C_n$, the index represents
+a total conclusion morphism $c:(\omega,[P]_T)\to F'$.
 
 The constructor equations for the node list give, in $T$,
 \begin{align}
@@ -758,85 +663,44 @@ The constructor equations for the node list give, in $T$,
        \land\bigwedge_{j=1}^{n}C(d_j,z_j)\right).
  \notag
 \end{align}
-For $n=0$, the last conjunct means $G_{u_0}(r,0)$.
-The right-hand side presents the summand $B_n(P,c)$ of $H'(P,c)$
-defined in Appendix~\ref{app:closed-subobjects}.  Consequently the constructors define a total
-morphism $\delta:H'(P,c)\to(P,c)$ in $\mathcal B_T/F'$:
-its conclusion is $q_n(r)$ on this summand.
+The right-hand side presents the $n$th summand of $H'(P,c)$, so
+$\operatorname{node}_n$ gives its constructor.
 
-Let $\alpha:H'(Q,q)\to(Q,q)$ be any algebra in this slice.
-Represent $Q$ by $Q(y)$, $q$ by an index $b$, and $\alpha$ by
-an index $a$. The graph $G_a$ is $T$-provably total on the
-carrier of $H'(Q,q)$.
+Apply the \hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
+using Proposition~\ref{prop:st-list-initiality}. To identify its paths
+with the specified tree codes, read a valid tree in children-before-parent
+order. At each node compute the premises and conclusion of the rule on
+its label. Remove the prescribed premises from the stack of conclusions,
+record the edge with the remaining stack, and append the conclusion.
+Equation~\eqref{eq:syntactic-derivation-domain} ensures that the stack
+has the prescribed entries. In the reverse direction, read the edges of
+a path from the empty stack to a singleton, and at each edge of arity
+$n$ replace the last $n$ tree codes by $\operatorname{node}_n$ on
+those codes and the edge label. The edge source supplies the required
+premise equalities, and the final stack contains one tree.
 
-For $0\leq n\leq N$, let $\operatorname{tag}_n:\N^{n+1}\to\N$
-be the primitive-recursive function obtained from the fixed tuple
-and coproduct encodings for the $n$th summand of $H'(Q,q)$.
-Define $\operatorname{Ev}_a(d,y)$ to assert that $d$ is a tree and there is a
-finite list of values, one for each node occurrence, whose root
-value is $y$, with the following property.  At a node of arity
-$n$ and label $r$, if its children's values are
-$y_1,\ldots,y_n$ and its own value is $y'$, then
-\[
- G_a\bigl(\operatorname{tag}_n(r,y_1,\ldots,y_n),y'\bigr).
-\]
-Lemma~\ref{lem:st-finite-sigma1} expresses the tests at all nodes
-by a single $\Sigma_1$ formula, so $\operatorname{Ev}_a$ is $\Sigma_1$.  The functionality of $G_a$
-proves the functionality of $\operatorname{Ev}_a$ in $\PA$: compare two value
-lists in their children-before-parent order and use induction on
-the position in the list.
-Decomposing and concatenating value lists proves in $\PA$ that,
-for trees $d_1,\ldots,d_n$,
-\begin{align}
- &\operatorname{Ev}_a\bigl(\operatorname{node}_n(r,d_1,\ldots,d_n),y\bigr)
-                                                        \label{eq:syntactic-derivation-fold}\\
- &\quad\longleftrightarrow
- \exists y_1\cdots y_n\,
- \left(\bigwedge_{j=1}^{n}\operatorname{Ev}_a(d_j,y_j)
-       \land G_a(\operatorname{tag}_n(r,y_1,\ldots,y_n),y)
- \right).
- \notag
-\end{align}
-
-Induction on the numerical tree code now proves in $T$ that
-each $d$ satisfying $P(d)$ has an evaluation $y$ in $Q$ with $q(y)=c(d)$.
-For the induction step, the induction hypotheses give values
-$y_j$ for the immediate subtrees, with
-$q(y_j)=c(d_j)$.  Equation~\eqref{eq:syntactic-derivation-domain}
-therefore places $(r,y_1,\ldots,y_n)$ in $B_n(Q,q)$, and hence
-its code $\operatorname{tag}_n(r,y_1,\ldots,y_n)$ in $H'(Q,q)$,
-the domain of $\alpha$. The $T$-provable totality of $\alpha$ supplies $y$, and the slice equation for $\alpha$ gives
-$q(y)=q_n(r)=c(d)$.  Equation~\eqref{eq:syntactic-derivation-fold}
-supplies the evaluation at $d$.  The same argument covers
-$n=0$, with no induction hypotheses.
-Thus $T$ proves
-\[
- P(d)\longrightarrow\exists!y\,\operatorname{Ev}_a(d,y),
- \qquad
- P(d)\land \operatorname{Ev}_a(d,y)\longrightarrow Q(y),
-\]
-and, for all $d,y,z$, proves
-\[
- P(d)\land \operatorname{Ev}_a(d,y)
- \longrightarrow\bigl(G_b(y,z)\leftrightarrow C(d,z)\bigr).
-\]
-Witness search for the $\Sigma_1$ relation
-$P(d)\land \operatorname{Ev}_a(d,y)$ gives a partial-recursive graph uniformly
-equivalent to it in $\PA$.  It defines a total slice morphism
-$h:(P,c)\to(Q,q)$.  Equation~\eqref{eq:syntactic-derivation-fold}
-gives the algebra-morphism equation
-$h\delta=\alpha H'(h)$.
-
-If $g:(P,c)\to(Q,q)$ is another algebra morphism, its
-algebra-morphism equation gives the same recursion equation
-on the domain in~\eqref{eq:syntactic-derivation-domain}.
-Induction on $d$, using the unique root decomposition, proves
-in $T$ that its graph on $P(d)$ is equivalent to $\operatorname{Ev}_a(d,y)$.
-Outside $P$ both morphisms have empty domain, by their source
-restriction equations.  Their graphs are therefore uniformly
-$T$-provably equivalent. Hence $g=h$, proving initiality over $F'$.
-Postcomposition with $i$ transports this initial algebra to the one
-over $F$, with conclusion morphism $ic:(\omega,[P]_T)\to F$.
+The finite records of both computations have $\Sigma_1$ graphs by
+Lemma~\ref{lem:st-finite-sigma1}. Each rule program is $T$-provably
+total on its label object. Induction
+in $T$ on the number of entries processed proves that both procedures
+are total on their stated carriers and that after each step the stack
+of tree conclusions equals the stack of formula indices.
+The ordered subtrees and root label determine the tree, and the
+sequence of rule labels determines each successive edge from the empty
+stack. Thus the same induction proves both inverse equations. The
+conclusion is the final singleton entry in both representations. Grafting the $n$ child trees runs
+their paths in order with the preceding conclusions as prefix,
+then appends the root edge. Thus the two procedures give an algebra
+isomorphism over $F'$. In particular, for any algebra $\alpha$ of $H'$,
+with components $\alpha_n$, the unique fold $h$ satisfies
+\begin{equation}
+ h(\operatorname{node}_n(r,d_1,\ldots,d_n))
+   =\alpha_n(r,h(d_1),\ldots,h(d_n))
+ \label{eq:syntactic-derivation-fold}
+\end{equation}
+on the summand in~\eqref{eq:syntactic-derivation-domain}.
+Postcomposition with $i$ gives the initial algebra over $F$, with
+conclusion morphism $ic$.
 \end{proof}
 
 \begin{theorem}\label{thm:syntactic-generated-theory}

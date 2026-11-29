@@ -1,6 +1,6 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v111 · 28 November 2026
+**Florian Lengyel** · Manuscript v111 · 29 November 2026
 
 [Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v111_source.zip)
 
@@ -8,7 +8,7 @@
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. Proposition 4.9 has a paper proof in Appendix §A.7 and a partial Lean formalization. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. The Lean proof of the free first-order adjunction uses the initial syntax and derivation algebras. Appendix A.1 proves in the manuscript that the existence of these algebras for all atom objects is equivalent to the parameterized-list hypothesis of Theorem 4.7. Both directions of this equivalence and the finite truth-table argument in Proposition 4.9 remain to be formalized. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 

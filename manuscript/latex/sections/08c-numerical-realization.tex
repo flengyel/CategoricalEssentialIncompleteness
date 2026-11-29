@@ -277,6 +277,17 @@ Thus $\widetilde Q$ and $\mathsf Q_{\mathrm{num}}$ are
 quasi-inverse restriction functors.
 \end{proof}
 
+\paragraph{Parameterized lists.}\label{par:numerical-parameterized-lists}
+For any $X$ in $\mathcal C_{\mathrm{rec}}$, take the dimension-one
+object of finite sequence codes with entries in $\widehat X$.
+Running the membership semidecision for $\widehat X$ on each of the
+finitely many entries semidecides the list carrier. The empty list and prepending an encoded entry
+are computable. In a parameter slice, start the fold at the specified
+nil value over the parameter and apply the cons operation from the
+last decoded entry to the first. Induction on list length shows that
+this computation halts in the same fiber on every input in the carrier
+and that the two constructor equations determine it uniquely.
+
 \begin{proposition}\label{prop:arithmetic-theory-realization}
 Fix $d\ge0$, let $V=(1,\N)$, and let
 $\mathsf{Fun}_k=(1,\mathsf{Fun}_{k,0})$ and $\mathsf{Rel}_k=(1,\mathsf{Rel}_{k,0})$
@@ -288,104 +299,16 @@ endofunctor of Theorem~\ref{thm:first-order-theory} has an initial
 algebra of finite derivations.
 \end{proposition}
 \begin{proof}
-Use the syntax codes of Section~\ref{sec:st-parameterized-syntax}.
-The primitive recursion recognizing finite syntax trees, membership
-in the recursive signature objects, and numerical equality decide the carriers
-of objects $\Tm,\Fm\in\mathcal C_{\mathrm{rec}}$. Each constructor is a primitive-recursive
-function on its displayed source. The unique root decomposition
-and the strictly smaller sizes of its children are the properties
-of these codes established in Proposition~\ref{prop:st-syntax-initiality}.
-Let $K:\mathcal C_{\mathrm{rec}}^2\to\mathcal C_{\mathrm{rec}}^2$
-be the endofunctor of Appendix~\ref{app:first-order-syntax}, with
-these coefficient objects. Its constructor algebra is
-$\iota:K(\Tm,\Fm)\to(\Tm,\Fm)$.
-
-Fix $P\in\mathcal C_{\mathrm{rec}}$. In
-$(\mathcal C_{\mathrm{rec}}/P)^2$, put
-\[
- \mathbf T_P=((P\times\Tm,\pi_P),(P\times\Fm,\pi_P)),
- \qquad \iota_P:K_P\mathbf T_P\to\mathbf T_P,
-\]
-where $\iota_P$ retains the parameter and applies the constructor
-in the other coordinate. Take any $K_P$-algebra
-\[
- \mathbf X=((X,\xi),(Y,\upsilon)),\qquad
- \sigma=(\sigma_1,\sigma_2):K_P\mathbf X\to\mathbf X.
-\]
-Here $\xi:X\to P$ and $\upsilon:Y\to P$ are morphisms of
-$\mathcal C_{\mathrm{rec}}$, while
-\[
- \sigma_1:K_{P,1}\mathbf X\to(X,\xi),\qquad
- \sigma_2:K_{P,2}\mathbf X\to(Y,\upsilon)
-\]
-are morphisms in $\mathcal C_{\mathrm{rec}}/P$.
-For example, the function-symbol operation at arity $k$ is defined
-on tuples $(p,s,x_1,\ldots,x_k)$ with $p\in|P|$,
-$s\in|\mathsf{Fun}_k|$, and $x_i\in|X|$ with $\xi(x_i)=p$
-for $1\le i\le k$; its value belongs to $|X|$ and lies
-over $p$. Its representing program halts on every such tuple.
-
-On input $(p,t)\in|P|\times|\Tm|$ or
-$(p,\varphi)\in|P|\times|\Fm|$, parse the tree and evaluate its
-nodes in children-before-parent order. At each node, apply the
-representing program for the corresponding component of $\sigma$
-to its label, its children's values, and the same parameter $p$.
-Induction on the number of nodes proves that the child values
-have the required sort and projection to $p$. They therefore lie
-in the source carrier of that component of $\sigma$; its program
-halts and returns a value of the required sort over $p$.
-The nullary step uses the variable or nullary-symbol operation.
-Thus this algorithm is partial recursive and halts on every input
-in each of the two source carriers. It defines morphisms
-\[
- h_{\mathrm{Tm}}:P\times\Tm\to X,\qquad h_{\mathrm{Fm}}:P\times\Fm\to Y
- \quad\text{in }\mathcal C_{\mathrm{rec}},
- \qquad \xi h_{\mathrm{Tm}}=\pi_P,\quad\upsilon h_{\mathrm{Fm}}=\pi_P.
-\]
-For $h=(h_{\mathrm{Tm}},h_{\mathrm{Fm}}):\mathbf T_P\to\mathbf X$, decomposition at
-the root gives
-\[
- h\iota_P=\sigma K_P(h):K_P\mathbf T_P\to\mathbf X
- \quad\text{in }(\mathcal C_{\mathrm{rec}}/P)^2.
-\]
-If $h':\mathbf T_P\to\mathbf X$ satisfies that equation,
-induction on root decomposition gives $h'=h$.
-Consequently $(\mathbf T_P,\iota_P)$ is initial for every $P$.
-Taking $P=1$ gives the syntax algebra, and the construction for
-all $P$ proves stability under parameters.
-
-Let $W\in\mathcal C_{\mathrm{rec}}$ be the object of dimension
-one whose carrier is the recursive set of finite list codes over $|V|$, with constructor algebra
-$\iota^L=[\nil,\cons]:1+V\times W\to W$.
-Write $w_0=|\nil|(())\in|W|$ for the empty-list value.
-For $P\in\mathcal C_{\mathrm{rec}}$, let
-$L_P:\mathcal C_{\mathrm{rec}}/P\to\mathcal C_{\mathrm{rec}}/P$
-be the slice version of $Z\mapsto1+V\times Z$ defined in
-Appendix~\ref{app:categorical-hypotheses}.
-Its constructor algebra has carrier $(P\times W,\pi_P)$ and
-structure $\iota^L_P:L_P(P\times W,\pi_P)\to(P\times W,\pi_P)$.
-For an object $(Z,z)$ of that slice, the canonical isomorphism
-$(P\times V)\times_P Z\cong V\times Z$
-sends $((p,v),z_0)$ to $(v,z_0)$. Its inverse sends $(v,z_0)$
-to $((z(z_0),v),z_0)$. For any algebra
-$\ell:L_P(Z,z)\to(Z,z)$, use this isomorphism and write
-$\ell_0:P\to Z$ and $\ell_1:V\times Z\to Z$ for its
-two underlying operations; thus $z\ell_0=1_P$ and
-$z\ell_1=z\pi_Z$.
-The recursive evaluation of a finite list gives
-$h_L:P\times W\to Z$ with
-\[
- \begin{aligned}
- h_L(p,w_0)&=\ell_0(p),\\
- h_L(p,\cons(v,w))&=\ell_1(v,h_L(p,w)),\qquad
- zh_L=\pi_P.
- \end{aligned}
-\]
-The two recursion equations give $h_L\iota^L_P=\ell L_P(h_L)$
-in the slice. Induction on list length proves that the computation
-halts on $|P|\times|W|$ and that every algebra morphism agrees with
-$h_L$.
-
+By Proposition~\ref{prop:numerical-structure} and the preceding
+list construction, \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+gives the initial two-sorted syntax algebra in every parameter slice.
+Take the syntax codes of Section~\ref{sec:st-parameterized-syntax}.
+Parsing and membership in the recursive signature objects decide the
+carriers of $\Tm$ and $\Fm$. Recording and erasing the intermediate
+sort stacks are the inverse constructor-preserving recodings of
+Proposition~\ref{prop:st-syntax-initiality}. They identify these
+numerical objects with the two sorts of the path algebra.
+Let $W$ be the numerical list object on $V$, and $w_0$ its empty-list code.
 
 The free-variable and substitution algorithms in
 Propositions~\ref{prop:st-list-initiality} and
@@ -436,27 +359,15 @@ The node constructors give an algebra
  \quad\text{in }\mathcal C_{\mathrm{rec}}/\Fm.
 \]
 
-For any object $(Q,q)$ of $\mathcal C_{\mathrm{rec}}/\Fm$ and
-algebra $\delta:H_A(Q,q)\to(Q,q)$ in this slice,
-evaluate each node of a valid derivation after its children.
-At a node, the values already assigned to the children lie in $|Q|$,
-and their images under $q$ are the children's conclusions. Together with the node's
-decoded rule instance these values belong to the corresponding pullback
-summand of $H_A(Q,q)$. The program representing $\delta$ therefore
-halts at that input and returns a value in $|Q|$ with the node's
-conclusion as its image under $q$. The same argument applies to
-a nullary node with no child values. Induction on tree size proves
-halting throughout the finite evaluation on every input in
-$|D_A|$. It gives a morphism
-$h_A:D_A\to Q$ in $\mathcal C_{\mathrm{rec}}$ with
-\[
- qh_A=c_A^{\mathrm{all}},\qquad
- h_A\delta_A=\delta H_A(h_A).
-\]
-The second equation is in $\mathcal C_{\mathrm{rec}}/\Fm$, from
-$H_A(D_A,c_A^{\mathrm{all}})$ to $(Q,q)$.
-Root decomposition proves the equation, and induction on tree
-size proves uniqueness of $h_A$.
+As in Lemma~\ref{lem:syntactic-derivation-initiality}, reading
+a valid tree in children-before-parent order records a rule path,
+computing the premise and conclusion morphisms on the decoded labels.
+Conversely, each edge of arity $n$ adjoins its encoded rule label
+as the parent of the last $n$ trees on the stack. These procedures
+are computable on the indicated carriers, inverse by induction on
+the traversal, and preserve constructors and conclusions.
+Hence the displayed algebra is isomorphic to the initial rule
+algebra of \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}.
 \end{proof}
 
 For arithmetic, choose the signature labels and numerical

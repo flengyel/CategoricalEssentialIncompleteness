@@ -1,10 +1,14 @@
 # Deep Review of the 108-page v111
 
-The Deep Review supplied on 29 November 2026 asks for three changes and reports no mathematical error or typographical correction. Its page numbers, Section 4 ending at Corollary 4.8, Appendix A ending at §A.6, and printed notation $b$, $G_M$ and $P_e$ identify an earlier 108-page text. None identifies a precise commit. Both `53366ef` and `72e6c5c1` have the indicated page positions. The current comparison used the 112-page PDF with SHA-256 `8cfb4e2ae4b2d3bc684c648eb60590457907fefdd05702b967493af0bf55fd81` and corresponding source ZIP `df3f184d8b96160f026651adf4f418b5a9f77bc33f41bf82ffad342330a85bc5`. The three original copyediting filings are separate evidence. The Deep Review's repeated “no typos found” cannot certify the correctness of lines those filings actually corrected.
+The Deep Review supplied on 29 November 2026 asks for three changes and reports no mathematical error or typographical correction. Its page numbers, Section 4 ending at Corollary 4.8, Appendix A ending at §A.6, and printed notation $b$, $G_M$ and $P_e$ identify an earlier 108-page text. None identifies a precise commit. Both `53366ef` and `72e6c5c1` have the indicated page positions. The comparison below used the 112-page PDF with SHA-256 `8cfb4e2ae4b2d3bc684c648eb60590457907fefdd05702b967493af0bf55fd81` and corresponding source ZIP `df3f184d8b96160f026651adf4f418b5a9f77bc33f41bf82ffad342330a85bc5`. The three original copyediting filings are separate evidence. The Deep Review's repeated “no typos found” cannot certify the correctness of lines those filings actually corrected.
 
 The edition at [`ac4faf8c`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/ac4faf8c50c0a9bba94b79222c46695bcf8d229d) makes one further change, on p. 65. It names the coproduct isomorphism in the proof of Lemma 8.9.
 
-## Disposition in the revised v111
+## Parameterized lists in the 29 November manuscript
+
+Appendix A.1 proves the reviewer's suggested list criterion for terms, formulas and finite-arity derivations, including parameter-dependent axioms. It also proves the converse for the family of signatures in Theorem 4.7: parameter-stable term and formula algebras for every atom object give parameterized lists on every object. Theorem 4.7 now uses this equivalent hypothesis. Table 1 gives one list verification for each example. The examples retain the code maps needed for the interpretations and cite the common initiality proof. The earlier sequential-colimit criterion follows by constructing lists from the initial chain. The two implications for a general category remain Lean proof obligations. [Appendix A.1](../../../manuscript/latex/appendices/a-syntax-and-theories.tex) · [Theorem 4.7](../../../manuscript/latex/sections/03b-internal-adjunctions.tex) · [Proof using paths](initial-algebras-from-lists.md) · [Current correspondence](../../../FORMALIZATION_STATUS_V111.md)
+
+## Disposition before the list construction
 
 The attachment supplied again on 29 November is byte-identical to the earlier copy (SHA-256 `9ed59320500024d9bf2b6f229420c3b6ad9d040b3c9a56ee794a07c50ac3fd78`). It contains three recommendations. The six section-by-section lists of minor corrections are empty.
 
