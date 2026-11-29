@@ -1,0 +1,16 @@
+{
+  "eligible": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "selected": 4,
+  "method": "one call to secrets.randbelow(4) after all three initial filings",
+  "utc": "2026-11-29T22:54:54.811092+00:00",
+  "initial_sha256": {
+    "m": "5dd280bf72b2159290b1445c3d1ef7feb415309026326a9fe45cc1b91f21ee61",
+    "w": "25bc250bbfafbed3b765f7cc9629e32ea5b3e7642cb6f30bdac2ad2ad3b0d38d",
+    "r": "31b9a538513f1c9edf2e87de96e29a4e50257b8428802848a7efb03b603a1973"
+  }
+}
