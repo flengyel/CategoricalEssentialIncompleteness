@@ -1,6 +1,6 @@
 # Development of the manuscript
 
-The manuscript has reached its 109th numbered edition. Seven changes explain the scope of the comparison theorem, the free-theory adjunction and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The manuscript has reached its 110th numbered edition. Eight changes explain the scope of the comparison theorem, the free-theory adjunction and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
@@ -11,6 +11,7 @@ The manuscript has reached its 109th numbered edition. Seven changes explain the
 | v99 | Theorem 4.7 identifies the generated theory together with its atom constructor as initial in the comma category. Uniqueness requires a sentence assignment on the whole object of atoms, including the atoms outside both specified families. | [Theorem and proof](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/a834c71330a9f6958fa7492618a3e170040bf422) · [Two-atom test](reviews/V99_ABSTRACT_AND_INITIALITY.md) |
 | v99 | The account of Di Paola and Heller’s diagonal theorem confines it to their §8 setting. Theorem 8.15 assumes a $c^+$-dominical category and a Turing morphism. Its proof uses $1_X\ne 0_X$. In the one-morphism category the diagonal pair has a separator. | [Source comparison and counterexample](reviews/V99_ABSTRACT_AND_INITIALITY.md) |
 | v109 | The range of each total witness in Theorem 3.1 is disjoint from the join of the two target domains. A nonzero interpreted identity makes that range nonzero. This removes the hypothesis that inverse image preserves the join from Theorem 3.1, Corollaries 3.2 and 3.3 and Theorem 4.2. Corollary 4.3 still pulls a complementary separator back in a category with stable inverse-image joins. | [Theorem 3.1](../manuscript/latex/sections/03-sections-and-inseparability.tex) · [Theorem 4.2 and Corollary 4.3](../manuscript/latex/sections/03a-internal-theories.tex) · [v108 referee report](reviews/V108_REFEREE_AND_WRITING/synthesis.md) |
+| v110 | Smullyan’s effectiveness hypothesis in §1.5.3 gives one total recursive function of an expression code and a number. The diagonal in Theorem 22 varies both arguments. For Theorem 23(b), the section at the code of one strongly separating predicate pulls a recursive separator back to the given pair. | [Smullyan, Chapter III, §§8, 16–17](https://www.jstor.org/stable/j.ctt1b7x7ww.6) · [v110 edition](CODEX_MANUSCRIPT_V110_HANDOFF.md) |
 
 ## Verification and registration
 

@@ -1,14 +1,14 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v109 · 28 November 2026
+**Florian Lengyel** · Manuscript v110 · 28 November 2026
 
-[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v109.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v109_source.zip)
+[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v110.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v110_source.zip)
 
-[Manuscript handoff](docs/CODEX_MANUSCRIPT_V109_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
+[Manuscript handoff](docs/CODEX_MANUSCRIPT_V110_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 77 numbered results and three numbered definitions. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V109.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 77 numbered results and three numbered definitions. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V110.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
@@ -18,7 +18,7 @@ Di Paola and Heller sought an algebraization of generalized incompleteness and p
 
 ## Build and verify
 
-The changed Lean modules passed a focused kernel check. A full v109 WSL2 replay and official Comparator preflight remain pending. [Focused Lean verification](docs/V109_FOCUSED_LEAN_VERIFICATION.md)
+The v109 comparison modules passed a focused kernel check. Version 110 corrects a historical attribution in §1.5.3. The full WSL2 replay and official Comparator preflight remain pending. [Focused Lean verification](docs/V109_FOCUSED_LEAN_VERIFICATION.md)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. From the repository root, run the manuscript check or the full Lean build, statement checks and transitive axiom audit.
 

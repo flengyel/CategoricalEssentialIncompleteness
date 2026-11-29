@@ -1,23 +1,29 @@
 CODEX INSTRUCTIONS — CURRENT MANUSCRIPT AND LEAN FORMALIZATION
 
-CURRENT MANUSCRIPT — v109
+CURRENT MANUSCRIPT — v110
 
-Edition branch cei-manuscript-v109 selects the source, PDF, archive and
-metadata. Record its full commit SHA and use that commit for every check.
-Follow docs/CODEX_MANUSCRIPT_V109_HANDOFF.md and FORMALIZATION_STATUS_V109.md.
+Fetch origin and select the commit on main that first adds the v110 PDF.
 
-Theorem 3.1 gives a nonzero range disjoint from the join when the
-interpreted identity is nonzero. Corollaries 3.2 and 3.3 and Theorem 4.2
-use this range argument. Corollary 4.3 uses stability of binary joins
-under inverse image along total morphisms to pull back a separator.
+    git fetch origin
+    git log -1 --diff-filter=A --format=%H origin/main -- manuscript/logical_consequence_and_essential_incompleteness_v110.pdf
 
-The v108 examination covers source at 496aa305df87bb9a126f9769f6c9e7613fa5d1f7.
-The last full WSL2 replay and official Comparator preflight tested v107 at
-569f67d655e9c7024a0b6637ca707d43ac745bd4. The general §2.1 correspondence
-identified by its readers entered the project at 750ec100f8e37c93e93411f91723b725ff8bd702.
-The v109 manuscript check and focused Lean build passed. See
-docs/V109_FOCUSED_LEAN_VERIFICATION.md. The v109 full replay, two independent readings and official preflight are pending.
-The previous private-intake instruction selected the v107 commit.
+Record that full SHA. Run verification in a clean detached worktree at that
+commit. Follow docs/CODEX_MANUSCRIPT_V110_HANDOFF.md and
+FORMALIZATION_STATUS_V110.md. This assignment covers verification only.
+
+Section 1.5.3 corrects the scope of Smullyan’s effective representation
+function. Check Chapter III, §8 for the two arguments and §§16–17 for the
+diagonal and the fixed-predicate pullback. Corollary 4.3 uses inverse image
+along a total morphism in the restriction category.
+
+The v110 manuscript check passed. Lean also checked Corollary 4.3 under
+its printed hypotheses. The axiom report listed only propext.
+The v109 focused Lean build and six kernel replays passed on the comparison
+and represented-subobject sources used by v110. See
+docs/V109_FOCUSED_LEAN_VERIFICATION.md. The last full WSL2 replay and
+official Comparator preflight tested v107 at
+569f67d655e9c7024a0b6637ca707d43ac745bd4. The v110 full replay, two
+independent whole-paper readings and official Comparator preflight are pending.
 
 Earlier release procedures and verification records
 ---------------------------------------------------
