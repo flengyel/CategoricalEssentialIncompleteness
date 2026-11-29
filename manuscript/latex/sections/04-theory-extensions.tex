@@ -173,8 +173,10 @@ $T\times_UY\xleftarrow{i^*m}T\times_UA\xrightarrow{i^*f}T\times_UZ$
 over $T$. The left leg remains monic, and pullback preserves the pullbacks
 defining span composition.
 
-For $p:X\to T$ and $q:Y\to U$, a span from $\Sigma_i p$ to $q$
-factors its right leg uniquely through $T\times_UY$. This gives
+For $p:X\to T$ and $q:Y\to U$, let $X\xleftarrow{m}A\xrightarrow{f}Y$
+represent $\Sigma_i p\rightharpoonup q$. Since $ipm=qf$, the right leg $f$
+factors uniquely through $T\times_UY\to Y$ by
+$\langle pm,f\rangle:A\to T\times_UY$. This gives
 \[
  \mathscr C[U](\Sigma_i p,q)\cong\mathscr C[T](p,i^*q).
 \]
@@ -188,8 +190,9 @@ These inverse assignments give
 \[
  \mathscr C[T](i^*q,p)\cong\mathscr C[U](q,\Sigma_i p).
 \]
-Both assignments commute with pullback composition. They are natural,
-and prove the adjunctions. Put $Y_T=T\times_U Y$, and write
+Both assignments commute with pullback composition, so the bijections are
+natural and give the two adjunctions on the underlying categories.
+Put $Y_T=T\times_U Y$, and write
 $m:Y_T\hookrightarrow Y$ for the pullback of $i$. The unit of
 $i^*\dashv\Sigma_i$ at $q$ is represented by the span
 \[
@@ -259,8 +262,10 @@ Put
 
 \begin{theorem}[Incompleteness in an associated category]
 \label{thm:associated-incompleteness}
-Under the categorical and syntax hypotheses of
-Theorem~\ref{thm:theory-extension}, suppose that a logical theorem $\lambda:1\to S$ factors through each
+Assume the categorical and syntax hypotheses of Theorem~\ref{thm:theory-extension},
+including an initial derivation algebra in each slice $\mathcal D/P$ for
+every axiom subobject $A\hookrightarrow P\times S$ over $P$.
+Suppose that a logical theorem $\lambda:1\to S$ factors through each
 consistent internal sentence theory $u:U\hookrightarrow S$, and write
 $\lambda_U:1\to U$ for its factorization. Then for every such $u$,
 $u$ is essentially incomplete in $\mathscr C$ if and only if $\widetilde u=B_U(u)$ is
@@ -278,7 +283,8 @@ essentially incomplete in $\mathscr C[U]$. Moreover,
 If a consistent theory $t:T\hookrightarrow S$ admits a total reduction
 of an inseparable pair to its theorem and refutation subobjects, every
 consistent extension $u\geq t$ has an essentially incomplete theory
-$\widetilde u$ in its associated category. The partial morphism $\widetilde\delta_u$ has no total extension.
+$\widetilde u$ in its associated category. For each such extension $u$,
+the partial morphism $\widetilde\delta_u$ has no total extension.
 \end{theorem}
 \begin{proof}
 Use the restrictions to total morphisms

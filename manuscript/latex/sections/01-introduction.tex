@@ -41,9 +41,10 @@ for the category of total morphisms. A restriction idempotent
 $e:X\rightharpoonup X$ in $\mathscr C$ splits as $e=mr$, with
 $m:A\hookrightarrow X$ total, $r:X\rightharpoonup A$ and $rm=1_A$.
 The subobject corresponding to $e$ is the isomorphism class of $m$
-over $X$ in $\mathcal D$. Assume that every monomorphism $m$ of
-$\mathcal D$ has a partial inverse $r$ in $\mathscr C$, so that
-$rm=1$ and $mr=\bar r$. Thus $e\mapsto[m]$ is an order isomorphism onto
+over $X$ in $\mathcal D$. Assume that every monomorphism $m:A\hookrightarrow X$
+in $\mathcal D$ has a partial inverse $r:X\rightharpoonup A$ in $\mathscr C$,
+with $rm=1_A$ and $mr=\bar r$. Here $\bar r:X\rightharpoonup X$ is the
+restriction idempotent of $r$. Thus $e\mapsto[m]$ is an order isomorphism onto
 all subobjects of $X$ in $\mathcal D$ (Section~\ref{subsec:restriction-idempotents}).
 We use the same letter for a restriction idempotent and its corresponding
 subobject.
@@ -112,9 +113,9 @@ inseparable, and $H$ is incomplete
 form of Smullyan's strong-separation theorem
 \cite[Chapter~III, Theorem~23(b)]{Smullyan}.
 Taking $U=T_{a,b}$ and $f=\theta_X$ gives essential incompleteness of the consistent
-generated theory. Conversely, a separator of $a,b$ gives a Boolean
-valuation on its atoms. The sentences it makes true form a complete
-consistent extension of $T_{a,b}$
+generated theory. Conversely, a separator of $a,b$ assigns truth values to the
+propositional atoms of $P_X$. The sentences true under the resulting Boolean
+valuation form a complete consistent extension of $T_{a,b}$
 (Corollary~\ref{cor:signed-first-order-incompleteness}).
 
 \subsection{Inseparable pairs from diagonal computations}
@@ -179,10 +180,10 @@ algebra of derivations from $A$ in the slice $\mathcal D/P$. The rules
 keep the parameter fixed at each inference
 (Section~\ref{sec:theory-extensions}). If a fixed logical theorem $\lambda:1\to S$ factors through
 every consistent closed theory, then a consistent $t$ is essentially
-incomplete exactly when its copy
+incomplete exactly when its constant family
 $1_H\times t:H\times H\hookrightarrow H\times S$ over $H$ is
 essentially incomplete in $\mathscr C[H]$
-(Theorem~\ref{thm:associated-incompleteness}). Extensions of this copy
+(Theorem~\ref{thm:associated-incompleteness}). Extensions of this family
 may vary with the parameter in $H$.
 
 \subsection{Three recursion categories}
@@ -221,10 +222,11 @@ pair is itself consistent and essentially incomplete
 (Lemma~\ref{lem:arithmetic-signed-theory}).
 
 \paragraph{Uniform computation.}
-For a Miller sequence $a:\N\to[0,1]$ \cite{Miller2004,BauerHanson}, the morphisms of
-$\mathcal E_a$ are partial functions computed by one oracle program
-from every binary representation of $a$, with the same values and halting
-domain for all representations (Section~\ref{sec:miller}). Each
+Fix a Miller sequence $a:\N\to[0,1]$ \cite{Miller2004,BauerHanson}.
+A partial function between objects of $\mathcal E_a$ is a morphism exactly
+when a single oracle program computes it from every binary representation
+of $a$, with the same values and halting domain for all representations
+(Section~\ref{sec:miller-category}). Each
 representation computes a separator of $\{n:a(n)<1/2\}$ and $\{n:a(n)>1/2\}$,
 but no program computes the same separator from every representation
 (Corollary~\ref{cor:miller-cuts-inseparable}). In $\Split(\mathcal E_a)$
@@ -372,8 +374,10 @@ Thus the diagonal $i\mapsto s(i,i)$ is computable
 recursive set is definable, no recursive set separates the codes of
 provable sentences from those of refutable sentences
 \cite[Chapter~III, \S16, Theorem~22, p.~59]{Smullyan}. Consistency makes
-the two sets disjoint. Statement~(3) of Di Paola and Heller
-\cite[pp.~594--596]{DPH} is the arithmetical case.
+the two sets disjoint. For a consistent arithmetical system in which every
+recursive set is definable, the sets of codes of provable and refutable
+sentences are therefore recursively inseparable. This is statement~(3)
+of Di Paola and Heller \cite[p.~595]{DPH}.
 
 If a predicate $H$ in a consistent system strongly separates a
 recursively inseparable pair, the provable and refutable sentence
@@ -428,11 +432,12 @@ has the same Turing degree as consequence from finite sets of premises.
 At each vertex of the diagram in Section~\ref{sec:cosheaves},
 equality and quantification are interpreted on a one-element domain, as in
 the finite-domain grounding of Wittocx, Mari\"en, and Denecker
-\cite[Section~3.2, p.~230]{WittocxMarienDenecker}. These~interpretations
-commute with the diagram morphisms. Proposition~\ref{prop:fork-first-order-conservative}
-uses the resulting internal morphism on sentences to show that the
-first-order extension proves exactly the same propositional sentences
-as the original theory.
+\cite[Section~3.2, p.~230]{WittocxMarienDenecker}. These interpretations
+commute with the diagram morphisms and give a retraction $k:S_{\mathrm f}\to S$
+of the inclusion $j:S\to S_{\mathrm f}$ of propositional sentences into
+first-order sentences. The first-order extension proves $j(\varphi)$ exactly
+when the propositional theory proves $\varphi$
+(Proposition~\ref{prop:fork-first-order-conservative}).
 
 \subsubsection{Internal arithmetic and categorical provability}
 
@@ -457,9 +462,9 @@ universe, and full subcategories of presheaves for guarded recursion and for
 $\mathrm{GL}$ \cite[Sections~2.4 and 6.4]{Ramesh2023}.
 
 Cockett starts with a provability predicate for the restriction order on
-programs in a nontrivial Turing category with a restriction zero. He
-constructs a restriction idempotent on the restriction terminal object
-distinct from zero and the identity
+programs in a nontrivial Turing category with a restriction zero. On the
+restriction terminal object he constructs a restriction idempotent distinct
+from both zero and the identity
 \cite[Section~7.5, Theorem~7.14]{CockettComputability}. Here the theorem
 subobject is the image of the conclusion morphism from derivations ending
 in sentences. We know of no earlier construction that assigns to a disjoint

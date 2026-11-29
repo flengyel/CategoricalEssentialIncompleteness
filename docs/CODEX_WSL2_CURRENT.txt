@@ -2,10 +2,11 @@ CODEX INSTRUCTIONS — CURRENT MANUSCRIPT AND LEAN FORMALIZATION
 
 CURRENT MANUSCRIPT — v111
 
-Fetch origin and select the commit on main that first adds the v111 PDF.
+Fetch origin and select the commit publishing the corrected v111 PDF.
+The v111 handoff checks both artifact hashes before starting the WSL2 replay.
 
     git fetch origin
-    git log -1 --diff-filter=A --format=%H origin/main -- manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    git log -1 --diff-filter=AM --format=%H origin/main -- manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
 
 Record that full SHA. Run verification in a clean detached worktree at that
 commit. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
@@ -18,10 +19,14 @@ tag for which L and the corresponding condition both hold. The syntax
 application uses the graph of its primitive-recursive constructor-tag reader.
 
 The manuscript receipt is docs/V111_MANUSCRIPT_VERIFICATION.json.
+The copyedit and referee decisions are in docs/reviews/V111_COPYEDITS.md.
 The v111 focused build completed 1,490 Lake jobs. Three kernel replays
 passed for the finite-membership proof, the finite disjunction and the
 statement checks. Lean also checked that the empty family accepts precisely
 the empty sequence in every PA model. See docs/V111_LEMMA_6_4_VERIFICATION.md.
+Ten focused kernel replays passed for the corrected v111, including the
+comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. See the
+verification section of docs/reviews/V111_COPYEDITS.md.
 The v109 focused run covered the comparison and represented-subobject
 modules and their checks. The last
 full WSL2 replay and official Comparator preflight tested v107 at

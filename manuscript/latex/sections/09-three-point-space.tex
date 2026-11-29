@@ -3,14 +3,13 @@
 We construct a recursion category $\mathscr R_X$ from set-valued
 cosheaves in the sense of Curry~\cite[Definition~2.6]{CurryCosheaves}
 on a three-point space $X$. A cosheaf on $X$ is determined up to isomorphism
-by a diagram of shape $J=(1\leftarrow 0\to 2)$. Evaluating an internal propositional theory
-of $\operatorname{Kar}(\mathscr R_X)$ at either endpoint gives a consistent theory.
-The indices of its provable atoms and those of its refutable atoms
-contain, respectively, the two members of a recursively inseparable pair.
-In that endpoint language, every consistent extension with a computably
-enumerable axiom set leaves an atom undecided. The internal first-order theory constructed
-in Section~\ref{subsec:fork-first-order} restricts to this propositional
-theory.
+by a diagram of shape $J=(1\leftarrow 0\to 2)$. We construct an internal
+propositional theory of $\operatorname{Kar}(\mathscr R_X)$ whose evaluations
+at both endpoints are consistent. At each endpoint, the indices of provable
+atoms and those of refutable atoms contain, respectively, the two members
+of a recursively inseparable pair. Every consistent extension in that language
+with a c.e.\ axiom set leaves an atom undecided. The internal first-order
+theory of Section~\ref{subsec:fork-first-order} restricts to this propositional theory.
 
 For a topological space $X$, let $\mathcal O(X)$ be the category
 of open sets and inclusions. A \emph{set-valued cosheaf} is a
@@ -505,7 +504,7 @@ $c_{\mathrm p}$ as a total morphism of $\mathcal A$ and put $t_0=\ran(c_{\mathrm
 
 \begin{theorem}\label{thm:fork-proof-presentation}
 The subfunctor $D_{t_0}\subseteq S$ is the least c.e. subfunctor
-containing the logical and positive and negative atomic axioms and
+containing the logical axioms and the positive and negative atomic axioms and
 closed under modus ponens. Its component theories are consistent,
 and
 \begin{equation}\label{eq:atomic-inequalities}
@@ -666,7 +665,7 @@ componentwise, with identity transitions on variable names.
 Equality of variables is decidable because the variable object
 is $N_\Delta$. The occurrence-list and substitution constructions
 of Proposition~\ref{prop:categorical-substitution} therefore apply.
-Their recursive clauses commute with transitions because relabelling
+Their recursive clauses commute with transitions because relabeling
 propositional atoms preserves their empty occurrence lists and the
 transition morphisms fix variable names. In particular, empty occurrence lists
 define the sentence subobject of $F_D$.
@@ -680,7 +679,7 @@ For each propositional atom in a formula parameter, test whether its
 label $d$ belongs to $D_j$, including at logical axiom leaves. For each
 nonlogical axiom leaf also test its sentence for membership in $A_j$.
 These finitely many semidecisions succeed together exactly on the
-derivation carrier, so that carrier is computably enumerable. Relabelling preserves
+derivation carrier, so that carrier is computably enumerable. Relabeling preserves
 each logical scheme and rule and carries nonlogical axiom leaves to nonlogical
 axiom leaves because the axioms form a subfunctor.
 

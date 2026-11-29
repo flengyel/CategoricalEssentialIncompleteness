@@ -252,7 +252,7 @@ Define $\delta_{e,m,t}:Q\to[0,1]$ by
 $\delta_{e,m,t}(z)=d_Q(z,K_{e,m,t})$ when $K_{e,m,t}$ is nonempty, and
 $\delta_{e,m,t}(z)=1$ when it is empty. In each box formula, replacing
 $z(n)$ by $b_{n,N}(p)$ changes the distance by at most
-$2^{-N}\sum_n2^{-n-1}=2^{-N}$, since distance to an interval is
+$2^{-N}\sum_{n\geq0}2^{-n-1}=2^{-N}$, since distance to an interval is
 $1$-Lipschitz. Taking a finite minimum preserves this error bound.
 Thus the distances are computable uniformly in $e,m,t$ from each
 $p\in P_z$. They are continuous, and $\delta_{e,m,t}(z)>0$ exactly
@@ -532,7 +532,7 @@ Giving every premise and the conclusion of each rule the same parameter
 $w$ defines the inference endofunctor $H$ on $\mathcal D_a/F_P$. A derivation at $w$ is
 a finite tree of these rule instances in which the ordered child
 conclusions agree with the premises at each node.
-For a nonlogical axiom leaf labelled $\varphi$, the test is
+For a nonlogical axiom leaf labeled $\varphi$, the test is
 $(w,\varphi)\in A$. Run all leaf tests, the syntax and rule-instance
 tests, and the test $w\in P$ in parallel. Agreement of codes is
 decidable. Thus the carrier $D_A$ of valid pairs $(w,t)$ is

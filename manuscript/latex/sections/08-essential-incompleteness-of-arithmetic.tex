@@ -260,12 +260,13 @@ for $n\in D_0$ and refutable for $n\in D_1$
 \begin{corollary}[Essential incompleteness of arithmetic]
 \label{cor:arithmetic}
 \label{thm:arithmetic-comparison-inseparability}
-For every consistent c.e.\ extension of PA, its theorem and
-refutation sets of sentence codes are recursively inseparable.
-Consequently every consistent c.e.\ extension of it is incomplete.
+Let $T$ be a consistent c.e.\ extension of PA. The sets of codes of
+sentences provable in $T$ and of sentences refutable in $T$ are
+recursively inseparable. Consequently every consistent c.e.\ extension
+of $T$ is incomplete.
 \end{corollary}
 \begin{proof}
-Choose a c.e.\ sentence presentation $\Gamma$ of the extension.
+Choose a c.e.\ sentence presentation $\Gamma$ of $T$.
 Suppose a recursive set $R\subseteq\N$ contains
 $\mathsf{Th}_\Gamma$ and is disjoint from
 $\mathsf{Ref}_\Gamma$. The recursive set
@@ -334,7 +335,8 @@ there is a total recursive function $g$ such that
 $f(n)\mathord\downarrow$ implies $f(n)\,R\,g(n)$.
 Distinct $R$-classes are recursively inseparable
 \cite[p.~126, Proposition~2(b)]{Bernardi}. A separator of two disjoint
-nonempty unions of classes would separate a class from each union.
+nonempty unions of classes would separate any class in the first union
+from any class in the second.
 Bernardi gives PA-provable equality of partial recursive functions as
 an example of precompleteness \cite[p.~125]{Bernardi}. On numerical
 program indices, \eqref{eq:uniform} expresses this equality as
@@ -407,8 +409,8 @@ and give $\forall v\,\psi$ the value of $\psi$.
 
 Extracting $L$, testing membership in $L$, and evaluating a formula
 are primitive recursive on codes. In PA, every positive axiom leaf
-has value true by the choice of $L$. A negative leaf has label
-satisfying $\beta$, hence outside $L$, so it too has value true.
+has value true by the choice of $L$. The label of a negative leaf
+satisfies $\beta$ and therefore lies outside $L$, so the leaf also has value true.
 Substitution preserves the value of a formula because it fixes each
 propositional atom and every equality has value true. The logical schemes
 therefore have value true, and both inference rules preserve truth.

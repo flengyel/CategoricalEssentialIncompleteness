@@ -13,27 +13,27 @@
   "files": [
     {
       "path": "manuscript/latex/abstract.tex",
-      "git_blob": "927d9245ec74a5e45c314b167fc3e35dd4aff9d4",
-      "sha256": "4b4bbdca6bbe5c358f69a00d924062b1eead8d0bf479155a9a15e001c023f177",
+      "git_blob": "5c3133a41b7263bf68830f3b4d8a618c1a522c36",
+      "sha256": "0f2727a4d66b65cc36bd563acc49de0f6a116ee9ba4c23e03f66950eb58f1e62",
       "size": 1953
     },
     {
       "path": "manuscript/latex/appendices/a-syntax-and-theories.tex",
-      "git_blob": "758bf1cf1b348f6612074ad197a97b6bda125bd0",
-      "sha256": "3b1bd976c2fbf090e7a0b96d54e1ea79f0eb98e5378d746fd8021deeda73c270",
-      "size": 27657
+      "git_blob": "d79d8ee9f60047363bff22c0d451f483ac03097b",
+      "sha256": "e4b4d4a19005ed284c533f9a2dc129edcb1332256dc3bd062ad77bc4e7a3d346",
+      "size": 27688
     },
     {
       "path": "manuscript/latex/appendices/b-three-point-cosheaves.tex",
-      "git_blob": "d3e9ee566382df68f957f00b2df263575df21022",
-      "sha256": "02ab5fe1eeac143ac1adc141bcf139a674e1e123beb170574ab88e32c58add21",
-      "size": 27171
+      "git_blob": "fc47279ff7d8632f182a753f259248dbff065ed2",
+      "sha256": "8b353d6ebcade7307979fa83c3ed8558700debcf51d9dceaac211ee009808e07",
+      "size": 27223
     },
     {
       "path": "manuscript/latex/appendices/c-section-lifting.tex",
-      "git_blob": "93e8958a53acfa5a4d8c6ff3b15c71379ef2004d",
-      "sha256": "e1987320741b8dd405d92b3a709c0a0e85fd141dd35659a4ba2bcc43fff7f15a",
-      "size": 11782
+      "git_blob": "f905a25acd428728684d4a5c3400901bfe74da2d",
+      "sha256": "e1bd879972c12884b6e3f9cd856f626001a7ff81fe4187c7ceef4b77681c48d9",
+      "size": 11789
     },
     {
       "path": "manuscript/latex/appendices/d-faithful-family.tex",
@@ -43,9 +43,9 @@
     },
     {
       "path": "manuscript/latex/appendices/e-reading-lean-proofs.tex",
-      "git_blob": "4bea35242570a1852b3dd9234ab49b36c2d9a200",
-      "sha256": "45917d06577062828a9509e5e41aac4e4f6fd318dd1a1efb8c83c7d033cb634f",
-      "size": 15514
+      "git_blob": "2737d9f4eff34fd7f7098c3425342d0598ce9fc8",
+      "sha256": "d650b280729f7caedca0d394d25633dbe701b0c88d2218d17e9f84a195cc32c4",
+      "size": 15511
     },
     {
       "path": "manuscript/latex/bibliography.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "67728014a36fa3ba628f4191da8e1203e67943d4",
-      "sha256": "7b2912d851092d93b7afe274a139555163b31f47f9af1cf66cc1a70533a77398",
-      "size": 1163597
+      "git_blob": "b558146687fbf6e0e2f93a615574bfefdbbb0fa0",
+      "sha256": "79d622001dbcb13c94cc66efc136bf64dd75f5e789432707bc52bbb2a1ddaf42",
+      "size": 1164974
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -67,21 +67,21 @@
     },
     {
       "path": "manuscript/latex/preamble.tex",
-      "git_blob": "5c98989dae7765e286429f3236a7908783a4b8b3",
-      "sha256": "ef13e51f5ce8e08e945022145f38b8c0a9b4407fa602a50c3837776c131d0379",
-      "size": 1650
+      "git_blob": "bf5215bbc7b694ce753b7ff32fc0c8af0dc2253e",
+      "sha256": "18113f26e675ff7f6841438151bb04dacd3d57ea91863e9fc51d606759341289",
+      "size": 1742
     },
     {
       "path": "manuscript/latex/preface.tex",
-      "git_blob": "d6a84a8c60574cd261c6aa3b6774d5108e9ee67c",
-      "sha256": "807055eb737901e5a6a14c477dadff36dcd839175264aee9b1f952f44a70d2a5",
-      "size": 2080
+      "git_blob": "ed83b7f5eb3b3c194caba088e88636d722400925",
+      "sha256": "5ab295ae06f8c1cd3b29e57e226118ff7b7824693843caabdd257206d9177b3d",
+      "size": 2082
     },
     {
       "path": "manuscript/latex/sections/01-introduction.tex",
-      "git_blob": "a71108028c2d4eb13d01b6f480cbc518b5456070",
-      "sha256": "7292d33d876bf5a9e500334606f3bacb72f59282f3035a639d48d1f12cb35a14",
-      "size": 26595
+      "git_blob": "bca5ffcd2d8f904bd77380fcb7f81a28ea422314",
+      "sha256": "13ec78d485d15df677eb8d37c24cb086c31696be876ced2ddd52bc5dc3d3a8a5",
+      "size": 27040
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
@@ -91,8 +91,8 @@
     },
     {
       "path": "manuscript/latex/sections/03-sections-and-inseparability.tex",
-      "git_blob": "e9fecc6353a587686f25f357aa5a336c42db41d7",
-      "sha256": "8d2eae8534142223173bfe0fd4daa179e00928dd15cf598ec16dcc9a0f9f7491",
+      "git_blob": "042c7fc43442826b7a2cd564ec739b37f8b04885",
+      "sha256": "7b9e8a25b526d768f24212b3102ef9423f9c37391e3c7365f334795d45710610",
       "size": 8740
     },
     {
@@ -109,39 +109,39 @@
     },
     {
       "path": "manuscript/latex/sections/04-miller-sequences.tex",
-      "git_blob": "2b4ea7a691bb6956aad313d90e011f5283808c3f",
-      "sha256": "2af3a53ca95d680d98b5b1570efafeeea299dd2a36d3fd39e32dea3fd0059030",
-      "size": 33692
+      "git_blob": "a9ed0f84eb6da5f293f45b43007945b290d33161",
+      "sha256": "c9f9c711f399bcc8b67d63ada7b72792b300e3dc19e6fa34f81b108ee347563e",
+      "size": 33698
     },
     {
       "path": "manuscript/latex/sections/04-theory-extensions.tex",
-      "git_blob": "42abdac337dd3d0caa2a57d6979c36a087fe70b9",
-      "sha256": "9efa7ec6a53eb3ef084138859cb5c7b6b80e5f501889aca808d6b802a8398359",
-      "size": 17566
+      "git_blob": "e344f542c142fabbf8419423a54cd1992521e390",
+      "sha256": "7498bfa3587843eea4328854663ff692463a5374e171f72bc527c19ae200b82b",
+      "size": 17888
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
-      "git_blob": "42359e59571c90d53e24b53bae4ab05075258f23",
-      "sha256": "2b11ada6eca6e4a4c55388725ad0e079daabc35aceacbbfa9905251350dbf1bd",
+      "git_blob": "6581af16c78d4a2306b0a018a7bff1e2a464f690",
+      "sha256": "f46ef8cc1d8c2c22b3b23a218601c6b92d99209d376800adda6f9549c4056fac",
       "size": 11295
     },
     {
       "path": "manuscript/latex/sections/05a-internal-syntax.tex",
-      "git_blob": "6a3d3481f12a240e243003256f6be4404f4d9b00",
-      "sha256": "e300a7a0bbc476f2308b594dc89f634cdeaf622d9a43d1f28ac505bc8e0b1082",
-      "size": 41447
+      "git_blob": "887258b25dd336d2f71a2d15d6d56156a59f4445",
+      "sha256": "cf267238e8c0776a3a46f517df15d70f34904f873837ba8502cccad940d0aeeb",
+      "size": 41598
     },
     {
       "path": "manuscript/latex/sections/06-interpretation-in-models.tex",
-      "git_blob": "bfed898bd691e8e45d799c79e42707833fe13637",
-      "sha256": "c45d8191d7578a52177376b18bbb5d50a73f54785e67968567f7cf42197d02c4",
-      "size": 22394
+      "git_blob": "386fb84d5dbe8f28307ace4b8d3e191335a562ab",
+      "sha256": "d41e2c17803efe89285a82333a4523090d6fb63a1ecb2fce588b8465ff651772",
+      "size": 22412
     },
     {
       "path": "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex",
-      "git_blob": "22157e1e68122c030a9ff7d65c3f600682b0beeb",
-      "sha256": "3ccbf55ac4878002a44958c8aa008a97baeb2340f9aabebb3eefcd96f2d2bdb8",
-      "size": 22015
+      "git_blob": "25794edc7f20727079ee7433c9346b3d3bf9f1cf",
+      "sha256": "5b0b5d120f721fcd548c3603886a43013a9e397e6a7f604080f1beb17d3ad2a0",
+      "size": 22095
     },
     {
       "path": "manuscript/latex/sections/08a-uniform-theories.tex",
@@ -169,21 +169,21 @@
     },
     {
       "path": "manuscript/latex/sections/09-three-point-space.tex",
-      "git_blob": "005cf2c2df3e31b490abd3c1cf3a33c217234ff3",
-      "sha256": "55a955688ba3215ed1dd6cca4ed1ffb5db69c9dd60c89e842429b182018e9b2e",
-      "size": 40628
+      "git_blob": "9105158eb6a3984ad35ae1018af3bd5f2fceb40d",
+      "sha256": "f59d7efbaf97595f2648db2f7733f4fb1fa396facdec6e35909379a34484a83f",
+      "size": 40617
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "67728014a36fa3ba628f4191da8e1203e67943d4",
-      "sha256": "7b2912d851092d93b7afe274a139555163b31f47f9af1cf66cc1a70533a77398",
-      "size": 1163597
+      "git_blob": "b558146687fbf6e0e2f93a615574bfefdbbb0fa0",
+      "sha256": "79d622001dbcb13c94cc66efc136bf64dd75f5e789432707bc52bbb2a1ddaf42",
+      "size": 1164974
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "9bccf4217eaf35ca97b691bdd1857e32371fb8ca",
-      "sha256": "20cb52359608ba3c788cd93b0121db12b0ae8045d185c0e833538782267d894f",
-      "size": 154347
+      "git_blob": "5cccdf7eff004f851f2a2f2233a1accb0217191f",
+      "sha256": "0d3dbe56d4554c22b1c34e68dbb42b2cec8e11e076159d1268268a104e9c8816",
+      "size": 154628
     }
   ]
 }

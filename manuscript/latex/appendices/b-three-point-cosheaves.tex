@@ -98,7 +98,8 @@ the equations $r_i^Zf_0=f_i r_i^Y$ show that its component images
 form a subfunctor of $Z$.
 For a componentwise surjection $q:Y\to Z$, a natural transformation
 $u:Y\to W$ coequalizing its kernel pair descends componentwise.
-If $v_jq_j=u_j$ are the descended morphisms, then
+For each $j$, let $v_j:Z_j\to W_j$ be the unique morphism satisfying
+$v_jq_j=u_j$. Then
 \[
  r_i^Wv_0q_0=r_i^Wu_0=u_i r_i^Y
  =v_iq_i r_i^Y=v_i r_i^Zq_0.
@@ -119,7 +120,7 @@ with elements of $Y_j$. Each testing morphism $H_j\to Y$ has computable componen
 nonempty component of $H_j$ is a singleton.
 If a morphism of $\mathcal E$ is monic,
 testing it on these morphisms proves that each component is injective.
-The converse follows by cancelling those component injections.
+The converse follows by canceling those component injections.
 An injective morphism of $\mathcal C_{\mathrm{rec}}$ has a partial recursive inverse
 on its c.e.\ image, obtained by preimage search.
 
@@ -402,8 +403,8 @@ for which all three computations halt and
 \end{equation}
 Define $\tau_0:V_0\times V_0\rightharpoonup V_0$ with domain
 $D_{\tau,0}$ by $\tau_0(P,x)=\psi_0(P,x)$.
-Dovetailing the three computations and checking equality of their
-numerical outputs enumerates $D_{\tau,0}$ and computes $\tau_0$ on it.
+Dovetailing the three computations and checking the two equalities
+in \eqref{eq:fork-turing-check} enumerates $D_{\tau,0}$ and computes $\tau_0$ on it.
 
 If $(P,x)\in D_{\tau,0}$, then
 $(r_i^V P,r_i^V x)=((k,p_i),(\ell,x_i))\in D_{\tau,i}$.

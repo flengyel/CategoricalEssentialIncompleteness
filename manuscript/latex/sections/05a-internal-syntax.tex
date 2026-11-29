@@ -293,7 +293,7 @@ are understood to be universally quantified.
 Let $C(x)$ be $\Sigma_1$, and let $a$ code a finite sequence with
 entries $a_i$. The assertion that all entries satisfy $C$ is equivalent
 in $\PA$ to a $\Sigma_1$ formula. In particular, let $L(x,w)$ be a
-binary $\Sigma_1$ formula. For a fixed $m\geq 0$ and unary $\Sigma_1$
+binary $\Sigma_1$ formula. For a fixed nonnegative integer $m$ and unary $\Sigma_1$
 formulas $D_j(x)$ for $j<m$, put
 \[
  C_L(x)\equiv\bigvee_{j<m}\bigl(L(x,\bar j)\land D_j(x)\bigr).
@@ -313,7 +313,8 @@ Reading the entries proves the reverse implication. For the forward implication,
 induction in $\PA$ on the length constructs a sequence of witnesses by
 appending one witness at a time.
 The finite disjunction defining $C_L$ is $\Sigma_1$, so the first
-assertion applies to $C_L$.
+assertion applies to $C_L$. When $m=0$, the disjunction is false, so
+every entry satisfies $C_L$ exactly when the sequence has length zero.
 \end{proof}
 
 Fix a nonnegative integer $d$ and objects
@@ -337,7 +338,7 @@ followed by one entry for the root.
 Recover the tree by primitive recursion through this sequence,
 maintaining a finite sequence of completed subtrees. At a constructor
 of arity $k$, replace the last $k$ subtrees by the tree obtained by
-applying that constructor, in their order. The operation is defined
+applying the constructor to those subtrees in order. The operation is defined
 only when these subtrees have the required term or formula sorts.
 A nullary constructor appends a one-node tree. A sequence represents
 a tree exactly when this recursion is defined and ends with one tree.
@@ -618,7 +619,8 @@ the result morphisms with $a_T$ and $b_F$.
 Let $D(\varphi,x,t)$ be the source predicate
 $\operatorname{Fm}(\varphi)\land V(x)\land\operatorname{Tm}(t)$.
 Let $b(\varphi,x,t)$ be the numerical tag of the result of the
-traversal, with $1$ for success and $0$ for failure. Set $b=0$ if $\varphi$ does not parse as a formula or $t$ as a term. The traversal
+traversal, with $1$ for success and $0$ for failure. Set $b=0$ if
+$\varphi$ fails to parse as a formula or $t$ fails to parse as a term. The traversal
 parses constructor tags and tests equality of numerical labels, so
 $b$ is primitive recursive independently of signature membership. On the source $D$, induction in $\PA$
 identifies success with the free-for condition. Thus the two
