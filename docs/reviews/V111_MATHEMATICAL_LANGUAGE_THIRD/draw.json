@@ -1,0 +1,11 @@
+{
+  "eligible": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "draws": 1,
+  "selected": 2,
+  "method": "secrets.randbelow(4) + 1 after the three initial filings"
+}

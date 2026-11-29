@@ -1,0 +1,6 @@
+# W dispositions of received challenges
+
+- **R/C3 → W/F3 accepted.** The graph for $\gamma_c$ has target support $D$, so PA proves $\forall e\forall z\,(\operatorname{Prov}(e,z)\to\operatorname{Sent}(z))$. Separately, for each external natural number $e$, the support of $c_e$ gives $\mathrm{PA}\vdash\forall z\,(\operatorname{Prov}_e(z)\to\operatorname{Sent}(z))$. Either two displayed implications or a graph-level explanation with these scopes would suffice. Retain the final equivalence for the numeral of the fixed $e$.
+- **R/C4 and M/C2 → W/F7 accepted.** Use the unique algebra morphism to $Q$ over $\Phi_X$. Composing with the two list projections assigns the support lists. Explicitly, for a generalized derivation over $W$, the morphism gives the triple in $Q$ with the original conclusion and the two support lists, all over $W$. This applies to the generalized pair of derivations in the following paragraph. Neither a global point nor a well-pointedness hypothesis is needed.
+
+I also accept the specialist's two-direction account in W/F1. An intermediate code $b$ decodes to $y=(\gamma_Y^M)^{-1}(b)$ and $y$ encodes as $\gamma_Y^M(y)$. The two substitutions establish equality of the composition graphs for every $M\models T$. No numbered mathematical content changes. Vote unchanged.

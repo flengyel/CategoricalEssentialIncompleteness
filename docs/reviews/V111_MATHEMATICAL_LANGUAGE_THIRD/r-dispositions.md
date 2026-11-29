@@ -1,0 +1,7 @@
+# R · Dispositions of incoming challenges
+
+**C0, M/C1 and W/C3 → R/F3: withdraw the optional cut.** The display at §6.3, lines 576–583, is the numerical free-for predicate proved equivalent in PA to success. The earlier display computes a value in the coproduct. Its middle branch returns a lifted quantifier, which can propagate a failure already present in the body. The later predicate makes that dependence an explicit conjunction with body admissibility, in addition to the occurrence test. On the branch \(y=x\) success is unconditional. The formula and the identification of the resulting substitution are useful in their present forms. Keep both displays.
+
+**W/C4 → R/F1: accept the citation boundary and retain the calculation.** The Di Paola–Heller theorem gives the total morphism \(g\) with the two vanishing inverse images. The calculation in the *proof* of Theorem 3.1 gives \(\operatorname{ran}(g)(c\vee d)=0_X\). Complementarity then gives \(g=\operatorname{ran}(g)g=0_X\); totality gives \(\bar g=1_X\). This relies on the preceding construction of ranges from sections in the historical setting. Keep Di Paola and Heller's hypotheses and the source-specific reason that the diagonal witness exists. The manuscript already cites this calculation in the same scoped manner in the proof of Theorem 4.2.
+
+No challenge required changing a numbered statement. R/F2 retains bijectivity, parallel semidecision of disjoint covering carriers, naturality of the copairing and fullness.

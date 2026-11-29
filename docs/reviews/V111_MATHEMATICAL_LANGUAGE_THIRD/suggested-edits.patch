@@ -1,0 +1,270 @@
+diff --git a/manuscript/latex/appendices/a-syntax-and-theories.tex b/manuscript/latex/appendices/a-syntax-and-theories.tex
+--- a/manuscript/latex/appendices/a-syntax-and-theories.tex
++++ b/manuscript/latex/appendices/a-syntax-and-theories.tex
+@@ -448,8 +448,8 @@
+ represents the second summand, its inclusion in $\pi^*\Adm$ induces
+ $\widetilde\pi:Z\to\Adm$ with $i_{\Adm}\widetilde\pi=\pi i$.
+ The result on $Z$ is $\forall\langle y\circ i,a_F\widetilde\pi\rangle$.
+-Thus quantification binds its named variable and prevents capture
+-of free occurrences of the replacement term.
++When $y\ne x$, the test $\chi_{\forall}$ rejects the substitution
++if $x$ occurs free in $\varphi$ and $y$ occurs in $t$.
+
+ Write $\varphi[x:=t]$ for the value of $a_F$ on $\Adm$, and $u[x:=t]$ for
+ $a_T(u,x,t)$. Define
+@@ -815,10 +815,9 @@
+ negative supports. Any $K$ satisfying the combined test satisfies
+ both premise tests. Boolean implication then makes the conclusion
+ true. The characterization of $Q$ proves that all these operations
+-factor through it. Initiality of the derivation algebra in
+-$\mathcal D/\Phi_X$ now assigns supports $(P_d,N_d)$ to each
+-derivation $d$, with $(\varphi,P_d,N_d)$ in $Q$ for its conclusion
+-$\varphi$.
++factor through it. The unique algebra morphism from the initial derivation algebra to $Q$
++over $\Phi_X$ preserves conclusions. Its composites with the two list
++projections assign the supports $(P_d,N_d)$ to every generalized derivation $d$.
+
+ Suppose two derivations over a parameter object $W$ conclude a
+ sentence and its negation. Take $K=i_aP_d+\!+i_aP_e$ for these
+diff --git a/manuscript/latex/appendices/e-reading-lean-proofs.tex b/manuscript/latex/appendices/e-reading-lean-proofs.tex
+--- a/manuscript/latex/appendices/e-reading-lean-proofs.tex
++++ b/manuscript/latex/appendices/e-reading-lean-proofs.tex
+@@ -39,8 +39,9 @@
+ in $P$ and each propositional atom to the closed sentence assigned by $f$.
+ Substitution fixes these sentences.
+ Induction on formulas shows that the interpretation commutes with
+-admissible substitution. The inequalities
+-put the translated axioms in $T$. Closure under deduction gives
++admissible substitution. By the two inequalities, the restriction of
++$f$ to $a$ and the restriction of $\nu_P f$ to $b$ both factor through
++$T\hookrightarrow S_P$. Closure under deduction gives
+ $\widehat f_!T_{a,b}\leq T$.
+
+ In \texttt{homEquiv}, extending the restriction of $\sigma$ recovers
+@@ -217,11 +218,12 @@
+ $\alpha(x)$ asserts that the diagonal computation at $x$ has an even output.
+
+ Suppose $\Gamma_e$ is consistent. If it proves $\alpha(\underline{n})$,
+-the proof search selects the odd summand at $(e,n)$. The diagonal
+-identity puts $n$ in the odd diagonal domain, whence
+-$\PA\vdash\neg\alpha(\underline{n})$. If $\Gamma_e$ proves
+-$\neg\alpha(\underline{n})$, the even summand gives
+-$\PA\vdash\alpha(\underline{n})$. Both alternatives contradict consistency
++the proof search selects the odd summand at $(e,n)$. Apply $F_{\N}$ to
++$\tau_{\PA}(g\times1_\omega)=\zeta^{-1}\ell$ and evaluate at $(e,n)$.
++Since $F_{\N}(g)(e)=n$, program $n$ on input $n$ has odd output.
++Hence $\PA\vdash\neg\alpha(\underline{n})$.
++If $\Gamma_e$ proves $\neg\alpha(\underline{n})$, the same identity gives
++an even output, so $\PA\vdash\alpha(\underline{n})$. Both alternatives contradict consistency
+ because $\Gamma_e$ extends $\PA$.\footnote{\CEIproof{CategoricalEssentialIncompleteness/V46ArithmeticUniformIndependent}{L116-L128}{The diagonal output and the sentence code}
+ and \CEIproof{CategoricalEssentialIncompleteness/V46ArithmeticUniformIndependent}{L184-L218}{the two excluded derivations and the uniform morphism}.}
+
+diff --git a/manuscript/latex/sections/02-categorical-preliminaries.tex b/manuscript/latex/sections/02-categorical-preliminaries.tex
+--- a/manuscript/latex/sections/02-categorical-preliminaries.tex
++++ b/manuscript/latex/sections/02-categorical-preliminaries.tex
+@@ -198,8 +198,8 @@
+ A \emph{section} of $p$ is a morphism $s:Y\rightharpoonup X$
+ with $ps=\bar s$ and $psp=p$.
+ \emph{Weak choice} means that every partial monomorphism has such
+-a section. For partial functions, this is the existence of the
+-partial inverse of an injection on its domain.
++a section. In $\Pfn$, a partial monomorphism $p$ is injective on its domain of
++definition. Its inverse on $\im(p)$ is such a section.
+
+ \subsection{Recursion categories}
+
+diff --git a/manuscript/latex/sections/03-sections-and-inseparability.tex b/manuscript/latex/sections/03-sections-and-inseparability.tex
+--- a/manuscript/latex/sections/03-sections-and-inseparability.tex
++++ b/manuscript/latex/sections/03-sections-and-inseparability.tex
+@@ -70,7 +70,7 @@
+ For $i=0,1$, let $\varepsilon_i$ and $\varepsilon_i'$ be the $i$th summand
+ idempotents on $U+U$ and $FU+FU$, respectively. The coproduct comparison
+ satisfies $F(\varepsilon_i)\chi_{U,U}=\chi_{U,U}\varepsilon_i'$, so
+-$F(a_i)=H^*\varepsilon_i'$. Pullback along $E$ gives
++$F(a_i)=H^*\varepsilon_i'$. Applying $E^*$ and using $HE=sE$ gives
+ $E^*F(a_i)=(HE)^*\varepsilon_i'=(sE)^*\varepsilon_i'$.
+ The two prescribed inverse images under $s$ give
+ \[
+@@ -184,7 +184,8 @@
+ \end{proof}
+
+ Appendix~\ref{app:lifting-counterexample} gives a faithful range functor
+-and a complementary separator on $FU$ whose conditional has no lift along $F$.
++$F$ and complementary restriction idempotents $P,N$ on $FU$ separating
++$F(a_0),F(a_1)$. No conditional for $N,P$ lifts along $F$.
+
+ \subsection{Di Paola and Heller's diagonal theorem}
+ \label{subsec:di-paola-heller-diagonal}
+@@ -210,11 +211,10 @@
+ pair $c,d$ separated these inverse images, Di Paola and Heller's diagonal
+ argument would give a total
+ $g:X\to X$ with $g^*c=g^*d=0_X$
+-\cite[pp.~625--626, Theorem~8.15]{DPH}. Then $cg=dg=0_X$, and range
+-agreement gives $c\ran(g)=d\ran(g)=0_X$. Since restriction idempotents
+-commute, $\ran(g)[c,d]=0$ for the copairing $[c,d]:X+X\rightharpoonup X$.
+-Now $\ran[c,d]=c\vee d=1_X$, so range agreement gives $\ran(g)=0_X$.
+-Hence $g=0_X$, and totality gives $1_X=\bar g=0_X$. The two diagonal
++\cite[pp.~625--626, Theorem~8.15]{DPH}. The range calculation in the
++proof of Theorem~\ref{thm:comparison}, applied to $g,c,d$, gives
++$\ran(g)(c\vee d)=0_X$. Since $c\vee d=1_X$, we have $\ran(g)=0_X$,
++hence $g=\ran(g)g=0_X$. Totality gives $1_X=\bar g=0_X$. The two diagonal
+ domains are therefore inseparable when $1_X\ne0_X$.
+ In Theorem~\ref{thm:comparison}, the lift of the conditional makes the
+ inverse images of $P,N$ along $Fg$ vanish. The same range argument
+diff --git a/manuscript/latex/sections/04-miller-sequences.tex b/manuscript/latex/sections/04-miller-sequences.tex
+--- a/manuscript/latex/sections/04-miller-sequences.tex
++++ b/manuscript/latex/sections/04-miller-sequences.tex
+@@ -448,11 +448,12 @@
+ Since equality on $V=\N$ is decidable, the occurrence-list and
+ substitution recursions of Proposition~\ref{prop:categorical-substitution}
+ compute the sentence predicate and the free-for test on these codes.
+-Both tests are recursive. For derivations from an axiom subobject,
+-checking the rule instances and testing the nonlogical axiom leaves
+-gives a semidecision uniform in the representation of $a$. Testing the
+-source carrier before either conversion gives its representing program
+-exactly that halting domain.
++Both tests are recursive. To semidecide membership in the derivation carrier, check the rule
++instances and semidecide axiom membership at each nonlogical leaf.
++A single oracle program performs these tests from every representation of
++$a$. For either
++conversion, first semidecide membership in its source carrier, so that
++its program halts exactly on that carrier.
+ \end{proof}
+
+ \begin{lemma}\label{lem:miller-parameterized-deduction}
+@@ -492,7 +493,7 @@
+ The list criterion in $\mathcal D_a/P$ gives the initial derivation
+ algebra over $P\times\mathsf{Fm}$ and its preservation by change of
+ parameter. At a nonlogical axiom leaf with parameter $w$ and sentence
+-$\varphi$, the numerical test is $(w,\varphi)\in A$.
++$\varphi$, run the semidecision for $(w,\varphi)\in A$.
+ \end{proof}
+
+ Consider the language of ordered fields with additional constants
+diff --git a/manuscript/latex/sections/05-syntactic-recursion-category.tex b/manuscript/latex/sections/05-syntactic-recursion-category.tex
+--- a/manuscript/latex/sections/05-syntactic-recursion-category.tex
++++ b/manuscript/latex/sections/05-syntactic-recursion-category.tex
+@@ -155,10 +155,10 @@
+ naturals and Kuratowski ordered pairs. Each $|X|$ is infinite, by
+ the bijection $\gamma_X$. The element $0=\varnothing$ belongs to
+ $\N$ and is no ordered pair, so $\N$ is neither a product nor a
+-tagged union of these sets. The second projection of $A\times B$
+-is the infinite set $B$, whereas that of $A\amalg B$ is $\{0,1\}$.
+-The two projections recover the factors of a product, and the two
+-tag fibers recover the summands of a tagged union. Induction
++tagged union of these sets. The set of second coordinates is $B$ for $A\times B$ and
++$\{0,1\}$ for $A\amalg B$. Since $B$ is infinite, these sets differ.
++The sets of first and second coordinates recover the factors of a product.
++The first coordinates in each tag fiber recover the summands of a tagged union. Induction
+ therefore shows that $|X|=|Y|$ implies $X=Y$. In particular, each
+ object of the set presentation has a unique coding $\gamma_X$
+ given by the displayed recursion. There is a functor
+diff --git a/manuscript/latex/sections/05a-internal-syntax.tex b/manuscript/latex/sections/05a-internal-syntax.tex
+--- a/manuscript/latex/sections/05a-internal-syntax.tex
++++ b/manuscript/latex/sections/05a-internal-syntax.tex
+@@ -366,8 +366,9 @@
+ quantifier labels. In this application of Lemma~\ref{lem:st-finite-sigma1},
+ $L(x,\underline j)$ says that the primitive-recursive program reading the
+ constructor number of entry $x$ returns $j$.
+-The corresponding $D_j(x)$ tests the label of $x$ when the constructor
+-requires one and is identically true otherwise. The lemma gives
++For a constructor with a label, $D_j(x)$ asserts that the label
++of $x$ belongs to its specified carrier. For a constructor without
++a label, take $D_j(x)$ to be true. The lemma gives
+ $\Sigma_1$ formulas for membership in $\operatorname{Tm}$ and $\operatorname{Fm}$.
+ For example, let $w$ be a word whose parse tree has a relation
+ symbol $r$ of arity $k$ at its root and ordered term subtrees
+@@ -377,7 +378,7 @@
+   \operatorname{Fm}(w)\ \longleftrightarrow\
+   \mathsf{Rel}_k(r)\land\bigwedge_{j=1}^k\operatorname{Tm}(t_j).
+ \]
+-Indeed, the label test at the root is $\mathsf{Rel}_k(r)$, and every
++Indeed, the root label must satisfy $\mathsf{Rel}_k(r)$, and every
+ remaining label lies in exactly one of the term words $t_1,\ldots,t_k$.
+ The same argument gives the carrier equations for the other
+ constructors. Conversely, if the argument words parse with the required sorts, the
+diff --git a/manuscript/latex/sections/06-interpretation-in-models.tex b/manuscript/latex/sections/06-interpretation-in-models.tex
+--- a/manuscript/latex/sections/06-interpretation-in-models.tex
++++ b/manuscript/latex/sections/06-interpretation-in-models.tex
+@@ -40,10 +40,10 @@
+ \begin{proof}
+ Since $\PA$ proves that $G_e$ is functional, its interpretation in
+ $M$ is the graph of a partial function. Equation \eqref{eq:uniform} makes the assignment
+-independent of the representative. Equation \eqref{eq:composition},
+-interpreted in $M$, quantifies over an intermediate arithmetic code.
+-The bijection $\gamma_Y^M$ converts that code into the intermediate
+-element of $Y_M$, proving preservation of composition. The identity
++independent of the representative. In the interpretation of \eqref{eq:composition}
++in $M$, the intermediate code $b\in|M|$ represents
++$y=(\gamma_Y^M)^{-1}(b)\in Y_M$. Conversely, an intermediate
++element $y$ gives the code $b=\gamma_Y^M(y)$. This proves preservation of composition. The identity
+ graph gives the identity function on $X_M$.
+
+ For $[e]_T:X\rightharpoonup Y$, the domain of definition of $F_M([e]_T)$ is
+diff --git a/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex b/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex
+--- a/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex
++++ b/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex
+@@ -176,10 +176,8 @@
+
+ In a model where $C,C'$ are disjoint, $R$ is functional. If
+ $M\models R(x,z)$, then $M\models C(x)\lor C'(x)$.
+-The displayed equivalence supplies an output $z'$ of the interpreted program.
+-The implication
+-gives $M\models R(x,z')$, so $z'=z$. Thus the interpreted graph
+-is $R$. Decoding the even and odd outputs gives the
++Choose $z'$ with $M\models G_{a_R}(x,z')$. Then $M\models R(x,z')$,
++so functionality of $R$ gives $z'=z$. Thus the interpreted graph is $R$. Decoding the even and odd outputs gives the
+ two inverse-image equations.
+ \end{proof}
+
+diff --git a/manuscript/latex/sections/08a-uniform-theories.tex b/manuscript/latex/sections/08a-uniform-theories.tex
+--- a/manuscript/latex/sections/08a-uniform-theories.tex
++++ b/manuscript/latex/sections/08a-uniform-theories.tex
+@@ -181,8 +181,12 @@
+ $g:(Y,y)\to(Y',y')$ in $\mathcal B/(E_{\ne e}\times\Fm)$,
+ its action on morphisms is represented by
+ $f+g:X+Y\to X'+Y'$ in $\mathcal B$.
+-The decomposition $Q\cong Q_e+Q_{\ne e}$ supplies the
+-equivalence isomorphisms.
++The pullback projections to $Q$ induce a copairing
++$Q_e+Q_{\ne e}\to Q$, the component of the natural isomorphism
++$\Psi_e\Xi_e\cong 1$. In the other direction, the injections
++of $X,Y$ into $X+Y$ identify them with the pullbacks of
++$[k_e^{\Fm}x,k_{\ne e}^{\Fm}y]$ along $k_e^{\Fm},k_{\ne e}^{\Fm}$,
++respectively, by extensivity. These identifications give $1\cong\Xi_e\Psi_e$.
+
+ Write $F_{\ne e}=E_{\ne e}\times\Fm$, and let
+ $\pi_E:F_E\to E$ be the product projection. For $n=0,1,2$,
+@@ -333,9 +337,10 @@
+ predicate for $m:\mathcal T\hookrightarrow E\times S$.
+ For each $e\in\N$, the fiber at $\epsilon_e$ is the image of
+ $c_e$ by Proposition~\ref{prop:arithmetic-theory-fibers}. Thus $\PA$ proves that for each sentence code $z$,
+-$\operatorname{Prov}(\underline e,z)$ is equivalent to $\operatorname{Prov}_e(z)$. The graph of $c$ takes values in $E\times S$,
+-and $c_e$ takes values in $S$, so PA proves that each
+-provability predicate implies $\operatorname{Sent}(z)$. Hence
++$\operatorname{Prov}(\underline e,z)$ is equivalent to $\operatorname{Prov}_e(z)$. The target support $D$ of $\gamma_c$ gives
++$\PA\vdash\forall u\,\forall z\,(\operatorname{Prov}(u,z)\to\operatorname{Sent}(z))$.
++For this fixed $e$, the target $S$ of $c_e$ likewise gives
++$\PA\vdash\forall z\,(\operatorname{Prov}_e(z)\to\operatorname{Sent}(z))$. Hence
+ \[
+  \PA\vdash\forall z\,
+    \bigl(\operatorname{Prov}(\underline e,z)
+diff --git a/manuscript/latex/sections/09-three-point-space.tex b/manuscript/latex/sections/09-three-point-space.tex
+--- a/manuscript/latex/sections/09-three-point-space.tex
++++ b/manuscript/latex/sections/09-three-point-space.tex
+@@ -159,13 +159,8 @@
+ $\chi_j:C_j+C'_j\to V_j$. Each inverse is
+ computable by running the membership searches for $C_j$ and $C'_j$ in
+ parallel and returning the element in the corresponding coproduct
+-summand. Naturality of $\chi$ gives
+-\[
+- r_i^{C+C'}\chi_0^{-1}=\chi_i^{-1}r_i^V:V_0\longrightarrow C_i+C'_i
+- \qquad(i=1,2).
+-\]
+-Thus these inverse components define $\chi^{-1}:V\to C+C'$ in
+-$\mathcal E$, proving that $\chi$ is an isomorphism.
++summand. Since $\chi$ is natural, these component inverses define
++$\chi^{-1}:V\to C+C'$ in $\mathcal E$.
+ For the injections $i_0,i_1:V\to V+V$, define
+ $\ell_e=[i_1\mathrm{in}_C,i_0\mathrm{in}_{C'}]\chi^{-1}:V\to V+V$.
+ It satisfies $\ell_e e=i_1e$ and $\ell_e e'=i_0e'$ and belongs to
