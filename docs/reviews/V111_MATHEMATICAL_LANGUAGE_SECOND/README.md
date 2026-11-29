@@ -4,6 +4,8 @@
 
 The review covers the abstract, Preface, Table 1, Sections 1–10, all five appendices, and the recursive TeX inputs at `cb3bd9ed4642ed1995894284f02730d7e486d4da`. The [outline](outline.md) records the existing order and the purpose of each part. All three readers consulted Knuth, Larrabee and Roberts independently and compared proposed changes against the source and PDF. Page references below identify the published manuscript examined by the panel. [Assignments](assignment.md) · [File manifest](SHA256SUMS) · [First-review dispositions and residual suggestions](prior-index.md)
 
+The author approved the complete patch. The revised v111 contains all 26 hunks in nine TeX files. The PDF built independently from its source archive matches the panel’s trial byte for byte. [Published edition](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-language2-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) · [Build comparison](galley.json)
+
 ## Changes in the proposed patch
 
 | Published passage | Recommendation and reason |
@@ -39,6 +41,6 @@ All three voted **no** on whether any recommended wording changes the mathematic
 
 The [patch](suggested-edits.patch) applies to the reviewed commit. A separate copy compiled with all **82** named statement environments byte-identical to the originals across the **26** TeX inputs. The trial retains 109 pages, all 172 label numbers, 47 cited bibliography entries and 89 bookmarks. The five changes in source cross-references replace repeated or indirect references with the specific results used. The trial PDF has 792 internal link annotations, one more than the published PDF. The 72 external link annotations are unchanged in number. The TeX log has no warnings or overfull boxes and retains the original single underfull box.
 
-Page numbers move for 46 labels. In particular, Lemma 6.8 begins on p. 40 and Proposition 10.2 on p. 75 in the trial. Equation (8) stays on p. 41. The current v111 handoff still describes the published manuscript. A future application of the proposed edits needs the new handoff locators. [Build comparison](trial-check.json) · [Mathematical check of the trial](trial-math.md) · [Writing check of the trial](trial-writing.md)
+Page numbers move for 46 labels. In particular, Lemma 6.8 begins on p. 40 and Proposition 10.2 on p. 75 in the trial. Equation (8) stays on p. 41. The [current handoff](../../CODEX_MANUSCRIPT_V111_HANDOFF.md) gives the locators for the applied revision. [Build comparison](trial-check.json) · [Mathematical check of the trial](trial-math.md) · [Writing check of the trial](trial-writing.md)
 
-This record is a review of mathematical prose. The source, PDF, metadata and proof of the published edition continue to refer to the manuscript at the reviewed commit. Lean, Comparator and Palomar submission remain suspended.
+This record is a review of mathematical prose. The original reports and the trial comparison refer to the commit named at the start of this record. Lean, Comparator and Palomar submission remain suspended.

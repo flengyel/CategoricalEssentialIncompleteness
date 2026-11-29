@@ -196,9 +196,7 @@ For $j\in\{0,1,2\}$, component evaluation defines
  E_j(Y\xleftarrow{\mathrm{in}_D}D\xrightarrow{f}Z)
    =(Y_j\xleftarrow{(\mathrm{in}_D)_j}D_j\xrightarrow{f_j}Z_j).
 \end{equation}
-For the Turing morphism $\tau:V\times V\rightharpoonup V$ of
-Theorem~\ref{thm:fork-turing}, write
-$\tau_j=E_j(\tau):V_j\times V_j\rightharpoonup V_j$.
+Write $\tau_j=E_j(\tau):V_j\times V_j\rightharpoonup V_j$ for $j=0,1,2$.
 
 \begin{proposition}\label{prop:endpoint}
 The covariant functors $E_j$ preserve restrictions, zeros, ranges,
@@ -213,9 +211,11 @@ in $\mathcal K_{\mathrm{rec}}$.
 Component evaluation preserves identities, monomorphisms, and
 pullbacks in the total categories. Consequently \eqref{eq:endpoint-functor}
 is independent of the representative span and preserves partial-map
-composition. The stated operations are represented componentwise by
-partial identities, empty sets, images, products, disjoint unions, and
-finite unions, respectively.
+composition. At each vertex, restriction and range are the partial identities on the
+domain of definition and the image, respectively. A zero morphism has
+empty domain of definition. Products and coproducts are computed by
+products and disjoint unions of the components. A finite join of
+restriction idempotents is the partial identity on the union of their domains of definition.
 
 Use the recursive bijection $\operatorname{encode}_2:\N^2\to\N$,
 its inverse $\operatorname{decode}_2:\N\to\N^2$, and the acceptable numbering
@@ -240,24 +240,18 @@ For $Y\in\mathcal E$ and $y\in Y_i$, let $p_y:H_i\to Y$ be the total morphism
 whose component at $i$ sends $*$ to $y$. Every total morphism
 $H_i\to Y$ has this form for a unique $y\in Y_i$. A partial
 morphism from $H_i$ is either total or zero, since $H_i$ has
-two restriction idempotents. Postcomposition therefore defines
-$\Phi_i:\mathcal A\to\Pfn$. For a partial morphism $f:Y\rightharpoonup Z$
-and a total morphism $p:H_i\to Y$, set
+two restriction idempotents. For a partial morphism $f:Y\rightharpoonup Z$
+and a total morphism $p:H_i\to Y$, define
 \[
  \Phi_i(Y)=\operatorname{Tot}(\mathcal A)(H_i,Y),\qquad
  \Phi_i(f)(p)=fp\quad\hbox{when }fp\hbox{ is total}.
 \]
-For $f:Y\rightharpoonup Z$, $g:Z\rightharpoonup W$ and
-$p\in\Phi_i(Y)$, if $fp=0$, then $gfp=0$. If $fp$ is total,
-$\Phi_i(g)$ is defined at $fp$ exactly when $gfp$ is total,
-and then its value is $gfp$. Thus $\Phi_i(gf)=\Phi_i(g)\Phi_i(f)$.
-Also $\Phi_i(1_Y)(p)=p$.
 Let $\lvert-\rvert:\mathcal K_{\mathrm{rec}}\to\Pfn$ send a numerical object to its
-carrier and a partial recursive morphism to its underlying partial
-function. The bijections $p_y\mapsto y$ give a natural isomorphism
-$\Phi_i\cong\lvert-\rvert\circ E_i$.
-Indeed, $fp_y=p_{E_i(f)(y)}$ when $E_i(f)(y)$ is defined, and $fp_y=0$
-otherwise.
+carrier and a morphism to its underlying partial function.
+If $E_i(f)(y)$ is defined, then $fp_y=p_{E_i(f)(y)}$. Otherwise $fp_y=0$.
+The bijections $p_y\mapsto y$ thus identify the displayed assignments with
+$\lvert-\rvert\circ E_i$, so $\Phi_i:\mathcal A\to\Pfn$ is a functor and
+$\Phi_i\cong\lvert-\rvert\circ E_i$ naturally.
 For a restriction idempotent $e$ on $Y$, put
 \begin{equation}\label{eq:probe-domain}
  |e|_i:=\{y\in Y_i:ep_y=p_y\}
@@ -595,8 +589,10 @@ the same language with a computably enumerable axiom set is incomplete.
 \end{corollary}
 \begin{proof}
 Let $U\subseteq S_i$ be the deductive closure of such an axiom set.
-The finite proof calculus makes $U$ computably enumerable, and
-$U$ contains $(D_{t_{\mathrm p}})_i$.
+Enumerate finite derivations from the given c.e.\ axioms and the
+logical axiom schemes by dovetailing the axiom tests and checking
+modus ponens. Their conclusions enumerate $U$, which contains
+$(D_{t_{\mathrm p}})_i$.
 Set $T_i=U$ and $T_j=(D_{t_{\mathrm p}})_j$ for $j\ne i$.
 This family is consistent. Since $D_{t_{\mathrm p}}$ is a subfunctor and
 $T_i$ contains its $i$th component, the family is compatible.
@@ -646,10 +642,10 @@ Appendix~\ref{app:first-order-derivations} with their parameters
 in $Z$, and include $\Gamma$ in the nullary rule object.
 The list criterion gives the initial derivation algebra over
 $Z\times F_D$, preserved by change of parameter.
-At component $j$, its codes are recognized by checking tree shape,
-rule instances and premise matching, semideciding membership of each
-atom label in $D_j$, and testing $(z,\varphi)\in\Gamma_j$ at each
-nonlogical axiom leaf. The transitions of $D$ relabel the atoms,
+At component $j$, check tree shape, rule instances and premise matching.
+Semidecide membership of each atom label in $D_j$ and of
+$(z,\varphi)$ in $\Gamma_j$ at each nonlogical axiom leaf.
+Together these checks semidecide membership in the derivation object. The transitions of $D$ relabel the atoms,
 and the inclusions $\Gamma_j\subseteq Z_j\times(S_D)_j$ form a
 subfunctor, so relabeling preserves the axiom leaves.
 \end{proof}
@@ -701,8 +697,8 @@ $r s_{\mathrm f}\mathrm{in}_{\mathrm p}=1_S$. Induction on formulas gives
 whenever the substitution is admissible.
 
 The subobject $r^*T_{\mathrm p}$ contains the generating positive
-and negative atoms. It is closed under modus ponens, and erasing
-quantification makes it closed under generalization. The first
+and negative atoms. It is closed under modus ponens. Since $r(\forall x\,\varphi)=r(\varphi)$,
+it is also closed under generalization. The first
 three logical schemes are sent to the corresponding
 propositional schemes. For formula parameters $\varphi,\psi$, put
 $\alpha=r(\varphi)$ and $\beta=r(\psi)$. The images of the remaining four schemes are
@@ -745,16 +741,12 @@ $k\nu_{\mathrm f}=\nu k$, and hence
  \le k^*(T_{\mathrm p}\wedge\nu^*T_{\mathrm p})=\bot .
 \]
 
-Let $U\hookrightarrow S_{\mathrm f}$ be a consistent closed extension of
-$T_{\mathrm f}$. The positive and negative axioms give
-\[
- A\leq \theta_{\mathrm f}^{*}U,\qquad
- B\leq \theta_{\mathrm f}^{*}\nu_{\mathrm f}^{*}U .
-\]
-If $U$ were complete, $U$ and $\nu_{\mathrm f}^{*}U$ would be
-complementary. Their inverse images under $\theta_{\mathrm f}$
-would separate $A$ and $B$, contrary to their inseparability.
-This is Corollary~\ref{cor:domain-incompleteness} in $\mathcal A$.
+With variable object $N_\Delta$ and atom object $V$, the signed theory
+generated by $A,B$ is $T_{\mathrm f}$. The preceding calculation proves
+its consistency. Since $A,B$ are inseparable in $\mathcal A$ by
+Section~\ref{subsec:fork-propositional-theories},
+Corollary~\ref{cor:signed-first-order-incompleteness} gives essential
+incompleteness of $T_{\mathrm f}$ in $\mathcal A$.
 
 For the endpoint assertion, let $U_i$ be the deductive closure
 of a consistent c.e.\ set of first-order axioms, and suppose

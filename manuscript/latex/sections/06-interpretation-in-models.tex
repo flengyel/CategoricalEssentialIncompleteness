@@ -352,9 +352,15 @@ For a set $X$, let
  (x_i)\sim_{\mathcal U}(y_i)
  \Longleftrightarrow\{i:x_i=y_i\}\in\mathcal U.
 \]
-Here $X^I$ is the set of functions from $I$ to $X$. For a
+For a
 function $f:X\to Y$, put
 $\operatorname{Ult}_{\mathcal U}(f)[x_i]=[f(x_i)]$.
+
+For $A\subseteq X$, a class $[x_i]$ has a representative in $A^I$
+precisely when $I_A=\{i:x_i\in A\}$ belongs to $\mathcal U$.
+Such a representative agrees with $(x_i)$ on a member of $\mathcal U$
+contained in $I_A$. Conversely, if $I_A\in\mathcal U$, take
+$j\in I_A$ and replace each entry outside $I_A$ by $x_j$.
 
 \begin{lemma}\label{lem:ultrapower-regular}
 For a proper ultrafilter $\mathcal U$ on a nonempty set $I$, the
@@ -368,27 +374,23 @@ $\operatorname{Ult}_{\mathcal U}(X\times Y)\cong\operatorname{Ult}_{\mathcal U}(
 Let $E\hookrightarrow X$ be the equalizer of $f,g:X\to Y$.
 An element $[x_i]\in\operatorname{Ult}_{\mathcal U}(X)$ equalizes
 $\operatorname{Ult}_{\mathcal U}(f)$ and $\operatorname{Ult}_{\mathcal U}(g)$ precisely when
-$I_0=\{i:x_i\in E\}$ belongs to $\mathcal U$. In that case
-$I_0$ is nonempty, so choose $e\in E$ and replace $x_i$ by $e$
-outside $I_0$. This gives a representative in $E^I$. Conversely,
-every representative in $E^I$ equalizes the two functions.
+$\{i:f(x_i)=g(x_i)\}$ belongs to $\mathcal U$. This set is $I_E$,
+so the condition is equivalent to $[x_i]$ having a representative in $E^I$.
 The induced map from $\operatorname{Ult}_{\mathcal U}(E)$ is injective by the
 definition of $\sim_{\mathcal U}$. Hence equalizers, and
 therefore finite limits, are preserved.
 
-For a family in $X\amalg Y$, exactly one of the sets of indices
-at which its value lies in the first or second coproduct summand
-belongs to $\mathcal U$. Keep the values of the family on this set and
-fill the remaining coordinates with a fixed element of the same summand.
-The summand is nonempty because
-the retained set is nonempty. This proves surjectivity of
+For $(z_i)\in(X\amalg Y)^I$, the sets of indices with $z_i$ in the
+first and second summands are complementary. Exactly one belongs to
+$\mathcal U$, so $[z_i]$ has a representative with all entries in that
+summand. This proves surjectivity of
 \[
  \operatorname{Ult}_{\mathcal U}(X)\amalg\operatorname{Ult}_{\mathcal U}(Y)
        \longrightarrow\operatorname{Ult}_{\mathcal U}(X\amalg Y).
 \]
-The two summands are disjoint, and equality within either summand
-is given by $\sim_{\mathcal U}$. Thus this
-map is bijective. Finally, every surjection of sets has a section,
+Representatives in opposite summands agree at no index. Within either
+summand equality is given by $\sim_{\mathcal U}$, so this map is injective.
+Finally, every surjection of sets has a section,
 so its image under $\operatorname{Ult}_{\mathcal U}$ is surjective. Since $\operatorname{Ult}_{\mathcal U}$ preserves finite limits, it also preserves
 monomorphisms. It therefore takes the image factorization of a function
 to the image factorization of its ultrapower.
@@ -413,12 +415,11 @@ On a predicate object $J_{\PA}(C)$ it is the map
 \end{equation}
 \end{lemma}
 \begin{proof}
-By \L o\'s's theorem, $\eta_{J_{\PA}(C)}$ is well defined and
-injective. If $a=[a_i]\in C(M)$, then
-$I_0=\{i:\N\models C(a_i)\}$ belongs to $\mathcal U$.
-Choose $c\in C(\N)$ from one coordinate in $I_0$, and replace
-$a_i$ by $c$ outside $I_0$. The resulting family belongs to
-$C(\N)^I$ and represents $a$, proving surjectivity.
+By \L o\'s's theorem, $[a_i]\in C(M)$ exactly when
+$\{i:a_i\in C(\N)\}\in\mathcal U$. By the criterion for subsets,
+this is equivalent to having a representative in $C(\N)^I$.
+Thus $\eta_{J_{\PA}(C)}$ is well defined and surjective.
+The definition of $\sim_{\mathcal U}$ gives injectivity.
 
 Let $f:C\to D$ in $\mathcal P_{\PA}$ have graph $R(x,y)$. Write
 $f_{\N}:C(\N)\to D(\N)$ and $f_M:C(M)\to D(M)$ for the functions
@@ -504,27 +505,23 @@ again has empty carrier. Naturality for $\nu$, together with
 the isomorphism $\eta_S$, identifies this limit with the
 intersection of $\iota_{K,\mathcal U}$ with $(\mathcal G_M\nu)^*\iota_{K,\mathcal U}$.
 
-The factorization places the regular image of $\mathcal G_Mc_{A,S}$
-inside $\iota_{K,\mathcal U}$. Proposition~\ref{prop:model-total-regular}
-identifies this image with the interpreted theorem subobject;
-Proposition~\ref{prop:interpreted-theory} identifies its partial
-identity with $\widehat F_M(t_A)$. Taking inverse images along
+The factorization gives
+$\im(\mathcal G_Mc_{A,S})\subseteq\im(\iota_{K,\mathcal U})$.
+By Proposition~\ref{prop:model-total-regular} the left-hand side is the
+interpreted theorem subobject. Its partial identity is $\widehat F_M(t_A)$
+by Proposition~\ref{prop:interpreted-theory}. Taking inverse images along
 $\mathcal G_M\nu$ and using the preceding disjointness proves both
 conclusions.
 \end{proof}
 
 For $s\in \mathcal G_MS$, choose a family $(s_i)_{i\in I}$ in
-$\mathcal G_{\N}S$ such that $s=\eta_S([s_i])$.
-Then
+$\mathcal G_{\N}S$ such that $s=\eta_S([s_i])$. Applying the criterion
+for subsets to $\operatorname{Th}(K)\subseteq\mathcal G_{\N}S$ gives
 \[
  s\in\im(\iota_{K,\mathcal U})
  \quad\Longleftrightarrow\quad
  \{i:K\models\varphi_{s_i}\}\in\mathcal U.
 \]
-If $\{i:K\models\varphi_{s_i}\}\in\mathcal U$, this set is
-nonempty. Replace the other coordinates by a member of $\operatorname{Th}(K)$ to
-obtain a representative in $\operatorname{Th}(K)^I$. Conversely, a representative
-in $\operatorname{Th}(K)^I$ makes the displayed set belong to $\mathcal U$.
 Two representatives of $s$ agree on a set in $\mathcal U$,
 so the criterion is independent of the family. In particular, the
 map $\delta_S:\mathcal G_{\N}S\to \mathcal G_MS$, $t\mapsto\eta_S([(t)_{i\in I}])$,

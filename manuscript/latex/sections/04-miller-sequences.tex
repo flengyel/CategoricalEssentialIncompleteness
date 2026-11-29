@@ -148,9 +148,8 @@ summands give the restriction
 products and coproducts. For $f\in\mathcal E_a(X,Y)$, compute
 $\bar f$ at $x\in X$ by running a program for $f(x)$ and returning $x$
 if it halts. To compute $\ran(f)$ at $y\in Y$, dovetail the computations $f(x)$ over all coded inputs $x$ and
-return $y$ when one returns $y$. Although the discovered witness may
-depend on the representation, the returned value and the existence of a witness
-do not. Thus $\ran(f)$ belongs to $\mathcal E_a$; its leastness and
+return $y$ when one returns $y$. Different representations may yield different preimages in this search.
+For every representation it returns $y$ exactly when $y\in\im(f)$. Thus $\ran(f)$ belongs to $\mathcal E_a$; its leastness and
 agreement law follow from those of set-theoretic images.
 Dovetailing compatible computations gives their union;
 compatibility ensures that the output is independent of which
@@ -166,7 +165,8 @@ injective morphism $f$, the same preimage search returns the unique $x$
 with $f(x)=y$. Its output is consequently independent of the representation and
 gives the partial inverse. This proves weak choice.
 
-Lemma~\ref{lem:miller-unanimity} puts $\tau_a$ in $\mathcal E_a$.
+By Lemma~\ref{lem:miller-unanimity}, a single oracle program computes
+$\tau_a$ from every $p\in P_a$, so $\tau_a$ is a morphism of $\mathcal E_a$.
 Let $f:X\times\N\rightharpoonup\N$ have index $d$. The parameter
 theorem for oracle programs gives a total recursive map $s_d:\N\to\N$
 with
@@ -418,15 +418,9 @@ $m^\dagger:C\rightharpoonup B$, defined on $m(B)$, with
 \[
  m^\dagger m=1_B,\qquad mm^\dagger=1_{m(B)}.
 \]
-Thus a span $C\xleftarrow{m}B\xrightarrow{g}D$ represents the partial morphism
-$gm^\dagger:C\rightharpoonup D$. Conversely, a partial morphism
-$u:C\rightharpoonup D$ is represented by
-$C\hookleftarrow\operatorname{dom}(u)
-\xrightarrow{u|_{\operatorname{dom}(u)}}D$.
-For $v:D\rightharpoonup E$, the domain of $vu$ is the inverse image of $\operatorname{dom}(v)$
-under the total restriction of $u$ to $\operatorname{dom}(u)$.
-This is the pullback used to compose the spans. The two assignments
-therefore give the stated restriction equivalence.
+The construction at the beginning of Section~\ref{sec:theory-extensions}
+gives the stated restriction equivalence by sending a span
+$C\xleftarrow{m}B\xrightarrow{g}D$ to $gm^\dagger:C\rightharpoonup D$.
 
 For every carrier $X$ of $\mathcal D_a$, let $\List X$ consist of the
 codes of finite lists of elements of $X$. One oracle program checks the

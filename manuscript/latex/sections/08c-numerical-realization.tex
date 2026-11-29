@@ -156,9 +156,9 @@ cannot factor through a proper image monomorphism, so regular
 epimorphisms are exactly the surjections. For a surjection $q:C\to D$ and a morphism $g:B\to D$,
 the pullback projection $B\times_D C\to B$ is surjective. This proves regularity.
 
-Computable singleton maps distinguish any two elements of a carrier.
-Consequently a monomorphism $m:B\to C$ in $\mathcal C$ is
-injective; every injective morphism is monic. Enumerating $|B|$ and
+Each $b\in|B|$ defines a computable morphism $1\to B$ with value $b$.
+If $m:B\to C$ is monic and $m(b)=m(b')$, cancellation gives $b=b'$.
+Conversely, every injective morphism is monic. Enumerating $|B|$ and
 searching for a preimage computes the partial inverse of $m$ on
 $|m|(|B|)$. In numerical coordinates this gives
 \[

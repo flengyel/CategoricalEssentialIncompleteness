@@ -1,0 +1,312 @@
+{
+  "pdf": "58e56bf6052f77775d8e376e82126a615e73b9a70623de0b36a947f668065688",
+  "archive": "44b1c8a9529074ad38de9d02de842b0843d7d78aea116f02673b86ebff336fdb",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 172,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "lem:syntactic-derivation-initiality": [
+      41,
+      40
+    ],
+    "eq:syntactic-derivation-fold": [
+      42,
+      41
+    ],
+    "sec:models": [
+      43,
+      42
+    ],
+    "lem:ultrapower-regular": [
+      47,
+      46
+    ],
+    "thm:ultrapower-soundness": [
+      48,
+      47
+    ],
+    "prop:arithmetic-theory-fibers": [
+      53,
+      52
+    ],
+    "sec:numerical-incompleteness": [
+      62,
+      61
+    ],
+    "subsec:numerical-incompleteness": [
+      62,
+      61
+    ],
+    "cor:arithmetic-associated-categories": [
+      64,
+      63
+    ],
+    "eq:miller-property": [
+      65,
+      64
+    ],
+    "sec:miller-category": [
+      65,
+      64
+    ],
+    "lem:miller-unanimity": [
+      65,
+      64
+    ],
+    "prop:miller-category": [
+      66,
+      65
+    ],
+    "eq:miller-diagonal-pair": [
+      67,
+      66
+    ],
+    "sec:miller-cuts": [
+      67,
+      66
+    ],
+    "lem:miller-cut-reduction": [
+      67,
+      66
+    ],
+    "cor:miller-cuts-inseparable": [
+      68,
+      67
+    ],
+    "lem:miller-parameterized-deduction": [
+      70,
+      69
+    ],
+    "eq:universal-fork": [
+      73,
+      72
+    ],
+    "eq:probe-domain": [
+      75,
+      74
+    ],
+    "prop:fork-syntax-initial": [
+      76,
+      75
+    ],
+    "thm:cosheaf-observation": [
+      78,
+      77
+    ],
+    "subsec:fork-first-order": [
+      79,
+      78
+    ],
+    "prop:fork-first-order-realization": [
+      79,
+      78
+    ],
+    "app:syntax-theories": [
+      81,
+      80
+    ],
+    "app:fork-proofs": [
+      81,
+      80
+    ],
+    "par:initial-chain": [
+      84,
+      83
+    ],
+    "app:first-order-syntax": [
+      84,
+      83
+    ],
+    "app:substitution": [
+      86,
+      85
+    ],
+    "eq:quantifier-fold": [
+      86,
+      85
+    ],
+    "app:closed-subobjects": [
+      87,
+      86
+    ],
+    "thm:least-theorem-subobject": [
+      88,
+      87
+    ],
+    "thm:first-order-theory": [
+      89,
+      88
+    ],
+    "app:propositional-theories": [
+      90,
+      89
+    ],
+    "prop:fork-structure": [
+      93,
+      92
+    ],
+    "prop:fork-local": [
+      94,
+      93
+    ],
+    "lem:fork-frames": [
+      95,
+      94
+    ],
+    "eq:fork-turing-check": [
+      96,
+      95
+    ],
+    "prop:fork-recursion": [
+      97,
+      96
+    ],
+    "prop:fork-distinction": [
+      98,
+      97
+    ],
+    "prop:missing-lift": [
+      99,
+      98
+    ],
+    "app:faithful-family": [
+      101,
+      100
+    ],
+    "thm:faithful": [
+      101,
+      100
+    ],
+    "cor:pair": [
+      102,
+      101
+    ],
+    "eq:observation": [
+      103,
+      102
+    ],
+    "eq:faithful-observation": [
+      103,
+      102
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    2,
+    3,
+    23,
+    24,
+    25,
+    29,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "baseline": "7c23515fedbd8cf996f728cb30133c562482cf77",
+  "internal_links": 792,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 40,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 75,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "identical_named_statement_environments": 82,
+  "tex_files_match_review_trial": 26,
+  "review_trial_pdf_sha256": "58e56bf6052f77775d8e376e82126a615e73b9a70623de0b36a947f668065688",
+  "source_archive_reproduced": true,
+  "patch_sha256": "02547ed088e048cf46dea8042c277b319d05f23865faf5a193177b33160f9e6e"
+}

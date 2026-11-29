@@ -380,11 +380,10 @@ Let $\mathsf{Pair}_c(\mathcal D)$ have triples $(X,a,b)$ as
 objects, where $a\wedge b=0$ and $T_{a,b}$ is consistent. A
 morphism $f:(X,a,b)\to(Y,c,d)$ is a total $f:X\to Y$ satisfying
 $a\leq f^*c$ and $b\leq f^*d$.
-Let $\mathsf{FO}_V(\mathcal D)$ have pairs $(P,T)$ as objects,
-where $P$ has variable object $V$ and $T$ is a consistent
-sentence theory. A morphism $(P,T)\to(Q,U)$ is a logical
-translation $\sigma:P\to Q$ with $\sigma_!T\leq U$.
-We also call such a morphism a translation of $T$ into $U$.
+Let $\mathsf{FO}_V(\mathcal D)$ be the full subcategory of
+$\mathsf{Th}_V(\mathcal D)$ on the pairs $(P,T)$ with $T$ consistent.
+A morphism $(P,T)\to(Q,U)$, called a translation of $T$ into $U$,
+is a logical translation $\sigma:P\to Q$ with $\sigma_!T\leq U$.
 Define
 \[
  \Sigma_{\mathrm{FO}}(X,a,b)=(P_X,T_{a,b}),\qquad
@@ -577,7 +576,7 @@ of the substituted body, hence of $\varphi$. Every failure belongs to
 the first summand. Thus the subobject, with the full term carrier, is
 closed under the substitution algebra in the parameter slice.
 By initiality the substitution fold factors through the inclusion of this
-subalgebra in the parameter slice. On the success summand
+subalgebra. On the success summand
 $i_X:\Adm_X\hookrightarrow\Phi_X\times V\times\Tm_X$, with result
 $a_{F,X}:\Adm_X\to\Phi_X$, this gives $v a_{F,X}=v\pi_{\Phi_X}i_X$.
 Thus instantiation and

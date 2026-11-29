@@ -415,8 +415,8 @@ lists for every coefficient object. Apply the
 \hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
 to the constructors of $K$, with sorts for terms and formulas.
 
-The words defining $\Tm$ and $\Fm$ encode paths from the
-empty stack to the corresponding singleton. At each entry record the
+A word for a term or formula encodes a path from the empty stack
+to the one-entry stack containing its sort. At each entry record the
 constructor and the stack of sorts left after its premises are removed.
 Erasing those stacks from the resulting path recovers the word.
 Both operations are primitive recursive. Induction in $\PA$ on the word
@@ -447,9 +447,8 @@ The empty sequence and the operation of prepending an entry are
 primitive recursive, and $\mathrm{PA}$ proves their carrier
 conditions and the unique nil-or-cons decomposition.
 
-For an algebra in $\mathcal B_T/P$ on an arbitrary projection
-$\xi:X\to P$, its nil operation is a morphism $P\to X$ over
-$P$, and its cons operation has source
+Let $\xi:X\to P$ be the carrier of an algebra in $\mathcal B_T/P$.
+Its nil operation is a morphism $P\to X$ over $P$, and its cons operation has source
 $(P\times V)\times_P X$. For an input $(p,w)$ satisfying $P(p)$ and $\operatorname{List}_V(w)$,
 evaluate $w$ from its last entry to its first, starting with the nil
 value in the fiber over $p$. A finite sequence records these values and the
@@ -519,15 +518,11 @@ $\fail_{\Fm}:1\to1+\Fm$ and $\ok_{\Fm}:\Fm\to1+\Fm$ for the
 coproduct injections. The first summand represents inadmissible
 substitution. The second contains the substituted formulas.
 Negation uses $1_1+\neg:1+\Fm\to1+\Fm$.
-For implication, define
-$\widehat{\Rightarrow}:(1+\Fm)^2\to1+\Fm$ to restrict to
-$\ok_{\Fm}\mathord{\Rightarrow}$ on the $\Fm\times\Fm$ summand
-and to $\fail_{\Fm}$ composed with the unique morphism to $1$
-on each of the other three summands.
-For quantification, define
-$\widehat\forall:V\times(1+\Fm)\to1+\Fm$ to restrict to
-$\ok_{\Fm}\forall$ on $V\times\Fm$ and to $\fail_{\Fm}$ composed
-with the unique morphism to $1$ on $V\times1$.
+Define $\widehat{\Rightarrow}:(1+\Fm)^2\to1+\Fm$ on $\Fm\times\Fm$
+by $\ok_{\Fm}\mathord{\Rightarrow}$, and
+$\widehat\forall:V\times(1+\Fm)\to1+\Fm$ on $V\times\Fm$
+by $\ok_{\Fm}\forall$. On each remaining summand of either source,
+use the unique morphism to $1$ followed by $\fail_{\Fm}$.
 These are the morphisms used in Appendix~\ref{app:substitution}.
 At a term variable $v$, the result is $t$ if $v=x$ and is the
 original variable term otherwise. At a function symbol, apply the
