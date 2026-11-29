@@ -45,8 +45,8 @@ The subobject corresponding to $e$ is the isomorphism class of $m$
 over $X$ in $\mathcal D$. Assume that every monomorphism $m:A\hookrightarrow X$
 in $\mathcal D$ has a partial inverse $r:X\rightharpoonup A$ in $\mathscr C$,
 with $rm=1_A$ and $mr=\bar r$. Here $\bar r:X\rightharpoonup X$ is the
-restriction idempotent of $r$. Thus $e\mapsto[m]$ is an order isomorphism onto
-all subobjects of $X$ in $\mathcal D$ (Section~\ref{subsec:restriction-idempotents}).
+restriction idempotent of $r$. Thus $e\mapsto[m]$ is an order isomorphism from the restriction
+idempotents on $X$ in $\mathscr C$ onto the subobjects of $X$ in $\mathcal D$ (Section~\ref{subsec:restriction-idempotents}).
 We use the same letter for a restriction idempotent and its corresponding
 subobject.
 Assume also that $\mathcal D$ is regular with disjoint, pullback-stable
@@ -81,43 +81,49 @@ $T_{a,b}\hookrightarrow S_X$, the least sentence theory containing these axioms
 (Theorem~\ref{thm:first-order-reflection}).
 
 Let $S_Q$ be the sentence object of a presentation $Q$ and
-$\nu_Q:S_Q\to S_Q$ its negation. If $U\hookrightarrow S_Q$ is a theory,
-$U$ consists of its theorems and $\nu_Q^*U$ of its refutable sentences.
+$\nu_Q:S_Q\to S_Q$ its negation. If $T_Q\hookrightarrow S_Q$ is a theory,
+$T_Q$ consists of its theorems and $\nu_Q^*T_Q$ of its refutable sentences.
 Consistency means these subobjects are disjoint, and completeness means
 their join is the whole sentence object.
 A total assignment $f:X\to S_Q$ interprets each propositional atom of
 $P_X$ as a sentence of $Q$. For example, in an ordinary first-order
 language with a unary predicate $R$, an atom may be sent to
 $\forall v\,R(v)$. The assignment extends uniquely to a logical
-translation $\sigma:P_X\to Q$ with $\sigma_S\theta_X=f$. It translates
+translation $\sigma:P_X\to Q$ whose sentence component
+$\sigma_S:S_X\to S_Q$ satisfies $\sigma_S\theta_X=f$. The translation acts on
 all formulas of $P_X$, including those with free
 variables, and preserves equality, negation, implication and universal
 quantification. For consistent
-$T_{a,b}$ and $U$, this is a translation of theories exactly when
+$T_{a,b}$ and $T_Q$, the translation $\sigma$ carries $T_{a,b}$ into
+$T_Q$ exactly when
 \[
-                  a\le f^*U,\qquad b\le f^*(\nu_Q^*U).
+                  a\le f^*T_Q,\qquad b\le f^*(\nu_Q^*T_Q).
 \]
 Thus $(P_X,T_{a,b})$ with its atom constructor is initial among
 consistent theories equipped with an assignment on $X$ satisfying these
-two bounds. On pairs
-generating consistent theories, the construction is left adjoint to
-the functor taking $(Q,U)$ to $(S_Q,U,\nu_Q^*U)$
+two bounds. On disjoint pairs generating consistent theories, the functor
+$(X,a,b)\mapsto(P_X,T_{a,b})$ is left adjoint to the functor from
+consistent theories to disjoint pairs that takes $(Q,T_Q)$ to $(S_Q,T_Q,\nu_Q^*T_Q)$
 (Theorem~\ref{thm:free-first-order-adjunction}).
 
 Suppose $a,b$ are inseparable and $f$ satisfies these bounds. In any
 consistent closed extension
-$H\ge U$ in the same language, a pair of complementary subobjects
+$H\ge T_Q$ in the same language, a pair of complementary subobjects
 separating $H$ from $\nu_Q^*H$ would pull back along $f$ to a separator
 of $a,b$. Hence the theorem and refutation subobjects of $H$ are
 inseparable, and $H$ is incomplete
 (Corollary~\ref{cor:domain-incompleteness}). This gives a categorical
 form of Smullyan's strong-separation theorem
 \cite[Chapter~III, Theorem~23(b)]{Smullyan}.
-Taking $U=T_{a,b}$ and $f=\theta_X$ gives essential incompleteness of the consistent
+Taking $Q=P_X$, $T_Q=T_{a,b}$ and $f=\theta_X$ gives essential incompleteness of the consistent
 generated theory. Conversely, a separator of $a,b$ assigns truth values to the
 propositional atoms of $P_X$. The sentences true under the resulting Boolean
 valuation form a complete consistent extension of $T_{a,b}$
 (Corollary~\ref{cor:signed-first-order-incompleteness}).
+
+If $X$ has decidable equality, disjointness of $a$ and $b$
+implies consistency of $T_{a,b}$
+(Proposition~\ref{prop:finite-support-consistency}).
 
 \subsection{Inseparable pairs from diagonal computations}
 
@@ -126,11 +132,11 @@ idempotents? Each such pair yields an essentially incomplete theory by
 Corollary~\ref{cor:signed-first-order-incompleteness} if the theory it
 generates is consistent. A Turing morphism
 $\tau:U\times U\rightharpoonup U$ evaluates programs on arguments
-(Section~\ref{sec:preliminaries}). Fix an isomorphism $b:U\to U+U$.
+(Section~\ref{sec:preliminaries}). Fix an isomorphism $\zeta:U\to U+U$.
 Applying a program to itself and distinguishing the two output summands
-defines $h=b\tau\Delta_U$. Let $a_0,a_1$ be the inverse images under
+defines $h=\zeta\tau\Delta_U:U\rightharpoonup U+U$. Let $a_0,a_1$ be the inverse images under
 $h$ of the first and second summand idempotents. They are disjoint.
-A separator would be a pair of complementary restriction idempotents
+A separator of $a_0,a_1$ is a pair of complementary restriction idempotents
 $c,c'$ on $U$ with $a_0\le c$ and $a_1\le c'$.
 
 We test for a separator by interpreting the diagonal computation in
@@ -139,9 +145,10 @@ coproducts, that $\mathcal A$ is a restriction category with ranges,
 restriction zeros and binary restriction coproducts, and that
 $F:\mathscr R\to\mathcal A$ preserves these structures and restrictions.
 Let $P,N$ be disjoint restriction idempotents on $FU$ containing
-$F(a_0),F(a_1)$, respectively. Suppose a partial morphism
-$s:FU\rightharpoonup FU+FU$ has $N$ and $P$, in that order, as the inverse
-images of the summand idempotents. Suppose also that $s$ lifts to
+$F(a_0),F(a_1)$, respectively. A \emph{conditional} for $N,P$ is a
+partial morphism $s:FU\rightharpoonup FU+FU$ whose inverse images of
+the first and second summand idempotents are $N$ and $P$, respectively.
+Suppose such an $s$ lifts to
 $\ell:U\rightharpoonup U+U$, so that $F\ell=\chi s$ for the canonical
 coproduct isomorphism $\chi:FU+FU\to F(U+U)$. Then there is a total
 $g:U\to U$ with $(Fg)^*P=(Fg)^*N=0$. The range of $Fg$ is disjoint
@@ -155,23 +162,28 @@ If for every complementary pair $c,c'$ on $U$ a total morphism
 $U\to U+U$ agrees with the second injection on $c$ and the first on $c'$,
 then $a_0,a_1$ are inseparable in $\mathscr R$
 (Corollary~\ref{cor:source-conditionals}). When $\mathcal A$ is split,
-$F$ extends to $\Split(\mathscr R)$. A total assignment of sentences on $U$
-then gives $P,N$ by pulling back the interpreted theorem and refutation
-subobjects. If those subobjects are disjoint and the bounds and lifting
-condition above hold, both the internal theory and its interpretation are
-incomplete (Theorem~\ref{thm:logical-comparison}).
+$F$ extends to $\widehat F:\Split(\mathscr R)\to\mathcal A$.
+Let a theory on the sentence object $S$ be represented by the
+restriction idempotent $t_A$, and let $\nu:S\to S$ be negation.
+Given a total sentence assignment $\theta:(U,1_U)\to S$, take $P,N$
+to be the inverse images of $\widehat F(t_A)$ and
+$(\widehat F\nu)^*\widehat F(t_A)$ along $\widehat F\theta$.
+If the interpreted theorem and refutation idempotents are disjoint,
+$F(a_0)\le P$, $F(a_1)\le N$, and a conditional for $N,P$ lifts along
+$F$, the theory represented by $t_A$ and its interpretation are both incomplete
+(Theorem~\ref{thm:logical-comparison}).
 
 \subsection{The category over the theorem object}
 
-An internal theory $t:H\hookrightarrow S$ determines a recursion
-category. Write $\mathscr C[H]$ for the category of partial maps with
-monic domain inclusions in the slice $\mathcal D/H$. Its full restriction
-subcategory on the projections $H\times X\to H$ for $X$ in $\mathscr R$
+An internal theory $t:T\hookrightarrow S$ determines a recursion
+category. Write $\mathscr C[T]$ for the category of partial maps with
+monic domain inclusions in the slice $\mathcal D/T$. Its full restriction
+subcategory on the projections $T\times X\to T$ for $X$ in $\mathscr R$
 is a recursion category whose restriction idempotent completion is
-equivalent to $\mathscr C[H]$ (Lemma~\ref{lem:partial-slice-turing}).
-For a theory inclusion $i:H\hookrightarrow K$ in the same language,
+equivalent to $\mathscr C[T]$ (Lemma~\ref{lem:partial-slice-turing}).
+For a theory inclusion $i:T\hookrightarrow U$ in the same language,
 postcomposition defines a fully faithful restriction functor
-$\Sigma_i:\mathscr C[H]\to\mathscr C[K]$. On the underlying categories,
+$\Sigma_i:\mathscr C[T]\to\mathscr C[U]$. On the underlying categories,
 $\Sigma_i$ is both left and right adjoint to pullback along $i$
 (Theorem~\ref{thm:theory-extension}).
 
@@ -182,10 +194,10 @@ keep the parameter fixed at each inference
 (Section~\ref{sec:theory-extensions}). If a fixed logical theorem $\lambda:1\to S$ factors through
 every consistent closed theory, then a consistent $t$ is essentially
 incomplete exactly when its constant family
-$1_H\times t:H\times H\hookrightarrow H\times S$ over $H$ is
-essentially incomplete in $\mathscr C[H]$
+$1_T\times t:T\times T\hookrightarrow T\times S$ over $T$ is
+essentially incomplete in $\mathscr C[T]$
 (Theorem~\ref{thm:associated-incompleteness}). Extensions of this family
-may vary with the parameter in $H$.
+may vary with the parameter in $T$.
 
 \subsection{Three recursion categories}
 
@@ -198,20 +210,22 @@ preserving conclusions, between numerical derivations and the standard
 interpretations of syntactic derivations. Interpreting program graphs
 in $\N$ or in an ultrapower of $\N$ gives a range functor from
 $S_{\PA}$ to sets and partial functions. Fix a consistent c.e.\
-extension $T$ of $\PA$ and a c.e.\ axiom presentation of $T$.
-The resulting internal theory is incomplete, as are its interpretations
-in $\N$ and in every such ultrapower
+extension $T$ of $\PA$ and a c.e.\ set $\Gamma$ of axioms for $T$.
+The sentence theory $t_\Gamma$ generated by $\Gamma$ in
+$\Split(S_{\PA})$ is incomplete, as are its interpretations in $\N$
+and in every ultrapower of $\N$
 (Theorem~\ref{thm:arithmetic-internal-comparison}).
 
 The sets of standard codes of sentences provable in $T$ and of sentences
 refutable in $T$ are recursively inseparable (Corollary~\ref{cor:arithmetic}).
-The inverse image of a recursive separator under the primitive-recursive
-map to sentence codes would separate the two numerical diagonal domains
-(Lemma~\ref{lem:arithmetic-diagonal-representation}). A program sending
+Lemma~\ref{lem:arithmetic-diagonal-representation} gives a
+primitive-recursive map $\N\to\N$ sending $n$ to the code of the sentence
+assigned to $n$. The inverse image of a recursive separator under this
+map would separate the two numerical diagonal domains. A program sending
 $n$ to the second copy of $n$ on this inverse image and to the first copy
 on its complement would represent a morphism
 $\omega\rightharpoonup\omega+\omega$ in $S_{\PA}$.
-Corollary~\ref{cor:separator} excludes this lift of the numerical conditional.
+Corollary~\ref{cor:separator} excludes this lift of the conditional defined by the separator.
 For which disjoint restriction idempotents on the numerical object of
 $S_{\PA}$ does recursive
 separability of their standard domains imply separability in $S_{\PA}$?
@@ -249,8 +263,7 @@ They give a recursion category that is not equivalent, as a restriction
 category, to the category of partial recursive functions
 (Proposition~\ref{prop:fork-distinction}). A separator in a diagram
 must decide membership at each vertex compatibly with both diagram
-morphisms. We construct an internal propositional theory whose evaluations at both
-endpoints are consistent. Every consistent extension of either endpoint
+morphisms. We construct an internal propositional theory whose evaluations at the two endpoints, vertices $1$ and $2$, are consistent. Every consistent extension of either endpoint
 theory in its language with a c.e.\ axiom set leaves an atom undecided
 (Corollary~\ref{cor:cosheaf-essential-incompleteness}).
 The internal propositional theory has a conservative first-order
@@ -393,8 +406,8 @@ that $n\mapsto\ulcorner H(n)\urcorner$ be computable for that $H$.
 The inverse image of a recursive separator of the sentence codes would
 recursively separate the given pair. In Corollary~\ref{cor:domain-incompleteness},
 a separator of the theorem and refutation restriction idempotents would
-pull back along the total morphism $\theta:U\to S$ to a separator of
-the original inseparable pair.
+pull back along the total morphism $\theta:X\to S$ to a separator of
+the given inseparable pair on $X$.
 
 Murwanashyaka, Pakhomov, and Visser write $A_n$ for the assertion that
 some equivalence class has exactly $n+1$ elements. Given disjoint
@@ -471,7 +484,7 @@ Cockett starts with a provability predicate for the restriction order on
 programs in a nontrivial Turing category with a restriction zero. On the
 restriction terminal object he constructs a restriction idempotent distinct
 from both zero and the identity
-\cite[Section~7.5, Theorem~7.14]{CockettComputability}. Here the theorem
+\cite[Section~7.5, Theorem~7.14]{CockettComputability}. In our construction, the theorem
 subobject is the image of the conclusion morphism from derivations ending
 in sentences. We know of no earlier construction that assigns to a disjoint
 pair of restriction idempotents in the completion of a recursion category

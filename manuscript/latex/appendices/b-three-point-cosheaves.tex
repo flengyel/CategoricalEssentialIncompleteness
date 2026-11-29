@@ -7,8 +7,9 @@ proper opens of $X$. Morphisms of the set-valued cosheaves defined in
 Section~\ref{sec:cosheaves} are natural transformations.
 
 \begin{proposition}\label{prop:fork-cosheaves}
-Restriction to $O_0,O_1,O_2$ defines an equivalence
-$\operatorname{CoSh}(X,\mathbf{Set})\simeq\mathbf{Set}^{J}$,
+Restriction to $O_0,O_1,O_2$ defines an equivalence from the category
+$\operatorname{CoSh}(X,\mathbf{Set})$ of set-valued cosheaves on $X$
+to $\mathbf{Set}^{J}$,
 where $J=(1\leftarrow0\to2)$. A quasi-inverse sends a diagram
 $Y_1\xleftarrow{r_1^Y}Y_0\xrightarrow{r_2^Y}Y_2$ to the cosheaf
 with value $Y_j$ at $O_j$ and $Y_1\amalg_{Y_0}Y_2$ at $X$.
@@ -60,15 +61,15 @@ Products and subobjects are taken in $\mathcal E$. The cosheaf
 associated with $Y\times Z$ has value
 $(Y_1\times Z_1)\amalg_{Y_0\times Z_0}(Y_2\times Z_2)$ at $X$.
 This need not be the product of the values at $X$ of
-the cosheaves associated with $Y$ and $Z$. Write $0$, $1$, and $2$
+the cosheaves associated with $Y$ and $Z$. Write $\varnothing$, $\mathbf 1$, and $\mathbf 2$
 for empty, singleton, and two-element numerical carriers, respectively.
 For example,
-the object $H=(1\leftarrow0\to1)$ of $\mathcal E$ satisfies
+the object $H=(\mathbf 1\leftarrow\varnothing\to\mathbf 1)$ of $\mathcal E$ satisfies
 $H\times H\cong H$,
 and the cosheaf associated with $H$ has two elements at $X$,
 whereas the Cartesian square of that set has four.
-Likewise $H\to(1\leftarrow1\to1)$ is a monomorphism in $\mathcal E$,
-although the associated cosheaf morphism has component $2\to1$ at $X$.
+Likewise $H\to(\mathbf 1\leftarrow\mathbf 1\to\mathbf 1)$ is a monomorphism in $\mathcal E$,
+although the associated cosheaf morphism has component $\mathbf 2\to\mathbf 1$ at $X$.
 We use regularity and regular images as in
 Appendix~\ref{app:categorical-hypotheses}.
 Finite coproducts are \emph{extensive} when, for every finite family
@@ -111,9 +112,9 @@ each component. They give regularity of $\mathcal E$.
 
 The three objects of $\mathcal E$
 \[
- H_0=(1\leftarrow1\to1),\qquad
- H_1=(1\leftarrow0\to0),\qquad
- H_2=(0\leftarrow0\to1)
+ H_0=(\mathbf 1\leftarrow\mathbf 1\to\mathbf 1),\qquad
+ H_1=(\mathbf 1\leftarrow\varnothing\to\varnothing),\qquad
+ H_2=(\varnothing\leftarrow\varnothing\to\mathbf 1)
 \]
 detect component elements: total morphisms $H_j\to Y$ are in bijection
 with elements of $Y_j$. Each testing morphism $H_j\to Y$ has computable components because every
@@ -270,8 +271,8 @@ $r_i^Vs_{Y,0}=s_{Y,i} r_i^Y$ for $i=1,2$.
 Their images form a c.e.\ subfunctor $I\subseteq V$. The inverses
 $s_{Y,j}^{-1}:I_j\to Y_j$ are computable and satisfy
 $r_i^Y s_{Y,0}^{-1}=s_{Y,i}^{-1}r_i^I$. They define a partial morphism
-$r:V\rightharpoonup Y$ with $rs_Y=1_Y$ and $s_Y r=\bar r$, the partial
-identity on $I\subseteq V$.
+$s_Y^\dagger:V\rightharpoonup Y$ with $s_Y^\dagger s_Y=1_Y$ and
+$s_Ys_Y^\dagger=\overline{s_Y^\dagger}$, the partial identity on $I$.
 \end{proof}
 
 For $Y\in\mathcal E$, let $Y^\#$ be the object of nonempty words
@@ -300,8 +301,8 @@ Fix a recursive pairing bijection
 $\pi:\N^2\to\N$. For $n\ge1$ choose tuple bijections
 $\operatorname{encode}_n:\N^n\to\N$ and their inverses
 $\operatorname{decode}_n:\N\to\N^n$, both computable uniformly in $n$.
-Encode a nonempty word $(k_1,\ldots,k_n)$ by
-$\pi(n-1,\operatorname{encode}_n(k_1,\ldots,k_n))$.
+Define the recursive bijection $w:\coprod_{n\ge1}\N^n\to\N$ by
+$w(k_1,\ldots,k_n)=\pi(n-1,\operatorname{encode}_n(k_1,\ldots,k_n))$.
 
 \begin{lemma}\label{lem:fork-frames}
 There are isomorphisms in $\mathcal E$
@@ -320,9 +321,9 @@ summand $t$, replace $k$ by $q$, and retain its remaining
 coordinates. This rule is the same at all three components.
 The inverse replaces $q$ in summand $t$ by $2q+t$.
 
-For the word isomorphism, decode $k$ as the nonempty word
-$(k_1,\ldots,k_n)$. Apply $\operatorname{decode}_n$ to $z,x_1,x_2$
-to obtain $(z_j)_j,(x_{1,j})_j,(x_{2,j})_j$, respectively. Send $(k,z,x_1,x_2)$ to the numerical code
+For the word isomorphism, take the nonempty word
+$(k_1,\ldots,k_n)=w^{-1}(k)$. Apply $\operatorname{decode}_n$ to $z,x_1,x_2$
+to obtain $(z_\ell)_{\ell=1}^n,(x_{1,\ell})_{\ell=1}^n,(x_{2,\ell})_{\ell=1}^n$, respectively. Send $(k,z,x_1,x_2)$ to the numerical code
 \[
  \operatorname{code}_4
  ((k_1,z_1,x_{1,1},x_{2,1}),\ldots,(k_n,z_n,x_{1,n},x_{2,n}))
@@ -333,7 +334,7 @@ At endpoint $i$, the input is $(k,x_i)$. The same decodings give
  \operatorname{code}_2((k_1,x_{i,1}),\ldots,(k_n,x_{i,n}))\in(V^\#)_i.
 \]
 These maps form a natural transformation. To invert them, decode
-the sequence, recover the word of first coordinates, and apply
+the sequence, apply $w$ to its word of first coordinates, and apply
 the tuple encodings to the remaining coordinate sequences.
 These inverses are total recursive.
 \end{proof}
@@ -504,8 +505,8 @@ universal property there, proving that $\mathscr R_X$ is a
 recursion category.
 
 By fullness, the restriction idempotents on each object of $\mathscr R_X$
-are the same as in $\mathcal A$. Hence the least $e$ satisfying $ef=f$
-is the same in both categories. The inclusion preserves restrictions,
+are the same as in $\mathcal A$. For each morphism $f$ of $\mathscr R_X$, its range is the least
+restriction idempotent $e$ satisfying $ef=f$ in either category. The inclusion preserves restrictions,
 ranges and the chosen coproducts, so it is a range functor.
 
 For a restriction idempotent $e$ on an object $Y$ of $\mathscr R_X$,
@@ -542,9 +543,9 @@ $I_j=p_j(D_j)\subseteq Y_j$. These sets are c.e., and naturality
 of $p:D\to Y$ gives $r_i^Y(I_0)\subseteq I_i$ for $i=1,2$.
 Thus $I\subseteq Y$ is an object of $\mathcal E$.
 Let $\iota_I:I\to Y$ be the inclusion, and let
-$r:Y\rightharpoonup I$ have domain $D$ and component functions $p_j$.
+$r_p:Y\rightharpoonup I$ have domain $D$ and component functions $p_j$.
 The equation $p^2=p$ implies that $I_j\subseteq D_j$ and that
-$p_j$ fixes every element of $I_j$. Hence $\iota_I r=p$ and $r\iota_I=1_I$.
+$p_j$ fixes every element of $I_j$. Hence $\iota_I r_p=p$ and $r_p\iota_I=1_I$.
 
 For each idempotent $e:Y\rightharpoonup Y$ in $\mathscr R_X$, write
 $I_e$ for its image subfunctor and

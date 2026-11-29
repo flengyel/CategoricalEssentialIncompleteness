@@ -29,22 +29,22 @@ $F_T(1_\omega)\ne0$.
 \end{theorem}
 \begin{proof}
 Preservation follows coordinatewise from Proposition~\ref{prop:model}.
-Suppose $[e]_T,[f]_T:X\rightharpoonup Y$ are distinct. By
+Suppose $[e]_T,[e']_T:X\rightharpoonup Y$ are distinct. By
 \eqref{eq:uniform}, $T$ does not prove the sentence
-$\forall x\forall y\,(G_e(x,y)\leftrightarrow G_f(x,y))$.
+$\forall x\forall y\,(G_e(x,y)\leftrightarrow G_{e'}(x,y))$.
 Its negation is therefore consistent with $T$.
 Completeness and downward L\"owenheim--Skolem give
 $M\in\mathcal M_T$ in which the two graphs differ. Hence
-$F_M([e]_T)\ne F_M([f]_T)$, so $F_T([e]_T)\ne F_T([f]_T)$.
+$F_M([e]_T)\ne F_M([e']_T)$, so $F_T([e]_T)\ne F_T([e']_T)$.
 
 A restriction idempotent in $\mathcal D_T$ is a family of partial
 identities on subsets. Its splitting uses those subsets as the
-coordinate sets. For $M\in\mathcal M_T$ and $x\in A_M$, let $e_{M,x}$ be the
+coordinate sets. For $M\in\mathcal M_T$ and $x\in A_M$, let $1_{M,x}$ be the
 partial identity on $\{x\}$ at $M$ and zero elsewhere.
-Every idempotent below $e_{M,x}$ is zero or $e_{M,x}$, since a subset
-of $\{x\}$ is empty or all of $\{x\}$. Hence $e_{M,x}$ is connected.
+Every idempotent below $1_{M,x}$ is zero or $1_{M,x}$, since a subset
+of $\{x\}$ is empty or all of $\{x\}$. Hence $1_{M,x}$ is connected.
 For $f,g:A\rightharpoonup B$, equality
-$fe_{M,x}=ge_{M,x}$ means $f_M(x)$ and $g_M(x)$ are both undefined
+$f\,1_{M,x}=g\,1_{M,x}$ means $f_M(x)$ and $g_M(x)$ are both undefined
 or are defined and equal. If these equations hold for every $M,x$,
 then $f_M=g_M$ for every $M$, whence $f=g$.
 This proves local connectedness.
@@ -96,11 +96,11 @@ The identity cases follow from the same definitions.
 \begin{corollary}\label{cor:pair}
 Let $T\supseteq\PA$ be consistent.
 Fix a Turing morphism $\tau:\omega\times\omega\rightharpoonup\omega$ in $S_T$.
-Choose an isomorphism $b_0:\omega\to\omega+\omega$ in $S_{\PA}$ and put
-$b=\mathsf{quot}_{\PA,T}(b_0)$. Define
+Choose an isomorphism $\zeta_0:\omega\to\omega+\omega$ in $S_{\PA}$ and put
+$\zeta=\mathsf{quot}_{\PA,T}(\zeta_0)$. Define
 \[
  d=\tau\Delta_\omega,\qquad
- a_0=(bd)^*(1_\omega+0_\omega),\qquad a_1=(bd)^*(0_\omega+1_\omega).
+ a_0=(\zeta d)^*(1_\omega+0_\omega),\qquad a_1=(\zeta d)^*(0_\omega+1_\omega).
 \]
 Then $a_0,a_1$ are inseparable in $S_T$. For every consistent
 extension $T'\supseteq T$, their images under $\mathsf{quot}_{T,T'}$ form the
@@ -154,7 +154,7 @@ Suppose in addition that $T$ is computably enumerable.
 For a restriction idempotent
 $c=[C]_T$ on $\omega$, define the subset of the standard natural numbers
 \begin{equation}\label{eq:observation}
- E_T(c)=\{n\in\N:T\vdash C(\bar n)\}.
+ E_T(c)=\{n\in\N:T\vdash C(\underline{n})\}.
 \end{equation}
 Proof enumeration makes $E_T(c)$ computably enumerable, and
 \eqref{eq:domain-order} makes it independent of the representative.
@@ -165,7 +165,7 @@ $T$-proof is also a proof from $T'$, so
 $E_T(c)\subseteq E_{T'}(\mathsf{quot}_{T,T'}c)$. For $n\in\N$ choose a constant-function index
 $\operatorname{const}(n)$ for which
 $\PA\vdash\forall x\forall y\,
-(G_{\operatorname{const}(n)}(x,y)\leftrightarrow y=\bar n)$, and put
+(G_{\operatorname{const}(n)}(x,y)\leftrightarrow y=\underline{n})$, and put
 $\kappa_n=[\operatorname{const}(n)]_T:\omega\to\omega$. Then
 \begin{equation}\label{eq:faithful-observation}
  n\in E_T(c)
@@ -175,11 +175,11 @@ $\kappa_n=[\operatorname{const}(n)]_T:\omega\to\omega$. Then
 \end{equation}
 The composition formula makes
 $G_{\operatorname{comp}(j_C,\operatorname{const}(n))}(x,y)$
-$T$-provably equivalent to $C(\bar n)\land y=\bar n$, which gives
+$T$-provably equivalent to $C(\underline{n})\land y=\underline{n}$, which gives
 the first equivalence.
 The second follows from faithfulness of $F_T$. In the product
 category the last equality holds exactly when
-$M\models C(\bar n)$ for every $M\in\mathcal M_T$.
+$M\models C(\underline{n})$ for every $M\in\mathcal M_T$.
 
 \subsection{The theory of the standard model}
 

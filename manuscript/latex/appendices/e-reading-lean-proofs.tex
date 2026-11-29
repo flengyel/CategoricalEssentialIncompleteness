@@ -111,7 +111,7 @@ lemma under the hypothesis that $\PA$ is consistent, see the
 
 In Theorem~\ref{thm:comparison}, let $F:\mathscr R\to\mathcal A$ be
 the range functor and let $a_0,a_1$ be the inverse images of the two
-summand domains under $h=b\tau\Delta_U:U\rightharpoonup U+U$.
+summand domains under $h=\zeta\tau\Delta_U:U\rightharpoonup U+U$.
 The disjoint domains $P,N$ on $FU$ satisfy $F(a_0)\leq P$ and
 $F(a_1)\leq N$. The conditional $s:FU\rightharpoonup FU+FU$ has
 summand inverse images $N,P$, in that order.
@@ -178,19 +178,21 @@ In Theorem~\ref{thm:uniform-independent-sentences},
 $E=(\omega,1_\omega)$ is the number object and $S$ the arithmetic sentence
 object in $\mathcal B=\Tot(\Split(S_{\PA}))$. Let $\Gamma_e$ consist
 of the axioms of $\PA$ and the sentences on whose codes program $e$
-halts. The Turing property gives a total morphism $g:\omega\to\omega$
-in $S_{\PA}$. Composing its image $I(g):E\to E$ with the diagonal
+halts. For the proof-search morphism
+$\ell:\omega\times\omega\rightharpoonup\omega+\omega$ of that theorem,
+the Turing property gives a total $g:\omega\to\omega$ in $S_{\PA}$
+with $\tau_{\PA}(g\times1_\omega)=\zeta^{-1}\ell$. Composing its image $\iota_{\PA}(g):E\to E$ with the diagonal
 sentence morphism $\theta:E\to S$ gives one morphism
-$q=\theta I(g):E\to S$ for all $e$. For $e\in\N$, put $n=F_{\N}(g)(e)$.
-Then $(G_{\N}q)(e)=\ulcorner\alpha(\bar n)\urcorner$, where
+$q=\theta \iota_{\PA}(g):E\to S$ for all $e$. For $e\in\N$, put $n=F_{\N}(g)(e)$.
+Then $(\mathcal G_{\N}q)(e)=\ulcorner\alpha(\underline{n})\urcorner$, where
 $\alpha(x)$ asserts that the diagonal computation at $x$ has an even output.
 
-Suppose $\Gamma_e$ is consistent. If it proves $\alpha(\bar n)$,
+Suppose $\Gamma_e$ is consistent. If it proves $\alpha(\underline{n})$,
 the proof search selects the odd summand at $(e,n)$. The diagonal
 identity puts $n$ in the odd diagonal domain, whence
-$\PA\vdash\neg\alpha(\bar n)$. If $\Gamma_e$ proves
-$\neg\alpha(\bar n)$, the even summand gives
-$\PA\vdash\alpha(\bar n)$. Both alternatives contradict consistency
+$\PA\vdash\neg\alpha(\underline{n})$. If $\Gamma_e$ proves
+$\neg\alpha(\underline{n})$, the even summand gives
+$\PA\vdash\alpha(\underline{n})$. Both alternatives contradict consistency
 because $\Gamma_e$ extends $\PA$.\footnote{\CEIproof{CategoricalEssentialIncompleteness/V46ArithmeticUniformIndependent}{L116-L128}{The diagonal output and the sentence code}
 and \CEIproof{CategoricalEssentialIncompleteness/V46ArithmeticUniformIndependent}{L184-L218}{the two excluded derivations and the uniform morphism}.}
 
@@ -219,14 +221,14 @@ and \CEIproof{CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction
 
 For Theorem~\ref{thm:miller-incompleteness}, let $\Gamma$ be the
 $\mathcal E_a$-semidecidable set of axiom codes for an extension
-of $T_a$. Let $c_\Gamma:\mathrm{Prf}_\Gamma\to S$ take a derivation
+of $T_a$. Let $c_\Gamma:D_{\Gamma,S}\to S$ take a derivation
 whose conclusion is a sentence to its conclusion. In the numerical
 presentation of $S$, write $s_\varphi$ for the point representing
-a closed formula $\varphi$ and $D_\Gamma$ for the domain of the
+a closed formula $\varphi$ and $\mathrm{Thm}_\Gamma$ for the domain of the
 partial identity $\ran(c_\Gamma)$. The comparison with finite Hilbert
 proofs gives
 \[
-  s_\varphi\in D_\Gamma
+  s_\varphi\in\mathrm{Thm}_\Gamma
     \quad\Longleftrightarrow\quad \Gamma\vdash\varphi .
 \]
 The comparison of proof objects preserves conclusions and inference

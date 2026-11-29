@@ -1,6 +1,6 @@
 # Finite supports for signed first-order theories
 
-Investigated against CEI v111, manuscript commit 88e0884c175919aa835874243530f4eed2ec6ad5.
+This investigation began at manuscript commit 88e0884c175919aa835874243530f4eed2ec6ad5. The result now appears in [Proposition 4.9](../../../manuscript/latex/sections/03b-internal-adjunctions.tex), with the proof in [Appendix §A.7](../../../manuscript/latex/appendices/a-syntax-and-theories.tex). The [formalization correspondence](../../../FORMALIZATION_STATUS_V111.md#section-4) records the current Lean coverage.
 
 ## Result
 

@@ -4,7 +4,7 @@
 
 Let $\mathscr R$ be a restriction category with ranges, restriction
 zeros, and binary restriction coproducts. Put
-$\mathscr S=\Split(\mathscr R)$ and $\mathcal D=\Tot(\mathscr S)$.
+$\mathscr C=\Split(\mathscr R)$ and $\mathcal D=\Tot(\mathscr C)$.
 Assume that $\mathcal D$ is regular with disjoint, pullback-stable finite
 coproducts and has the syntax of Definition~\ref{def:categorical-syntax}.
 Write $\Phi$ for the formula object ($\Fm$ in Appendix~\ref{app:first-order-syntax})
@@ -12,11 +12,11 @@ and $j:S\hookrightarrow\Phi$ for its sentence subobject. For an axiom
 subobject $i_A:A\hookrightarrow S$, suppose the inference
 endofunctor $H_A:\mathcal D/\Phi\to\mathcal D/\Phi$ of
 Appendix~\ref{app:first-order-derivations} has an initial algebra
-with conclusion morphism $c_A:P_A\to\Phi$.
+with derivation object $D_A$ and conclusion morphism $c_A:D_A\to\Phi$.
 The pullback in $\mathcal D$
 \[
 \begin{tikzcd}
- P_{A,S}\arrow[r]\arrow[d,"c_{A,S}"'] & P_A\arrow[d,"c_A"]\\
+ D_{A,S}\arrow[r]\arrow[d,"c_{A,S}"'] & D_A\arrow[d,"c_A"]\\
  S\arrow[r,hook,"j"'] & \Phi
 \end{tikzcd}
 \]
@@ -24,7 +24,7 @@ restricts conclusions to sentences. By
 Theorem~\ref{thm:first-order-theory}, the regular image
 $m_A:T_{A,S}\hookrightarrow S$ of $c_{A,S}$ is the inverse image along $j$ of the least deductively closed formula
 subobject containing the axioms. Assume that $m_A$ is a restriction monomorphism in
-$\mathscr S$: it has a partial inverse
+$\mathscr C$: it has a partial inverse
 $r_A:S\rightharpoonup T_{A,S}$ with
 $r_A m_A=1_{T_{A,S}}$ and $m_A r_A=\bar r_A$.
 Lemma~\ref{lem:range-regular-image} then gives the restriction
@@ -34,19 +34,19 @@ idempotent representing the sentence theory,
 \]
 Negation preserves the empty free-variable list, so it restricts
 to a total morphism $\nu:S\to S$ in $\mathcal D$.
-Write $T=T_{A,S}$ for the theorem subobject of $S$. Its refutation
-subobject $\nu^*T$ is represented by $\nu^*t_A$.
+Write $T=T_{A,S}$ for the theorem subobject of $S$. The refutation
+subobject of this theory is $\nu^*T$, represented by $\nu^*t_A$.
 The theory is \emph{consistent} when $T\wedge\nu^*T=\bot$,
 equivalently $t_A\nu^*t_A=0_S$. It is \emph{complete} when
 $T\vee\nu^*T=\top$ in the subobject order of $\mathcal D$.
 The subobject represented by $t_A\vee\nu^*t_A$ contains both
 $T$ and $\nu^*T$, so completeness implies $t_A\vee\nu^*t_A=1_S$.
 The converse holds if every monomorphism into $S$ in $\mathcal D$
-has a partial inverse in $\mathscr S$ (Section~\ref{subsec:restriction-idempotents}).
+has a partial inverse in $\mathscr C$ (Section~\ref{subsec:restriction-idempotents}).
 For the definition of essential incompleteness, suppose that $H_U$ has
 an initial algebra for every sentence subobject $u:U\hookrightarrow S$.
 Call $U$ \emph{deductively closed} if the sentence conclusion
-$c_{U,S}:P_{U,S}\to S$ factors through $u$.
+$c_{U,S}:D_{U,S}\to S$ factors through $u$.
 The theory $T_{A,S}$ is \emph{essentially incomplete} when it is consistent
 and, for every deductively closed $U$ in the same language,
 \[
@@ -65,7 +65,7 @@ idempotent $e$ on an object $X$ of $\mathscr R$, choose a splitting
 with $m_e$ total. Choose the identity splitting when $e=1_X$.
 These choices define a restriction functor
 \[
- \widehat F:\mathscr S\longrightarrow\mathcal A,\qquad
+ \widehat F:\mathscr C\longrightarrow\mathcal A,\qquad
  \widehat F(X,e)=E_e,\qquad
  \widehat F(f)=r_d F(f)m_e
 \]
@@ -77,7 +77,7 @@ $\overline{r_d F(f)m_e}=r_e F(\bar f)m_e$.
 
 This extension preserves ranges. To see this, write
 $a=\ran(f)\le d$, where the same restriction idempotent represents
-the range in $\mathscr R$ and in $\mathscr S$.
+the range in $\mathscr R$ and in $\mathscr C$.
 Since $af=f$ and $a\le d$,
 $(r_d F(a)m_d)\widehat F(f)=\widehat F(f)$.
 If a restriction idempotent $q$ on $E_d$ satisfies
@@ -91,7 +91,7 @@ $\ran(\widehat F(f))=\widehat F(\ran(f))$.
 For a zero morphism $0:(X,e)\rightharpoonup(Y,d)$,
 $\widehat F(0)=r_d F(0)m_e=0_{E_e,E_d}$ because $F$ preserves zeros.
 
-The coproduct of $(X,e)$ and $(Y,d)$ in $\mathscr S$ is
+The coproduct of $(X,e)$ and $(Y,d)$ in $\mathscr C$ is
 $(X+Y,e+d)$. The canonical morphism
 \[
  \kappa_{e,d}=r_{e+d}\chi_{X,Y}(m_e+m_d):
@@ -109,8 +109,11 @@ $\widehat F(a\vee b)=\widehat F(a)\vee\widehat F(b)$.
 \begin{proposition}[Interpretation of a sentence theory]\label{prop:interpreted-theory}
 Let $F:\mathscr R\to\mathcal A$ be a range functor with split
 target, let $\widehat F:\Split(\mathscr R)\to\mathcal A$ be the
-extension by chosen splittings, and let $t_A=m_A r_A=\ran(c_{A,S})$
-be a sentence theory constructed above. Then
+extension by chosen splittings. Let $c_{A,S}:D_{A,S}\to S$ send a
+derivation from the axioms $A\hookrightarrow S$ to its sentence
+conclusion, and let $m_A:T_{A,S}\hookrightarrow S$ represent its image.
+Suppose $m_A$ has partial inverse $r_A:S\rightharpoonup T_{A,S}$ and
+put $t_A=m_A r_A=\ran(c_{A,S})$. Then
 \begin{gather*}
  \widehat F(t_A)=\ran(\widehat F(c_{A,S})),\\
  \widehat F(m_A)\widehat F(r_A)=\widehat F(t_A),\qquad
@@ -119,14 +122,14 @@ be a sentence theory constructed above. Then
 Suppose moreover that $\mathcal A=\Par(\mathcal E,\Mono)$ for a
 regular category $\mathcal E$ and that the total morphism
 $\widehat F(c_{A,S})$ factors in $\mathcal E$ through a
-monomorphism $v:V\hookrightarrow\widehat F S$. Then
-there is a unique $h:\widehat F(T_{A,S})\to V$ in $\mathcal E$
+monomorphism $v:W\hookrightarrow\widehat F S$. Then
+there is a unique $h:\widehat F(T_{A,S})\to W$ in $\mathcal E$
 such that $v h=\widehat F(m_A)$. Put
 \[
- d_V=[\widehat F S\xleftarrow{v}V\xrightarrow{v}\widehat F S]:
+ d_W=[\widehat F S\xleftarrow{v}W\xrightarrow{v}\widehat F S]:
  \widehat F S\rightharpoonup\widehat F S.
 \]
-If $d_V(\widehat F\nu)^*d_V=0$, then
+If $d_W(\widehat F\nu)^*d_W=0$, then
 $\widehat F(t_A)(\widehat F\nu)^*\widehat F(t_A)=0$.
 \end{proposition}
 \begin{proof}
@@ -135,20 +138,20 @@ gives the two splitting equations. In $\Par(\mathcal E,\Mono)$,
 every monomorphism of $\mathcal E$ has a partial inverse.
 Lemma~\ref{lem:range-regular-image} therefore identifies the range
 of $\widehat F(c_{A,S})$ with the partial identity on its regular
-image in $\mathcal E$. Its splitting by $\widehat F(m_A)$ and
-$\widehat F(r_A)$ identifies $\widehat F(m_A)$ with that image.
+image in $\mathcal E$. The splitting equations for $\widehat F(t_A)$
+show that $\widehat F(m_A)$ represents this image.
 Factorization through $v$ implies
-$\widehat F(t_A)\le d_V$. Monotonicity of inverse image and meet
+$\widehat F(t_A)\le d_W$. Monotonicity of inverse image and meet
 then gives
 \[
  \widehat F(t_A)(\widehat F\nu)^*\widehat F(t_A)
- \le d_V(\widehat F\nu)^*d_V=0.
+ \le d_W(\widehat F\nu)^*d_W=0.
 \]
 \end{proof}
 
 For an interpretation with validity subobject
-$v:V\hookrightarrow\widehat F S$, soundness means that there is a morphism
-$k:\widehat F(P_{A,S})\to V$ in $\mathcal E$ such that
+$v:W\hookrightarrow\widehat F S$, soundness means that there is a morphism
+$k:\widehat F(D_{A,S})\to W$ in $\mathcal E$ such that
 $v k=\widehat F(c_{A,S})$. If validity and its inverse image under
 negation are disjoint, the proposition then gives consistency of the
 interpreted sentence theory.
@@ -159,13 +162,14 @@ interpreted sentence theory.
 Let $\mathscr R,\mathcal A$ and $F$ satisfy the hypotheses on the
 categories and functor in Theorem~\ref{thm:comparison}. Choose the
 Turing morphism $\tau:U\times U\rightharpoonup U$ and the isomorphism
-$b:U\to U+U$ as in that theorem, and let $a_0,a_1$ be the two
+$\zeta:U\to U+U$ as in that theorem, and let $a_0,a_1$ be the two
 diagonal restriction idempotents defined there. Suppose that $\mathcal A$ is split and
 that $F(1_U)\ne0$.
-Let $t_A=\ran(c_{A,S})$ represent a sentence theory in
-$\Split(\mathscr R)$ as above, with total negation
-$\nu:S\to S$, and let $\theta:(U,1_U)\to S$ be total in
-$\Split(\mathscr R)$. With the identity splitting at $1_U$,
+Let $A\hookrightarrow S$ be an axiom subobject as in
+Section~\ref{subsec:theories-and-interpretation}, with sentence
+conclusion morphism $c_{A,S}:D_{A,S}\to S$ in $\Split(\mathscr R)$. Put
+$t_A=\ran(c_{A,S})$. Let $\nu:S\to S$ be the total sentence negation and
+$\theta:(U,1_U)\to S$ a total sentence assignment in $\Split(\mathscr R)$. With the identity splitting at $1_U$,
 $\widehat F\theta:FU\to\widehat F S$. Put
 \[
  t=\widehat F(t_A),\qquad
@@ -216,10 +220,10 @@ $t\vee(\widehat F\nu)^*t=1_{\widehat F S}$, a contradiction.
 \subsection{Inseparability in the source}
 
 \begin{corollary}\label{cor:domain-incompleteness}
-Let $\mathcal C$ be a restriction category with restriction zeros and
+Let $\mathcal X$ be a restriction category with restriction zeros and
 binary joins of restriction idempotents preserved by inverse image along total morphisms.
-Let $a,b$ be inseparable restriction idempotents on $U$. Suppose that
-$\theta:U\to S$ and $\nu:S\to S$ are total, and that a restriction
+Let $a,b$ be inseparable restriction idempotents on $X$. Suppose that
+$\theta:X\to S$ and $\nu:S\to S$ are total, and that a restriction
 idempotent $t_0$ on $S$ satisfies $a\le\theta^*t_0$ and
 $b\le\theta^*\nu^*t_0$.
 For every restriction idempotent $t\ge t_0$ on $S$ with $t\,\nu^*t=0_S$,
@@ -230,9 +234,9 @@ $t\vee\nu^*t\ne1_S$.
 Suppose complementary restriction idempotents $e,e'$ on $S$ satisfy
 $t\le e$ and $\nu^*t\le e'$. Put
 $c=\theta^*e$ and $c'=\theta^*e'$. Inverse image preserves
-meets and zero, so $cc'=\theta^*(ee')=0_U$.
+meets and zero, so $cc'=\theta^*(ee')=0_X$.
 Preservation of joins and totality of $\theta$ give
-$c\vee c'=\theta^*(e\vee e')=\theta^*1_S=1_U$.
+$c\vee c'=\theta^*(e\vee e')=\theta^*1_S=1_X$.
 Monotonicity gives
 $a\le\theta^*t_0\le\theta^*t\le c$ and
 $b\le\theta^*\nu^*t_0\le\theta^*\nu^*t\le c'$.
@@ -250,11 +254,11 @@ sentence in each consistent extension with semidecidable provability
 \cite[Definitions~7, 17 and Theorem~20]{KirstPeters}.
 Corollary~\ref{cor:domain-incompleteness} gives inseparability of
 the theorem and refutation domains. In the split case, let
-$j:J\hookrightarrow S$ represent their join $t\vee\nu^*t$.
-Properness means that $1_S:S\to S$ does not factor through $j$.
+$w:J\hookrightarrow S$ represent their join $t\vee\nu^*t$.
+Properness means that $1_S:S\to S$ does not factor through $w$.
 If the total category has a terminal object $1$, a global point
 outside the join is a morphism $s:1\to S$ that does not factor
-through $j$. A proper subobject can contain every global element. For
+through $w$. A proper subobject can contain every global element. For
 example, let a nontrivial group $G$ act on itself by left
 multiplication. The inclusion $1\hookrightarrow 1+G$ of $G$-sets is
 proper, but every morphism $1\to 1+G$ factors through it because the
@@ -262,7 +266,7 @@ second summand has no fixed point.
 
 An inseparable pair on an object of $\mathscr R$ remains inseparable
 in $\Split(\mathscr R)$: the fully faithful inclusion
-$U\mapsto(U,1_U)$ changes neither its endomorphisms nor its
+$X\mapsto(X,1_X)$ changes neither its endomorphisms nor its
 restriction idempotents. Thus
 Corollary~\ref{cor:domain-incompleteness} applies to sentence
 objects in $\Split(\mathscr R)$ even when the inseparable pair was

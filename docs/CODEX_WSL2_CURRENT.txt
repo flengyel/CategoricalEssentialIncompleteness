@@ -15,6 +15,14 @@ single argument after `--`. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
 FORMALIZATION_STATUS_V111.md. Commit the verification reports to main.
 Palomar submission remains on hold.
 
+Proposition 4.9 and Appendix §A.7 are now part of the formal audit.
+Under Theorem 4.7 and decidable equality on X, the signed theory of each
+disjoint pair is consistent. Check the new production module and its duties
+in FORMALIZATION_STATUS_V111.md. Complete the construction of parameter-stable
+lists from all-signature syntax and the finite truth-table algebra on signed
+derivations. Audit the resulting proof at the printed hypotheses before
+recording a complete formal reading.
+
 Lemma 6.4 allows every binary Σ₁ formula L and every fixed finite family
 of unary Σ₁ formulas, including the empty family. Each entry must admit a
 tag for which L and the corresponding condition both hold. The syntax

@@ -1,0 +1,23 @@
+{
+  "CategoricalEssentialIncompleteness.V46FiniteSupportConsistency": {
+    "strict_compile_exit": 0,
+    "kernel_exit": 0,
+    "source_sha256": "968604afc6ccb52f35fa5461dcce84e67a26c31c773d0788ff38974f0b7b5c76",
+    "axiom_report": "",
+    "kernel_log": "replaying CategoricalEssentialIncompleteness.V46FiniteSupportConsistency\n"
+  },
+  "CategoricalEssentialIncompleteness.V46FiniteSupportConsistencyChecks": {
+    "strict_compile_exit": 0,
+    "kernel_exit": 0,
+    "source_sha256": "b6e0835871092954004e731ca71fef1092e2c89da2a375573d44a9ca8bce806c",
+    "axiom_report": "'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.signed_copair_mono' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.signed_copair_image' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.signedAxiomIso' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.positiveLabels' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.negativeLabels' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.positive_leaf_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.negative_leaf_support' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.sharedSupport' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.shared_negative_value' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.consistent_of_support_soundness' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.essential_incomplete_iff_of_support_soundness' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.mapLabels' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.mapLabels_cons' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.signed_labels_test_false' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.negative_absent' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.negative_absent_join' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.atom_value' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.logical_axioms_value' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.sentence_negation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.image_consistent_of_opposing_pairs' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.image_consistent_of_local_valuations' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.image_consistent_of_joint_valuation' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'CategoricalEssentialIncompleteness.V46.FiniteSupportConsistency.signed_consistent_of_local_supports' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n",
+    "kernel_log": "replaying CategoricalEssentialIncompleteness.V46FiniteSupportConsistencyChecks\n"
+  },
+  "CategoricalEssentialIncompleteness.V46FiniteSupportDerivation": {
+    "strict_compile_exit": 0,
+    "kernel_exit": 0,
+    "source_sha256": "699b847b59cc6f8188d4c3bcd3545f7044e0965489025b9f378ad2d4e495ec54",
+    "axiom_report": "",
+    "kernel_log": "replaying CategoricalEssentialIncompleteness.V46FiniteSupportDerivation\n"
+  }
+}

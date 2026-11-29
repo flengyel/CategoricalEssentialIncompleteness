@@ -1,5 +1,9 @@
 # Consecutive reviews of v111
 
+## Copyediting panel and Proposition 4.9
+
+The [three Claude filings and 179 dispositions](../V111_CLAUDE_COPY_CHECK/README.md) address typing, antecedents, pronouns and notation. The new edition also includes the finite-support consistency result as Proposition 4.9, with the general proof in Appendix §A.7. The [correspondence](../../../FORMALIZATION_STATUS_V111.md#section-4) describes the outstanding Lean obligations. The count of complete formal audits begins at 0/2 for the new edition.
+
 ## Editorial readings at 72e6c5c1
 
 Two readers independently examined [the 108-page edition](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/72e6c5c10a2522c1e4267efc6adae0607c62e0c2) and answered [four questions](deep-review/questions.md). The [first reader](deep-review/first-reading.md), `/root/preface_referee`, identifies itself as OpenAI Codex (GPT-6). It sealed its report before `/root/post_seal_reader`, assigned model `gpt-6.1-sol`, began the [second reading](deep-review/post-seal-reading.md). An [additional reader](deep-review/overlapping-reading.md), `/root/deepedit_second` (`gpt-6.1-sol`), independently filed on the identical artifacts. That reading overlapped the first.
@@ -10,7 +14,7 @@ All three reconstructed the selected historical and mathematical passages and re
 
 The preface follows the 1987 introduction of dominical categories as a step toward the algebraization of generalized incompleteness (Di Paola–Heller, pp. 594–596), their generalization of the classical inseparability construction (Theorem 8.15, pp. 625–626 and 628), and their reservation of the incompleteness application for later work (p. 629). Di Paola and Heller already defined a recursion category in §4, Definition 4.2. Heller weakened the dominical axioms in 1990 (Proposition 5.1 and §9). The theorem-first opening entered the preface in the [v105 rewrite](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/da852b793fe3b9e99dfa53cafd38d791154a4b96).
 
-The [finite-support investigation](../../research/v111-finite-support/README.md) proves on paper that decidable equality of the atom object suffices for consistency under the all-object syntax hypotheses of Theorem 4.7. Its Lean prototype checks the passage from common valuations to disjoint theorem and refutation subobjects. The general construction of the valuations is outside the printed v111 claims.
+The [finite-support investigation](../../research/v111-finite-support/README.md) proves on paper that decidable equality of the atom object suffices for consistency under the all-object syntax hypotheses of Theorem 4.7. Its Lean prototype checks the passage from common valuations to disjoint theorem and refutation subobjects. That revision recorded the general construction separately. Proposition 4.9 and Appendix §A.7 now give it in the manuscript.
 
 Theorem 5.3 now gives the implication from the slice to the base without choosing a point. Any point of the theory object suffices for the converse. The revision also moves the Cockett–Lack terminology into the preface footnote and clarifies the range-axiom citation, the numeral fiber and the Miller approximation. The [kernel receipt](deep-review/slice-kernel.json) covers the point-free implication in both calculi. The [galley comparison](deep-review/galley.json) records the source-archive rebuild and the page and link checks. The previous readings below concern earlier source revisions. The full formal count for these sources begins at 0/2.
 

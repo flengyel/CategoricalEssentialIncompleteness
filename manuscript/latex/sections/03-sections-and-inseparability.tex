@@ -1,12 +1,15 @@
 \section{Diagonal comparison and complementary conditionals}\label{sec:lifting}
 
 For a Turing morphism $\tau:U\times U\rightharpoonup U$ and an
-isomorphism $b:U\to U+U$, let $a_0,a_1$ be the inverse images under
-$b\tau\Delta_U$ of the first and second summand restriction idempotents
+isomorphism $\zeta:U\to U+U$, let $a_0,a_1$ be the inverse images under
+$\zeta\tau\Delta_U$ of the first and second summand restriction idempotents
 on $U+U$, respectively. These inverse images are disjoint. Let $F:\mathscr R\to\mathcal A$
 be a range functor. Given disjoint restriction idempotents $P\geq F(a_0)$ and
-$N\geq F(a_1)$ on $FU$, the comparison theorem uses a lift of a conditional
-to construct a total $g:U\to U$ such that $\ran(Fg)$ is disjoint from $P\vee N$.
+$N\geq F(a_1)$ on $FU$, a conditional for $N,P$ is a partial morphism
+$s:FU\rightharpoonup FU+FU$ whose inverse images of the first and second
+summand idempotents are $N$ and $P$, respectively. The comparison
+theorem uses a lift $\ell:U\rightharpoonup U+U$ with
+$F\ell=\chi_{U,U}s$ to construct a total $g:U\to U$ such that $\ran(Fg)$ is disjoint from $P\vee N$.
 
 For a coproduct $Y+Z$, let
 $\varepsilon_0=1_Y+0_Z$ and $\varepsilon_1=0_Y+1_Z$ be its summand
@@ -26,9 +29,9 @@ restriction coproducts, let $\mathcal A$ be a restriction category with
 ranges, restriction zeros, and binary restriction coproducts, and let
 $F:\mathscr R\to\mathcal A$ be a range functor.
 Choose a Turing morphism $\tau:U\times U\rightharpoonup U$ and an
-isomorphism $b:U\to U+U$. Define
+isomorphism $\zeta:U\to U+U$. Define
 \[
- h=b\tau\Delta_U:U\rightharpoonup U+U,\qquad
+ h=\zeta\tau\Delta_U:U\rightharpoonup U+U,\qquad
  a_0=h^*(1_U+0_U),\qquad a_1=h^*(0_U+1_U).
 \]
 Let $P,N$ be disjoint restriction idempotents on $FU$ such that
@@ -49,7 +52,7 @@ $r(P\vee N)=0_{FU}$. If $F(1_U)\ne0$, then $r\ne0_{FU}$ and
 $P\vee N\ne1_{FU}$.
 \end{theorem}
 \begin{proof}
-Put $u=b^{-1}\ell:U\rightharpoonup U$. Apply the Turing property
+Put $u=\zeta^{-1}\ell:U\rightharpoonup U$. Apply the Turing property
 to $u\pi_2:U\times U\rightharpoonup U$, obtaining a total morphism
 $g:U\to U$ with $\tau(g\times1_U)=u\pi_2$.
 Since $g$ is total,
@@ -58,12 +61,12 @@ Since $g$ is total,
  \qquad \pi_2\langle1_U,g\rangle=g.
 \]
 Precomposing with $\langle1_U,g\rangle$ therefore gives
-$\tau\Delta_Ug=ug$. Composing with $b$ gives $hg=\ell g$.
+$\tau\Delta_Ug=ug$. Composing with $\zeta$ gives $hg=\ell g$.
 
 Write
 $E=Fg:FU\to FU$ and
 $H=\chi_{U,U}^{-1}Fh:FU\rightharpoonup FU+FU$.
-Applying $F$ to the preceding identity gives $HE=sE$.
+Applying $F$ to $hg=\ell g$ and composing with $\chi_{U,U}^{-1}$ gives $HE=sE$.
 For $i=0,1$, let $\varepsilon_i$ and $\varepsilon_i'$ be the $i$th summand
 idempotents on $U+U$ and $FU+FU$, respectively. The coproduct comparison
 satisfies $F(\varepsilon_i)\chi_{U,U}=\chi_{U,U}\varepsilon_i'$, so
@@ -78,7 +81,7 @@ The inequalities imply
  E^*N=E^*F(a_0)\le E^*P,\qquad
  E^*P=E^*F(a_1)\le E^*N.
 \]
-The two inverse images are equal, and their meet is
+Thus $E^*N=E^*P$, and their meet is
 $E^*(PN)=0_{FU}$. Hence both are zero.
 
 Put $r=\ran(E)$. Since $\overline{PE}=E^*P=0_{FU}$, we have
@@ -96,7 +99,7 @@ which rules out $P\vee N=1_{FU}$.
 
 \begin{corollary}[Lifted separators]\label{cor:separator}
 Under the hypotheses of Theorem~\ref{thm:comparison} on
-$\mathscr R$, $\mathcal A$, $F$, $\tau$, and $b$, suppose that
+$\mathscr R$, $\mathcal A$, $F$, $\tau$, and $\zeta$, suppose that
 $F(1_U)\ne0$. A complementary pair $P,N$ on $FU$ satisfying
 $F(a_0)\le P$ and $F(a_1)\le N$ admits no pair of morphisms
 $s:FU\rightharpoonup FU+FU$ and
@@ -117,7 +120,7 @@ Theorem~\ref{thm:comparison}, contradicting complementarity.
 \begin{corollary}[Inseparability from complementary conditionals]
 \label{cor:source-conditionals}
 Under the hypotheses of Theorem~\ref{thm:comparison} on
-$\mathscr R$, $\mathcal A$, $F$, $\tau$, and $b$, suppose that
+$\mathscr R$, $\mathcal A$, $F$, $\tau$, and $\zeta$, suppose that
 $F(1_U)\ne0$.
 Suppose that, for every complementary pair $c,c'$ on $U$, there
 is a total morphism $\ell_c:U\to U+U$ satisfying
@@ -141,7 +144,7 @@ $\ell_c$ give
  (\varepsilon_0\ell_c)c'=i_0c'=(i_0c')c'.
 \]
 Thus $\varepsilon_0\ell_c$ and $i_0c'$ agree after precomposition
-with $[c,c']:U+U\rightharpoonup U$. Its range is
+with the copairing $[c,c']:U+U\rightharpoonup U$. The range of $[c,c']$ is
 $c\vee c'=1_U$, so the agreement law gives $\varepsilon_0\ell_c=i_0c'$.
 Interchanging the summands gives $\varepsilon_1\ell_c=i_1c$.
 Taking restrictions yields $\ell_c^*\varepsilon_0=c'$ and
@@ -181,7 +184,7 @@ $1_X=c\vee c'\le\bar\ell_c$ and $\ell_c$ is total.
 \end{proof}
 
 Appendix~\ref{app:lifting-counterexample} gives a faithful range functor
-and a complementary target separator whose conditional has no source lift.
+and a complementary separator on $FU$ whose conditional has no lift along $F$.
 
 \subsection{Di Paola and Heller's diagonal theorem}
 \label{subsec:di-paola-heller-diagonal}
@@ -204,7 +207,8 @@ sense: for every $p:X\times X\rightharpoonup X+X$ there is a total
 $k:X\to X$ with $p=\tau(k\times 1_X)$ \cite[p.~601, Definition~4.1]{DPH}.
 Put $h=\tau\Delta_X$. Its two summand inverse images
 $h^*(1_X+0_X)$ and $h^*(0_X+1_X)$ are disjoint. If a complementary
-pair $c,d$ separated them, their diagonal argument would give a total
+pair $c,d$ separated these inverse images, Di Paola and Heller's diagonal
+argument would give a total
 $g:X\to X$ with $g^*c=g^*d=0_X$
 \cite[pp.~625--626, Theorem~8.15]{DPH}. Then $cg=dg=0_X$, and range
 agreement gives $c\ran(g)=d\ran(g)=0_X$. Since restriction idempotents

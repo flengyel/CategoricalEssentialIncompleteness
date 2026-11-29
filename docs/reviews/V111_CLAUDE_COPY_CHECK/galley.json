@@ -1,0 +1,1599 @@
+{
+  "pdf": "8cfb4e2ae4b2d3bc684c648eb60590457907fefdd05702b967493af0bf55fd81",
+  "archive": "df3f184d8b96160f026651adf4f418b5a9f77bc33f41bf82ffad342330a85bc5",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 112,
+  "old_pages": 108,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 167,
+  "labels_added": [
+    "app:finite-support-consistency",
+    "prop:finite-support-consistency"
+  ],
+  "moved_labels": {
+    "sec:preliminaries": [
+      [
+        "2",
+        10
+      ],
+      [
+        "2",
+        11
+      ]
+    ],
+    "subsec:restriction-idempotents": [
+      [
+        "2.1",
+        10
+      ],
+      [
+        "2.1",
+        11
+      ]
+    ],
+    "cor:source-conditionals": [
+      [
+        "3.3",
+        14
+      ],
+      [
+        "3.3",
+        15
+      ]
+    ],
+    "thm:logical-comparison": [
+      [
+        "4.2",
+        17
+      ],
+      [
+        "4.2",
+        18
+      ]
+    ],
+    "thm:translation-galois": [
+      [
+        "4.5",
+        20
+      ],
+      [
+        "4.5",
+        21
+      ]
+    ],
+    "sec:free-first-order-theories": [
+      [
+        "4.6",
+        22
+      ],
+      [
+        "4.6",
+        23
+      ]
+    ],
+    "cor:signed-first-order-incompleteness": [
+      [
+        "4.8",
+        24
+      ],
+      [
+        "4.8",
+        25
+      ]
+    ],
+    "sec:theory-extensions": [
+      [
+        "5",
+        25
+      ],
+      [
+        "5",
+        26
+      ]
+    ],
+    "subsec:essential-incompleteness-slice": [
+      [
+        "5.3",
+        28
+      ],
+      [
+        "5.3",
+        29
+      ]
+    ],
+    "thm:associated-incompleteness": [
+      [
+        "5.3",
+        28
+      ],
+      [
+        "5.3",
+        29
+      ]
+    ],
+    "lem:arithmetized-evaluation": [
+      [
+        "6.1",
+        30
+      ],
+      [
+        "6.1",
+        31
+      ]
+    ],
+    "eq:arithmetized-universal": [
+      [
+        "1",
+        30
+      ],
+      [
+        "1",
+        31
+      ]
+    ],
+    "eq:arithmetized-specialization": [
+      [
+        "2",
+        30
+      ],
+      [
+        "2",
+        31
+      ]
+    ],
+    "eq:composition": [
+      [
+        "3",
+        30
+      ],
+      [
+        "3",
+        31
+      ]
+    ],
+    "eq:uniform": [
+      [
+        "4",
+        31
+      ],
+      [
+        "4",
+        32
+      ]
+    ],
+    "eq:domain-order": [
+      [
+        "5",
+        32
+      ],
+      [
+        "5",
+        33
+      ]
+    ],
+    "eq:syntactic-support": [
+      [
+        "6",
+        33
+      ],
+      [
+        "6",
+        34
+      ]
+    ],
+    "eq:syntactic-totality": [
+      [
+        "7",
+        33
+      ],
+      [
+        "7",
+        34
+      ]
+    ],
+    "lem:syntactic-functional-search": [
+      [
+        "6.2",
+        33
+      ],
+      [
+        "6.2",
+        34
+      ]
+    ],
+    "lem:syntactic-total-category": [
+      [
+        "6.3",
+        33
+      ],
+      [
+        "6.3",
+        34
+      ]
+    ],
+    "sec:st-parameterized-syntax": [
+      [
+        "6.2",
+        36
+      ],
+      [
+        "6.2",
+        37
+      ]
+    ],
+    "lem:st-finite-sigma1": [
+      [
+        "6.4",
+        36
+      ],
+      [
+        "6.4",
+        37
+      ]
+    ],
+    "prop:st-syntax-initiality": [
+      [
+        "6.5",
+        37
+      ],
+      [
+        "6.5",
+        38
+      ]
+    ],
+    "prop:st-list-initiality": [
+      [
+        "6.6",
+        38
+      ],
+      [
+        "6.6",
+        39
+      ]
+    ],
+    "sec:st-substitution-realization": [
+      [
+        "6.3",
+        39
+      ],
+      [
+        "6.3",
+        40
+      ]
+    ],
+    "prop:st-substitution-realization": [
+      [
+        "6.7",
+        39
+      ],
+      [
+        "6.7",
+        40
+      ]
+    ],
+    "subsec:syntactic-theories": [
+      [
+        "6.4",
+        40
+      ],
+      [
+        "6.4",
+        41
+      ]
+    ],
+    "lem:syntactic-derivation-initiality": [
+      [
+        "6.8",
+        40
+      ],
+      [
+        "6.8",
+        41
+      ]
+    ],
+    "eq:syntactic-derivation-domain": [
+      [
+        "8",
+        41
+      ],
+      [
+        "8",
+        42
+      ]
+    ],
+    "eq:syntactic-derivation-fold": [
+      [
+        "9",
+        41
+      ],
+      [
+        "9",
+        43
+      ]
+    ],
+    "thm:syntactic-generated-theory": [
+      [
+        "6.9",
+        42
+      ],
+      [
+        "6.9",
+        43
+      ]
+    ],
+    "sec:models": [
+      [
+        "7",
+        43
+      ],
+      [
+        "7",
+        44
+      ]
+    ],
+    "eq:model-functor": [
+      [
+        "10",
+        43
+      ],
+      [
+        "10",
+        44
+      ]
+    ],
+    "prop:model": [
+      [
+        "7.1",
+        43
+      ],
+      [
+        "7.1",
+        44
+      ]
+    ],
+    "lem:switch": [
+      [
+        "7.2",
+        44
+      ],
+      [
+        "7.2",
+        45
+      ]
+    ],
+    "cor:model-pair": [
+      [
+        "7.3",
+        44
+      ],
+      [
+        "7.3",
+        45
+      ]
+    ],
+    "prop:model-total-regular": [
+      [
+        "7.4",
+        44
+      ],
+      [
+        "7.4",
+        46
+      ]
+    ],
+    "lem:semantic-substitution": [
+      [
+        "7.5",
+        45
+      ],
+      [
+        "7.5",
+        46
+      ]
+    ],
+    "eq:semantic-substitution": [
+      [
+        "11",
+        45
+      ],
+      [
+        "11",
+        46
+      ]
+    ],
+    "prop:standard-code-soundness": [
+      [
+        "7.6",
+        46
+      ],
+      [
+        "7.6",
+        47
+      ]
+    ],
+    "lem:ultrapower-regular": [
+      [
+        "7.7",
+        47
+      ],
+      [
+        "7.7",
+        48
+      ]
+    ],
+    "lem:ultrapower-comparison": [
+      [
+        "7.8",
+        47
+      ],
+      [
+        "7.8",
+        48
+      ]
+    ],
+    "eq:ultrapower-predicate-comparison": [
+      [
+        "12",
+        47
+      ],
+      [
+        "12",
+        48
+      ]
+    ],
+    "thm:ultrapower-soundness": [
+      [
+        "7.9",
+        48
+      ],
+      [
+        "7.9",
+        49
+      ]
+    ],
+    "eq:ultrapower-soundness-factorization": [
+      [
+        "13",
+        48
+      ],
+      [
+        "13",
+        49
+      ]
+    ],
+    "sec:arithmetic": [
+      [
+        "8",
+        49
+      ],
+      [
+        "8",
+        50
+      ]
+    ],
+    "subsec:arithmetic-internal-comparison": [
+      [
+        "8.1",
+        49
+      ],
+      [
+        "8.1",
+        50
+      ]
+    ],
+    "lem:arithmetic-diagonal-representation": [
+      [
+        "8.1",
+        50
+      ],
+      [
+        "8.1",
+        51
+      ]
+    ],
+    "lem:arithmetic-proof-search": [
+      [
+        "8.2",
+        50
+      ],
+      [
+        "8.2",
+        51
+      ]
+    ],
+    "thm:arithmetic-internal-comparison": [
+      [
+        "8.3",
+        51
+      ],
+      [
+        "8.3",
+        52
+      ]
+    ],
+    "cor:arithmetic": [
+      [
+        "8.4",
+        51
+      ],
+      [
+        "8.4",
+        52
+      ]
+    ],
+    "thm:arithmetic-comparison-inseparability": [
+      [
+        "8.4",
+        51
+      ],
+      [
+        "8.4",
+        52
+      ]
+    ],
+    "subsec:indexed-arithmetic-theories": [
+      [
+        "8.2",
+        52
+      ],
+      [
+        "8.2",
+        53
+      ]
+    ],
+    "prop:arithmetic-theory-fibers": [
+      [
+        "8.5",
+        53
+      ],
+      [
+        "8.5",
+        54
+      ]
+    ],
+    "subsec:uniform-independent-sentences": [
+      [
+        "8.3",
+        55
+      ],
+      [
+        "8.3",
+        56
+      ]
+    ],
+    "thm:uniform-independent-sentences": [
+      [
+        "8.6",
+        55
+      ],
+      [
+        "8.6",
+        56
+      ]
+    ],
+    "subsec:numerical-realization": [
+      [
+        "8.4",
+        56
+      ],
+      [
+        "8.4",
+        57
+      ]
+    ],
+    "prop:numerical-structure": [
+      [
+        "8.7",
+        57
+      ],
+      [
+        "8.7",
+        58
+      ]
+    ],
+    "prop:arithmetic-theory-realization": [
+      [
+        "8.8",
+        59
+      ],
+      [
+        "8.8",
+        60
+      ]
+    ],
+    "sec:numerical-incompleteness": [
+      [
+        "8.5",
+        63
+      ],
+      [
+        "8.5",
+        64
+      ]
+    ],
+    "subsec:numerical-incompleteness": [
+      [
+        "8.5",
+        63
+      ],
+      [
+        "8.5",
+        64
+      ]
+    ],
+    "eq:arithmetic-domain-inclusions": [
+      [
+        "14",
+        63
+      ],
+      [
+        "14",
+        64
+      ]
+    ],
+    "subsec:arithmetic-associated-categories": [
+      [
+        "8.7",
+        64
+      ],
+      [
+        "8.7",
+        65
+      ]
+    ],
+    "lem:arithmetic-signed-theory": [
+      [
+        "8.9",
+        64
+      ],
+      [
+        "8.9",
+        65
+      ]
+    ],
+    "cor:arithmetic-associated-categories": [
+      [
+        "8.10",
+        65
+      ],
+      [
+        "8.10",
+        66
+      ]
+    ],
+    "sec:miller": [
+      [
+        "9",
+        66
+      ],
+      [
+        "9",
+        67
+      ]
+    ],
+    "eq:miller-property": [
+      [
+        "15",
+        66
+      ],
+      [
+        "15",
+        67
+      ]
+    ],
+    "sec:miller-category": [
+      [
+        "9.1",
+        66
+      ],
+      [
+        "9.1",
+        67
+      ]
+    ],
+    "lem:miller-unanimity": [
+      [
+        "9.1",
+        66
+      ],
+      [
+        "9.1",
+        67
+      ]
+    ],
+    "prop:miller-category": [
+      [
+        "9.2",
+        67
+      ],
+      [
+        "9.2",
+        68
+      ]
+    ],
+    "eq:miller-diagonal-pair": [
+      [
+        "16",
+        68
+      ],
+      [
+        "16",
+        69
+      ]
+    ],
+    "sec:miller-cuts": [
+      [
+        "9.2",
+        68
+      ],
+      [
+        "9.2",
+        69
+      ]
+    ],
+    "lem:miller-cut-reduction": [
+      [
+        "9.3",
+        68
+      ],
+      [
+        "9.3",
+        69
+      ]
+    ],
+    "cor:miller-cuts-inseparable": [
+      [
+        "9.4",
+        69
+      ],
+      [
+        "9.4",
+        70
+      ]
+    ],
+    "subsec:miller-field-theory": [
+      [
+        "9.3",
+        70
+      ],
+      [
+        "9.3",
+        71
+      ]
+    ],
+    "prop:miller-theory-realization": [
+      [
+        "9.5",
+        70
+      ],
+      [
+        "9.5",
+        71
+      ]
+    ],
+    "lem:miller-parameterized-deduction": [
+      [
+        "9.6",
+        71
+      ],
+      [
+        "9.6",
+        73
+      ]
+    ],
+    "eq:miller-theory": [
+      [
+        "17",
+        72
+      ],
+      [
+        "17",
+        74
+      ]
+    ],
+    "thm:miller-incompleteness": [
+      [
+        "9.7",
+        73
+      ],
+      [
+        "9.7",
+        74
+      ]
+    ],
+    "cor:miller-associated-categories": [
+      [
+        "9.8",
+        73
+      ],
+      [
+        "9.8",
+        75
+      ]
+    ],
+    "sec:cosheaves": [
+      [
+        "10",
+        74
+      ],
+      [
+        "10",
+        75
+      ]
+    ],
+    "eq:universal-fork": [
+      [
+        "18",
+        75
+      ],
+      [
+        "18",
+        76
+      ]
+    ],
+    "subsec:fork-complementary-domains": [
+      [
+        "10.1",
+        76
+      ],
+      [
+        "10.1",
+        77
+      ]
+    ],
+    "eq:endpoint-functor": [
+      [
+        "19",
+        76
+      ],
+      [
+        "19",
+        77
+      ]
+    ],
+    "prop:endpoint": [
+      [
+        "10.1",
+        76
+      ],
+      [
+        "10.1",
+        77
+      ]
+    ],
+    "eq:probe-domain": [
+      [
+        "20",
+        77
+      ],
+      [
+        "20",
+        78
+      ]
+    ],
+    "subsec:fork-propositional-theories": [
+      [
+        "10.3",
+        77
+      ],
+      [
+        "10.3",
+        78
+      ]
+    ],
+    "prop:fork-syntax-initial": [
+      [
+        "10.2",
+        78
+      ],
+      [
+        "10.2",
+        79
+      ]
+    ],
+    "prop:fork-proof-initial": [
+      [
+        "10.3",
+        79
+      ],
+      [
+        "10.3",
+        80
+      ]
+    ],
+    "thm:fork-proof-presentation": [
+      [
+        "10.4",
+        79
+      ],
+      [
+        "10.4",
+        81
+      ]
+    ],
+    "eq:atomic-inequalities": [
+      [
+        "21",
+        79
+      ],
+      [
+        "21",
+        81
+      ]
+    ],
+    "thm:cosheaf-observation": [
+      [
+        "10.5",
+        80
+      ],
+      [
+        "10.5",
+        81
+      ]
+    ],
+    "cor:cosheaf-essential-incompleteness": [
+      [
+        "10.6",
+        81
+      ],
+      [
+        "10.6",
+        82
+      ]
+    ],
+    "subsec:fork-first-order": [
+      [
+        "10.4",
+        81
+      ],
+      [
+        "10.4",
+        82
+      ]
+    ],
+    "prop:fork-first-order-realization": [
+      [
+        "10.7",
+        81
+      ],
+      [
+        "10.7",
+        82
+      ]
+    ],
+    "prop:fork-first-order-conservative": [
+      [
+        "10.8",
+        82
+      ],
+      [
+        "10.8",
+        83
+      ]
+    ],
+    "cor:fork-associated-theories": [
+      [
+        "10.9",
+        83
+      ],
+      [
+        "10.9",
+        85
+      ]
+    ],
+    "app:syntax-theories": [
+      [
+        "A",
+        84
+      ],
+      [
+        "A",
+        85
+      ]
+    ],
+    "app:fork-proofs": [
+      [
+        "A",
+        84
+      ],
+      [
+        "A",
+        85
+      ]
+    ],
+    "app:categorical-hypotheses": [
+      [
+        "A.1",
+        84
+      ],
+      [
+        "A.1",
+        85
+      ]
+    ],
+    "app:first-order-syntax": [
+      [
+        "A.2",
+        85
+      ],
+      [
+        "A.2",
+        86
+      ]
+    ],
+    "eq:term-functor": [
+      [
+        "22",
+        85
+      ],
+      [
+        "22",
+        87
+      ]
+    ],
+    "eq:formula-functor": [
+      [
+        "23",
+        85
+      ],
+      [
+        "23",
+        87
+      ]
+    ],
+    "def:categorical-syntax": [
+      [
+        "A.1",
+        86
+      ],
+      [
+        "A.1",
+        87
+      ]
+    ],
+    "def:sentence-object": [
+      [
+        "A.2",
+        87
+      ],
+      [
+        "A.2",
+        88
+      ]
+    ],
+    "app:substitution": [
+      [
+        "A.3",
+        87
+      ],
+      [
+        "A.3",
+        88
+      ]
+    ],
+    "eq:quantifier-fold": [
+      [
+        "24",
+        87
+      ],
+      [
+        "24",
+        88
+      ]
+    ],
+    "prop:categorical-substitution": [
+      [
+        "A.3",
+        87
+      ],
+      [
+        "A.3",
+        89
+      ]
+    ],
+    "eq:admissibility-subobjects": [
+      [
+        "25",
+        88
+      ],
+      [
+        "25",
+        89
+      ]
+    ],
+    "app:closed-subobjects": [
+      [
+        "A.4",
+        88
+      ],
+      [
+        "A.4",
+        89
+      ]
+    ],
+    "def:deductively-closed": [
+      [
+        "A.4",
+        89
+      ],
+      [
+        "A.4",
+        90
+      ]
+    ],
+    "thm:least-theorem-subobject": [
+      [
+        "A.5",
+        89
+      ],
+      [
+        "A.5",
+        90
+      ]
+    ],
+    "app:first-order-derivations": [
+      [
+        "A.5",
+        89
+      ],
+      [
+        "A.5",
+        91
+      ]
+    ],
+    "eq:hilbert-one": [
+      [
+        "26",
+        89
+      ],
+      [
+        "26",
+        91
+      ]
+    ],
+    "eq:hilbert-two": [
+      [
+        "27",
+        89
+      ],
+      [
+        "27",
+        91
+      ]
+    ],
+    "eq:hilbert-three": [
+      [
+        "28",
+        89
+      ],
+      [
+        "28",
+        91
+      ]
+    ],
+    "eq:hilbert-instantiation": [
+      [
+        "29",
+        89
+      ],
+      [
+        "29",
+        91
+      ]
+    ],
+    "eq:hilbert-distribution": [
+      [
+        "30",
+        89
+      ],
+      [
+        "30",
+        91
+      ]
+    ],
+    "eq:hilbert-reflexivity": [
+      [
+        "31",
+        89
+      ],
+      [
+        "31",
+        91
+      ]
+    ],
+    "eq:hilbert-equality": [
+      [
+        "32",
+        89
+      ],
+      [
+        "32",
+        91
+      ]
+    ],
+    "thm:first-order-theory": [
+      [
+        "A.6",
+        90
+      ],
+      [
+        "A.6",
+        91
+      ]
+    ],
+    "lem:range-regular-image": [
+      [
+        "A.7",
+        90
+      ],
+      [
+        "A.7",
+        92
+      ]
+    ],
+    "app:propositional-theories": [
+      [
+        "A.6",
+        91
+      ],
+      [
+        "A.6",
+        92
+      ]
+    ],
+    "app:fork-structure": [
+      [
+        "B",
+        91
+      ],
+      [
+        "B",
+        94
+      ]
+    ],
+    "prop:fork-cosheaves": [
+      [
+        "B.1",
+        91
+      ],
+      [
+        "B.1",
+        94
+      ]
+    ],
+    "prop:fork-total": [
+      [
+        "B.2",
+        92
+      ],
+      [
+        "B.2",
+        95
+      ]
+    ],
+    "prop:fork-structure": [
+      [
+        "B.3",
+        93
+      ],
+      [
+        "B.3",
+        96
+      ]
+    ],
+    "prop:fork-local": [
+      [
+        "B.4",
+        94
+      ],
+      [
+        "B.4",
+        97
+      ]
+    ],
+    "lem:fork-dominance": [
+      [
+        "B.5",
+        94
+      ],
+      [
+        "B.5",
+        97
+      ]
+    ],
+    "lem:fork-frames": [
+      [
+        "B.6",
+        95
+      ],
+      [
+        "B.6",
+        98
+      ]
+    ],
+    "app:fork-turing": [
+      [
+        "B.4",
+        95
+      ],
+      [
+        "B.4",
+        98
+      ]
+    ],
+    "thm:fork-turing": [
+      [
+        "B.7",
+        96
+      ],
+      [
+        "B.7",
+        98
+      ]
+    ],
+    "eq:fork-turing-endpoint": [
+      [
+        "33",
+        96
+      ],
+      [
+        "33",
+        98
+      ]
+    ],
+    "eq:fork-turing-check": [
+      [
+        "34",
+        96
+      ],
+      [
+        "34",
+        99
+      ]
+    ],
+    "eq:fork-specialization": [
+      [
+        "35",
+        96
+      ],
+      [
+        "35",
+        99
+      ]
+    ],
+    "prop:fork-recursion": [
+      [
+        "B.8",
+        97
+      ],
+      [
+        "B.8",
+        100
+      ]
+    ],
+    "cor:fork-karoubi": [
+      [
+        "B.9",
+        97
+      ],
+      [
+        "B.9",
+        100
+      ]
+    ],
+    "prop:fork-distinction": [
+      [
+        "B.10",
+        98
+      ],
+      [
+        "B.10",
+        101
+      ]
+    ],
+    "app:lifting-counterexample": [
+      [
+        "C",
+        98
+      ],
+      [
+        "C",
+        101
+      ]
+    ],
+    "prop:missing-lift": [
+      [
+        "C.1",
+        99
+      ],
+      [
+        "C.1",
+        102
+      ]
+    ],
+    "app:faithful-family": [
+      [
+        "D",
+        101
+      ],
+      [
+        "D",
+        104
+      ]
+    ],
+    "thm:faithful": [
+      [
+        "D.1",
+        101
+      ],
+      [
+        "D.1",
+        104
+      ]
+    ],
+    "cor:pair": [
+      [
+        "D.2",
+        102
+      ],
+      [
+        "D.2",
+        105
+      ]
+    ],
+    "eq:observation": [
+      [
+        "36",
+        102
+      ],
+      [
+        "36",
+        105
+      ]
+    ],
+    "eq:faithful-observation": [
+      [
+        "37",
+        103
+      ],
+      [
+        "37",
+        106
+      ]
+    ],
+    "app:reading-lean-proofs": [
+      [
+        "E",
+        103
+      ],
+      [
+        "E",
+        106
+      ]
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 45,
+  "visually_changed_pages": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "diagnostics": [
+    [],
+    []
+  ],
+  "baseline": "72e6c5c10a2522c1e4267efc6adae0607c62e0c2",
+  "internal_links": 761,
+  "proposition_4_9_page": 25,
+  "appendix_A_7_page": 93
+}

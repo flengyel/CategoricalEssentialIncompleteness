@@ -19,7 +19,7 @@ recursion-category terminology \cite[Section~5]{Heller}.
 The morphism $f$ is \emph{total} when $\bar f=1_X$.
 The \emph{category of total morphisms} $\operatorname{Tot}(\mathcal C)$
 has the objects of $\mathcal C$ and its total morphisms.
-A \emph{restriction functor} $F:\mathcal C\to\mathcal D$ between
+A \emph{restriction functor} $F:\mathcal C\to\mathcal A$ between
 restriction categories satisfies $F(\bar f)=\overline{F(f)}$ for every
 morphism $f$. A \emph{restriction equivalence} consists of restriction
 functors in both directions whose composites are naturally isomorphic
@@ -118,12 +118,12 @@ For a category $\mathcal E$ with pullbacks, let
 $\operatorname{Par}(\mathcal E,\operatorname{Mono})$ be its category
 of partial maps, where $\operatorname{Mono}$ denotes all monomorphisms
 of $\mathcal E$ \cite[Section~3]{CockettLack}.
-Its objects are those of $\mathcal E$. A morphism
+The objects of $\Par(\mathcal E,\Mono)$ are those of $\mathcal E$. A morphism
 $X\rightharpoonup Y$ is an isomorphism class of spans
 $X\xleftarrow{m}D\xrightarrow{f}Y$ with $m$ monic, and composition
-uses pullback. Its restriction is represented by
+uses pullback. The restriction of this morphism is represented by
 $X\xleftarrow{m}D\xrightarrow{m}X$.
-We identify its total category with $\mathcal E$.
+We identify the total category of $\Par(\mathcal E,\Mono)$ with $\mathcal E$.
 
 \subsection{Products, coproducts, and local connectedness}
 
@@ -162,7 +162,7 @@ $\ran[a,b]=a\vee b$ whenever ranges exist.
 A range functor in the sense of Cockett, Guo, and Hofstra
 \cite[p.~424]{CGHRangeI} preserves restrictions and ranges.
 We also require a \emph{range functor}
-$F:\mathcal C\to\mathcal D$ to preserve
+$F:\mathcal C\to\mathcal A$ to preserve
 restriction zeros and binary restriction coproducts \cite[p.~7]{Lengyel2006}.
 In particular, the canonical morphism
 $\chi_{X,Y}=[F i_0,F i_1]:FX+FY\to F(X+Y)$

@@ -3,7 +3,7 @@
 Let $T$ be a consistent extension of $\PA$ in the language of arithmetic.
 Its nonlogical symbols are the constants $0,1$, the binary operations
 $+,\cdot$, and the binary relation $<$. Equality is logical. The numeral for $n\in\N$ is the closed term
-given by $\bar 0=0$ and $\overline{n+1}=(\bar n+1)$.
+given by $\underline 0=0$ and $\underline{n+1}=(\underline n+1)$.
 
 In the syntactic recursion category $S_T$ of Montagna and
 Di Paola--Montagna~\cite{Montagna,DPM}, we use formal product and
@@ -39,9 +39,10 @@ Use a deterministic form of Kleene's computation predicate as in
 Montagna~\cite[p.~115, Note~1]{Montagna}. Let $E(e,x,h)$ be the primitive-recursive bounded evaluator for program
 $e$ on input $x$. At stage $h$ it returns $0$ if no output has been
 found and $y+1$ for output $y$.
-Write $[a,x]$ for the pairing of the underlying program coding, with
+Write $\operatorname{pair}(a,x)$ for the pairing of programs and inputs in
+the computation predicate, with
 primitive-recursive projections whose inverse equations are provable
-in $\PA$. A halting trace has code $t=[h,y]$, where $h$ is its
+in $\PA$. A halting trace has code $t=\operatorname{pair}(h,y)$, where $h$ is its
 first successful stage and $y$ its output. The projections are
 $\mathsf{st}(t)=h$ and $\mathsf{out}(t)=y$. Thus
 \[
@@ -53,7 +54,7 @@ The graph of evaluation is
 \[
  G(e,x,y)\equiv
  \exists t\,\bigl(\mathsf{Tr}(e,x,t)\land\mathsf{out}(t)=y\bigr),
- \qquad G_e(x,y)=G(\bar e,x,y).
+ \qquad G_e(x,y)=G(\underline e,x,y).
 \]
 Primitive-recursive symbols abbreviate their defining formulas in
 PA, as in \cite[p.~644]{DPM}; the expanded graph formula is $\Sigma_1$.
@@ -85,7 +86,7 @@ $k_e\in\N$ for which PA proves
 \[
  \forall a\forall p\,
  \bigl(G_{k_e}(a,p)\leftrightarrow
-       p=\operatorname{s}(\bar e,a)\bigr).
+       p=\operatorname{s}(\underline e,a)\bigr).
 \]
 In particular, PA proves $\forall a\exists!p\,G_{k_e}(a,p)$.
 \end{lemma}
@@ -93,13 +94,13 @@ In particular, PA proves $\forall a\exists!p\,G_{k_e}(a,p)$.
 Use the universal interpreter and formalized parameterization
 \cite[p.~108; p.~115, Note~1]{Montagna}. For the program pairing,
 the parameter function $s_0$ satisfies
-$G(s_0(d,a),x,y)\leftrightarrow G(d,[a,x],y)$ in $\PA$.
+$G(s_0(d,a),x,y)\leftrightarrow G(d,\operatorname{pair}(a,x),y)$ in $\PA$.
 On input $\langle e,x\rangle$, let $u$ decode $e,x$ and apply the
-interpreter to $[e,x]$. Choose a program $v$ that, on input
-$[e,[a,x]]$, computes $\langle a,x\rangle$ and runs $e$ on that input.
+interpreter to $\operatorname{pair}(e,x)$. Choose a program $v$ that, on input
+$\operatorname{pair}(e,\operatorname{pair}(a,x))$, computes $\langle a,x\rangle$ and runs $e$ on that input.
 The inverse equations for the two pairings give in $\PA$
 \[
- G_v([e,[a,x]],y)\longleftrightarrow G(e,\langle a,x\rangle,y).
+ G_v(\operatorname{pair}(e,\operatorname{pair}(a,x)),y)\longleftrightarrow G(e,\langle a,x\rangle,y).
 \]
 Two applications of the parameter equation now give
 \eqref{eq:arithmetized-specialization} for the primitive-recursive
@@ -148,7 +149,7 @@ in~\eqref{eq:composition}.
 Montagna's objects are the sets generated from $\N$ by
 Cartesian products and the displayed disjoint unions
 \cite[p.~105]{Montagna}. Let $S_T^{\mathrm{set}}$ denote that
-presentation of the unprimed category, using the computation
+presentation of $S_T$, using the computation
 formulas and the induced numerical codings fixed above
 \cite[p.~646]{DPM}. For this set presentation take von Neumann
 naturals and Kuratowski ordered pairs. Each $|X|$ is infinite, by
@@ -169,14 +170,13 @@ Every object of $S_T^{\mathrm{set}}$ is $|X|$ for a term
 $X\in\mathsf O$, and the map on each hom-set is a bijection
 because both presentations use \eqref{eq:uniform} with the same
 numerical codings. Thus $\Pi_T$ is an equivalence. For $T=\PA$,
-the target is Montagna's unprimed category $S$ with these choices
-of computation formulas and codings.
+the target is the set presentation of $S_{\PA}$, which Montagna denotes by $S$, with these choices of computation formulas and codings.
 
-The pointwise relation used in the primed systems identifies
+In Montagna's $S'$ and Di Paola and Montagna's $S'_T$, the pointwise relation identifies
 $e,f\in\mathcal I(X,Y)$ when, for every standard input code $n$,
 \[
  T\vdash\forall y\,
-   \bigl(G_e(\bar n,y)\leftrightarrow G_f(\bar n,y)\bigr).
+   \bigl(G_e(\underline n,y)\leftrightarrow G_f(\underline n,y)\bigr).
 \]
 Montagna's $S'$ is the case
 $T=\PA$ of Di Paola and Montagna's $S'_T$ \cite{Montagna,DPM}.
@@ -214,8 +214,7 @@ For a restriction idempotent $[C]_T:Y\rightharpoonup Y$, the
 equation $[C]_T[e]_T=[e]_T$ holds if and only if
 $T$ proves $G_e(x,y)\to C(y)$ universally, equivalently when
 $T$ proves $R_e(y)\to C(y)$ universally.
-Write $g=[p]_T,h=[q]_T:Y\rightharpoonup Z$.
-If $g[e]_T=h[e]_T$, the
+Write $g_1=[p]_T,g_2=[q]_T:Y\rightharpoonup Z$. If $g_1[e]_T=g_2[e]_T$, the
 composition equation and PA-provable functionality of $G_e$ give
 \[
  T\vdash\forall y\forall z\,
@@ -223,8 +222,7 @@ composition equation and PA-provable functionality of $G_e$ give
        (G_p(y,z)\leftrightarrow G_q(y,z))\bigr).
 \]
 A witness $x$ to $R_e(y)$ can be used in the equality of
-the composite graphs, and functionality identifies the intermediate
-output with $y$. Hence $g[R_e]_T=h[R_e]_T$ in $S_T$.
+the composite graphs, and functionality of $G_e$ identifies the intermediate output with $y$. Hence $g_1[R_e]_T=g_2[R_e]_T$ in $S_T$.
 The search program $j_{R_e}$ depends only on $e$, so its class
 represents the range over every extension of $T$.
 

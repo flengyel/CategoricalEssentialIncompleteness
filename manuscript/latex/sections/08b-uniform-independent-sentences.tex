@@ -4,11 +4,11 @@
 Fix a presentation $(A,R)$ of a consistent theory with a c.e.\ axiom
 set $A$ and a uniformly c.e.\ family $R$ of finitary inference rules.
 In Pour-El's terminology \cite{PourEl}, the presentation is
-\emph{effectively extensible} if there is a total recursive function $g:\N\to\N$ with the following
+\emph{effectively extensible} if there is a total recursive function $f:\N\to\N$ with the following
 property. Whenever $e$ indexes a c.e.\ set $W_e$ of sentences in the
 same language and $A\cup W_e$ is consistent under $R$, the number
-$g(e)$ codes a sentence $\varphi_e$ such that
-$A\cup W_e\nvdash_R\varphi_e$ and $A\cup W_e\nvdash_R\neg\varphi_e$
+$f(e)$ codes a sentence $\sigma_e$ such that
+$A\cup W_e\nvdash_R\sigma_e$ and $A\cup W_e\nvdash_R\neg\sigma_e$
 \cite[pp.~272, 274, Definitions~5, 6(b) and~8]{PourEl1970}.\footnote{The
 conclusion of Definition~8 on p.~274 prints $\cap$ for $\cup$. On
 p.~272 Pour-El specifies a sentence outside both the theorem set and
@@ -24,7 +24,7 @@ let $\Gamma_e$ consist of the chosen PA axioms and all arithmetic
 sentences on whose codes program $e$ halts. There is a morphism
 $q:E\to S$ in $\mathcal B$ such that, for every $e\in\N$ with
 $\Gamma_e$ consistent, the
-sentence with code $(G_{\N}q)(e)$ is neither provable nor
+sentence with code $(\mathcal G_{\N}q)(e)$ is neither provable nor
 refutable from $\Gamma_e$.
 \end{theorem}
 \begin{proof}
@@ -61,13 +61,13 @@ Put $\ell=[a_\ell]_{\PA}:\omega\times\omega\rightharpoonup
 
 Recall the Turing morphism
 $\tau_{\PA}:\omega\times\omega\rightharpoonup\omega$,
-the isomorphism $b:\omega\to\omega+\omega$, and
-$h=b\tau_{\PA}\Delta_\omega:\omega\rightharpoonup\omega+\omega$
+the isomorphism $\zeta:\omega\to\omega+\omega$, and
+$h=\zeta\tau_{\PA}\Delta_\omega:\omega\rightharpoonup\omega+\omega$
 in $S_{\PA}$ from Section~\ref{subsec:arithmetic-internal-comparison}.
 The Turing property gives a total morphism
 $g:\omega\to\omega$ in $S_{\PA}$ satisfying
 \[
- \tau_{\PA}(g\times1_\omega)=b^{-1}\ell:
+ \tau_{\PA}(g\times1_\omega)=\zeta^{-1}\ell:
                     \omega\times\omega\rightharpoonup\omega.
 \]
 Precomposing with $\langle1_\omega,g\rangle:\omega\to\omega\times\omega$
@@ -77,8 +77,8 @@ and using $(g\times1_\omega)\langle1_\omega,g\rangle
  hg=\ell\langle1_\omega,g\rangle:
                   \omega\rightharpoonup\omega+\omega.
 \]
-The morphism $I(g):E\to E$ is total, so
-$q=\theta I(g):E\to S$ belongs to $\mathcal B$.
+The morphism $\iota_{\PA}(g):E\to E$ is total, so
+$q=\theta \iota_{\PA}(g):E\to S$ belongs to $\mathcal B$.
 
 Fix $e\in\N$ with $\Gamma_e$ consistent, and put
 $n=F_{\N}(g)(e)\in\N$. Choose a first-order structure
@@ -104,7 +104,7 @@ so Lemma~\ref{lem:arithmetic-diagonal-representation} gives
 $C'(e,n)$. If $C'(e,n)$ holds, the first gives $n\in D_0$,
 so the same lemma gives $C(e,n)$. Disjointness rules out both cases.
 For the sentence $\varphi$ with code
-$(G_{\N}q)(e)=\Theta(n)$, a finite derivation of $\varphi$ or
+$(\mathcal G_{\N}q)(e)=\Theta(n)$, a finite derivation of $\varphi$ or
 $\neg\varphi$ from $\Gamma_e$ would witness $C(e,n)$ or $C'(e,n)$,
 respectively. Hence $\varphi$ is independent of $\Gamma_e$.
 \end{proof}

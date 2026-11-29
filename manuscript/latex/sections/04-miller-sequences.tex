@@ -1,10 +1,12 @@
 \section{Miller sequences and essential incompleteness}\label{sec:miller}
 
 For any sequence $a:\N\to[0,1]$ satisfying~\eqref{eq:miller-property},
-each binary representation of $a$ computes a separator of $\{n:a(n)<1/2\}$ and $\{n:a(n)>1/2\}$. No single
-separator is computable uniformly from all representations. We use
-these cuts to prove incompleteness for an extension of the theory of
-real closed ordered fields by rational bounds on the coordinates of $a$.
+each binary representation of $a$ computes a separator of the index sets
+$L_a=\{n:a(n)<1/2\}$ and $R_a=\{n:a(n)>1/2\}$. No single separator
+is computable uniformly from all representations. The inseparability
+of $L_a$ and $R_a$ under uniform computation gives incompleteness for
+an extension of the theory of real closed ordered fields by rational
+bounds on the coordinates of $a$.
 
 Let $2^{\N}=\{0,1\}^{\N}$ be Cantor space, the set of infinite binary
 sequences with the product topology of the discrete space $\{0,1\}$.
@@ -33,10 +35,10 @@ Miller's fixed-point argument uses names of points in the computable
 metric space $Q$ \cite[proof of Theorem~6.3 and the following paragraph]{Miller2004}.
 In the binary representation of Bauer and Hanson
 \cite[pp.~6--9, (2.2), Definition~2.1 and Theorem~2.2]{BauerHanson},
-the fixed-point construction uses the finite oracle computations of
-program $d$ in the chosen numbering to define the interval at coordinate
-$d$. If that program computes $r\in[0,1]$ from every representation
-of the input sequence, the interval is $\{r\}$. Thus there is a
+for an input $z\in Q$ the fixed-point construction uses the finite
+oracle computations of program $d$ to define the interval at coordinate
+$d$. If program $d$ computes $r\in[0,1]$ from every $p\in P_z$, that
+interval is $\{r\}$. Thus there is a
 sequence $a\in Q$ such that, for every $d\in\N$ and $r\in[0,1]$,
 \begin{equation}\label{eq:miller-property}
  \left[
@@ -60,7 +62,7 @@ defined by
 \[
  \tau_z(e,n)=m
  \quad\Longleftrightarrow\quad
- (\forall q\in P_z)\;\Phi_e^q(n)\mathord\downarrow=m.
+ (\forall p'\in P_z)\;\Phi_e^{p'}(n)\mathord\downarrow=m.
 \]
 Its value and its domain of definition depend only on $z$, not on the
 chosen binary representation $p$.
@@ -78,27 +80,27 @@ Given $p\in P_z$, put
 \[
  b_{n,N}(p)=\sum_{j<N}p(\langle n,j\rangle)2^{-j-1}.
 \]
-Then $b_{n,N}(p)\le z(n)\le b_{n,N}(p)+2^{-N}$. For $c\in\mathbb Q$,
+Then $b_{n,N}(p)\le z(n)\le b_{n,N}(p)+2^{-N}$. For $\lambda\in\mathbb Q$,
 \[
  \begin{aligned}
- c<z(n)&\iff(\exists N)\ c<b_{n,N}(p),\\
- z(n)<c&\iff(\exists N)\ b_{n,N}(p)+2^{-N}<c .
+ \lambda<z(n)&\iff(\exists N)\ \lambda<b_{n,N}(p),\\
+ z(n)<\lambda&\iff(\exists N)\ b_{n,N}(p)+2^{-N}<\lambda .
  \end{aligned}
 \]
 These tests use finitely many bits for each $N$ and work for every
 $p\in P_z$, including either expansion of a dyadic coordinate.
-A point lies outside a closed box if it violates one of its interval
+A point lies outside a closed box if it violates one of the box's interval
 bounds. For each $\sigma$, wait until a violated bound has been found
 for every box in $\rho([\sigma])$. Dovetailing over $\sigma$ enumerates
 the cylinders $[\sigma]$ for which $z\notin\rho([\sigma])$.
 Their union is exactly $2^{\N}\setminus P_z$. Indeed, if
-$\rho(q)(k)\ne z(k)$, choose $N$ with $2^{-N}<|\rho(q)(k)-z(k)|$.
-A prefix of $q$ fixing the first $N$ digits at coordinate $k$ confines
+$\rho(p')(n)\ne z(n)$, choose $N$ with $2^{-N}<|\rho(p')(n)-z(n)|$.
+A prefix of $p'$ fixing the first $N$ digits at coordinate $n$ confines
 that coordinate to an interval of length $2^{-N}$ containing
-$\rho(q)(k)$ and excluding $z(k)$.
+$\rho(p')(n)$ and excluding $z(n)$.
 
 For fixed $e,n,m$, let
-$H_{e,n,m}=\{q\in2^{\N}:\Phi_e^q(n)\mathord\downarrow=m\}$.
+$H_{e,n,m}=\{p'\in2^{\N}:\Phi_e^{p'}(n)\mathord\downarrow=m\}$.
 Finite halting computations enumerate this open set as a union of
 cylinders, uniformly in $e,n,m$. For each $m$, search for a finite cover
 of Cantor space by cylinders from $H_{e,n,m}$ and
@@ -113,12 +115,12 @@ computes $\tau_z$ from every binary representation of $z$.
 
 The objects of $\mathcal E_a$ are generated from $\N$ by binary
 Cartesian products and disjoint unions. Fix for each object $X$ a
-recursive bijection $\iota_X:X\to\N$. Take $\iota_{\N}=1_{\N}$
-and $\iota_{X\times Y}(x,y)=\langle\iota_X(x),\iota_Y(y)\rangle$.
-For $X+Y$, code the left summand by $2\iota_X(x)$ and the right
-summand by $2\iota_Y(y)+1$.
+recursive bijection $\gamma_X:X\to\N$. Take $\gamma_{\N}=1_{\N}$
+and $\gamma_{X\times Y}(x,y)=\langle\gamma_X(x),\gamma_Y(y)\rangle$.
+For $X+Y$, code the left summand by $2\gamma_X(x)$ and the right
+summand by $2\gamma_Y(y)+1$.
 For a partial function
-$f:X\rightharpoonup Y$, write $\widehat f=\iota_Y f\iota_X^{-1}$.
+$f:X\rightharpoonup Y$, write $\widehat f=\gamma_Y f\gamma_X^{-1}$.
 Then
 \[
  f\in\mathcal E_a(X,Y)
@@ -143,9 +145,9 @@ partial function for every binary representation of $a$.
 The recursive projections, pairings,
 coproduct injections, and functions defined separately on the two
 summands give the restriction
-products and coproducts. Restriction is computed by running a program for $f(x)$ and,
-if it halts, returning $x$. To compute the range partial identity at
-$y$, dovetail the computations $f(x)$ over all coded inputs $x$ and
+products and coproducts. For $f\in\mathcal E_a(X,Y)$, compute
+$\bar f$ at $x\in X$ by running a program for $f(x)$ and returning $x$
+if it halts. To compute $\ran(f)$ at $y\in Y$, dovetail the computations $f(x)$ over all coded inputs $x$ and
 return $y$ when one returns $y$. Although the discovered witness may
 depend on the representation, the returned value and the existence of a witness
 do not. Thus $\ran(f)$ belongs to $\mathcal E_a$; its leastness and
@@ -172,11 +174,11 @@ with
  \Phi_{s_d(u)}^p(n)\simeq\Phi_d^p(\langle u,n\rangle)
  \qquad(u,n\in\N,\ p\in2^{\N}).
 \]
-Put $c=s_d\iota_X:X\to\N$. For $p\in P_a$ the specialized
-program at $u=\iota_X(x)$ computes the partial function $f(x,-)$.
+Put $p_f=s_d\gamma_X:X\to\N$. For $p\in P_a$ the specialized
+program at $u=\gamma_X(x)$ computes the partial function $f(x,-)$.
 If $f(x,n)=m$, every $p\in P_a$ gives this same output; if $f(x,n)$ is
 undefined, every $p\in P_a$ gives an undefined computation. The definition
-of $\tau_a$ gives $f=\tau_a(c\times1_{\N})$.
+of $\tau_a$ gives $f=\tau_a(p_f\times1_{\N})$.
 Finally, the chosen recursive codings make the category isotypical.
 \end{proof}
 
@@ -201,8 +203,8 @@ $\ell_c:X\to X+X$ with $\ell_cc=i_1c$ and $\ell_cc'=i_0c'$,
 where $i_0,i_1:X\to X+X$ are the coproduct injections.
 Since $(I_pJ_p)(1_{\N})\ne0$, each composite
 $I_pJ_p$ satisfies the hypotheses of Corollary~\ref{cor:source-conditionals}.
-For $X=\N$, define the recursive bijection $b:\N\to\N+\N$ by
-$b(2n)=i_0(n)$ and $b(2n+1)=i_1(n)$. Applying that corollary with $b$ gives inseparable
+For $X=\N$, define the recursive bijection $\zeta:\N\to\N+\N$ by
+$\zeta(2n)=i_0(n)$ and $\zeta(2n+1)=i_1(n)$. Applying that corollary with $\zeta$ gives inseparable
 restriction idempotents that are the partial identities on the sets
 \begin{equation}\label{eq:miller-diagonal-pair}
  A_i=\{e:\tau_a(e,e)\mathord\downarrow=m
@@ -213,10 +215,9 @@ restriction idempotents that are the partial identities on the sets
 \subsection{The index sets below and above \texorpdfstring{$1/2$}{1/2}}
 \label{sec:miller-cuts}
 
-Define $L_a=\{n:a(n)<\tfrac12\}$ and
-$R_a=\{n:a(n)>\tfrac12\}$.
-Their partial identities belong to $\mathcal E_a$ by the two
-finite-prefix tests in Lemma~\ref{lem:miller-unanimity}, with $c=1/2$.
+The partial identities on $L_a$ and $R_a$ belong to $\mathcal E_a$
+by the two finite-prefix tests in Lemma~\ref{lem:miller-unanimity}
+with bound $1/2$.
 
 \begin{lemma}\label{lem:miller-cut-reduction}
 There is a total recursive map $h:\N\to\N$ such that
@@ -225,15 +226,15 @@ There is a total recursive map $h:\N\to\N$ such that
 \]
 \end{lemma}
 \begin{proof}
-For $e,m,t\in\N$, let $H_{e,m,t}$ be the finite union of halting
+For $e,m,t\in\N$, let $H^t_{e,e,m}\subseteq H_{e,e,m}$ be the finite union of halting
 cylinders enumerated by stage $t$ for the computation
-$\Phi_e^q(e)\mathord\downarrow=m$. Choose these finite unions increasing
-in $t$, and put $K_{e,m,t}=\rho(2^{\N}\setminus H_{e,m,t})\subseteq Q$.
+$\Phi_e^{p'}(e)\mathord\downarrow=m$. Choose these finite unions increasing
+in $t$, and put $K_{e,m,t}=\rho(2^{\N}\setminus H^t_{e,e,m})\subseteq Q$.
 Refine the halting cylinders to a common length. The remaining cylinders
 of that length form their complement in $2^{\N}$. Computing the
 $\rho$-image of each as in Lemma~\ref{lem:miller-unanimity} gives
 $K_{e,m,t}$ as a finite union of closed dyadic boxes, uniformly in
-$e,m,t$. Compactness of $P_z$ gives
+$e,m,t$. For $z\in Q$, compactness of $P_z$ gives
 \begin{align*}
  U_e^i
  &:=\{z\in Q:\tau_z(e,e)\mathord\downarrow=m
@@ -262,13 +263,14 @@ $1$-Lipschitz. Taking a finite minimum preserves this error bound.
 Thus the distances are computable uniformly in $e,m,t$ from each
 $p\in P_z$. They are continuous, and $\delta_{e,m,t}(z)>0$ exactly
 when $z\notin K_{e,m,t}$.
-For each $i$, take a fixed recursive enumeration
-$(m_j,t_j)_{j\geq0}$ of all pairs with $m_j\equiv i\pmod2$, and define
+For each $i\in\{0,1\}$, fix a recursive enumeration
+$(m^i_\ell,t^i_\ell)_{\ell\geq0}$ of the pairs $(m,t)\in\N^2$
+with $m\equiv i\pmod2$, and define
 \[
  g_e^i:Q\to[0,1],\qquad
- g_e^i(z)=\sum_{j\geq0}2^{-j-1}\delta_{e,m_j,t_j}(z).
+ g_e^i(z)=\sum_{\ell\geq0}2^{-\ell-1}\delta_{e,m^i_\ell,t^i_\ell}(z).
 \]
-Since $0\le\delta_{e,m,t}\le1$, the tail from $j=N$ onward is at most
+Since $0\le\delta_{e,m,t}\le1$, the tail from $\ell=N$ onward is at most
 $2^{-N}$. Approximating each of the first $N$ distances to within $2^{-N}$
 gives a rational approximation to $g_e^i(z)$ with error at most
 $2^{1-N}$. This proves computability from every $p\in P_z$, and uniform
@@ -283,9 +285,9 @@ is above $1/2$ exactly on $U_e^1$.
 
 Given $e,k$ and $p\in2^{\N}$, take $N=k+1$ in the two
 approximations to $g_e^i(\rho(p))$. Substituting them in the formula for
-$r_e$ gives a rational $b$ with error at most
+$r_e$ gives a rational $v$ with error at most
 $2(2^{1-N})/4=2^{-N}=2^{-k-1}<2^{-k}$.
-Search for the least $j$ with $q_j=b$. This gives one oracle
+Search for the least $j$ with $q_j=v$. This gives one oracle
 program $\Psi$ with
 \[
  \bigl|q_{\Psi^p(e,k)}-r_e(\rho(p))\bigr|<2^{-k}
@@ -318,16 +320,16 @@ and one beginning with $1$ represents a number at least $1/2$. Hence
 \]
 One program decides $C_p$ by reading the first digit. At $a(n)=1/2$
 the two expansions $0.0111\ldots$ and $0.1000\ldots$ give different
-answers. If a single set $C$ separating the cuts were decided by one
+answers. If a single set $C$ separating $L_a$ and $R_a$ were decided by one
 program for every $p\in P_a$, the complementary partial identities
-$1_C$ and $1_{\N\setminus C}$ would separate the cuts in $\mathcal E_a$.
+$1_C$ and $1_{\N\setminus C}$ would separate $1_{L_a}$ and $1_{R_a}$ in $\mathcal E_a$.
 
 \end{proof}
 
 If $J_p\tau_a$ were a Turing morphism, Corollary~\ref{cor:source-conditionals},
-applied to $I_p:\mathrm{Rec}^{p}\to\mathcal K_p$ and its
-$p$-recursive conditionals associated with complementary restriction
-idempotents, would make $1_{A_0},1_{A_1}$ inseparable in
+applied to $I_p:\mathrm{Rec}^{p}\to\mathcal K_p$ and to the
+$p$-recursive conditionals for complementary restriction idempotents
+in $\mathrm{Rec}^{p}$, would make $1_{A_0},1_{A_1}$ inseparable in
 $\mathrm{Rec}^{p}$. The $p$-decidable set $h^{-1}(C_p)$ separates
 $A_0,A_1$. Hence $J_p\tau_a$ is not a Turing
 morphism, although $\mathrm{Rec}^{p}$ has a Turing morphism.
@@ -341,7 +343,7 @@ its partial identity $1_D$ belongs to $\mathcal E_a$. In the chosen
 coding this says
 \[
  (\exists e\in\N)(\forall p\in P_a)\quad
- \operatorname{dom}(\Phi_e^p)=\iota_X(D).
+ \operatorname{dom}(\Phi_e^p)=\gamma_X(D).
 \]
 Indeed, a computation with this domain computes the partial identity
 if it returns its input whenever it halts.
@@ -379,7 +381,7 @@ For $f:C\to D+E$, write $i_D,i_E$ for the coproduct injections and put
 \[
  C_D=f^{-1}(i_D(D)),\qquad C_E=f^{-1}(i_E(E)).
 \]
-Each carrier is semidecidable by running $f$ and reading its summand.
+To semidecide $C_D$ or $C_E$ on input $x$, compute $f(x)$ and read its summand.
 They are disjoint. The inclusions induce an isomorphism
 $C_D+C_E\to C$ whose inverse sends $x$ to the summand determined by
 $f(x)$. Thus pulling back the coproduct injections along $f$ gives a
@@ -408,15 +410,14 @@ isomorphism, so $f$ is surjective. For any $g:B\to D$, the projection
 $B\times_D C\to B$ is surjective when $e$ is. Hence regular
 epimorphisms are stable under pullback, proving regularity.
 
-Singleton morphisms detect failure of injectivity, so the monomorphisms
-of $\mathcal D_a$ are the injections. For an injection $m:C\to D$,
-the same preimage search computes the partial morphism
-$m^\dagger:D\rightharpoonup C$ with
+Morphisms from the terminal singleton detect failure of injectivity, so the monomorphisms
+of $\mathcal D_a$ are the injections. For an injection $m:B\to C$,
+preimage search computes the partial inverse
+$m^\dagger:C\rightharpoonup B$, defined on $m(B)$, with
 \[
- m^\dagger m=1_C,\qquad mm^\dagger=1_{m(C)}.
+ m^\dagger m=1_B,\qquad mm^\dagger=1_{m(B)}.
 \]
-For $y\in m(C)$ the witness is unique. The span
-$C\xleftarrow{m}B\xrightarrow{g}D$ represents the partial morphism
+Thus a span $C\xleftarrow{m}B\xrightarrow{g}D$ represents the partial morphism
 $gm^\dagger:C\rightharpoonup D$. Conversely, a partial morphism
 $u:C\rightharpoonup D$ is represented by
 $C\hookleftarrow\operatorname{dom}(u)
@@ -431,14 +432,14 @@ as finite labeled ordered trees with distinct numerical labels for
 the constructors, and lists of variable names as finite sequences. Recursive parsing
 and the recursive symbol carriers make these carriers and their
 constructors recursive. Fix an arbitrary object $P$ of $\mathcal D_a$
-and a $K_P$-algebra on two objects over $P$. On input $(w,t)$ or
+and a $K_P$-algebra $\alpha:K_P(Y,Z)\to(Y,Z)$ on objects $Y,Z$ over $P$. On input $(w,t)$ or
 $(w,\varphi)$, first semidecide $w\in P$ and check the tree, then
 evaluate it from its leaves to its root using the algebra operations
 in the fiber over $w$. Each operation preserves that fiber.
 Induction on the tree proves termination and gives the same result
 for every $p\in P_a$, because each algebra operation has a common
-domain and value. Thus evaluation defines total morphisms from
-$P\times\mathsf{Tm}$ and $P\times\mathsf{Fm}$. They satisfy the algebra
+domain and value. Thus evaluation defines total morphisms
+$P\times\mathsf{Tm}\to Y$ and $P\times\mathsf{Fm}\to Z$ over $P$. They satisfy the algebra
 equations, and induction
 proves uniqueness. This proves syntax initiality in every slice
 over $P$. Evaluation of finite lists, retaining the same parameter
@@ -552,7 +553,7 @@ $\beta:H(B,\pi_B)\to(B,\pi_B)$, evaluate each
 valid tree from the leaves to the root using $\beta$. Inductively,
 each child value lies over its premise at $w$, so the rule and its
 child values belong to the domain of the corresponding operation of
-$\beta$. For every $p\in P_a$ it returns the same value over the rule
+$\beta$. For every $p\in P_a$, that operation returns the same value over the rule
 conclusion. With the test for membership in $D_A$
 this gives a total morphism $e:D_A\to B$ satisfying
 \[
@@ -616,8 +617,8 @@ Proposition~\ref{prop:miller-theory-realization}, the inference
 endofunctor $H_{A_T}$ has an initial derivation algebra. Pulling its
 conclusion morphism $c_{A_T}:D_{A_T}\to\mathsf{Fm}$ back along the sentence
 inclusion $S\hookrightarrow\mathsf{Fm}$ gives
-$\mathrm{Prf}_T=D_{A_T}\times_{\mathsf{Fm}}S$ with projection
-$c_T:\mathrm{Prf}_T\to S$.
+$D_{A_T,S}=D_{A_T}\times_{\mathsf{Fm}}S$ with projection
+$c_T:D_{A_T,S}\to S$.
 Theorem~\ref{thm:first-order-theory} identifies its image with the
 sentence theory generated by $A_T$.
 Proposition~\ref{prop:miller-theory-realization} supplies a partial
@@ -640,7 +641,7 @@ Thus
  1_{L_a}\le\theta^*t_{T_a}\le\theta^*t_T,\qquad
  1_{R_a}\le\theta^*\nu^*t_{T_a}\le\theta^*\nu^*t_T .
 \]
-The cuts remain inseparable in the splitting by
+The partial identities on $L_a$ and $R_a$ remain inseparable in the splitting by
 Corollary~\ref{cor:miller-cuts-inseparable}, since the restriction
 idempotents and their order on $(\N,1_{\N})$ are those of $\mathcal E_a$.
 Consistency gives $t_T\nu^*t_T=0_S$. Corollary~\ref{cor:domain-incompleteness}
