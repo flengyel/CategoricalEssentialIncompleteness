@@ -1,0 +1,3 @@
+# M1 · Dispositions, 29 November 2026
+
+**W1/C1 → M1/F5: sustain.** “Left-to-right postorder” settles the mathematical order but leaves a reader unfamiliar with trees to identify the constituent mathematical objects. I adopt “Process the derivations of the premises recursively in premise order, then process the final rule application.” The proposal belongs to W1/F7. It states what the inputs are, includes the nullary case, and imposes the complete ordered-subderivation traversal used in (8)–(9). The original proof remains justified by its grafting equation. This revises my suggested wording alone.

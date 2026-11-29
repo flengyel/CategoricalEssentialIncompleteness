@@ -1,0 +1,72 @@
+{
+  "old_extra_scope_words": 39,
+  "changed_YAML_fields": [
+    "project.description",
+    "sources[0].id"
+  ],
+  "archive_member_count": 27,
+  "abstract_hashes": {
+    "TeX": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+    "zip_LaTeX": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+    "PDF_page_1": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+    "README_abstract": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+    "arXiv_plaintext": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+    "Palomar_abstract_file": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+    "YAML_parsed_full_project_description": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8"
+  },
+  "abstract_words_chars": [
+    205,
+    1456
+  ],
+  "edition": {
+    "date": "2026-11-29",
+    "version": 111,
+    "pages": 109,
+    "pdf_sha256": "5264d38fa718f6c66a349348a0030eacbfa21b4ef5ca6435e633a2262fd34e88",
+    "source_zip_sha256": "8511099f5275f6ff61652ec19e92b944701cb86a0f12ee83c1e25cd792edccec"
+  },
+  "manifest_files_checked": 29,
+  "numbered_correspondence": {
+    "Theorem": 18,
+    "Corollary": 13,
+    "Proposition": 29,
+    "Lemma": 19,
+    "Definition": 3
+  },
+  "printed_locators": {
+    "Theorem 4.7 statement": [
+      23,
+      24
+    ],
+    "initiality clause": 24,
+    "Corollary 4.8": 25,
+    "Boolean assignment": 25,
+    "Lemma 8.9": 63
+  },
+  "appendix_E_pages": [
+    103,
+    107
+  ],
+  "registry_entry_citations": {
+    "https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000009&version=3": [
+      104,
+      105
+    ]
+  },
+  "appendix_E_distinct_source_links": 28,
+  "appendix_E_distinct_source_links_by_kind": {
+    "Lean": 26,
+    "correspondence": 2
+  },
+  "same_revision_registered_source_link_pages": {
+    "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-v72-palomar-v3/Lean/CEIPalomar/Solution.lean#L83-L110": [
+      104
+    ],
+    "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-v72-palomar-v3/Lean/CEIPalomar/Solution.lean#L114-L145": [
+      105
+    ]
+  },
+  "printed_source_id": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-review-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
+  "manifest_sha256": "d53552486d98353b3dc9d0fb187e4372dfa4d5508a4ec7ba38ded85223d748f9",
+  "correspondence_sha256": "cc7fdfc7c37a8821854cee910989ce6594cfd9febcb8cf62d083fa61d84212cf"
+}
