@@ -1,0 +1,1 @@
+{"draw": 1, "eligible": [1, 2, 3, 4], "method": "secrets.randbelow(4) + 1, one independent random draw after all three initial filings"}

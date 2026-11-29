@@ -1,0 +1,190 @@
+diff --git a/manuscript/latex/appendices/a-syntax-and-theories.tex b/manuscript/latex/appendices/a-syntax-and-theories.tex
+--- a/manuscript/latex/appendices/a-syntax-and-theories.tex
++++ b/manuscript/latex/appendices/a-syntax-and-theories.tex
+@@ -780,9 +780,11 @@
+ where the conjunction is a list fold. A family $(\varphi,P,N)$
+ factors through $Q$ if and only if, after every change of parameter,
+ every list $K$ satisfying $C(P,N;K)$ gives $v_K(\varphi)=\mathbf t$.
+-Indeed, filter $J$ by $\mem(-,K)$. The enumeration splits as a
+-prefix, the filtered list, and a suffix. Induct on $J$. For the empty
+-list both prefix and suffix are empty. At a head $x$, the split for
++Let $J_K$ be the list of entries of $J$ retained by $\mem(-,K)$, in order.
++We prove by induction on $J$ that $\operatorname{subseq}(J)$ is the
++concatenation of a prefix, the singleton list $[J_K]$, and a suffix.
++When $J=[]$, $\operatorname{subseq}(J)=[[]]$, so both the prefix and
++the suffix are empty. At a head $x$, the split for
+ the tail gives a position in the first half if $x$ is omitted.
+ If $x$ is retained, prepend $x$ to each entry of that split to obtain
+ the position in the second half. By list induction the filtered list's
+diff --git a/manuscript/latex/appendices/c-section-lifting.tex b/manuscript/latex/appendices/c-section-lifting.tex
+--- a/manuscript/latex/appendices/c-section-lifting.tex
++++ b/manuscript/latex/appendices/c-section-lifting.tex
+@@ -195,12 +195,8 @@
+   i_0(n),&n\notin A.
+  \end{cases}
+ \]
+-This section is total and satisfies $s_A^{-1}(i_1(\N))=A$.
+-Since $i_1(\N)$ is recursive in the fixed coproduct coding and
+-$A$ is not recursive, $s_A$ is not recursive.
+-If it had a preimage under $F$, that source morphism would
+-be total and hence ordinary total recursive, a contradiction.
+-In fact, take $P=F(1_A)$ and $N=F(1_{A^c})$ in
++To rule out a lift of $s_A$ or of any map with the same summand
++inverse images, take $P=F(1_A)$ and $N=F(1_{A^c})$ in
+ Theorem~\ref{thm:comparison}. For any
+ $s:\N\rightharpoonup\N+\N$ with
+ $s^{-1}(i_0(\N))=A^c$ and $s^{-1}(i_1(\N))=A$,
+diff --git a/manuscript/latex/appendices/e-reading-lean-proofs.tex b/manuscript/latex/appendices/e-reading-lean-proofs.tex
+--- a/manuscript/latex/appendices/e-reading-lean-proofs.tex
++++ b/manuscript/latex/appendices/e-reading-lean-proofs.tex
+@@ -253,8 +253,8 @@
+
+ For Theorem~\ref{thm:miller-incompleteness}, let $\Gamma$ be the
+ $\mathcal E_a$-semidecidable set of axiom codes for an extension
+-of $T_a$. Let $c_\Gamma:D_{\Gamma,S}\to S$ take a derivation
+-whose conclusion is a sentence to its conclusion. In the numerical
++of $T_a$. Let $c_\Gamma:D_{\Gamma,S}\to S$ send each derivation
++ending in a sentence to that sentence. In the numerical
+ presentation of $S$, write $s_\varphi$ for the point representing
+ a closed formula $\varphi$ and $\mathrm{Thm}_\Gamma$ for the domain of the
+ partial identity $\ran(c_\Gamma)$. The comparison with finite Hilbert
+diff --git a/manuscript/latex/sections/01-introduction.tex b/manuscript/latex/sections/01-introduction.tex
+--- a/manuscript/latex/sections/01-introduction.tex
++++ b/manuscript/latex/sections/01-introduction.tex
+@@ -16,8 +16,9 @@
+
+ We start with a recursion category, in which morphisms represent partial
+ computations, and construct first-order theories in its restriction
+-idempotent completion. This completion treats the part of an object on
+-which a computation is defined as an object in its own right. For partial functions, a subset $A\subseteq X$
++idempotent completion. A partial computation $f:X\rightharpoonup Y$ determines an object
++$(X,\bar f)$ of this completion, where $\bar f$ is the restriction
++idempotent of $f$. For partial functions, a subset $A\subseteq X$
+ gives both an inclusion $A\hookrightarrow X$ and a partial identity
+ $X\rightharpoonup X$ defined exactly on $A$. The inclusion represents
+ a subobject of $X$ in the category of sets. The partial identity is a
+@@ -86,7 +87,7 @@
+ Consistency means these subobjects are disjoint, and completeness means
+ their join is the whole sentence object.
+ A total assignment $f:X\to S_Q$ interprets each propositional atom of
+-$P_X$ as a sentence of $Q$. For example, in an ordinary first-order
++$P_X$ as a sentence of $Q$. For example, in a first-order
+ language with a unary predicate $R$, an atom may be sent to
+ $\forall v\,R(v)$. The assignment extends uniquely to a logical
+ translation $\sigma:P_X\to Q$ whose sentence component
+@@ -94,8 +95,8 @@
+ all formulas of $P_X$, including those with free
+ variables, and preserves equality, negation, implication and universal
+ quantification. For consistent
+-$T_{a,b}$ and $T_Q$, the translation $\sigma$ carries $T_{a,b}$ into
+-$T_Q$ exactly when
++$T_{a,b}$ and $T_Q$, the restriction of $\sigma_S$ to $T_{a,b}$ factors through
++$T_Q\hookrightarrow S_Q$ exactly when
+ \[
+                   a\le f^*T_Q,\qquad b\le f^*(\nu_Q^*T_Q).
+ \]
+@@ -155,7 +156,8 @@
+ from $P\vee N$. If $F(1_U)\ne0$, this range is nonzero, so
+ $P\vee N\ne1_{FU}$
+ (Theorem~\ref{thm:comparison}). Appendix~\ref{app:lifting-counterexample}
+-shows why the lift matters.
++gives a faithful range functor for which the image of the diagonal pair
++has a separator and no conditional for that separator lifts.
+
+ In particular, assume $F(1_U)\ne0$.
+ If for every complementary pair $c,c'$ on $U$ a total morphism
+@@ -280,12 +282,10 @@
+ The presentations $P_X$ for arbitrary atom objects $X$ give the free
+ theories of Theorem~\ref{thm:free-first-order-adjunction} and the
+ inseparability criterion of Corollary~\ref{cor:signed-first-order-incompleteness}.
+-Section~\ref{subsec:miller-field-theory} uses the ordered-field
+-signature with the constants $c_n$. For the three-point space,
+-Section~\ref{subsec:fork-propositional-theories} proves incompleteness
+-at the endpoints in propositional logic. Section~\ref{subsec:fork-first-order}
+-constructs a conservative first-order extension of the internal propositional
+-theory.
++For the ordered-field signature with constants $c_n$, see
++Section~\ref{subsec:miller-field-theory}. The propositional and first-order
++constructions for the three-point space are in
++Sections~\ref{subsec:fork-propositional-theories} and~\ref{subsec:fork-first-order}.
+ In each example, the parameterized lists in the last row give the
+ initial syntax and derivation algebras of
+ Theorem~\ref{thm:free-first-order-adjunction}, as well as the derivation
+diff --git a/manuscript/latex/sections/03b-internal-adjunctions.tex b/manuscript/latex/sections/03b-internal-adjunctions.tex
+--- a/manuscript/latex/sections/03b-internal-adjunctions.tex
++++ b/manuscript/latex/sections/03b-internal-adjunctions.tex
+@@ -58,10 +58,7 @@
+ singleton exactly when $\Gamma(a)\leq T$, naturally in $a$ and $T$.
+ \end{proof}
+
+-The poset of sentence theories containing $A$, ordered by inclusion,
+-has $\operatorname{Gen}(A)$ as its initial object. Extensivity gives
+-$A\leq\operatorname{Gen}(A)$, and the reflection gives the unique
+-inclusion $\operatorname{Gen}(A)\leq T$ for each theory $T$ containing $A$.
++Thus $\operatorname{Gen}(A)$ is initial in the poset of sentence theories containing $A$, ordered by inclusion.
+
+ A first-order presentation $P$ consists of the named-variable
+ syntax of Definition~\ref{def:categorical-syntax}, the logical rules of
+@@ -167,7 +164,7 @@
+ $C_P(\sigma^*T)\leq\sigma_{\Phi}^*C_Q(T)$.
+ Pullback along $j_P$ gives
+ $\operatorname{Gen}_P(\sigma^*T)\leq\sigma^*T$;
+-extensivity gives equality. Now image and inverse image satisfy
++axiom introduction gives the reverse inclusion. Now image and inverse image satisfy
+ $\sigma_!A\leq B$ exactly when $A\leq\sigma^*B$.
+ Combining this with Theorem~\ref{thm:first-order-reflection}
+ proves the adjunction.
+@@ -278,9 +275,9 @@
+  L\operatorname{Gen}_1(RB)
+  \leq\operatorname{Gen}_2(LRB)\leq B.
+ \]
+-Thus $\operatorname{Gen}_1(RB)\leq RB$. Extensivity gives
+-equality, and the restricted adjunction follows from the
+-generation reflection.
++Thus $\operatorname{Gen}_1(RB)\leq RB$. Axiom introduction gives
++the reverse inequality, so $RB$ is closed. The restricted adjunction
++follows from the generation reflection.
+ \end{proof}
+
+ Suppose $G$ has a right adjoint $G^{\mathrm R}:\mathcal D_2\to\mathcal D_1$
+@@ -579,7 +576,8 @@
+ of the substituted body, hence of $\varphi$. Every failure belongs to
+ the first summand. Thus the subobject, with the full term carrier, is
+ closed under the substitution algebra in the parameter slice.
+-Initiality puts the fold in this subobject. On the success summand
++By initiality the substitution fold factors through the inclusion of this
++subalgebra in the parameter slice. On the success summand
+ $i_X:\Adm_X\hookrightarrow\Phi_X\times V\times\Tm_X$, with result
+ $a_{F,X}:\Adm_X\to\Phi_X$, this gives $v a_{F,X}=v\pi_{\Phi_X}i_X$.
+ Thus instantiation and
+diff --git a/manuscript/latex/sections/08a-uniform-theories.tex b/manuscript/latex/sections/08a-uniform-theories.tex
+--- a/manuscript/latex/sections/08a-uniform-theories.tex
++++ b/manuscript/latex/sections/08a-uniform-theories.tex
+@@ -168,8 +168,7 @@
+  f_e:(Q_e,q_e)\to(Q'_e,q'_e),\quad
+  f_{\ne e}:(Q_{\ne e},q_{\ne e})\to(Q'_{\ne e},q'_{\ne e}),
+ \]
+-where each component is the induced pullback morphism in its
+-respective slice category. Pullback uniqueness proves the
++where each component is the induced pullback morphism. Pullback uniqueness proves the
+ identity and composition laws.
+ A quasi-inverse
+ \[
+diff --git a/manuscript/latex/sections/08b-uniform-independent-sentences.tex b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+--- a/manuscript/latex/sections/08b-uniform-independent-sentences.tex
++++ b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+@@ -83,9 +83,11 @@
+ Fix $e\in\N$ with $\Gamma_e$ consistent, and put
+ $n=F_{\N}(g)(e)\in\N$. Choose a first-order structure
+ $K\models\Gamma_e$ by completeness.
+-Proposition~\ref{prop:standard-code-soundness} and
+-Proposition~\ref{prop:arithmetic-theory-fibers} show that
+-$C(e,x)$ and $C'(e,x)$ have disjoint truth sets in $\N$.
++By Propositions~\ref{prop:standard-code-soundness} and
++\ref{prop:arithmetic-theory-fibers}, if both $C(e,x)$ and $C'(e,x)$
++held in $\N$, the sentence with code $\Theta(x)$ and its negation
++would both hold in $K$. Hence the two predicates have disjoint truth
++sets in $\N$.
+ Let $s=F_{\N}(\ell):\N\times\N\rightharpoonup\N\amalg\N$ and
+ let $i_0,i_1$ be the coproduct injections. For every $x\in\N$ the
+ graph and domain equations for $a_\ell$, together with disjointness, give

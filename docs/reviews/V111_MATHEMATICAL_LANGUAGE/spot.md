@@ -1,0 +1,5 @@
+# Independent spot-check
+
+An independent draw selected question 1 after the three initial reports were filed. The coordinator checked the code definition in Lemma 6.8 and equation (8). If $r$ labels an instance of a rule with $n$ premises, $d_1,\ldots,d_n$ encode derivations of the respective premises in premise order. The variables $z_j$ are the conclusions, and $C(d_j,z_j)$ relates each derivation code to its conclusion. The premise program is tested against the right-associated tuple of the $z_j$. All three original filings distinguish the derivation codes from the premise formula codes. A cut that deletes this distinction would make the subsequent equation harder to read.
+
+[Definition of the codes](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/f952ad8ad16355c259818b01f7a2602845576f84/manuscript/latex/sections/05a-internal-syntax.tex#L639) · [Equation (8)](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/f952ad8ad16355c259818b01f7a2602845576f84/manuscript/latex/sections/05a-internal-syntax.tex#L668)

@@ -1,0 +1,31 @@
+{
+  "base": "f952ad8ad16355c259818b01f7a2602845576f84",
+  "files": [
+    "manuscript/latex/appendices/a-syntax-and-theories.tex",
+    "manuscript/latex/appendices/c-section-lifting.tex",
+    "manuscript/latex/appendices/e-reading-lean-proofs.tex",
+    "manuscript/latex/sections/01-introduction.tex",
+    "manuscript/latex/sections/03b-internal-adjunctions.tex",
+    "manuscript/latex/sections/08a-uniform-theories.tex",
+    "manuscript/latex/sections/08b-uniform-independent-sentences.tex"
+  ],
+  "unified_diff_hunks": 14,
+  "patch_sha256": "4ad194cf81b868afa821bb889cc641ba7ae87aac07dd540f601f18a67c9e31f4",
+  "applies_cleanly": true,
+  "latex_engine": "pdfLaTeX via latexmk",
+  "before": {
+    "pages": 109,
+    "internal_links": 791,
+    "bookmarks": 89
+  },
+  "after": {
+    "pages": 109,
+    "internal_links": 791,
+    "bookmarks": 89
+  },
+  "unchanged_numbered_labels": 172,
+  "cited_entries": 47,
+  "underfull_boxes": 1,
+  "warnings_or_overfull_boxes": 0,
+  "applied_sources_identical_to_trial": true
+}

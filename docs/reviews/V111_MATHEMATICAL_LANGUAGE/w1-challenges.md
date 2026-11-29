@@ -1,0 +1,15 @@
+# W1 · Reciprocal review of M and W2
+
+Version 111, commit `f952ad8ad16355c259818b01f7a2602845576f84`, manifest `8839f13d384b0c32b745661f1163aeaae4f6fef558823c4f437949771c848ac2`. Both frozen initial reports were read after my own filing.
+
+**W1/C1 → W2/F1.** The diagnosis correctly identifies the repeated opening, but cutting that passage from the abstract conflicts with the author’s intentional historical framing. The abstract is also read independently of the preface. Keep its historical sentences. If compressing the preface, retain the two Di Paola–Heller page references, the Heller/Montagna definition footnote and the Heller quotation. A cross-reference cannot give abstract-only readers the historical objective.
+
+**W1/C2 → W2/F7.** The proposed forward algorithm computes the conclusion and removes the premises, but leaves the next stack implicit. In Appendix A.1 the edge at a rule instance takes the stack from the prefix followed by the premises to that prefix followed by the conclusion (`appendices/a-syntax-and-theories.tex` 135–141). Lemma 6.8 says “record the edge with the remaining stack, and append the conclusion” (`sections/05a-internal-syntax.tex` 681–687). Add “then append the conclusion to the stack.” A nullary rule starts with no premises to remove and must still leave its conclusion available to the next rule. Keep the proposed clarification of order.
+
+**W1/C3 → M/F4.** The description of \(J_K\) as one entry is correct. The proposed base case, “For the empty list, the prefix and suffix at its sole entry are empty”, can attach “its” to the *empty list*, which has no entry. Write “When \(J=[]\), \(\operatorname{subseq}(J)=[[]]\), so both prefix and suffix are empty.” This distinguishes the two list types even in the base case. The induction at `appendices/a-syntax-and-theories.tex` 783–791 remains.
+
+**W1/C4 → W2/F4.** Deleting the two three-point sentences would remove the explicit §10.3 and §10.4 section links from the roadmap. Preserve them with the matching results in the preceding paragraph or as a short reference beside Table 1. The same consideration applies to my W1/F1 and its §9.3 link. The prose descriptions are repeated. The navigation is not identical to the earlier result references.
+
+**Other findings.** I found no mathematical fault in M/F1–F3 or M/F5–F7. In M/F5 the general argument proves nonlifting for the specific section because its displayed values give the prescribed summand inverse images. Keep the formula for the common-upper-bound argument. I found no further objection to W2/F2–F3, F5–F6 or F8–F12. For W2/F6 the point of \(K\models\Gamma_e\) is soundness of standard finite proofs in \(K\). For W2/F9 the inverse needs precisely the atom label at a nullary record.
+
+**Amended recommendation for W1/F1.** Retain the three section references even if the summary sentences at lines 283–288 are removed. Append “(§9.3)” to the earlier identification of the ordered-field signature and add “(§10.3)” and “(§10.4)” to the earlier endpoint and conservative-extension results respectively, using the existing labels. The initial filing is preserved. My vote remains **No**.

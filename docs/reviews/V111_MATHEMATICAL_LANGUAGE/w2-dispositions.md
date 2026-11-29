@@ -1,0 +1,15 @@
+# W2 · Dispositions on received challenges
+
+Version 111, commit `f952ad8ad16355c259818b01f7a2602845576f84`, manifest `8839f13d384b0c32b745661f1163aeaae4f6fef558823c4f437949771c848ac2`. The initial report is preserved separately.
+
+**Coordinator C0 → W2/F1 — withdraw the abstract edit.** The author retained the Di Paola–Heller aim and the reversal from representing functions in a theory to constructing theories from a recursion category. The prior version-111 record also preserves Heller's definition and Montagna's failure of dominicality in the preface, with sources. This is decisive. Keep the approved abstract opening. The duplication is real, but intervention is optional and belongs in the preface only. An optional minimal change is simply to delete the preface sentence “This monograph aims to realize their objective.” Both historical citations, the reversal, the Heller/Montagna footnote, the Heller quotation and the three examples then remain. W2/F2 is optional wording for a later sentence, subject to the author's choice.
+
+**W1/C1 → W2/F1 — withdraw the abstract edit.** The abstract circulates independently and the author chose the historical objective and reversal there. The preface-only option in the preceding disposition preserves both Di Paola–Heller references, the Heller/Montagna footnote and the Heller quotation. This disposition replaces the proposed edit in W2/F1.
+
+**W1/C2 → W2/F7 — narrow the recommendation to the complete stack update.** Adopt the proposed final step. Use “As in Lemma 6.8, process each node after its premise derivations, taken in their prescribed order. Decode the rule label, compute its premises and conclusion, remove those premises from the stack, record the rule edge with the remaining stack, and append the conclusion.” The record consists of the rule and the residual prefix. Appending the conclusion sets the next stack even for a nullary rule. Keep the original inverse construction and its checks.
+
+**W1/C4 → W2/F4 — narrow the deletion to the repeated statements.** Adopt the relocation. Move the two existing section links in `sections/01-introduction.tex:285–287` next to the endpoint and first-order results at lines 269–273, respectively, before deleting the repeated sentences. Retain the numerical Miller signature sentence in this recommendation. The relevant result references are retained too. Both ways of navigating the long example survive.
+
+**M/C3 → W2/F1 — withdraw the abstract edit.** The author's framing gives an independent reason to retain the history where abstract-only readers see it. I withdraw the proposed replacement of the abstract opening. The optional deletion of the repeated aim sentence from the preface, specified above, leaves the reversal and all the historical attributions in place.
+
+**M/C4 → W2/F7 — narrow to the complete stack rule.** Use the full forward algorithm given under W1/C2. If the prefix is $s$ and the rule with label $r$ has premise tuple $(f_1,\ldots,f_n)$, the edge goes from $s[f_1,\ldots,f_n]$ to $s[q_n(r)]$. Appending the conclusion is therefore required for computing the next edge. The printed result and its hypotheses are unchanged.

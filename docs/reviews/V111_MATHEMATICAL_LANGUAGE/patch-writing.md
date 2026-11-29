@@ -1,0 +1,12 @@
+# W1 · Selective patch check
+
+The optional patch is suitable for the author’s consideration. I found no conflict with the protected historical wording, the three roadmap links or the mathematical distinctions specified by the panel.
+
+I compared all 26 TeX inputs in the frozen version 111 and the trial, then read the changes in all seven modified files. The baseline is commit `f952ad8ad16355c259818b01f7a2602845576f84`, manifest `8839f13d384b0c32b745661f1163aeaae4f6fef558823c4f437949771c848ac2`. The abstract and preface are byte-identical. Each modified file has the same labels as before.
+
+- The table paragraph in trial `sections/01-introduction.tex` 282–294 retains the references to the ordered-field signature (§9.3), the propositional three-point construction (§10.3) and its first-order extension (§10.4), in that order. Each label resolves to its original subsection. The preceding example still distinguishes endpoint incompleteness from internal conservativity, and the paragraph still explains the use of the final row.
+- The introduction types the object determined by a computation and retains the concrete partial-identity example. It identifies theorem preservation with factorization through the target theorem inclusion. The counterexample statement quantifies over every conditional for the specified separator. In Appendix C the tag computation excludes each lift, and the formula for the particular section remains available for the common-upper-bound argument.
+- The poset interpretation after Theorem 4.4 survives its repeated proof. Axiom introduction supplies the reverse inequalities in the two closure arguments. The Corollary 4.8 edit says that the fold factors through the subalgebra whose term carrier is full. The separate formula-component conclusion still follows on the success summand.
+- The Proposition 8.5 edit retains the types of both slice morphisms. The Theorem 8.6 edit uses truth of the provability predicates in the standard numbers to obtain two derivations, whose conclusions would be true in the chosen model of the axioms. Appendix A.7 distinguishes the singleton list containing the filtered list from its one entry, including the base case. Appendix E.7 retains the type and value of the sentence conclusion morphism.
+
+This is a source-level check of the selective patch. I did not change files in either manuscript tree, compile either tree, inspect Lean or consult the registry. Optional recommendations outside the patch remain in the separate initial and reciprocal filings.
