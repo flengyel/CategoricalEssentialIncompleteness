@@ -1,40 +1,23 @@
 \section*{Preface}
 \addcontentsline{toc}{section}{Preface}
 
-In their 1987 paper, Robert A. Di Paola and Alex Heller introduced
-dominical categories to develop the recursion theory needed for an
-algebraic treatment of G\"odel's generalized incompleteness theorem
-\cite[pp.~594--596]{DPH}.
-They adapted the classical diagonal construction
-of recursively inseparable sets to obtain two inseparable domains in
-each nontrivial dominical recursion category satisfying their hypotheses
-on sections and coproducts
-\cite[Theorem~8.15, pp.~625--626 and 628]{DPH}.\footnote{We use Cockett and Lack's term
-\emph{restriction idempotent} for a domain in this sense to distinguish it
-from the source of a morphism \cite[p.~227]{CockettLack}.}
-They reserved the application to incompleteness for later work
-\cite[p.~629]{DPH}. To obtain essential incompleteness from the two
-domains, we need first-order theories that assert the atoms specified
-by one domain and refute those specified by the other. The purpose of
-this monograph is to construct such theories internal to the recursion
-category itself.\footnote{Here \emph{internal to the recursion category}
-means that for a recursion category $\mathscr R$ the syntax, derivations
-and theorem subobject lie in $\Tot(\Split(\mathscr R))$, the category
-of total morphisms in its restriction idempotent completion.}
-
-We use Heller's 1990 definition of a recursion category, which replaces
-the dominical hypothesis of the 1987 definition
-\cite[Definition~4.2, p.~601]{DPH} by prodominicality
-\cite[Proposition~5.1, p.~1261, and Section~9, pp.~1264--1265]{Heller}.
-For each of three recursion categories, we construct a consistent,
-essentially incomplete theory in this way. The first example uses
-Montagna's syntactic category for Peano arithmetic and assumes that
-Peano arithmetic is consistent. The other two illustrate Heller's call
-for examples ``substantially different in spirit from the prototype,''
-the recursion category of partial recursive functions
-\cite[p.~1252]{Heller}. The second example concerns what a single
-program can compute from every binary representation of a fixed sequence
-of real numbers. The third uses cosheaves on a three-point space.
+In their 1987 paper \emph{Dominical categories: recursion theory without
+elements}, Robert A. Di Paola and Alex Heller introduced recursion
+categories as the setting for an algebraization of generalized
+incompleteness \cite[pp.~594--596]{DPH}. They reserved the
+algebraization for subsequent work \cite[p.~629]{DPH}. This monograph aims
+to realize their objective by constructing, under additional hypotheses,
+first-order theories internal to the restriction idempotent completion of a
+recursion category. For each of three recursion categories, we construct a
+consistent, essentially incomplete theory. The first example uses
+Montagna's syntactic category for Peano arithmetic and assumes that Peano
+arithmetic is consistent. The other two illustrate Heller's call for
+examples ``substantially different in spirit from the prototype''
+\cite[p.~1252]{Heller}, the recursion category of partial recursive
+functions. The second example, built from a Miller sequence, concerns what
+a single oracle computation can determine from every binary representation
+of a fixed sequence of real numbers. The third uses cosheaves on a
+three-point space.
 
 Appendix~\ref{app:reading-lean-proofs} connects the results with their
 Lean proofs and identifies the three theorems registered in version~3
