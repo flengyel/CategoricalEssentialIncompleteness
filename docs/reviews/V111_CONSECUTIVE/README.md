@@ -1,5 +1,11 @@
 # Consecutive reviews of v111
 
+## Editorial readings at 72e6c5c1
+
+Two readers independently examined [the 108-page edition](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/72e6c5c10a2522c1e4267efc6adae0607c62e0c2) and answered [four questions](deep-review/questions.md). The [first reader](deep-review/first-reading.md), `/root/preface_referee`, identifies itself as OpenAI Codex (GPT-6). It sealed its report before `/root/post_seal_reader`, assigned model `gpt-6.1-sol`, began the [second reading](deep-review/post-seal-reading.md). An [additional reader](deep-review/overlapping-reading.md), `/root/deepedit_second` (`gpt-6.1-sol`), independently filed on the identical artifacts. That reading overlapped the first.
+
+All three reconstructed the selected historical and mathematical passages and requested no change. The [subsequent line-by-line copyediting panel](https://github.com/flengyel/reciprocal-referee/commit/5dd266be33eb35e3b3090cbcc1be17f5f0c1662f) found defects outside these checks in text surviving from `53366ef`, including the inconsistent source of a monomorphism in §9 and a misplaced restriction bar in §6. The editorial reports are preserved as filed. They establish agreement on the reconstructed passages. The full formal-audit count on `72e6c5c1` was 0/2.
+
 ## Review of Theorem 5.3 and related corrections
 
 The preface follows the 1987 introduction of dominical categories as a step toward the algebraization of generalized incompleteness (Di Paola–Heller, pp. 594–596), their generalization of the classical inseparability construction (Theorem 8.15, pp. 625–626 and 628), and their reservation of the incompleteness application for later work (p. 629). Di Paola and Heller already defined a recursion category in §4, Definition 4.2. Heller weakened the dominical axioms in 1990 (Proposition 5.1 and §9). The theorem-first opening entered the preface in the [v105 rewrite](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/da852b793fe3b9e99dfa53cafd38d791154a4b96).
