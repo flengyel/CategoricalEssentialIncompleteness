@@ -1,0 +1,9 @@
+# Independent check of question 2
+
+The [draw](draw.json) selected the sentence used in Proposition D.3. I checked the frozen v111 text at `cb3bd9ed4642ed1995894284f02730d7e486d4da` before consulting any of this panel’s filings. The proposition begins in **§D.1 on p. 102** and its proof ends on p. 103. **§D.2** then uses the same sentence for a different example. [Proposition and proof](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cb3bd9ed4642ed1995894284f02730d7e486d4da/manuscript/latex/appendices/d-faithful-family.tex#L150-L183) · [Subsequent example](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cb3bd9ed4642ed1995894284f02730d7e486d4da/manuscript/latex/appendices/d-faithful-family.tex#L218-L226)
+
+Fix an arithmetical contradiction $\bot$. The sentence $G$ asserts that a PA-proof of $\bot$ exists, using the usual arithmetized proof predicate. If PA is consistent, there is no standard proof code for $\bot$, so $\mathbb N\models\neg G$. Gödel’s second incompleteness theorem gives $\mathrm{PA}\nvdash\neg G$. If $\mathrm{PA}+G$ were inconsistent, the deduction theorem would give $\mathrm{PA}\vdash\neg G$. Thus $T'=\mathrm{PA}+G$ is consistent and proves $G$.
+
+Take $C_0(x)=G\land\alpha(x)$ and $C_1(x)=G\land\beta(x)$ for the diagonal predicates. Their standard domains are empty and PA proves them disjoint. In $T'$ they are provably equivalent to $\alpha$ and $\beta$, respectively. Their restriction idempotents in $S_{T'}$ are therefore the inseparable diagonal pair of Corollary D.2. A separator in $S_{\rm PA}$ would map to a separator in $S_{T'}$, since the quotient preserves order and complements. The original guarded pair is consequently inseparable in $S_{\rm PA}$.
+
+The later example sets $A(x)=G$, $B(x)=(x=x)$. For this different pair the standard domains are disjoint and PA cannot prove disjointness, since the latter is equivalent in PA to $\neg G$.

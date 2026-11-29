@@ -1,0 +1,264 @@
+{
+  "baseline": "cb3bd9ed4642ed1995894284f02730d7e486d4da",
+  "tex_files": 26,
+  "changed_files": [
+    "appendices/b-three-point-cosheaves.tex",
+    "sections/03b-internal-adjunctions.tex",
+    "sections/04-miller-sequences.tex",
+    "sections/04-theory-extensions.tex",
+    "sections/05a-internal-syntax.tex",
+    "sections/06-interpretation-in-models.tex",
+    "sections/08b-uniform-independent-sentences.tex",
+    "sections/08c-numerical-realization.tex",
+    "sections/09-three-point-space.tex"
+  ],
+  "baseline_named_statements": 82,
+  "draft_named_statements": 82,
+  "identical_statement_bodies": 82,
+  "statement_body_changes": {},
+  "statements_removed": [],
+  "statements_added": [],
+  "source_ref_delta": {
+    "removed": {
+      "thm:fork-turing": 1,
+      "cor:domain-incompleteness": 1
+    },
+    "added": {
+      "cor:signed-first-order-incompleteness": 1,
+      "sec:theory-extensions": 1,
+      "subsec:fork-propositional-theories": 1
+    }
+  },
+  "source_cite_delta": {
+    "removed": {},
+    "added": {}
+  },
+  "published_pdf": {
+    "pages": 109,
+    "bookmarks": 89,
+    "valid_named_destinations": 388,
+    "links": {
+      "external": 72,
+      "internal": 791
+    },
+    "numbered_labels": 172,
+    "unique_cited_keys": 47,
+    "warnings_or_overfull": [],
+    "underfull": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "pdf_sha256": "0ee80ee80c308ea829588608f3187893a2eaef835e4ad6276ae211b2aca6dd85"
+  },
+  "trial_pdf": {
+    "pages": 109,
+    "bookmarks": 89,
+    "valid_named_destinations": 388,
+    "links": {
+      "external": 72,
+      "internal": 792
+    },
+    "numbered_labels": 172,
+    "unique_cited_keys": 47,
+    "warnings_or_overfull": [],
+    "underfull": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "pdf_sha256": "58e56bf6052f77775d8e376e82126a615e73b9a70623de0b36a947f668065688"
+  },
+  "removed_labels": [],
+  "added_labels": [],
+  "changed_label_numbers": {},
+  "changed_label_pages": {
+    "app:closed-subobjects": [
+      87,
+      86
+    ],
+    "app:faithful-family": [
+      101,
+      100
+    ],
+    "app:first-order-syntax": [
+      84,
+      83
+    ],
+    "app:fork-proofs": [
+      81,
+      80
+    ],
+    "app:propositional-theories": [
+      90,
+      89
+    ],
+    "app:substitution": [
+      86,
+      85
+    ],
+    "app:syntax-theories": [
+      81,
+      80
+    ],
+    "cor:arithmetic-associated-categories": [
+      64,
+      63
+    ],
+    "cor:miller-cuts-inseparable": [
+      68,
+      67
+    ],
+    "cor:pair": [
+      102,
+      101
+    ],
+    "eq:faithful-observation": [
+      103,
+      102
+    ],
+    "eq:fork-turing-check": [
+      96,
+      95
+    ],
+    "eq:miller-diagonal-pair": [
+      67,
+      66
+    ],
+    "eq:miller-property": [
+      65,
+      64
+    ],
+    "eq:observation": [
+      103,
+      102
+    ],
+    "eq:probe-domain": [
+      75,
+      74
+    ],
+    "eq:quantifier-fold": [
+      86,
+      85
+    ],
+    "eq:syntactic-derivation-fold": [
+      42,
+      41
+    ],
+    "eq:universal-fork": [
+      73,
+      72
+    ],
+    "lem:fork-frames": [
+      95,
+      94
+    ],
+    "lem:miller-cut-reduction": [
+      67,
+      66
+    ],
+    "lem:miller-parameterized-deduction": [
+      70,
+      69
+    ],
+    "lem:miller-unanimity": [
+      65,
+      64
+    ],
+    "lem:syntactic-derivation-initiality": [
+      41,
+      40
+    ],
+    "lem:ultrapower-regular": [
+      47,
+      46
+    ],
+    "par:initial-chain": [
+      84,
+      83
+    ],
+    "prop:arithmetic-theory-fibers": [
+      53,
+      52
+    ],
+    "prop:fork-distinction": [
+      98,
+      97
+    ],
+    "prop:fork-first-order-realization": [
+      79,
+      78
+    ],
+    "prop:fork-local": [
+      94,
+      93
+    ],
+    "prop:fork-recursion": [
+      97,
+      96
+    ],
+    "prop:fork-structure": [
+      93,
+      92
+    ],
+    "prop:fork-syntax-initial": [
+      76,
+      75
+    ],
+    "prop:miller-category": [
+      66,
+      65
+    ],
+    "prop:missing-lift": [
+      99,
+      98
+    ],
+    "sec:miller-category": [
+      65,
+      64
+    ],
+    "sec:miller-cuts": [
+      67,
+      66
+    ],
+    "sec:models": [
+      43,
+      42
+    ],
+    "sec:numerical-incompleteness": [
+      62,
+      61
+    ],
+    "subsec:fork-first-order": [
+      79,
+      78
+    ],
+    "subsec:numerical-incompleteness": [
+      62,
+      61
+    ],
+    "thm:cosheaf-observation": [
+      78,
+      77
+    ],
+    "thm:faithful": [
+      101,
+      100
+    ],
+    "thm:first-order-theory": [
+      89,
+      88
+    ],
+    "thm:least-theorem-subobject": [
+      88,
+      87
+    ],
+    "thm:ultrapower-soundness": [
+      48,
+      47
+    ]
+  },
+  "cited_key_delta": {
+    "removed": {},
+    "added": {}
+  },
+  "unified_diff_hunks": 26,
+  "patch_sha256": "02547ed088e048cf46dea8042c277b319d05f23865faf5a193177b33160f9e6e",
+  "reconstructed_sources_match_compiled_sources": true
+}
