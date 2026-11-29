@@ -43,9 +43,9 @@
     },
     {
       "path": "manuscript/latex/appendices/e-reading-lean-proofs.tex",
-      "git_blob": "3da041f1b257366f9f7b65f152bf0633dfd5aeeb",
-      "sha256": "ceeb05af785655c9a2afaddac2219f82b952e55fd4215f5dd68486e3e5d9fa89",
-      "size": 15538
+      "git_blob": "40b60ada1304e3d5a932ddcc054f1da097d2b53f",
+      "sha256": "a1e3e27409fc1f9da6e4fa8774b03b6442003751c77bb2baf03df166b84199a3",
+      "size": 15557
     },
     {
       "path": "manuscript/latex/bibliography.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "9edaa8dcbe94023c44077144369f905a404b49af",
-      "sha256": "9d1b0dd89362f452cdf4fba1cd310daf57ae0c5f7ef1edde4d200613a2574a82",
-      "size": 1172547
+      "git_blob": "92ee5fffd75fdf56e0bfbb396d52a3e1528fe9db",
+      "sha256": "aa62980d4604ac366bdfaf66dd88e3100510b04e2266c4c7914c98187eab0395",
+      "size": 1172504
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "9edaa8dcbe94023c44077144369f905a404b49af",
-      "sha256": "9d1b0dd89362f452cdf4fba1cd310daf57ae0c5f7ef1edde4d200613a2574a82",
-      "size": 1172547
+      "git_blob": "92ee5fffd75fdf56e0bfbb396d52a3e1528fe9db",
+      "sha256": "aa62980d4604ac366bdfaf66dd88e3100510b04e2266c4c7914c98187eab0395",
+      "size": 1172504
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "79769c9d1f8c8934ee97cf7004c5c8d5a1c1b7e6",
-      "sha256": "8b8c890cbc8fbcdebcb7a6a1224c05234dbef6604f54d68d2b66583167915f78",
-      "size": 155946
+      "git_blob": "1a9819290cc25ab6e4503d7c5689d8d6153e1bff",
+      "sha256": "5f8545b11f55dd80fe014a07d3c4f5d8e905306b29b68db7dd3e335322807e56",
+      "size": 155962
     }
   ]
 }
