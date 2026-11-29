@@ -1,0 +1,7 @@
+# Arithmetic and the standard model
+
+After both initial reports were filed, `secrets.randbelow(4) + 1` selected question 2 from the [four announced questions](questions.md). The two filed reports had SHA-256 digests `004f10c0d8ac793fba67f869a1cd057d0ae3d87354d1af6e554a2d0cf78ef274` and `e21133ca35e980600852c6e5e27935cd8f43bdfeffb13a6645eceba486a48566`. A separate reader, `registration_draw`, received the question and the manuscript at `88e0884c175919aa835874243530f4eed2ec6ad5` before seeing either answer.
+
+Section 6 (p. 30) fixes a consistent extension $T$ of PA. Proposition 7.1 and Corollary 7.3 apply to a model $M$ of $T$. Consistency supplies a model by completeness; it does not imply that the standard model satisfies an arbitrary such $T$. Lemma 8.9 (§8.7) takes $T=\mathrm{PA}$ and $M=\mathbb N$. Since $\mathbb N\models\mathrm{PA}$, Corollary 7.3 gives inseparability in the syntactic category of PA. The identity splitting preserves the restriction idempotents in question, their order and their complements. The proof separately establishes the internal consistency of the signed theory by using one valuation for the finitely many axiom leaves in two purported contrary derivations. Corollary 4.8 gives essential incompleteness.
+
+This derivation agrees with both initial answers. In particular, the result under the stated standing assumption is valid, even though the standard model supplies consistency of PA in the ambient metatheory.

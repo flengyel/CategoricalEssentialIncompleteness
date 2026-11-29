@@ -1,0 +1,21 @@
+{
+  "pdf": "e23fa5c206e925155a80bcb24f6683ca7c7dd5d60ab3c53776395872becd3486",
+  "archive": "a423dc383ed2a0e617b055227bb4aa79c983b32483d7e942e4f2c3a2149ceff3",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 108,
+  "old_pages": 108,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 165,
+  "labels_added": [],
+  "moved_labels": {},
+  "bookmarks": 88,
+  "cited_entries": 45,
+  "visually_changed_pages": [
+    4
+  ],
+  "diagnostics": [
+    [],
+    []
+  ]
+}
