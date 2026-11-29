@@ -58,10 +58,7 @@ By the displayed equivalence with $A=\im a$, this hom-set is a
 singleton exactly when $\Gamma(a)\leq T$, naturally in $a$ and $T$.
 \end{proof}
 
-The poset of sentence theories containing $A$, ordered by inclusion,
-has $\operatorname{Gen}(A)$ as its initial object. Extensivity gives
-$A\leq\operatorname{Gen}(A)$, and the reflection gives the unique
-inclusion $\operatorname{Gen}(A)\leq T$ for each theory $T$ containing $A$.
+Thus $\operatorname{Gen}(A)$ is initial in the poset of sentence theories containing $A$, ordered by inclusion.
 
 A first-order presentation $P$ consists of the named-variable
 syntax of Definition~\ref{def:categorical-syntax}, the logical rules of
@@ -167,7 +164,7 @@ $j_P^*E=\sigma_S^* j_Q^*D=\sigma^*T$, also $j_{P,!}\sigma^*T\leq E$. Thus
 $C_P(\sigma^*T)\leq\sigma_{\Phi}^*C_Q(T)$.
 Pullback along $j_P$ gives
 $\operatorname{Gen}_P(\sigma^*T)\leq\sigma^*T$;
-extensivity gives equality. Now image and inverse image satisfy
+axiom introduction gives the reverse inclusion. Now image and inverse image satisfy
 $\sigma_!A\leq B$ exactly when $A\leq\sigma^*B$.
 Combining this with Theorem~\ref{thm:first-order-reflection}
 proves the adjunction.
@@ -278,9 +275,9 @@ For a closed $B$, adjunction gives $LRB\leq B$, and hence
  L\operatorname{Gen}_1(RB)
  \leq\operatorname{Gen}_2(LRB)\leq B.
 \]
-Thus $\operatorname{Gen}_1(RB)\leq RB$. Extensivity gives
-equality, and the restricted adjunction follows from the
-generation reflection.
+Thus $\operatorname{Gen}_1(RB)\leq RB$. Axiom introduction gives
+the reverse inequality, so $RB$ is closed. The restricted adjunction
+follows from the generation reflection.
 \end{proof}
 
 Suppose $G$ has a right adjoint $G^{\mathrm R}:\mathcal D_2\to\mathcal D_1$
@@ -579,7 +576,8 @@ formula when $y=x$. When $y\ne x$, a successful result has the value
 of the substituted body, hence of $\varphi$. Every failure belongs to
 the first summand. Thus the subobject, with the full term carrier, is
 closed under the substitution algebra in the parameter slice.
-Initiality puts the fold in this subobject. On the success summand
+By initiality the substitution fold factors through the inclusion of this
+subalgebra in the parameter slice. On the success summand
 $i_X:\Adm_X\hookrightarrow\Phi_X\times V\times\Tm_X$, with result
 $a_{F,X}:\Adm_X\to\Phi_X$, this gives $v a_{F,X}=v\pi_{\Phi_X}i_X$.
 Thus instantiation and

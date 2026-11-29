@@ -4,6 +4,8 @@
 
 The review covers the 109-page edition at `7268039518519cbe4b2538ccfd0bf6ba68711263`, frozen from the identical manuscript on main at `f952ad8ad16355c259818b01f7a2602845576f84`. The readers examined the abstract, Preface, table, Sections 1–10, Appendices A–E, and the sources included recursively from Section 8. Three author-side AI referees filed independently and exchanged objections. Additional readers checked repeated passages, vocabulary in context and prior author decisions. [Frozen PDF](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/7268039518519cbe4b2538ccfd0bf6ba68711263/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) · [Scope and assignments](assignment.md) · [Source manifest](SHA256SUMS) · [Input order](reading-order.txt)
 
+The author subsequently approved the [suggested patch](suggested-edits.patch). All 14 edits appear in the [revised v111 manuscript](../../../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf). A clean build from the source archive reproduced the published PDF byte for byte. [Galley](galley.json) · [Manuscript verification](../../V111_MANUSCRIPT_VERIFICATION.json)
+
 ## Recommended changes
 
 | Passage in the frozen edition | Finding and recommended wording or cut |

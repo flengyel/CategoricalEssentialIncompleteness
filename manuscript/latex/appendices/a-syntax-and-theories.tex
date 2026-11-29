@@ -780,9 +780,11 @@ $Q\hookrightarrow\Phi_X\times\List a\times\List b$ by the test
 where the conjunction is a list fold. A family $(\varphi,P,N)$
 factors through $Q$ if and only if, after every change of parameter,
 every list $K$ satisfying $C(P,N;K)$ gives $v_K(\varphi)=\mathbf t$.
-Indeed, filter $J$ by $\mem(-,K)$. The enumeration splits as a
-prefix, the filtered list, and a suffix. Induct on $J$. For the empty
-list both prefix and suffix are empty. At a head $x$, the split for
+Let $J_K$ be the list of entries of $J$ retained by $\mem(-,K)$, in order.
+We prove by induction on $J$ that $\operatorname{subseq}(J)$ is the
+concatenation of a prefix, the singleton list $[J_K]$, and a suffix.
+When $J=[]$, $\operatorname{subseq}(J)=[[]]$, so both the prefix and
+the suffix are empty. At a head $x$, the split for
 the tail gives a position in the first half if $x$ is omitted.
 If $x$ is retained, prepend $x$ to each entry of that split to obtain
 the position in the second half. By list induction the filtered list's

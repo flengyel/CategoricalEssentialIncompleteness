@@ -16,8 +16,9 @@ be no such extension.
 
 We start with a recursion category, in which morphisms represent partial
 computations, and construct first-order theories in its restriction
-idempotent completion. This completion treats the part of an object on
-which a computation is defined as an object in its own right. For partial functions, a subset $A\subseteq X$
+idempotent completion. A partial computation $f:X\rightharpoonup Y$ determines an object
+$(X,\bar f)$ of this completion, where $\bar f$ is the restriction
+idempotent of $f$. For partial functions, a subset $A\subseteq X$
 gives both an inclusion $A\hookrightarrow X$ and a partial identity
 $X\rightharpoonup X$ defined exactly on $A$. The inclusion represents
 a subobject of $X$ in the category of sets. The partial identity is a
@@ -86,7 +87,7 @@ $T_Q$ consists of its theorems and $\nu_Q^*T_Q$ of its refutable sentences.
 Consistency means these subobjects are disjoint, and completeness means
 their join is the whole sentence object.
 A total assignment $f:X\to S_Q$ interprets each propositional atom of
-$P_X$ as a sentence of $Q$. For example, in an ordinary first-order
+$P_X$ as a sentence of $Q$. For example, in a first-order
 language with a unary predicate $R$, an atom may be sent to
 $\forall v\,R(v)$. The assignment extends uniquely to a logical
 translation $\sigma:P_X\to Q$ whose sentence component
@@ -94,8 +95,8 @@ $\sigma_S:S_X\to S_Q$ satisfies $\sigma_S\theta_X=f$. The translation acts on
 all formulas of $P_X$, including those with free
 variables, and preserves equality, negation, implication and universal
 quantification. For consistent
-$T_{a,b}$ and $T_Q$, the translation $\sigma$ carries $T_{a,b}$ into
-$T_Q$ exactly when
+$T_{a,b}$ and $T_Q$, the restriction of $\sigma_S$ to $T_{a,b}$ factors through
+$T_Q\hookrightarrow S_Q$ exactly when
 \[
                   a\le f^*T_Q,\qquad b\le f^*(\nu_Q^*T_Q).
 \]
@@ -155,7 +156,8 @@ $g:U\to U$ with $(Fg)^*P=(Fg)^*N=0$. The range of $Fg$ is disjoint
 from $P\vee N$. If $F(1_U)\ne0$, this range is nonzero, so
 $P\vee N\ne1_{FU}$
 (Theorem~\ref{thm:comparison}). Appendix~\ref{app:lifting-counterexample}
-shows why the lift matters.
+gives a faithful range functor for which the image of the diagonal pair
+has a separator and no conditional for that separator lifts.
 
 In particular, assume $F(1_U)\ne0$.
 If for every complementary pair $c,c'$ on $U$ a total morphism
@@ -280,12 +282,10 @@ for the three categories.
 The presentations $P_X$ for arbitrary atom objects $X$ give the free
 theories of Theorem~\ref{thm:free-first-order-adjunction} and the
 inseparability criterion of Corollary~\ref{cor:signed-first-order-incompleteness}.
-Section~\ref{subsec:miller-field-theory} uses the ordered-field
-signature with the constants $c_n$. For the three-point space,
-Section~\ref{subsec:fork-propositional-theories} proves incompleteness
-at the endpoints in propositional logic. Section~\ref{subsec:fork-first-order}
-constructs a conservative first-order extension of the internal propositional
-theory.
+For the ordered-field signature with constants $c_n$, see
+Section~\ref{subsec:miller-field-theory}. The propositional and first-order
+constructions for the three-point space are in
+Sections~\ref{subsec:fork-propositional-theories} and~\ref{subsec:fork-first-order}.
 In each example, the parameterized lists in the last row give the
 initial syntax and derivation algebras of
 Theorem~\ref{thm:free-first-order-adjunction}, as well as the derivation
