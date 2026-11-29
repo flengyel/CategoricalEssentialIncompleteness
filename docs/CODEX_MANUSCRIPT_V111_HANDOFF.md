@@ -6,10 +6,10 @@ In the syntax application, $L$ is the graph of the primitive-recursive program t
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `96869d9eda38a766ecc78e6e305971f7745294417028a60df7e397b7303d2d1b` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `27029f3d0bec8c4c7e7b78a81caf984de50db81389567ced4938ed67130cd8a6` |
+| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `40684d2ee699aa750cc3a30551e3e824a018ce56fef68d511185687a28af7872` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `fe5491f9729689b1537d8edec1a9797c4a3f73639b4c4326f2bde056f09ac3c0` |
 
-Two clean builds, including a build from the published archive, produced the same 112-page PDF. All earlier result numbers are preserved. The galley has 169 LaTeX labels, 47 cited bibliography entries and 780 internal links. The initial-chain argument begins on p. 86 and Proposition D.3 on p. 106. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Abstract galley checks](reviews/V111_DEEP_REVIEW/abstract-galley.json) · [Appendix and Preface galley checks](reviews/V111_DEEP_REVIEW/initial-algebra-galley.json) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
+Two clean builds, including a build from the published archive, produced the same 112-page PDF. All earlier result numbers are preserved. The galley has 169 LaTeX labels, 47 cited bibliography entries and 781 internal links. The initial-chain argument begins on p. 86 and Proposition D.3 on p. 106. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Abstract galley checks](reviews/V111_DEEP_REVIEW/abstract-galley.json) · [Appendix and Preface galley checks](reviews/V111_DEEP_REVIEW/initial-algebra-galley.json) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
 ## WSL2 verification
 

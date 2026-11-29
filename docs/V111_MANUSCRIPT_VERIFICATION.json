@@ -46,23 +46,23 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "4eca497b593d344d338564a7556eca2ceb6e68a2b9c2ad76ca8b0d8e16232686",
-      "MANUSCRIPT_CURRENT.json": "85fab645c3e4e3cecd007ca3915422e98e8b733694fc13dea39799fdb677e412",
-      "manuscript/latex/abstract.tex": "e4aadf1c6fc6923a0855bc7e261338f61fecd262cc123020fb2a86a036bcd7fb",
+      "FORMALIZATION_STATUS_V111.md": "8622ae10d486e261f9f41748b8604b8d5f20ea03397678fda6b8558316c2499d",
+      "MANUSCRIPT_CURRENT.json": "1206f226cae93b2f94342b59d73ff2db1c3d693c04450b4b0c1dc9a4929cfc66",
+      "manuscript/latex/abstract.tex": "a146f880433ce028f75df0bab9a84c01396569456674494ee1def3a912e9da98",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "464d33bd697f1464a340998a142f191918b1bcb11655c9fc8f5db71d89c3667e",
       "manuscript/latex/appendices/b-three-point-cosheaves.tex": "7734b42d9fa9c597d38852826ed2b575b266122b1496baaebbc43c82ee3a35f8",
       "manuscript/latex/appendices/c-section-lifting.tex": "03024d49c25b733e8fb3f17ebc342ec04371aa36076167e793a10f37a0a07ca1",
       "manuscript/latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
       "manuscript/latex/appendices/e-reading-lean-proofs.tex": "9e4c925db7883a2dfa8881c48b7d9d85bda53cbf015ba712f716d3e217ddb854",
       "manuscript/latex/bibliography.tex": "cf51ab1948859bb5417d11de655e63e3b6a28c6c964d669a9cac3153c6c7fbfc",
-      "manuscript/latex/main.pdf": "96869d9eda38a766ecc78e6e305971f7745294417028a60df7e397b7303d2d1b",
+      "manuscript/latex/main.pdf": "40684d2ee699aa750cc3a30551e3e824a018ce56fef68d511185687a28af7872",
       "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
       "manuscript/latex/preamble.tex": "18113f26e675ff7f6841438151bb04dacd3d57ea91863e9fc51d606759341289",
-      "manuscript/latex/preface.tex": "31f87eed4015670b9e9a63f8adf3a6aba1e559ac0a598a98f06e31638f6c67ba",
+      "manuscript/latex/preface.tex": "86ff0e38407a80dc844c37b51fcb2502f8ccbb4e5a9556d4f20403634ba747ed",
       "manuscript/latex/sections/01-introduction.tex": "44b31efe95ace2ac9d008571a0e7a2abeb1f973764988309c499e82b514ec662",
       "manuscript/latex/sections/02-categorical-preliminaries.tex": "b824bd168edd241c4a2744fe5675d7e7b1012f60ae8a932e86cb5f599a716dc6",
       "manuscript/latex/sections/03-sections-and-inseparability.tex": "a6b09c87942ee100ff97352f6b6eebbaad4cd8b24dac90119e022ad9f87d6d87",
-      "manuscript/latex/sections/03a-internal-theories.tex": "9b7153b1f4419b30fbd74709558df98b9567717a90f50d949dd3ed478ef1c2e4",
+      "manuscript/latex/sections/03a-internal-theories.tex": "3eb5c344c6b8a635cc1f09fd9e6dc017c5f1fec8f20647699200ed8a7c1e9774",
       "manuscript/latex/sections/03b-internal-adjunctions.tex": "a28adb017c12826012624d7fe5275f0f8a2e526366004ac355c2141e9f6ff26f",
       "manuscript/latex/sections/04-miller-sequences.tex": "4d27a26b77c85e600afbca59256d62e6383cba14048c22619ddc97d423aa18cc",
       "manuscript/latex/sections/04-theory-extensions.tex": "4764233a9dfd630ce8a11ab703015b9176d7a483fd8357e1157ca4888aa40420",
@@ -75,8 +75,8 @@
       "manuscript/latex/sections/08c-numerical-realization.tex": "517aa0bd2ef8ffcce50860a95840b1b26a31d76fdd276dc2c1b8955a46c518c1",
       "manuscript/latex/sections/08d-numerical-incompleteness.tex": "b1bf80b1ed662f12a8da1f2b7ab2e83f3a56bbb716aa5ebd811607fbbaf57e30",
       "manuscript/latex/sections/09-three-point-space.tex": "8f280f1d1fee6bf6842ab74892c5d2e1a7eced82d6a8788577b1f784b609eb7b",
-      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "96869d9eda38a766ecc78e6e305971f7745294417028a60df7e397b7303d2d1b",
-      "manuscript/logical_consequence_v111_source.zip": "27029f3d0bec8c4c7e7b78a81caf984de50db81389567ced4938ed67130cd8a6"
+      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "40684d2ee699aa750cc3a30551e3e824a018ce56fef68d511185687a28af7872",
+      "manuscript/logical_consequence_v111_source.zip": "fe5491f9729689b1537d8edec1a9797c4a3f73639b4c4326f2bde056f09ac3c0"
     }
   }
 }

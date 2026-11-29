@@ -20,7 +20,7 @@ The comparison uses the approved `abs_one14` blob named in the arXiv instruction
 +Di Paola and Heller gave an element-free algebraic formulation of recursion theory and sought an algebraization of G\"odel's generalized incompleteness theorem in the recursion categories they defined.
 +We provide such an algebraization.
 +The usual approach represents computable functions in a given formal theory.
-+We reverse this order and begin with a recursion category, where diagonalizing a Turing morphism can produce an inseparable pair of restriction idempotents.
++We reverse this order and begin with a recursion category, where Di Paola and Heller's diagonal construction can produce an inseparable pair of restriction idempotents from a Turing morphism.
 +A disjoint pair on one object specifies which propositional atoms to assert and which to refute.
 +Under additional hypotheses these axioms generate a first-order theory in the restriction idempotent completion.
 +On pairs generating consistent theories, this construction is left adjoint to the functor assigning to each consistent theory its subobjects of provable and refutable sentences.

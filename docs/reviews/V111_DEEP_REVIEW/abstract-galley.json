@@ -1,6 +1,6 @@
 {
-  "pdf": "96869d9eda38a766ecc78e6e305971f7745294417028a60df7e397b7303d2d1b",
-  "archive": "27029f3d0bec8c4c7e7b78a81caf984de50db81389567ced4938ed67130cd8a6",
+  "pdf": "40684d2ee699aa750cc3a30551e3e824a018ce56fef68d511185687a28af7872",
+  "archive": "fe5491f9729689b1537d8edec1a9797c4a3f73639b4c4326f2bde056f09ac3c0",
   "archive_members": 27,
   "manifest_files": 29,
   "pages": 112,
@@ -12,14 +12,21 @@
   "bookmarks": 89,
   "cited_entries": 47,
   "visually_changed_pages": [
-    1
+    1,
+    4,
+    18,
+    56,
+    107,
+    108,
+    109,
+    110
   ],
   "diagnostics": [
     [],
     []
   ],
-  "baseline": "72b24651956e9e12cce0d9779de162eb5c4f34f5",
-  "internal_links": 780,
+  "baseline": "c40f22adcaaa17d5ab5976f9c6ced02c52d9d3fb",
+  "internal_links": 781,
   "proposition_4_9_page": 25,
   "appendix_A_7_page": 93,
   "proposition_D_3_page": 106
