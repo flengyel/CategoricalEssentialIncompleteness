@@ -366,10 +366,16 @@ $\alpha:G(Z)\to Z$ in $\mathcal E$, there is a unique morphism
 $u:S\to Z$ in $\mathcal E$ satisfying $u\iota=\alpha G(u)$.
 \end{proposition}
 \begin{proof}
-For a diagram $X$, take $\List X=1+X^\#$, with the first summand
-representing the empty list. Its components are the parameterized lists
-of \hyperref[par:numerical-parameterized-lists]{Section~\ref*{subsec:numerical-realization}},
-and its transitions act on entries. For a list algebra over a diagram
+For a diagram $X$, take $\List X=1+X^\#$. At vertex $j$, put $m=m(X_j)$.
+The isomorphism to the list object of
+\hyperref[par:numerical-parameterized-lists]{Section~\ref*{subsec:numerical-realization}}
+sends the first summand to the empty sequence and
+$\operatorname{code}_m(a_1,\ldots,a_n)$ in the second to the sequence
+with entries $\kappa_m(a_1),\ldots,\kappa_m(a_n)$.
+Its computable inverse tests for the empty sequence and otherwise
+decodes the entries and applies $\operatorname{code}_m$ in the second summand.
+This comparison commutes with transitions because both apply $r_i^X$
+entrywise to the underlying tuples. For a list algebra over a diagram
 $Z$, take the component evaluations over $Z_j$. By induction on length
 and naturality of nil and cons, each transition takes the value at
 $z\in Z_0$ to the value of the relabeled list at the image of $z$.

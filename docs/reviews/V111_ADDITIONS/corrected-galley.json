@@ -1,0 +1,61 @@
+{
+  "scope": "Manuscript and release artifacts for the v111 additions review correction",
+  "baseline_commit": "67dd15b55c2955dc6f2055b501079965f439e222",
+  "pdf_sha256": "c958eec4f629234cff1e71d3cc6b59591cf3917fba8dc2f6243989abf924350d",
+  "source_archive_sha256": "b3f587ce5f17f33e71e861c4a889bc37069183d2be86783c3129453f42da1fc8",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "independent_clean_source_and_extracted_archive_builds_byte_identical": true,
+  "pages": {
+    "baseline": 108,
+    "corrected": 109
+  },
+  "source_word_count": {
+    "method": "detex -lw main.tex, count word-only output; includes the bibliography and strips mathematical expressions",
+    "baseline": 38147,
+    "corrected": 38236,
+    "change": 89
+  },
+  "pdf_text_tokens": {
+    "method": "pdftotext -enc UTF-8 -nopgbrk, split on whitespace; includes mathematical notation",
+    "baseline": 70332,
+    "corrected": 70484
+  },
+  "labels": {
+    "total": 172,
+    "added": 0,
+    "removed": 0,
+    "renumbered": 0,
+    "moved_to_a_different_page": 73
+  },
+  "bookmarks_checked": 89,
+  "internal_links_checked": 783,
+  "named_destinations_checked": 386,
+  "external_uri_annotations": 66,
+  "cited_entries": 47,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83
+  },
+  "formalization_yaml_locations_checked": {
+    "Theorem 4.7": [
+      23,
+      24
+    ],
+    "initiality clause": 24,
+    "Corollary 4.8 and Boolean construction": 25,
+    "Lemma 8.9": 63
+  },
+  "reflow": "Equation (8) stays on p. 41; equation (9) moves from p. 41 to p. 42. Section 7 still begins on p. 42. Page bodies on baseline pp. 96–108 and corrected pp. 97–109 render identically with the footer excluded. References occupy three pages in each edition.",
+  "final_logs": {
+    "warnings_errors_missing_characters_or_overfull_boxes": 0,
+    "underfull_boxes": {
+      "baseline": 1,
+      "corrected": 1,
+      "unchanged": true
+    }
+  }
+}

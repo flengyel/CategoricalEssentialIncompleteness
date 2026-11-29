@@ -139,11 +139,13 @@ If $p_n(r)=(f_1,\ldots,f_n)$, the edge is
  (r,s):s[f_1,\ldots,f_n]\longrightarrow s[q_n(r)],
 \]
 where juxtaposition denotes concatenation of lists.
-Maietti constructs the free internal category of paths in such a
-graph and proves that every graph action extends uniquely to paths
-\cite[Section 7, Propositions 7.3 and 7.5]{MaiettiLists}.
+Maietti constructs the free internal category of paths and proves
+that every graph action extends uniquely to paths. She states these
+results for list-arithmetic pretoposes and observes that a regular
+locos suffices \cite[Section 7, p.~70 and Propositions 7.3 and 7.5]{MaiettiLists}.
 
-Let $T\to F$ have as its fiber at $f$ the paths from $[]$ to $[f]$.
+Pull back the source-target morphism along $f\mapsto([],[f])$ to
+obtain $T\to F$. Its fiber at $f$ consists of paths from $[]$ to $[f]$.
 To apply rule $r$ to paths $t_i$ ending at $[f_i]$, concatenate
 them in premise order, prefixing every vertex of $t_i$ by
 $[f_1,\ldots,f_{i-1}]$ and each edge $(r',s')$ by the same list
@@ -162,10 +164,13 @@ path by $(\List b)(v)$ prefixes the result by $v$. This holds for one
 edge by its formula and hence along the path by iteration.
 Consequently $e_B:T\to B$ preserves the rule operations.
 
-To prove uniqueness, expand a list of paths in $T$ into one path
-by concatenating them in order, prefixing each by the conclusions
-of its predecessors. This is list recursion with the path already
-formed as accumulator. After one rule step, the expansion is the
+To prove uniqueness, expand a list of paths in $T$ by a fold in
+premise order. The accumulator ranges over all paths with source
+$[]$, with target map to $\List F$, and starts at the identity of $[]$.
+Given the accumulated path $p:[]\to s$ and the next path $u:[]\to[f]$,
+follow $p$ by $u$ prefixed by $s$, obtaining a path to $s[f]$.
+This recursion by right append is list recursion after reversal.
+After one rule step, the expansion is the
 old expansion followed by that edge, by the definition of the operation
 on $T$. Hence after acting along $t$ from the empty list, the
 expansion is $t$. Expanding the resulting singleton gives
@@ -176,8 +181,8 @@ Thus $h=e_B$, proving initiality.
 The path object is the coproduct of the vertices and the nonempty lists
 of composable edges. The latter form an equalizer comparing the lists
 of adjacent targets and sources \cite[Definition 7.2]{MaiettiLists}.
-Pulling back the source-target morphism along $f\mapsto([],[f])$ gives $T$. Change of parameter preserves
-these constructions and the list operations defining the algebra.
+Change of parameter preserves these constructions, the pullback defining
+$T$, and the list operations defining the algebra.
 For the term and formula constructors take $F=1+1$. Extensivity
 identifies objects over $F$ with pairs of objects, and the input and
 output sorts in \eqref{eq:term-functor}--\eqref{eq:formula-functor}

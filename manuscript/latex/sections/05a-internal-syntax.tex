@@ -618,30 +618,31 @@ $\mathcal B_T/F$.  Its underlying object and conclusion morphism
 are represented by $\Sigma_1$ formulas.
 \end{lemma}
 \begin{proof}
-By Lemma~\ref{lem:syntactic-total-category}, choose predicate
-presentations $i:F'\xrightarrow{\cong}F$ and
-$j_n:R'_n\xrightarrow{\cong}R_n$, with carrier formulas
-$F'(z)$ and $C_n(r)$. Choose indices $u_n,v_n$ for
-$(i^{-1})^np_nj_n$ and $i^{-1}q_nj_n$, respectively. Postcomposition
-with $i$ identifies the two slices, and the $j_n$ identify the rule
-summands. Over $F'$ write $p_n,q_n$ for the transported rule morphisms
-and $H'$ for their inference endofunctor. Write $\operatorname{tuple}_n$ for the
-right-associated pairing of $n$ entries, with empty tuple $0$
-and $\operatorname{tuple}_1(z)=z$.
+Choose predicate presentations $i:F'\xrightarrow{\cong}F$ and
+$j_n:R'_n\xrightarrow{\cong}R_n$ with carriers $F'(z)$ and $C_n(r)$
+(Lemma~\ref{lem:syntactic-total-category}). Transport along $i,j_n$
+gives the inference endofunctor $H'$ over $F'$.
+Write $\operatorname{tuple}_n$ for right-associated pairing, with
+empty tuple $0$ and $\operatorname{tuple}_1(z)=z$.
+The recoding $\rho_n$ projects the entries of the left-associated
+power $(F')^n$ and pairs them to the right in order. Its inverse
+pairs them to the left. For fixed $n$ both are primitive recursive
+and $\PA$ proves their inverse equations by the pairing identities. For $n=0,1$ both are
+identities. Take indices $u_n,v_n$ for $\rho_n(i^{-1})^np_nj_n$
+and $i^{-1}q_nj_n$, respectively.
 
-Code a node with label $r\in R'_n$ and child codes $d_1,\ldots,d_n$ by
+Encode a node with label $r$ and ordered children $d_1,\ldots,d_n$ by
 $\operatorname{node}_n(r,d_1,\ldots,d_n)=
 1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)\rangle\rangle$.
-Every child code is smaller than the parent code, and the projections
-recover the label and ordered children. Primitive recursion on the
-code therefore lists its nodes in children-before-parent order.
-Write $P(d)$ for the predicate that $d$ is such a tree, each
-node label $r$ satisfies $C_n(r)$, and the conclusions of its
-ordered children equal the tuple computed by $u_n$ on $r$.
-At a nullary node this last condition is $G_{u_0}(r,0)$.
-Conclusions are computed by the programs $v_n$ on root labels.
-Lemma~\ref{lem:st-finite-sigma1} combines the node checks and their
-computation witnesses into a $\Sigma_1$ formula for $P$.
+Projections recover the label and children. Each child code is smaller,
+so primitive recursion lists the nodes in children-before-parent order.
+Define $P(d)$ to hold when $d$ is a tree code and, at each node of
+arity $n$ and label $r$, $C_n(r)$ holds and program $u_n$ on $r$
+returns the ordered tuple of child conclusions. Program $v_n$ on $r$
+returns the node conclusion.
+At a nullary node the premise test is $G_{u_0}(r,0)$.
+Lemma~\ref{lem:st-finite-sigma1} collects the computation witnesses
+for these tests into a $\Sigma_1$ formula for $P$.
 
 For a tree $d$ with root label $r$ of arity $n$,
 put $C(d,z)\equiv P(d)\land G_{v_n}(r,z)$, using the finite
@@ -649,7 +650,7 @@ disjunction over possible root arities. This relation is $\Sigma_1$
 and $\PA$ proves its functionality. Witness search gives an index
 $e_c$ with $\PA\vdash\forall d\,\forall z\,
 (G_{e_c}(d,z)\leftrightarrow C(d,z))$. Since $T$ proves the
-totality of each transported $q_n$ on $C_n$, the index represents
+totality of $i^{-1}q_nj_n$ on $C_n$, the index represents
 a total conclusion morphism $c:(\omega,[P]_T)\to F'$.
 
 The constructor equations for the node list give, in $T$,
@@ -663,8 +664,9 @@ The constructor equations for the node list give, in $T$,
        \land\bigwedge_{j=1}^{n}C(d_j,z_j)\right).
  \notag
 \end{align}
-The right-hand side presents the $n$th summand of $H'(P,c)$, so
-$\operatorname{node}_n$ gives its constructor.
+Since $u_n$ returns the right-associated code of the ordered premises,
+the right-hand side presents the $n$th summand of $H'(P,c)$.
+Thus $\operatorname{node}_n$ gives its constructor.
 
 Apply the \hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
 using Proposition~\ref{prop:st-list-initiality}. To identify its paths

@@ -18,15 +18,14 @@ In their 1987 paper *Dominical categories: recursion theory without elements*, R
 
 ## Build and verify
 
-Lemma 6.4 applies to an arbitrary binary $\Sigma_1$ formula and a fixed finite family of unary $\Sigma_1$ formulas. The application uses the primitive-recursive program that reads constructor numbers from parsed words. The full v111 WSL2 replay and official Comparator preflight remain pending. [Verification record](docs/CODEX_MANUSCRIPT_V111_HANDOFF.md)
+Lemma 6.4 applies to an arbitrary binary $\Sigma_1$ formula and a fixed finite family of unary $\Sigma_1$ formulas. The application uses the primitive-recursive program that reads constructor numbers from parsed words. Lean proof development, the WSL2 replay and Comparator are on hold until the author explicitly resumes them. [Verification record](docs/CODEX_MANUSCRIPT_V111_HANDOFF.md)
 
-The Lean project is in `Lean/`. Elan selects the pinned toolchain. From the repository root, run the manuscript check or the full Lean build, statement checks and transitive axiom audit.
+The Lean project is in `Lean/`. Elan selects the pinned toolchain. The manuscript-only check runs from the repository root.
 
 ```bash
 python3 scripts/verify.py --manuscript-only
-bash scripts/verify-wsl.sh
 ```
 
-For a fresh Linux or WSL2 checkout with Elan installed, `bash scripts/setup-wsl.sh` installs the pinned toolchain, fetches the Mathlib cache and runs the verification. [Manuscript manifest](MANUSCRIPT_CURRENT.json) · [LaTeX build instructions](manuscript/latex/README.md#build)
+[Manuscript manifest](MANUSCRIPT_CURRENT.json) · [LaTeX build instructions](manuscript/latex/README.md#build)
 
 [Software license](LICENSE) · [Manuscript terms](manuscript/NOTICE.md)

@@ -1,5 +1,7 @@
 # Project instructions
 
+**Current author instruction, 29 November 2026.** Lean proof development, builds, replays and Comparator and Palomar checks are suspended until Florian Lengyel explicitly resumes them. Manuscript-only checks may proceed. This hold takes precedence over the standing verification instructions below.
+
 Lean verification targets the current manuscript in `manuscript/latex/`.
 `MANUSCRIPT_CURRENT.json` selects its version, PDF, source archive,
 correspondence table, and audit entry points.
