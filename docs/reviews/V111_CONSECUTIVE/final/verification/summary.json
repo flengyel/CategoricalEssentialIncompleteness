@@ -1,0 +1,29 @@
+{
+  "sha": "e4d8627d3125f635e5f8d5996449d9a46174758a",
+  "tree": "483436ac26406cbd621ba4424085a8dfbc10b4b9",
+  "manifest_sha256": "1cc24193d886e9790196d433a55e81f776b9030261c0becfaf16ab56b482ca5a",
+  "snapshot_sha256": "24efc2853a8fc7317e7a9411c76e729b0dcedf65c3857c8179368acebe02ae8b",
+  "measured": 2782,
+  "previous_snapshot_sha256": "e133546253cd9fe9ae485cbfde00d3dffcbf2a6c5cf2c1b6ad3c131b6a5e6abb",
+  "changed_paths": [
+    "FORMALIZATION_STATUS_V111.md",
+    "MANUSCRIPT_CURRENT.json",
+    "manuscript/latex/abstract.tex",
+    "manuscript/latex/main.pdf",
+    "manuscript/latex/sections/09-three-point-space.tex",
+    "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
+    "manuscript/logical_consequence_v111_source.zip"
+  ],
+  "project_Lean_sources": 2739,
+  "kernel_modules": 34,
+  "production_modules": 30,
+  "axioms": 605,
+  "axiom_free": 178,
+  "permitted": {
+    "Classical.choice": 399,
+    "Quot.sound": 403,
+    "propext": 426
+  },
+  "seconds": 159.76,
+  "pages": 108
+}
