@@ -1,0 +1,4 @@
+1. In the first paragraph of §4.1, which axiom subobject requires an initial algebra to define the displayed sentence theory? Which objects enter the subsequent definition of essential incompleteness?
+2. In Theorem 3.1, which nonzero identity is used to prove that the range misses the join nontrivially? Derive the contradiction when its range is zero.
+3. After Proposition 10.8, describe a single model and two variable values falsifying the displayed witness. Which equation places the same witness in the inverse image under erasure?
+4. Which program index labels the coordinate in the Miller fixed-point condition in §9, and how is the coordinate's value determined when the program computes a real on every name?

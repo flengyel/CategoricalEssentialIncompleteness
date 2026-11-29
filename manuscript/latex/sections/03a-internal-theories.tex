@@ -34,10 +34,15 @@ idempotent representing the sentence theory,
 \]
 Negation preserves the empty free-variable list, so it restricts
 to a total morphism $\nu:S\to S$ in $\mathcal D$.
-The restriction idempotent $\nu^*t_A$ represents refutable sentences.
-The sentence theory is \emph{consistent} when
-$t_A\nu^*t_A=0_S$, and \emph{complete} when
-$t_A\vee\nu^*t_A=1_S$.
+Write $T=T_{A,S}$ for the theorem subobject of $S$. Its refutation
+subobject $\nu^*T$ is represented by $\nu^*t_A$.
+The theory is \emph{consistent} when $T\wedge\nu^*T=\bot$,
+equivalently $t_A\nu^*t_A=0_S$. It is \emph{complete} when
+$T\vee\nu^*T=\top$ in the subobject order of $\mathcal D$.
+The subobject represented by $t_A\vee\nu^*t_A$ contains both
+$T$ and $\nu^*T$, so completeness implies $t_A\vee\nu^*t_A=1_S$.
+The converse holds if every monomorphism into $S$ in $\mathcal D$
+has a partial inverse in $\mathscr S$ (Section~\ref{subsec:restriction-idempotents}).
 For the definition of essential incompleteness, suppose that $H_U$ has
 an initial algebra for every sentence subobject $u:U\hookrightarrow S$.
 Call $U$ \emph{deductively closed} if the sentence conclusion

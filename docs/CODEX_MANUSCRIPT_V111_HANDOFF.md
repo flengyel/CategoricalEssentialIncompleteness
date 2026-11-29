@@ -6,10 +6,10 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `17a66aaea9dcbe2c861c3815b1a53d99657a7aea3e9ea3ee82a94ed3d25d0fe0` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `57abb8fca65543224e0cb9515e3ddab7773c140338970101765abc4a4a799705` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `6b9248189b0d136f0a1a0c98dd6103a350ff01e2f68534b3811c6aa1928c9fb7` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `84cf0528ca721602095cf7684f425edde19200b6c9033c56002822eecfad7903` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering from manuscript commit `7992f2d8`. Theorem 5.2 moved from p. 27 to p. 26. All 45 cited bibliography entries resolve. The correction is in the definition of essential incompleteness in §4.1. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering from manuscript commit `28a969fe`. Theorem 5.2 now begins on p. 27. All 45 cited bibliography entries resolve. Section 4.1 defines completeness in the ordinary subobject order, relates it to restriction-idempotent joins and gives the hypotheses for the definition of essential incompleteness. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
 
 ## WSL2 verification
 

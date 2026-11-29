@@ -1,0 +1,230 @@
+{
+  "source_parent": "28a969fe604787a9ac2253206a9a814cece39f34",
+  "tested_staged_tree": "2edf59a1302c1c01d51088f1f63d6083da94ac41",
+  "scope": "Native Linux focused production compilation, kernel replays and transitive axiom audit. The Linux worktree is not the author\u2019s WSL2 verifier.",
+  "lean_version": "Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "project_lake_build": {
+    "jobs": 2934,
+    "exit": 0,
+    "new_source_lint_warnings": 0,
+    "unmodified_dependencies_have_existing_warnings": true,
+    "stdout_sha256": "5f675ab9feb22e83eaa9a9d2eea9515ecb2885cbd687b56c1bbe1dc751f32628",
+    "argv": [
+      "lake",
+      "build",
+      "+CategoricalEssentialIncompleteness.V46ForkEndpointStrictnessChecks",
+      "+CategoricalEssentialIncompleteness.V46MillerCodingChecks"
+    ]
+  },
+  "new_production_modules": 15,
+  "new_statement_modules": 2,
+  "strict_and_kernel_results": [
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointAtoms",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 15.86,
+      "source_sha256": "2b0f48aeafc42986d5575a64f2223036aac805c3ae52d21e1a9b42071d1d7f63",
+      "git_blob": "f01048b43e4bdc9f553824efa77cc7ca907863c3",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "86262205d032ad8beb3f82b69e163f12ee89b42e6f1857762fce71bf86a0b009"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointDerivations",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 22.48,
+      "source_sha256": "dfecc245f7c46cd82cb9a0b8b60816c3d4f8b464de0715d8cd140493f22d2170",
+      "git_blob": "9874db99b0050c6963a01c65b53b2d75dfa80eeb",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "b99a9b046cbf3ac7ffdc79de97de9a8f96caf3a4f5fdaf2571303b32f6e80217"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointElements",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 19.93,
+      "source_sha256": "1a91801d7756133954cae5a2f819b8279ff958fa081fd3e02daf3039606199b9",
+      "git_blob": "a67b785b505b504106dfd0c184afb70d28daa200",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "d67f04c292eb11dd7620bae988148106f7751c27892ab6664b686c104f24dc67"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointFormulaRepresentation",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 18.01,
+      "source_sha256": "2a3b6e650eb2a42fea3d5a4a778a472856a2f91c967fde9a663282127b98f422",
+      "git_blob": "b3da90ac269abc4880a0b44f14feee5c11be4c45",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "e4ac5375fcc48a9d0bf3c8b5f94246bce7f39b0d184369664691e2974d1bbce8"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointFormulas",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 16.65,
+      "source_sha256": "cf58ac876fc67039b0f6591bc52f74443bf0c9885783821856e07230ef256f58",
+      "git_blob": "b9bf619fa26f60902acfe4b079ba899c59728b49",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "27ddabd608dab6ff45176ae20833e93874e42fe71b4e753b2240150c724a9030"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointImages",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 17.36,
+      "source_sha256": "dbf084ab3c4a540ad35af4e9b81f4f2169292bf6af6ca8bebf108875e3241ec7",
+      "git_blob": "444b4f8ef8f73d99891643973f58f7bc14314a89",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "665699b252a28d302c21005950b324fe2a32cd53a3f391f7445675cfae5411b8"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointLogicalValidity",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.27,
+      "source_sha256": "fe63cda35c331e1ebdb2a186c0e2761b59bb6ec633025f5153fb47a2b6c6053f",
+      "git_blob": "e6277e15295d5ade4f231ba0bbceb5b2042706a4",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "ea5aafd3d940d7333a161ac7d3b5121b4b06c4799f0def2a69b6563f8c21d80c"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointModel",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 11.58,
+      "source_sha256": "e1174a41a456df02cb0e45da296f3f64fbddcf05f74beb406817bca0fa87327d",
+      "git_blob": "0ebf2f4998a624960284546000a483267c6c03a1",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "742069ee0b2faa7e0a3d0dc8862fbb6e3a0728f923aa7aa8a9125e6ab6a0ca68"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointStrictness",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 6.77,
+      "source_sha256": "71775c46e0c13f5bfe24cddc14e91b575413c1aaebe4fdaa2d3194d576ba538a",
+      "git_blob": "1b259a2a6c6c02cebc88f3c56a7da7c90a08a3ba",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "c5b6331efc64adb4a8ed2f4ce85fef42fb41258ccc3d440f19d04aa16bf8fa2f"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointStrictnessChecks",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.89,
+      "source_sha256": "6abf7f6fd477e4a21c0f7a2f9d1861f95c09ea8c8f0e3017bb3bcbf496e7a304",
+      "git_blob": "c15c4a2bf82a590099fe702e7d1aba5ba6b7e1f4",
+      "strict_output_sha256": "f1336eab9408f5181c21e182a341bdab919b0b4d905c348ac2c3c66445aa537f",
+      "kernel_output_sha256": "8dd303270b56991b278efd2ca1194a2cb5282863084477bbbf08dff903eaa44b"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointSubstitution",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 20.24,
+      "source_sha256": "2caf00c16911e7038eb045387da86ce02386715c6484c917146e977f4bbd7d50",
+      "git_blob": "6c5566119d262ecfe20463912ac09443ee257432",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "38c82502eff3c13d85df2a3424389c6e7d98283809c63cc643c56d84269ea736"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkEndpointTheoremPoints",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 12.38,
+      "source_sha256": "f15d3987045a040a128a702117c7e054083b230297916f0d2807a60b6e488e70",
+      "git_blob": "5b15d9f000402fdaf752f295d8c9f8bf74146ef6",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "1634a4c42b567f91e1c9148da19ed0f7bd38208f3be66be591f7ec5fbe8ad865"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ForkErasureWitness",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 16.91,
+      "source_sha256": "4104c38ed6b69fc3fd1f2bda2839bd608580adf448db86fc8ec546b051b6ab4a",
+      "git_blob": "3cfcd1f002b49f61e04fad067c36ff45b6f30079",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "f7ad067d46f73c5d4c46fc89aaf9f121bee491f527f69dee3794aa90be2ce3cb"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingChecks",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.45,
+      "source_sha256": "ff0d5e0a11161e61bb550ce0e528302210260ec624a092d133b4bbe276e4dab7",
+      "git_blob": "3a661173e835c740a77da89744879f26b57fb010",
+      "strict_output_sha256": "fce6634a32c98f784161779c898a1f8cc9115b09e5bfcf6b4613bcac164d0a25",
+      "kernel_output_sha256": "70126aadf3ec8edd05826b9975cba5a4dffd55e8f374058a651b3a09d803ab8e"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingCylinders",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 7.94,
+      "source_sha256": "c5b2cb622c54b45aff6ebd7b8a71c2867c6bf86e725ca7982c62152a4919416a",
+      "git_blob": "1175bf83d7dd32c88cd9e73da16ef81069ffa692",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "76bf4f5527f6dd9ff2f332a66d1f3348f1172336b1f72fe45aa45158201d4bde"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerCodingUnanimity",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 17.54,
+      "source_sha256": "333317801051bf4a1fed1928828604c408644334ddabb21ecd603887de9890c1",
+      "git_blob": "cbf4d5c3ff9f422ce65a42a20594fc38f7e1c635",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "a10ec6dfb730a0c104c4873e4fb7cc75d9c435cd9320a4e1e38962b505dc1c1b"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46MillerOracleTransport",
+      "strict_exit": 0,
+      "kernel_exit": 0,
+      "seconds": 15.99,
+      "source_sha256": "636b25038074e4710493bb50ab6efaa14a8a827b8a12208591f5550dcc2de553",
+      "git_blob": "e9976c535bf38ad1a33bd984178493f66b903b79",
+      "strict_output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kernel_output_sha256": "7e54e1a677726cbe6f690d1c43d586b39b3074e5ce53736b9b6125734805e7f1"
+    }
+  ],
+  "strict_options": [
+    "--memory=4096",
+    "-Dlinter.mathlibStandardSet=true",
+    "-DwarningAsError=true"
+  ],
+  "kernel_command": "leanchecker -v <module>",
+  "dependency_revisions_match_manifest_and_worktrees_clean": 16,
+  "measured_inputs": 2765,
+  "snapshot_sha256": "a6980411ad11277235c619227e243a3f1cf568747bb8d2253913d57e91edbe77",
+  "stage_patch_sha256": "fe90aae3e4649d3a12807d4a4433275d84aca98e82809ac506a20878f416c1a0",
+  "focused_transitive_axioms": {
+    "production_modules": 15,
+    "declarations": 468,
+    "permitted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "by_axiom": {
+      "Classical.choice": 293,
+      "Quot.sound": 295,
+      "propext": 311
+    },
+    "axiom_free": 157,
+    "sources_include_private_and_generated_declarations": true,
+    "unexpected": [],
+    "raw_output_sha256": "62942fd787a9059b254d7497d74ec990f202a25b411e1214eade8b6a2c91a6d9"
+  },
+  "integrated_import_inventory_validated": {
+    "production_root": 1276,
+    "current_axiom_audit_direct_project_imports": 1190,
+    "current_statement_audit_direct_project_imports": 952
+  },
+  "manuscript_only_verifier": "pass",
+  "axiom_parser_unit_tests": 6,
+  "full_replay": "pending on final substantive revision",
+  "additional_Miller_items": "This package covers the arbitrary-coding unanimity theorem and cylinder-box step. Arbitrary-coding existence and downstream diagonal/cut/typed-hom and theorem-transfer results have separate scope."
+}
