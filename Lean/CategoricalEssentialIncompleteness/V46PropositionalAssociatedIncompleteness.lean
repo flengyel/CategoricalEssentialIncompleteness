@@ -38,6 +38,17 @@ local instance : FinitaryExtensive (Over U) := RegularSlices.finitaryExtensive U
 local instance : PreservesFiniteLimits (Bᵤ) :=
   SliceBaseChangeGeometry.constant_preservesFiniteLimits U
 
+/-- A complete consistent propositional extension gives one in every constant family. -/
+theorem essential_incomplete_of_constant (T : Theory n i P) (hc : Consistent n T.val)
+    (h : EssentiallyIncomplete ((Bᵤ).map n) (implication (Bᵤ) i) Q
+      (constantTheory n i P U Q hQ T)) : EssentiallyIncomplete n i P T := by
+  refine ⟨hc, ?_⟩
+  intro W hTW hcW hdW
+  exact h.2 (constantTheory n i P U Q hQ W)
+    (FiniteLimitSubobjects.object_monotone (Bᵤ) hTW)
+    (SliceSubobjectPredicates.constant_consistency U n W.val hcW)
+    (SliceSubobjectPredicates.constant_completeness U n W.val hdW)
+
 variable {Z : D} (z : Z ⟶ U) (hZ : IsTerminal Z)
 
 include hP z hZ in
@@ -55,13 +66,7 @@ theorem essential_iff (T : Theory n i P) (hc : Consistent n T.val) :
     rw [SliceSubobjectPredicates.evaluate_constant] at hb
     exact h.2 W₀ hb (SliceSubobjectPredicates.evaluate_consistency z hZ n W.val hcW)
       (SliceSubobjectPredicates.evaluate_completeness z hZ n W.val hdW)
-  · intro h
-    refine ⟨hc, ?_⟩
-    intro W hTW hcW hdW
-    exact h.2 (constantTheory n i P U Q hQ W)
-      (FiniteLimitSubobjects.object_monotone (Bᵤ) hTW)
-      (SliceSubobjectPredicates.constant_consistency U n W.val hcW)
-      (SliceSubobjectPredicates.constant_completeness U n W.val hdW)
+  · exact essential_incomplete_of_constant n i P U Q hQ T hc
 end Transfer
 
 open RestrictionSubobjects

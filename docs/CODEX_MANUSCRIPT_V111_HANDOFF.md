@@ -6,12 +6,14 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `e23fa5c206e925155a80bcb24f6683ca7c7dd5d60ab3c53776395872becd3486` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `a423dc383ed2a0e617b055227bb4aa79c983b32483d7e942e4f2c3a2149ceff3` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `51d006561b952370414c22f16f4a0256518a8df7b61c1f3eb986249acf6ca91c` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `55c4aa5064cce6a21224462d506487ad9285c003cd87db014efcea224810eab9` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. Compared with manuscript commit `53366efb`, only p. 4 changed. The preface now identifies the three registered theorems. All 165 labels retain their numbers and page destinations, and all 45 cited bibliography entries resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbers and all 45 cited bibliography entries resolve. Theorem 5.3 now identifies which implication needs a point of the theorem object. The preface distinguishes Di Paola and Heller’s 1987 diagonal result from Heller’s 1990 prodominical formulation, and explains the terminology for restriction idempotents in a footnote. Section 2.1, Proposition 8.5 and Lemma 9.3 clarify the range-axiom reference, the numeral fiber and the approximation argument. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
 
 ## WSL2 verification
+
+In Theorem 5.3, check `AssociatedClosedTheories.essential_incomplete_of_constant` and `PropositionalAssociatedIncompleteness.essential_incomplete_of_constant` at their printed types. Neither declaration takes a point of the theory object. Check the converse with a point of that particular object. The [four-module focused receipt](reviews/V111_CONSECUTIVE/deep-review/slice-kernel.json) records strict elaboration, kernel replay and the axiom checks.
 
 Fetch `origin/main` and run the verifier from a checkout containing the production proofs. The script freezes the latest commit that changed the mathematical sources, correspondence or verification inputs, records the full SHA, and creates a detached worktree. It checks the PDF and ZIP against the manifest before invoking the pinned WSL2 setup. A later report can use an explicit 40-character SHA as its argument. Preserve the worktree and the wrapper receipt.
 

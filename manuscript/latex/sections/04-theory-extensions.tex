@@ -4,10 +4,10 @@
 To an internal theory $t:T\hookrightarrow S$ we associate the category of
 partial maps in the slice of the total category over $T$.
 An inclusion of theories induces a fully
-faithful functor between their associated categories. Under the hypotheses of
-Theorem~\ref{thm:associated-incompleteness}, the constant family is essentially
-incomplete exactly when $t$ is. Evaluation at a logical theorem recovers
-$t$ from this family.
+faithful functor between their associated categories. By
+Theorem~\ref{thm:associated-incompleteness}, essential incompleteness of
+the constant family implies essential incompleteness of $t$. For the
+converse, a point of $T$ lets us evaluate each extension of the family.
 
 \subsection{Categories associated with internal theories}
 
@@ -233,15 +233,12 @@ $m:T\times_UY\to Y$ is an isomorphism, that is, when $q$ factors through $i$.
 
 \subsection{Essential incompleteness in the associated category}\label{subsec:essential-incompleteness-slice}
 
-Suppose a fixed logical theorem gives a total $\lambda:1\to S$
-factoring through every theory under consideration. For
-$u:U\hookrightarrow S$, write $\lambda_U:1\to U$ for its factorization.
-Define
+For a theory $u:U\hookrightarrow S$, define the constant-family functor
 \[
  B_U:\mathscr C\to\mathscr C[U],\qquad
  B_U(X)=(U\times X\to U),\qquad B_U(f)=1_U\times f.
 \]
-Pullback along $\lambda_U$ sends $p:X\to U$ to
+Given a point $\lambda_U:1\to U$, pullback along $\lambda_U$ sends $p:X\to U$ to
 $E_U(p)=1\times_U X$ and pulls back both legs of a partial-map span.
 Identifying $\mathcal D/1$ with $\mathcal D$ gives
 $E_U:\mathscr C[U]\to\mathscr C$. The projections
@@ -268,11 +265,13 @@ Put
 Assume the categorical and syntax hypotheses of Theorem~\ref{thm:theory-extension},
 including an initial derivation algebra in each slice $\mathcal D/P$ for
 every axiom subobject $A\hookrightarrow P\times S$ over $P$.
-Suppose that a logical theorem $\lambda:1\to S$ factors through each
-consistent internal sentence theory $u:U\hookrightarrow S$, and write
-$\lambda_U:1\to U$ for its factorization. Then for every such $u$,
-$u$ is essentially incomplete in $\mathscr C$ if and only if $\widetilde u=B_U(u)$ is
-essentially incomplete in $\mathscr C[U]$. Moreover,
+Let $u:U\hookrightarrow S$ be a consistent internal sentence theory.
+If $\widetilde u=B_U(u)$ is essentially incomplete in $\mathscr C[U]$,
+then $u$ is essentially incomplete in $\mathscr C$. The converse holds
+if $U$ has a point $1\to U$.
+
+Suppose a logical theorem $\lambda:1\to S$ factors through every
+consistent internal sentence theory. Then for each such $u$,
 \[
 \begin{aligned}
  u\text{ is incomplete}
@@ -290,15 +289,12 @@ $\widetilde u$ in its associated category. For each such extension $u$,
 the partial morphism $\widetilde\delta_u$ has no total extension.
 \end{theorem}
 \begin{proof}
-Use the restrictions to total morphisms
-\[
- B:\mathcal D\to\mathcal D/U,\qquad E:\mathcal D/U\to\mathcal D
-\]
-of $B_U$ and $E_U$, respectively. Both are changes of base, along
-$!_U:U\to1$ and $\lambda_U:1\to U$, with $\mathcal D/1\cong\mathcal D$.
-They preserve finite limits. Regularity makes images stable under pullback,
-and extensivity makes finite coproducts stable under pullback. Thus
-both functors preserve consistency and completeness.
+On total morphisms $B_U$ is the change of base
+$B:\mathcal D\to\mathcal D/U$ along $!_U:U\to1$, with
+$\mathcal D/1\cong\mathcal D$. Change of base preserves finite limits.
+Regularity makes images stable under pullback, and extensivity makes
+finite coproducts stable under pullback. Thus change of base preserves
+consistency and completeness.
 
 Let $j:S\hookrightarrow\Phi$ include sentences among formulas.
 For a closed sentence theory $v\hookrightarrow S$, let
@@ -309,9 +305,13 @@ Initiality for $Bv$ therefore places every derivable formula in $B(C(v))$.
 Restriction along $Bj$ and axiom introduction give
 $\operatorname{Gen}(Bv)=Bv$.
 
-In the other direction let $W\hookrightarrow BS$ be a closed sentence
-theory in $\mathcal D/U$. Write $e:EB\cong1_{\mathcal D}$ for the
-projection isomorphism. On the original sentence and formula objects put
+A complete consistent closed extension of $u$ therefore gives one of
+$\widetilde u$. This proves the first implication.
+
+For the converse, choose a point $\lambda_U:1\to U$. Let
+$E:\mathcal D/U\to\mathcal D$ be change of base along $\lambda_U$ and
+let $W\hookrightarrow BS$ be a closed sentence theory in $\mathcal D/U$.
+Write $e:EB\cong1_{\mathcal D}$ for the projection isomorphism. On the original sentence and formula objects put
 \[
  W_0=(e_S^{-1})^*E(W),\qquad C_0=(e_\Phi^{-1})^*E(C(W)).
 \]
@@ -326,10 +326,8 @@ the axioms $W_0$ as sentences. Initiality for $W_0$ and restriction along
 $j$ give $\operatorname{Gen}(W_0)\leq W_0$. The reverse inclusion is
 axiom introduction.
 
-A consistent complete closed extension of $u$ therefore gives one of
-$B_U(u)$ by $B_U$. Conversely, let $W\hookrightarrow U\times S$ be any consistent
-complete closed extension of $B_U(u)$ in $\mathcal D/U$. Under
-the identification $E B(S)\cong S$, its fiber is
+If $W$ is a consistent complete closed extension of $\widetilde u$,
+its fiber under the identification $EB(S)\cong S$ is
 \[
  W_0=\langle\lambda_U !_S,1_S\rangle^*W\hookrightarrow S ,
 \]
@@ -338,6 +336,7 @@ $S\to U\times S$. The theory $W_0$ is closed, consistent and complete by the
 preceding argument. The inclusion $B(u)\leq W$ gives $u\leq W_0$.
 This proves the essential-incompleteness equivalence.
 
+A logical theorem factoring through $u$ supplies the point $\lambda_U$.
 The same retraction proves that $\delta_u$ is total exactly when
 $B_U(\delta_u)$ is total. By definition, $\delta_u$ is total exactly
 when $u$ is complete. The true and false fibers of a total extension of $\delta_u$ separate $u$ and

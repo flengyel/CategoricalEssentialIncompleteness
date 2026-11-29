@@ -29,6 +29,12 @@ local instance checkActualLimits (U : Tot C) :
 variable (inverses : MonoInverses C) {V Z : Tot C} (P : FirstOrderPresentation V)
 variable (Q : (U : Tot C) → AssociatedClosedTheories.SliceProofs P U)
 variable (hQ : ∀ U W, IsInitial (Q U W))
+example (U : P.Theories) (hc : P.Consistent U.val) :
+    AssociatedClosedTheories.EssentiallyIncomplete P (U.val : Tot C) (Q _)
+      (AssociatedClosedTheories.constantTheory P _ (Q _) (hQ _) U) →
+      P.EssentiallyIncomplete U :=
+  AssociatedClosedTheories.essential_incomplete_of_constant P _ (Q _) (hQ _) U hc
+
 variable (logicalTheorem : Z ⟶ P.syntaxData.sentenceObject) (hZ : IsTerminal Z)
 variable (factors : ∀ U : P.Theories, P.Consistent U.val →
   ∃ point : Z ⟶ (U.val : Tot C), point ≫ U.val.arrow = logicalTheorem)
@@ -149,6 +155,7 @@ end ActualCoordinates
 #print axioms RetractedClosedTheories.closed_back
 #print axioms AssociatedClosedTheories.constantTheory
 #print axioms AssociatedClosedTheories.evaluationTheory
+#print axioms AssociatedClosedTheories.essential_incomplete_of_constant
 #print axioms AssociatedClosedTheories.essential_incomplete_iff
 #print axioms AssociatedCategory.essential_incomplete_of_reduction
 #print axioms AssociatedCategory.associated_incompleteness

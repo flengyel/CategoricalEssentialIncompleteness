@@ -229,8 +229,11 @@ For $e,m,t\in\N$, let $H_{e,m,t}$ be the finite union of halting
 cylinders enumerated by stage $t$ for the computation
 $\Phi_e^q(e)\mathord\downarrow=m$. Choose these finite unions increasing
 in $t$, and put $K_{e,m,t}=\rho(2^{\N}\setminus H_{e,m,t})\subseteq Q$.
-Each $K_{e,m,t}$ is a finite union of closed dyadic boxes computable
-from $e,m,t$. Compactness of $P_z$ gives
+Refine the halting cylinders to a common length. The remaining cylinders
+of that length form their complement in $2^{\N}$. Computing the
+$\rho$-image of each as in Lemma~\ref{lem:miller-unanimity} gives
+$K_{e,m,t}$ as a finite union of closed dyadic boxes, uniformly in
+$e,m,t$. Compactness of $P_z$ gives
 \begin{align*}
  U_e^i
  &:=\{z\in Q:\tau_z(e,e)\mathord\downarrow=m
@@ -280,7 +283,8 @@ is above $1/2$ exactly on $U_e^1$.
 
 Given $e,k$ and $p\in2^{\N}$, take $N=k+1$ in the two
 approximations to $g_e^i(\rho(p))$. Substituting them in the formula for
-$r_e$ gives a rational $b$ with error at most $2(2^{1-N})/4=2^{-N}$.
+$r_e$ gives a rational $b$ with error at most
+$2(2^{1-N})/4=2^{-N}=2^{-k-1}<2^{-k}$.
 Search for the least $j$ with $q_j=b$. This gives one oracle
 program $\Psi$ with
 \[

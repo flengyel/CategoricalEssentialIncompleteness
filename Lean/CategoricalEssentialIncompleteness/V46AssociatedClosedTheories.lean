@@ -63,6 +63,18 @@ theorem constantTheory_value (T : P.Theories) :
     (constantTheory P U Q hQ T).val =
       FiniteLimitSubobjects.object (constantFamilyFunctor U) T.val := rfl
 
+/-- A complete consistent closed extension gives a constant extension with the same
+properties over any parameter object. -/
+theorem essential_incomplete_of_constant (T : P.Theories) (hc : P.Consistent T.val)
+    (h : EssentiallyIncomplete P U Q (constantTheory P U Q hQ T)) :
+    P.EssentiallyIncomplete T := by
+  refine ⟨hc, ?_⟩
+  intro W hTW hcW hcompW
+  exact h.2 (constantTheory P U Q hQ W)
+    (FiniteLimitSubobjects.object_monotone (constantFamilyFunctor U) hTW)
+    (SliceSubobjectPredicates.constant_consistency U P.syntaxData.sentenceNegation W.val hcW)
+    (SliceSubobjectPredicates.constant_completeness U P.syntaxData.sentenceNegation W.val hcompW)
+
 variable {Z : D} (point : Z ⟶ U) (hZ : IsTerminal Z)
 
 include hQ in
@@ -102,12 +114,6 @@ theorem essential_incomplete_iff (T : P.Theories) (hc : P.Consistent T.val) :
         P.syntaxData.sentenceNegation W.val hcW)
       (SliceSubobjectPredicates.evaluate_completeness point hZ
         P.syntaxData.sentenceNegation W.val hcompW)
-  · intro h
-    refine ⟨hc, ?_⟩
-    intro W hTW hcW hcompW
-    exact h.2 (constantTheory P U Q hQ W)
-      (FiniteLimitSubobjects.object_monotone (constantFamilyFunctor U) hTW)
-      (SliceSubobjectPredicates.constant_consistency U P.syntaxData.sentenceNegation W.val hcW)
-      (SliceSubobjectPredicates.constant_completeness U P.syntaxData.sentenceNegation W.val hcompW)
+  · exact essential_incomplete_of_constant P U Q hQ T hc
 
 end CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories

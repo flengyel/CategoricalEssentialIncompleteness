@@ -1,5 +1,13 @@
 # Consecutive reviews of v111
 
+## Review of Theorem 5.3 and related corrections
+
+The preface follows the 1987 introduction of dominical categories as a step toward the algebraization of generalized incompleteness (Di Paola–Heller, pp. 594–596), their generalization of the classical inseparability construction (Theorem 8.15, pp. 625–626 and 628), and their reservation of the incompleteness application for later work (p. 629). Di Paola and Heller already defined a recursion category in §4, Definition 4.2. Heller weakened the dominical axioms in 1990 (Proposition 5.1 and §9). The theorem-first opening entered the preface in the [v105 rewrite](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/da852b793fe3b9e99dfa53cafd38d791154a4b96).
+
+The [finite-support investigation](../../research/v111-finite-support/README.md) proves on paper that decidable equality of the atom object suffices for consistency under the all-object syntax hypotheses of Theorem 4.7. Its Lean prototype checks the passage from common valuations to disjoint theorem and refutation subobjects. The general construction of the valuations is outside the printed v111 claims.
+
+Theorem 5.3 now gives the implication from the slice to the base without choosing a point. Any point of the theory object suffices for the converse. The revision also moves the Cockett–Lack terminology into the preface footnote and clarifies the range-axiom citation, the numeral fiber and the Miller approximation. The [kernel receipt](deep-review/slice-kernel.json) covers the point-free implication in both calculi. The [galley comparison](deep-review/galley.json) records the source-archive rebuild and the page and link checks. The previous readings below concern earlier source revisions. The full formal count for these sources begins at 0/2.
+
 ## Registration wording
 
 Two consecutive editorial readers examined [the published v111 at `88e0884c`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/88e0884c175919aa835874243530f4eed2ec6ad5). Both covered the front matter, §§1–10 and Appendices A–E. Both accepted the correction and requested no further change in the passages they checked. The [first reading](registration/first-reading.md) was filed by `registration_reader_one` (OpenAI Codex `gpt-6.2-astra`) before `registration_reader_two` (OpenAI Codex `gpt-6.1-sol`) began the [second reading](registration/second-reading.md). Their answers to the [four questions](registration/questions.md) agree. Both readers used OpenAI models. The [galley comparison](registration/galley.json) found a change on page 4 alone.

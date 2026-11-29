@@ -1,0 +1,7 @@
+'FiniteSupportInvestigation.image_consistent_of_local_valuations' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FiniteSupportInvestigation.image_consistent_of_joint_valuation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying LocalConsistency

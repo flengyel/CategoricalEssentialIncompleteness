@@ -49,6 +49,11 @@ local instance (T : Tot C) : FinitaryExtensive (Over T) := RegularSlices.finitar
 local instance (T : Tot C) : PreservesFiniteLimits (constantFamilyFunctor T) :=
   SliceBaseChangeGeometry.constant_preservesFiniteLimits T
 
+example :
+    EssentiallyIncomplete ((Bᵤ).map n) (PropositionalSchemeTransport.implication (Bᵤ) i)
+      (Q _) (constantTheory n i P _ (Q _) (hQ _) U) → EssentiallyIncomplete n i P U :=
+  essential_incomplete_of_constant n i P _ (Q _) (hQ _) U hc
+
 include hP hQ in
 example (z : Z ⟶ (U.val : Tot C)) (hZ : IsTerminal Z) :
     imageSubobject (Q _ b).a.hom = b ∧
@@ -132,6 +137,7 @@ example :
         U.val.arrow) :=
   AssociatedSliceCoordinates.actual_map m _ _
 
+#print axioms PropositionalAssociatedIncompleteness.essential_incomplete_of_constant
 #print axioms PropositionalRuleComparison.rules
 #print axioms generateFrom
 #print axioms extensive
