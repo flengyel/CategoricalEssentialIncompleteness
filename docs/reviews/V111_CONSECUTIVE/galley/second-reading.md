@@ -1,0 +1,38 @@
+# Independent final galley report I
+
+**Pass for release.** Florian Lengyel’s *Logical consequence and essential incompleteness in recursion categories*, version 111, commit `53366efb913f5b7f58d0b1eb962f46fa787f16dd`, resolves the line break on printed p. 105. I found no remaining mathematical, expository or production correction to request.
+
+The 29 edition files match their Git contents at this commit. SHA-256 of the sorted manifest is `3dd9329e86888b9551b6e435a77d3e2189bf6543988f9ae54d0d5771ce9936ff`. I previously reconstructed the printed arguments independently as reader G. For this final reading I compared the complete edition with that reading, revisited the passages on which the four answers depend, inspected page layouts across the full sequence and examined the changed passage at reading size. I sealed this report before consulting the other final-galley reader’s report or verdict.
+
+## Mathematical and expository judgment
+
+| Printed location | Check and disposition |
+|---|---|
+| Front matter and §1, pp. 1–10 | The initial example identifies the obstruction to a recursive separator. The introduction then specifies what additional construction turns signed atoms into a theory. The later distinction between an inseparable pair and consistent generated signed axioms is prepared here. |
+| §§2–3, pp. 10–15 | The restriction order, partial identities and the functor’s preservation hypotheses suffice for the diagonal calculation. Its product calculation takes place in the source. The lifted conditional and nonzero identity are used separately. Appendix C later shows what can fail without the former. |
+| §4, pp. 16–25 | The initial algebra for one axiom inclusion defines its theory. The separate quantifier over all sentence subobjects supports the definition of deductive closure. In the free adjunction, taking an inverse image gives a consistent closed upper bound for the signed axioms of the right adjoint’s pair. The one-element interpretation in the separator proof respects equality and successful substitution. |
+| §5, pp. 25–29 | The two adjunctions for a theory inclusion act on partial maps. The point used for evaluation in the converse direction of Theorem 5.3 can evaluate an arbitrary closed extension in the slice. |
+| §§6–8, pp. 30–65 | The source index for witness search is available before the proof of functionality. Soundness on standard codes is transported to the ultrapower by naturality. The single index map in Theorem 8.6 has its stated consequence for standard indices of consistent theories. The internal comparison of opposing derivations uses a common finite list of positive labels. |
+| §9, pp. 66–74 | The finite-cover argument for unanimous computation uses compactness, and identification of the value uses nonemptiness of the name fiber. The specialized index of Lemma 9.3 names the coordinate to which equation (15) applies. |
+| §10, pp. 74–84 | Endpoint evaluation preserves the indicated Turing morphism. The center can miss the required coordinate. The retraction by erasure, conservativity on the propositional language, and strict inclusion in the inverse image have distinct conclusions. The explicit two-element interpretation separates the last two. |
+| Appendices A–D, pp. 84–103 | A supplies substitution and deduction for the translations. B checks the partial map’s domain and value at the center of the diagram. C obstructs a lifted conditional by making its tag decide a nonrecursive set. D supplies the family of model functors and distinguishes its faithfulness from the subsequent claims about extensions and numeral instances. |
+| Appendix E and bibliography, pp. 103–108 | E connects the printed deductions to formal declarations. In E.4 the pullbacks coincide, their meet is zero, and range agreement gives the printed disjointness equation. Every one of the 45 bibliography keys occurs in a citation. |
+
+The editorial criteria in Knuth, Larrabee and Roberts, particularly §1 on theorem statements and the role of examples and §§4–5 on order of presentation, support retaining the selected local hypotheses and the short endpoint countermodel. No further subdivision or explanatory sentence is needed in those passages. [Mathematical Writing](https://www-cs-faculty.stanford.edu/~knuth/papers/cs1193.pdf)
+
+## Galley, anchors and reproducibility
+
+The 26 archived TeX files match their loose counterparts. Against the edition read as G, the sole source difference is in Appendix E, lines 131–132. One command keeps “meets” together. Another permits a line break after the final underscore in `range_inf_sup_of_empty_preimages`. The text and identifier remain the same. On p. 105 the word now prints whole, and `preimages` continues on the next line without an inserted hyphen. The proof and its footnotes fit within the page. The original one-letter continuation is resolved.
+
+Both released PDFs and a separate build from the released source archive have SHA-256 `aa62980d4604ac366bdfaf66dd88e3100510b04e2266c4c7914c98187eab0395`. The archive has SHA-256 `5f8545b11f55dd80fe014a07d3c4f5d8e905306b29b68db7dd3e335322807e56`. All 108 pages have the expected page boxes, text and folios. Comparing full-page rasters at 108 dpi and extracted text found exactly one differing page, p. 105. The final TeX log contained no overfull box or unresolved or duplicate label or destination diagnostics.
+
+All 376 named destinations remain on their original pages. All 725 internal link rectangles resolve, and the 88 bookmarks retain their titles, hierarchy and targets. Eleven rectangles on p. 105 moved with the lines. The only destination coordinates that changed belong to §§E.5–E.6 and footnotes 5–8 on that page. All 64 external URI targets have the same strings as before. All 435 source cross-references resolve among 165 unique labels.
+
+## Answers to the four questions
+
+1. On p. 16, fix $i_A:A\hookrightarrow S$. An initial algebra for $H_A$ in $\mathcal D/\Phi$ yields the sentence-conclusion map with image $m_A:T_{A,S}\hookrightarrow S$. The partial inverse of this image represents the theory as a range idempotent. Subsequently $H_U$ is assumed to have an initial algebra for every sentence subobject $u:U\hookrightarrow S$, so closure can be tested for each. Essential incompleteness requires consistency of $T_{A,S}$ and incompleteness of every deductively closed, consistent extension containing it in the same language.
+2. The target identity is $F(1_U)=1_{FU}\ne 0_{FU}$. Set $E=Fg$ and $r=\operatorname{ran}(E)$. If $r=0_{FU}$ then $E=rE=0_{FU}$. Totality gives $1_{FU}=\bar E=\overline{0_{FU}}=0_{FU}$, a contradiction. Since $r(P\vee N)=0_{FU}$ and $r\ne0_{FU}$, the join is proper.
+3. Fix an endpoint $i$. Take the domain $\{0,1\}$, equality as identity, and $P_v$ true exactly for $v\in A_i$. Disjointness from $B_i$ verifies the negative axioms. In this one model $x=0,y=1$ falsifies the matrix of $\chi=\forall x\,\forall y\,(x=y)$, so soundness excludes $\chi$ from $(T_{\mathrm f})_i$. The equation $k_i(\chi)=\top_i\in(T_{\mathrm p})_i$ places this same sentence in $k_i^{-1}((T_{\mathrm p})_i)$.
+4. Equation (15) assigns the coordinate indexed by the program itself, $d$. When for a common $r\in[0,1]$ and every $p\in P_a$ and precision $k$, $\Phi_d^p(k)$ returns a rational index $j$ with $|q_j-r|<2^{-k}$, it follows that $a(d)=r$. The output index $j$ may depend on $p,k$. The instance in Lemma 9.3 uses $d=h(e)$ and yields $a(h(e))=r_e(a)$.
+
+My verdict covers the printed arguments and the final galley. Checking the live response at each external URI, running the entire Lean development, and independently certifying every historical priority claim were outside this reading.

@@ -1,0 +1,1 @@
+2. In Theorem 3.1, which nonzero identity is used to prove that the range misses the join nontrivially? Derive the contradiction when its range is zero.

@@ -1,0 +1,19 @@
+{
+  "pdfs_compared_from_two_clean_builds": true,
+  "pages": 108,
+  "per_page_RGB_rasters_compared": 108,
+  "changed_rasters": {
+    "105": {
+      "previous_rgb_raster_sha256": "95f15288570a711082be6f59ea8b421e7354f46e093b7e2a37daf9aa2d38613f",
+      "current_rgb_raster_sha256": "efb7ec2d44275ae00389ae4ea0443a02628d3a48882a153392f94bb99b7d81a7"
+    }
+  },
+  "render_scale": "72 DPI",
+  "all_auxiliary_label_data_byte_identical": true,
+  "checked_numbered_labels_and_pages": 165,
+  "contents_file_byte_identical": true,
+  "only_changed_tex_file_bytes_recoverable_by_reverting_two_line_break_controls": true,
+  "tex_file": "appendices/e-reading-lean-proofs.tex",
+  "old_clean_build_sha256": "9d1b0dd89362f452cdf4fba1cd310daf57ae0c5f7ef1edde4d200613a2574a82",
+  "new_clean_build_sha256": "aa62980d4604ac366bdfaf66dd88e3100510b04e2266c4c7914c98187eab0395"
+}

@@ -1,0 +1,28 @@
+{
+  "sha": "53366efb913f5b7f58d0b1eb962f46fa787f16dd",
+  "tree": "10119df4ff3130974dd0d552b424b1607de603a7",
+  "manifest_sha256": "69725a5c7920ee37926ae8583f66ab4d7ace80579861efe71c8509b508742871",
+  "snapshot_sha256": "99e7d79bf620c6314ad0aa06448faa8e63132d422e954691023bf6d35fa4cea9",
+  "measured": 2782,
+  "previous_snapshot_sha256": "24efc2853a8fc7317e7a9411c76e729b0dcedf65c3857c8179368acebe02ae8b",
+  "changed_paths": [
+    "FORMALIZATION_STATUS_V111.md",
+    "MANUSCRIPT_CURRENT.json",
+    "manuscript/latex/appendices/e-reading-lean-proofs.tex",
+    "manuscript/latex/main.pdf",
+    "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
+    "manuscript/logical_consequence_v111_source.zip"
+  ],
+  "project_Lean_sources": 2739,
+  "kernel_modules": 34,
+  "production_modules": 30,
+  "axioms": 605,
+  "axiom_free": 178,
+  "permitted": {
+    "Classical.choice": 399,
+    "Quot.sound": 403,
+    "propext": 426
+  },
+  "seconds": 158.44,
+  "pages": 108
+}

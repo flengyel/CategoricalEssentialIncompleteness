@@ -1,5 +1,18 @@
 # Consecutive reviews of v111
 
+## Final result
+
+The [first reader](galley/first-reading.md) and the [second reader](galley/second-reading.md) accepted the same final v111 at [53366efb](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/53366efb913f5b7f58d0b1eb962f46fa787f16dd). The first report was sealed before the second reading began. The second reader filed before consulting the first report. Both examined the front matter, all ten sections, Appendices A–E and the references. They found no mathematical error at the printed hypotheses, unresolved ambiguity, required copyedit or remaining typographic correction. Their four factual answers agree. The final galley has 789 link annotations, including 725 internal links, and 88 bookmarks. [Reconciliation](galley/reconciliation.md) · [Snapshot checksums](galley/SHA256SUMS)
+
+After the two filings, a uniform random draw from the four prelisted questions selected Theorem 3.1. An additional reader independently checked that the nonzero identity is $F(1_U)=1_{FU}$ and that a zero range for the total morphism $Fg$ would force this identity to vanish. Both sealed answers agree with the calculation. [Question list](galley/questions.txt) · [Draw](galley/draw.txt) · [Independent proof](galley/spot.md)
+
+The consecutive count is **2/2 for the printed manuscript and final galley**. The separate count for full formal audits is **0/2**. Those audits require assertion-by-assertion correspondence and a complete verification receipt for the same tested inputs.
+
+At `53366efb`, the independent build of the 27-member archive reproduced the 108-page PDF with SHA-256 `aa62980d4604ac366bdfaf66dd88e3100510b04e2266c4c7914c98187eab0395`. Only p. 105 differs in the page images from `e4d8627d`. All 165 labels retain their numbers and pages. [Page comparison](galley/verification/layout.json)
+
+The exact-revision native kernel replay passed all 34 modules in the two proof packages. All 605 declarations in the 30 production modules had the same axiom dependencies as in the previous check. Of these, 178 are axiom-free. The three permitted axioms account for every dependency in the remaining declarations. The 2,782 measured inputs matched the Git tree. The full WSL2 replay, the two assertion-by-assertion formal audits and the official Comparator preflight remain pending at this revision. [Verification summary](galley/verification/summary.json) · [Complete focused receipt and exact WSL2 command](galley/verification/receipt.json.gz) · [WSL2 handoff](../../CODEX_MANUSCRIPT_V111_HANDOFF.md)
+
+
 ## First pair of readings
 
 Both readers examined the manuscript and proof sources at [7992f2d8](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/7992f2d868c1778241ec9919fe9c66771ea8e1ee). The first reader filed before the second began. The second filed an independent reconstruction before reading the first report. Both covered the abstract, preface, ten sections and five appendices. [First reading](initial/a-initial.md) · [Second reading](initial/b-initial.md) · [Reconciliation](initial/b-reconciliation.md)

@@ -1,0 +1,187 @@
+{
+  "queried_at_utc": "2026-11-29T03:36:01.938608+00:00",
+  "api": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness",
+  "workflow_runs": {
+    "total_count": 0,
+    "workflow_runs": []
+  },
+  "check_runs": {
+    "total_count": 0,
+    "check_runs": []
+  },
+  "statuses": {
+    "state": "pending",
+    "statuses": [],
+    "sha": "53366efb913f5b7f58d0b1eb962f46fa787f16dd",
+    "total_count": 0,
+    "repository": {
+      "id": 1437361372,
+      "node_id": "R_kgDOVaxk3A",
+      "name": "CategoricalEssentialIncompleteness",
+      "full_name": "flengyel/CategoricalEssentialIncompleteness",
+      "private": false,
+      "owner": {
+        "login": "flengyel",
+        "id": 431946,
+        "node_id": "MDQ6VXNlcjQzMTk0Ng==",
+        "avatar_url": "https://avatars.githubusercontent.com/u/431946?v=4",
+        "gravatar_id": "",
+        "url": "https://api.github.com/users/flengyel",
+        "html_url": "https://github.com/flengyel",
+        "followers_url": "https://api.github.com/users/flengyel/followers",
+        "following_url": "https://api.github.com/users/flengyel/following{/other_user}",
+        "gists_url": "https://api.github.com/users/flengyel/gists{/gist_id}",
+        "starred_url": "https://api.github.com/users/flengyel/starred{/owner}{/repo}",
+        "subscriptions_url": "https://api.github.com/users/flengyel/subscriptions",
+        "organizations_url": "https://api.github.com/users/flengyel/orgs",
+        "repos_url": "https://api.github.com/users/flengyel/repos",
+        "events_url": "https://api.github.com/users/flengyel/events{/privacy}",
+        "received_events_url": "https://api.github.com/users/flengyel/received_events",
+        "type": "User",
+        "user_view_type": "public",
+        "site_admin": false
+      },
+      "html_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness",
+      "description": "Lean formalization of  Logical consequence and incompleteness in recursion categories",
+      "fork": false,
+      "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness",
+      "forks_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/forks",
+      "keys_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/keys{/key_id}",
+      "collaborators_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/collaborators{/collaborator}",
+      "teams_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/teams",
+      "hooks_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/hooks",
+      "issue_events_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/issues/events{/number}",
+      "events_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/events",
+      "assignees_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/assignees{/user}",
+      "branches_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/branches{/branch}",
+      "tags_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/tags",
+      "blobs_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/blobs{/sha}",
+      "git_tags_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/tags{/sha}",
+      "git_refs_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/refs{/sha}",
+      "trees_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/trees{/sha}",
+      "statuses_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/statuses/{sha}",
+      "languages_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/languages",
+      "stargazers_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/stargazers",
+      "contributors_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/contributors",
+      "subscribers_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/subscribers",
+      "subscription_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/subscription",
+      "commits_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/commits{/sha}",
+      "git_commits_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/commits{/sha}",
+      "comments_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/comments{/number}",
+      "issue_comment_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/issues/comments{/number}",
+      "contents_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/contents/{+path}",
+      "compare_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/compare/{base}...{head}",
+      "merges_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/merges",
+      "archive_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/{archive_format}{/ref}",
+      "downloads_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/downloads",
+      "issues_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/issues{/number}",
+      "pulls_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/pulls{/number}",
+      "milestones_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/milestones{/number}",
+      "notifications_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/notifications{?since,all,participating}",
+      "labels_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/labels{/name}",
+      "releases_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/releases{/id}",
+      "deployments_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/deployments"
+    },
+    "commit_url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/commits/53366efb913f5b7f58d0b1eb962f46fa787f16dd",
+    "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/commits/53366efb913f5b7f58d0b1eb962f46fa787f16dd/status"
+  },
+  "recent_workflow_runs": {
+    "runs": [
+      {
+        "id": 46112293111,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "569f67d655e9c7024a0b6637ca707d43ac745bd4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46100325655,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "a4a3a56e769139a1ec0d787d29647f0cfff72d65",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 45931283651,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "f4b8921ecedb388c8b22e8f6e72df608abafa9f9",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 45030604222,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "efda31344ec6420142468ab28af9d96deab571e7",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 45013292400,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "cd08f0a42a6e8e182805db84396e40fdddc1b2ca",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 44942813791,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "d28958b562b86065531de4383a51440c2c100208",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 44881567523,
+        "name": "Palomar full mechanical preflight",
+        "head_sha": "65e719096b9c6c41e9ca4307f416be7d9e3066a7",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 44869789666,
+        "name": "CEI candidate proof check",
+        "head_sha": "a65aeb4d5aae48ef9d71bd3352f8935e7612e434",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 44867392310,
+        "name": "CEI candidate proof check",
+        "head_sha": "723e9861217515c6b9c090080efe8a356523a02d",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 44867257024,
+        "name": "CEI candidate proof check",
+        "head_sha": "ef51050148473b09c5043f72645297d16fc3f1fd",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "tested_revision": {
+    "sha": "53366efb913f5b7f58d0b1eb962f46fa787f16dd",
+    "tree": {
+      "sha": "10119df4ff3130974dd0d552b424b1607de603a7",
+      "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/trees/10119df4ff3130974dd0d552b424b1607de603a7"
+    },
+    "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/commits/53366efb913f5b7f58d0b1eb962f46fa787f16dd",
+    "parents": [
+      {
+        "sha": "3ab888661b13b09e0fd78889147b25ba910e4a5a",
+        "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/commits/3ab888661b13b09e0fd78889147b25ba910e4a5a",
+        "html_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/3ab888661b13b09e0fd78889147b25ba910e4a5a"
+      }
+    ]
+  },
+  "main": {
+    "ref": "refs/heads/main",
+    "node_id": "REF_kwDOVaxk3K9yZWZzL2hlYWRzL21haW4",
+    "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/refs/heads/main",
+    "object": {
+      "sha": "53366efb913f5b7f58d0b1eb962f46fa787f16dd",
+      "type": "commit",
+      "url": "https://api.github.com/repos/flengyel/CategoricalEssentialIncompleteness/git/commits/53366efb913f5b7f58d0b1eb962f46fa787f16dd"
+    }
+  }
+}
