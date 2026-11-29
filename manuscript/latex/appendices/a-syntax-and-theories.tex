@@ -448,8 +448,8 @@ result is $\forall y\,\varphi$. If $i:Z\hookrightarrow X_{\forall}$
 represents the second summand, its inclusion in $\pi^*\Adm$ induces
 $\widetilde\pi:Z\to\Adm$ with $i_{\Adm}\widetilde\pi=\pi i$.
 The result on $Z$ is $\forall\langle y\circ i,a_F\widetilde\pi\rangle$.
-Thus quantification binds its named variable and prevents capture
-of free occurrences of the replacement term.
+When $y\ne x$, the test $\chi_{\forall}$ rejects the substitution
+if $x$ occurs free in $\varphi$ and $y$ occurs in $t$.
 
 Write $\varphi[x:=t]$ for the value of $a_F$ on $\Adm$, and $u[x:=t]$ for
 $a_T(u,x,t)$. Define
@@ -815,10 +815,9 @@ the positive supports of the two premises and concatenate their
 negative supports. Any $K$ satisfying the combined test satisfies
 both premise tests. Boolean implication then makes the conclusion
 true. The characterization of $Q$ proves that all these operations
-factor through it. Initiality of the derivation algebra in
-$\mathcal D/\Phi_X$ now assigns supports $(P_d,N_d)$ to each
-derivation $d$, with $(\varphi,P_d,N_d)$ in $Q$ for its conclusion
-$\varphi$.
+factor through it. The unique algebra morphism from the initial derivation algebra to $Q$
+over $\Phi_X$ preserves conclusions. Its composites with the two list
+projections assign the supports $(P_d,N_d)$ to every generalized derivation $d$.
 
 Suppose two derivations over a parameter object $W$ conclude a
 sentence and its negation. Take $K=i_aP_d+\!+i_aP_e$ for these

@@ -366,8 +366,9 @@ including membership in $\mathsf{Rel}_k$ for relation labels and in $V$ for
 quantifier labels. In this application of Lemma~\ref{lem:st-finite-sigma1},
 $L(x,\underline j)$ says that the primitive-recursive program reading the
 constructor number of entry $x$ returns $j$.
-The corresponding $D_j(x)$ tests the label of $x$ when the constructor
-requires one and is identically true otherwise. The lemma gives
+For a constructor with a label, $D_j(x)$ asserts that the label
+of $x$ belongs to its specified carrier. For a constructor without
+a label, take $D_j(x)$ to be true. The lemma gives
 $\Sigma_1$ formulas for membership in $\operatorname{Tm}$ and $\operatorname{Fm}$.
 For example, let $w$ be a word whose parse tree has a relation
 symbol $r$ of arity $k$ at its root and ordered term subtrees
@@ -377,7 +378,7 @@ parsing hypothesis,
   \operatorname{Fm}(w)\ \longleftrightarrow\
   \mathsf{Rel}_k(r)\land\bigwedge_{j=1}^k\operatorname{Tm}(t_j).
 \]
-Indeed, the label test at the root is $\mathsf{Rel}_k(r)$, and every
+Indeed, the root label must satisfy $\mathsf{Rel}_k(r)$, and every
 remaining label lies in exactly one of the term words $t_1,\ldots,t_k$.
 The same argument gives the carrier equations for the other
 constructors. Conversely, if the argument words parse with the required sorts, the

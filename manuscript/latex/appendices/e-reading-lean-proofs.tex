@@ -39,8 +39,9 @@ The interpretation $\widehat f$ sends each variable to its variable term
 in $P$ and each propositional atom to the closed sentence assigned by $f$.
 Substitution fixes these sentences.
 Induction on formulas shows that the interpretation commutes with
-admissible substitution. The inequalities
-put the translated axioms in $T$. Closure under deduction gives
+admissible substitution. By the two inequalities, the restriction of
+$f$ to $a$ and the restriction of $\nu_P f$ to $b$ both factor through
+$T\hookrightarrow S_P$. Closure under deduction gives
 $\widehat f_!T_{a,b}\leq T$.
 
 In \texttt{homEquiv}, extending the restriction of $\sigma$ recovers
@@ -217,11 +218,12 @@ Then $(\mathcal G_{\N}q)(e)=\ulcorner\alpha(\underline{n})\urcorner$, where
 $\alpha(x)$ asserts that the diagonal computation at $x$ has an even output.
 
 Suppose $\Gamma_e$ is consistent. If it proves $\alpha(\underline{n})$,
-the proof search selects the odd summand at $(e,n)$. The diagonal
-identity puts $n$ in the odd diagonal domain, whence
-$\PA\vdash\neg\alpha(\underline{n})$. If $\Gamma_e$ proves
-$\neg\alpha(\underline{n})$, the even summand gives
-$\PA\vdash\alpha(\underline{n})$. Both alternatives contradict consistency
+the proof search selects the odd summand at $(e,n)$. Apply $F_{\N}$ to
+$\tau_{\PA}(g\times1_\omega)=\zeta^{-1}\ell$ and evaluate at $(e,n)$.
+Since $F_{\N}(g)(e)=n$, program $n$ on input $n$ has odd output.
+Hence $\PA\vdash\neg\alpha(\underline{n})$.
+If $\Gamma_e$ proves $\neg\alpha(\underline{n})$, the same identity gives
+an even output, so $\PA\vdash\alpha(\underline{n})$. Both alternatives contradict consistency
 because $\Gamma_e$ extends $\PA$.\footnote{\CEIproof{CategoricalEssentialIncompleteness/V46ArithmeticUniformIndependent}{L116-L128}{The diagonal output and the sentence code}
 and \CEIproof{CategoricalEssentialIncompleteness/V46ArithmeticUniformIndependent}{L184-L218}{the two excluded derivations and the uniform morphism}.}
 

@@ -70,7 +70,7 @@ Applying $F$ to $hg=\ell g$ and composing with $\chi_{U,U}^{-1}$ gives $HE=sE$.
 For $i=0,1$, let $\varepsilon_i$ and $\varepsilon_i'$ be the $i$th summand
 idempotents on $U+U$ and $FU+FU$, respectively. The coproduct comparison
 satisfies $F(\varepsilon_i)\chi_{U,U}=\chi_{U,U}\varepsilon_i'$, so
-$F(a_i)=H^*\varepsilon_i'$. Pullback along $E$ gives
+$F(a_i)=H^*\varepsilon_i'$. Applying $E^*$ and using $HE=sE$ gives
 $E^*F(a_i)=(HE)^*\varepsilon_i'=(sE)^*\varepsilon_i'$.
 The two prescribed inverse images under $s$ give
 \[
@@ -184,7 +184,8 @@ $1_X=c\vee c'\le\bar\ell_c$ and $\ell_c$ is total.
 \end{proof}
 
 Appendix~\ref{app:lifting-counterexample} gives a faithful range functor
-and a complementary separator on $FU$ whose conditional has no lift along $F$.
+$F$ and complementary restriction idempotents $P,N$ on $FU$ separating
+$F(a_0),F(a_1)$. No conditional for $N,P$ lifts along $F$.
 
 \subsection{Di Paola and Heller's diagonal theorem}
 \label{subsec:di-paola-heller-diagonal}
@@ -210,11 +211,10 @@ $h^*(1_X+0_X)$ and $h^*(0_X+1_X)$ are disjoint. If a complementary
 pair $c,d$ separated these inverse images, Di Paola and Heller's diagonal
 argument would give a total
 $g:X\to X$ with $g^*c=g^*d=0_X$
-\cite[pp.~625--626, Theorem~8.15]{DPH}. Then $cg=dg=0_X$, and range
-agreement gives $c\ran(g)=d\ran(g)=0_X$. Since restriction idempotents
-commute, $\ran(g)[c,d]=0$ for the copairing $[c,d]:X+X\rightharpoonup X$.
-Now $\ran[c,d]=c\vee d=1_X$, so range agreement gives $\ran(g)=0_X$.
-Hence $g=0_X$, and totality gives $1_X=\bar g=0_X$. The two diagonal
+\cite[pp.~625--626, Theorem~8.15]{DPH}. The range calculation in the
+proof of Theorem~\ref{thm:comparison}, applied to $g,c,d$, gives
+$\ran(g)(c\vee d)=0_X$. Since $c\vee d=1_X$, we have $\ran(g)=0_X$,
+hence $g=\ran(g)g=0_X$. Totality gives $1_X=\bar g=0_X$. The two diagonal
 domains are therefore inseparable when $1_X\ne0_X$.
 In Theorem~\ref{thm:comparison}, the lift of the conditional makes the
 inverse images of $P,N$ along $Fg$ vanish. The same range argument

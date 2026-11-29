@@ -181,8 +181,12 @@ For $f:(X,x)\to(X',x')$ in $\mathcal B/\Fm$ and
 $g:(Y,y)\to(Y',y')$ in $\mathcal B/(E_{\ne e}\times\Fm)$,
 its action on morphisms is represented by
 $f+g:X+Y\to X'+Y'$ in $\mathcal B$.
-The decomposition $Q\cong Q_e+Q_{\ne e}$ supplies the
-equivalence isomorphisms.
+The pullback projections to $Q$ induce a copairing
+$Q_e+Q_{\ne e}\to Q$, the component of the natural isomorphism
+$\Psi_e\Xi_e\cong 1$. In the other direction, the injections
+of $X,Y$ into $X+Y$ identify them with the pullbacks of
+$[k_e^{\Fm}x,k_{\ne e}^{\Fm}y]$ along $k_e^{\Fm},k_{\ne e}^{\Fm}$,
+respectively, by extensivity. These identifications give $1\cong\Xi_e\Psi_e$.
 
 Write $F_{\ne e}=E_{\ne e}\times\Fm$, and let
 $\pi_E:F_E\to E$ be the product projection. For $n=0,1,2$,
@@ -333,9 +337,10 @@ The product isomorphism $v$ makes this a $\Sigma_1$
 predicate for $m:\mathcal T\hookrightarrow E\times S$.
 For each $e\in\N$, the fiber at $\epsilon_e$ is the image of
 $c_e$ by Proposition~\ref{prop:arithmetic-theory-fibers}. Thus $\PA$ proves that for each sentence code $z$,
-$\operatorname{Prov}(\underline e,z)$ is equivalent to $\operatorname{Prov}_e(z)$. The graph of $c$ takes values in $E\times S$,
-and $c_e$ takes values in $S$, so PA proves that each
-provability predicate implies $\operatorname{Sent}(z)$. Hence
+$\operatorname{Prov}(\underline e,z)$ is equivalent to $\operatorname{Prov}_e(z)$. The target support $D$ of $\gamma_c$ gives
+$\PA\vdash\forall u\,\forall z\,(\operatorname{Prov}(u,z)\to\operatorname{Sent}(z))$.
+For this fixed $e$, the target $S$ of $c_e$ likewise gives
+$\PA\vdash\forall z\,(\operatorname{Prov}_e(z)\to\operatorname{Sent}(z))$. Hence
 \[
  \PA\vdash\forall z\,
    \bigl(\operatorname{Prov}(\underline e,z)

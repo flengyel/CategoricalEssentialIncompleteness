@@ -448,11 +448,12 @@ rule labels and the conclusion. Formula and term codes for this signature are re
 Since equality on $V=\N$ is decidable, the occurrence-list and
 substitution recursions of Proposition~\ref{prop:categorical-substitution}
 compute the sentence predicate and the free-for test on these codes.
-Both tests are recursive. For derivations from an axiom subobject,
-checking the rule instances and testing the nonlogical axiom leaves
-gives a semidecision uniform in the representation of $a$. Testing the
-source carrier before either conversion gives its representing program
-exactly that halting domain.
+Both tests are recursive. To semidecide membership in the derivation carrier, check the rule
+instances and semidecide axiom membership at each nonlogical leaf.
+A single oracle program performs these tests from every representation of
+$a$. For either
+conversion, first semidecide membership in its source carrier, so that
+its program halts exactly on that carrier.
 \end{proof}
 
 \begin{lemma}\label{lem:miller-parameterized-deduction}
@@ -492,7 +493,7 @@ Their premise and conclusion morphisms retain the parameter.
 The list criterion in $\mathcal D_a/P$ gives the initial derivation
 algebra over $P\times\mathsf{Fm}$ and its preservation by change of
 parameter. At a nonlogical axiom leaf with parameter $w$ and sentence
-$\varphi$, the numerical test is $(w,\varphi)\in A$.
+$\varphi$, run the semidecision for $(w,\varphi)\in A$.
 \end{proof}
 
 Consider the language of ordered fields with additional constants
