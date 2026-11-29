@@ -1,0 +1,57 @@
+{
+  "pdf": "b8f3ee74b4fc54712c62234a5ca6473be02735a7f584ce41c1d037e14bf12d3b",
+  "archive": "b551e86f56166d79e9bc3ccd57cd4de51f0d480671d7782687f9cb14f06d5c5a",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 108,
+  "old_pages": 108,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 173,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {},
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    5
+  ],
+  "baseline": "12315044926c99f77a6ffedd9a8e5c50d5d5acab",
+  "internal_links": 787,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 40,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 75,
+    "par:initial-lists": 81,
+    "par:lists-from-syntax": 82
+  },
+  "valid_named_destinations": 387,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "opening": {
+    "page": 5,
+    "pdf_text_matches_approved": true
+  }
+}
