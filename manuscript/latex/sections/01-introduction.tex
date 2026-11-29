@@ -269,7 +269,7 @@ extending Heller's theorem beyond locally connected categories \cite{DPM}.
 
 Di Paola and Heller gave conditions on sections and coproducts in a
 dominical recursion category under which the two diagonal domains of
-a Turing morphism $X\times X\rightharpoonup X+X$ in their sense are inseparable whenever $1_X\ne0_X$
+a Turing morphism $X\times X\rightharpoonup X+X$ are inseparable whenever $1_X\ne0_X$
 \cite[pp.~621, 625--626, Theorem~8.15]{DPH}.
 Section~\ref{subsec:di-paola-heller-diagonal} gives their hypotheses
 and the argument in restriction-category notation.
@@ -296,55 +296,95 @@ idempotents \cite[Sections~5.3 and 7.1, Theorem~7.8]{CockettComputability}.
 
 \subsubsection{Inseparable sets and theories}
 
-For a consistent arithmetical system with a uniformly computable
-map from expression codes and numerical arguments to instance codes, Smullyan proves that if every
-recursive set is definable, the provable and refutable sentence codes
-are recursively inseparable
-\cite[Chapter~III, \S\S5, 8, 16, Theorem~22]{Smullyan}. Here a
-predicate defines a set if its numeral instances are provable on
-the set and refutable on its complement. Di Paola and Heller list this result as statement~(3)
-of their program \cite[p.~595]{DPH}. In a consistent system, one
-predicate with a computable instance map suffices for the same conclusion
-if it \emph{strongly separates} a recursively inseparable pair. This means its
-instances are provable on the first set and refutable on the second
-\cite[Chapter~III, \S17, Theorem~23(b)]{Smullyan}.
-Corollary~\ref{cor:domain-incompleteness} gives the categorical form
-of this second result.
+Shoenfield uses an inseparable pair to construct an essentially
+undecidable theory of an equivalence relation. Every consistent
+c.e.\ extension in its language is undecidable. Given a nonrecursive
+c.e.\ set $A$, he constructs
+recursively inseparable c.e.\ sets $B,C$, each of the Turing degree of $A$
+\cite[Theorem~1, p.~389]{Shoenfield}. With indices starting at zero, let $A_n$ assert
+that some equivalence class has exactly $n+1$ elements. He adds $A_n$ for
+$n\in B$ and $\neg A_n$ for $n\in C$. In a consistent decidable extension,
+the set of $n$ for which $A_n$ is provable would recursively separate
+$B$ from $C$
+\cite[Theorem~2, pp.~390--391]{Shoenfield}.
 
-Shoenfield constructs an \emph{essentially undecidable} theory of an
-equivalence relation. Every consistent c.e.\ extension in its language
-has an undecidable theorem set. Given a nonrecursive c.e.\ set $A$, he constructs
-recursively inseparable c.e.\ sets $B,C$ of the same Turing degree as
-$A$. With indices starting at zero, let $A_n$ assert that some equivalence
-class has exactly $n+1$ elements. He adds $A_n$ for $n\in B$ and
-$\neg A_n$ for $n\in C$ \cite[Theorems~1--2, pp.~389--391]{Shoenfield}.
+Smullyan considers systems in which some sentences are designated
+provable and some refutable. The representation function takes an
+expression $E$ and a natural number $n$ to an expression $E(n)$,
+which is a sentence when $E$ is a predicate. Consistency means that no sentence
+is both provable and refutable. A predicate $H$ \emph{strongly separates}
+disjoint sets $A,B$ if $H(n)$ is provable for $n\in A$ and refutable
+for $n\in B$. A set is \emph{definable} if some predicate strongly
+separates it from its complement \cite[Chapter~III, \S5, p.~48]{Smullyan}.
+Write $E_i$ for the expression with G\"odel number $i$. Smullyan assumes
+that a single total computable function $s$ gives
+$s(i,n)=\ulcorner E_i(n)\urcorner$ for all $i,n$.
+Thus the diagonal $i\mapsto s(i,i)$ is computable
+\cite[Chapter~III, \S8, p.~52]{Smullyan}. With this coding, if every
+recursive set is definable, no recursive set separates the codes of
+provable sentences from those of refutable sentences
+\cite[Chapter~III, \S16, Theorem~22, p.~59]{Smullyan}. Consistency makes
+the two sets disjoint. For a consistent arithmetical system in which every
+recursive set is definable, the sets of codes of provable and refutable
+sentences are therefore recursively inseparable. This is statement~(3)
+of Di Paola and Heller \cite[p.~595]{DPH}.
 
-Murwanashyaka, Pakhomov, and Visser use the same sentences over
-$\mathsf{Jan}$, their extension of Janiczak's theory of an equivalence
-relation. Over $\mathsf{Jan}$, every sentence is provably equivalent to
-an effectively obtainable Boolean combination of the $A_n$. The complete consistent extensions of $\mathsf{Jan}$ correspond to
-the choices of a sign for each $A_n$. For disjoint c.e.\ $B,C$, adjoining
-$A_n$ for $n\in B$ and $\neg A_n$ for $n\in C$ gives an essentially
-undecidable theory exactly when $B,C$ are recursively inseparable
-\cite[Sections~4.1, 4.4 and Theorems~4.1, 4.3]{MPV}.
-In the numerical category of Section~\ref{subsec:numerical-realization},
-complementary pairs are given on $\N$ by recursive sets and their
-complements. Since equality on $\N$ is decidable, $T_{B,C}$ is
-consistent by Proposition~\ref{prop:finite-support-consistency}.
-Thus $T_{B,C}$ is essentially incomplete exactly when the corresponding
+If a predicate $H$ in a consistent system strongly separates a
+recursively inseparable pair, the provable and refutable sentence
+codes are recursively inseparable \cite[Chapter~III, \S17,
+Theorem~23(b), pp.~59--60]{Smullyan}. For this implication it suffices
+that $n\mapsto\ulcorner H(n)\urcorner$ be computable for that $H$.
+The inverse image of a recursive separator of the sentence codes would
+recursively separate the given pair. In Corollary~\ref{cor:domain-incompleteness},
+a separator of the theorem and refutation restriction idempotents would
+pull back along the total morphism $\theta:X\to S$ to a separator of
+the given inseparable pair on $X$.
+
+For disjoint c.e.\ sets $B,C$, Murwanashyaka, Pakhomov, and Visser
+add the same sentences $A_n$ for $n\in B$ and $\neg A_n$ for $n\in C$ to $\mathsf{Jan}$, their extension of Janiczak's theory of an
+equivalence relation. The resulting theory is essentially
+undecidable exactly when $B,C$ are recursively inseparable
+\cite[Section~4.4, p.~1169]{MPV}.
+Over $\mathsf{Jan}$, every first-order sentence is provably equivalent to
+an effectively obtainable Boolean combination of the $A_n$
+\cite[Theorem~4.1(i), proof of~(ii), and Theorem~4.3]{MPV}.
+The complete consistent extensions of $\mathsf{Jan}$ are obtained by
+choosing one of $A_n,\neg A_n$ for every $n$
+\cite[Section~4.1 and Theorem~4.3, pp.~1163--1164]{MPV}.
+Thus each set $D$ containing $B$ and disjoint from $C$ gives a complete consistent
+extension by adjoining $A_n$ for $n\in D$ and $\neg A_n$ otherwise.
+This extension is c.e.\ exactly when $D$ is recursive. A decision
+procedure for $D$ determines which axiom to list for each $n$. Conversely, for each
+$n$, an enumeration of the theorems of the extension eventually lists
+exactly one of $A_n,\neg A_n$, deciding membership in $D$.
+
+For disjoint c.e.\ subsets $B,C$ of the numerical object $\N$ in
+Section~\ref{subsec:numerical-realization}, complementary separators
+are exactly the pairs $(D,\N\setminus D)$ with $D$ a recursive
+separator of $B,C$. Equality on $\N$ is decidable, so
+Proposition~\ref{prop:finite-support-consistency} gives consistency of
+$T_{B,C}$. By Corollary~\ref{cor:signed-first-order-incompleteness},
+$T_{B,C}$ is essentially incomplete exactly when the corresponding
 extension of $\mathsf{Jan}$ is essentially undecidable.
 
 Je\v{r}\'{a}bek takes a finitary
 consequence relation on a countable set of formulas and gives a translation
 into classical propositional logic that preserves and reflects consequence
-\cite[Theorem~2.4]{Jerabek}. With an effective coding of formulas, Je\v{r}\'{a}bek's translation
+\cite[Theorem~2.4]{Jerabek}. Thus each deductively closed theory is the
+inverse image of the propositional theory generated by its translated
+formulas. With an effective coding of formulas, Je\v{r}\'{a}bek's translation
 has the same Turing degree as consequence from finite sets of premises.
 
-In the cosheaf example the conservative inclusion goes from the
-propositional theory to its first-order extension
-(Proposition~\ref{prop:fork-first-order-conservative}). The retraction interprets each quantifier on a
-one-element domain at each vertex, as in finite-domain grounding
-\cite[Section~3.2, p.~230]{WittocxMarienDenecker}.
+To construct the retraction in
+Proposition~\ref{prop:fork-first-order-conservative}, interpret equality
+and quantification at each vertex on a one-element domain. The quantifier
+clause is the singleton case of finite-domain grounding
+\cite[Section~3.2, p.~230]{WittocxMarienDenecker}. The interpretations
+commute with the two transition maps and give a retraction $k:S_{\mathrm f}\to S$
+of the inclusion $j:S\to S_{\mathrm f}$ of propositional sentences into
+first-order sentences. The first-order extension proves $j(\varphi)$ exactly
+when the propositional theory proves $\varphi$
+(Proposition~\ref{prop:fork-first-order-conservative}).
 
 \subsubsection{Internal arithmetic and categorical provability}
 
@@ -381,7 +421,8 @@ Cockett starts with a provability predicate for the restriction order on
 programs in a nontrivial Turing category with a restriction zero. On the
 restriction terminal object he constructs a restriction idempotent distinct
 from both zero and the identity
-\cite[Section~7.5, Theorem~7.14]{CockettComputability}. In Theorem~\ref{thm:free-first-order-adjunction}, a disjoint pair of
-restriction idempotents specifies the axioms. When they generate a
-consistent theory, we know of no earlier construction with the stated
-universal property.
+\cite[Section~7.5, Theorem~7.14]{CockettComputability}. In our construction, the theorem
+subobject is the image of the conclusion morphism from derivations ending
+in sentences. For disjoint restriction idempotents whose signed axioms
+generate a consistent theory, we know of no earlier construction with
+the universal property of Theorem~\ref{thm:free-first-order-adjunction}.

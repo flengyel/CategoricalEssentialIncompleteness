@@ -1,5 +1,7 @@
 # The introduction to manuscript v111
 
+**Subsequent correction.** The abridgment also removed four distinct points from §1.5. The full related-work section, including its original arguments and citations, was restored from the preceding edition. The counts and assessments below refer to the abridged edition at `023ba9e`. [Restoration and source comparison](../V111_RELATED_WORK_RESTORATION/README.md)
+
 Section 1 now occupies pp. 5–9. The [preceding edition](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/fff317617386c627d01313c6f71102c13365b366/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) placed it on pp. 5–11. Its continuous prose fell from 3,036 to 2,254 words, a reduction of 782 words (25.8%). The [revised manuscript](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-intro-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) has 108 pages. The [counting script](prose-count.py) excludes headings, tables, formulas, citations and cross-reference numbers from both counts. [Original outline](outline.md) · [Galley and source comparison](galley.json)
 
 ## Editorial basis

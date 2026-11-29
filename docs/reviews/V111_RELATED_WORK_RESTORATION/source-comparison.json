@@ -1,0 +1,32 @@
+{
+  "source": "manuscript/latex/sections/01-introduction.tex",
+  "opening_through_section_1_4_from_commit": "023ba9e32f5bfc68c05f6053faa5235eb28d7ab1",
+  "sha256_through_section_1_4": "5aa48d04270ff0a445ca90d44ef0d964645bad4e2b5eaf61383e4988ae35f185",
+  "section_1_5_from_commit": "fff317617386c627d01313c6f71102c13365b366",
+  "section_1_5_sha256": "05c5f38f82801f770d652bc96cf83a62eaa5335c7977f7bd731eab7c1dbb2468",
+  "restored_source_sha256": "e20870ff634f5857c4f390fe49607f1d265ac2b991e112ce3e3f558de29d7133",
+  "both_ranges_match_byte_for_byte": true,
+  "section_1_5_bibliography_keys": [
+    "Bernardi",
+    "CockettComputability",
+    "CockettHofstra",
+    "CockettLack",
+    "Corrections",
+    "DPH",
+    "DPM",
+    "Heller",
+    "Jerabek",
+    "Lengyel2004",
+    "Lengyel2006",
+    "MPV",
+    "MaiettiLists",
+    "Montagna",
+    "Ramesh2023",
+    "Rosolini",
+    "RosoliniThesis",
+    "Shoenfield",
+    "Smullyan",
+    "WittocxMarienDenecker",
+    "vanDijkGO"
+  ]
+}
