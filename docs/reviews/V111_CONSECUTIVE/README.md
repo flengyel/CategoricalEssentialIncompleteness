@@ -1,6 +1,14 @@
 # Consecutive reviews of v111
 
-## Final result
+## Registration wording
+
+The preface now says “the three theorems registered in version 3.” The [registered Comparator configuration](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/efda31344ec6420142468ab28af9d96deab571e7/Lean/comparator.json) names three theorems and the auxiliary definition `CEIPalomar.IsNullaryCalculus`. This is the only change to the manuscript text since `53366efb`.
+
+Claude independently rebuilt the source archive at `53366efb` and reported a 108-page PDF with identical extracted text. The rebuilt PDF differed in bytes across pdfTeX versions and creation times. Claude also checked the use of the nonzero identity in Theorem 3.1. Its later reading withdrew objections to the PA hypothesis and to the restatement of the presentation hypotheses in Theorem 4.7. Section 6 introduces the syntactic category for a consistent extension of PA. Applying the model result to the standard model of PA is compatible with that convention. Theorem 4.7 states which axiom subobjects require initial derivation algebras in a presentation. The “as above” in Theorem 4.2 refers to the represented sentence theory; Claude judged naming it again optional. The §2.1 correspondence remains unnumbered, the acknowledgment remains as printed, and the MPV citation already includes the theorem locators.
+
+The two editorial reports below identify their readers only as H and I. Their order of filing is documented. Their human or model identities are unknown, so the reports do not establish cross-model corroboration. Neither report is a full assertion-by-assertion formal audit. The formal count is 0/2 pending the full WSL2 replay and two reports on the same tested sources. The official Comparator preflight is also pending.
+
+## Editorial readings at 53366efb
 
 The [first reader](galley/first-reading.md) and the [second reader](galley/second-reading.md) accepted the same final v111 at [53366efb](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/53366efb913f5b7f58d0b1eb962f46fa787f16dd). The first report was sealed before the second reading began. The second reader filed before consulting the first report. Both examined the front matter, all ten sections, Appendices A–E and the references. They found no mathematical error at the printed hypotheses, unresolved ambiguity, required copyedit or remaining typographic correction. Their four factual answers agree. The final galley has 789 link annotations, including 725 internal links, and 88 bookmarks. [Reconciliation](galley/reconciliation.md) · [Snapshot checksums](galley/SHA256SUMS)
 

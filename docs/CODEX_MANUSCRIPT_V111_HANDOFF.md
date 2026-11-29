@@ -6,10 +6,10 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `aa62980d4604ac366bdfaf66dd88e3100510b04e2266c4c7914c98187eab0395` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `5f8545b11f55dd80fe014a07d3c4f5d8e905306b29b68db7dd3e335322807e56` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `e23fa5c206e925155a80bcb24f6683ca7c7dd5d60ab3c53776395872becd3486` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `a423dc383ed2a0e617b055227bb4aa79c983b32483d7e942e4f2c3a2149ceff3` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbers and page destinations from manuscript commit `e4d8627d`. A change to line breaking in Appendix E.4 affected only p. 105. All 45 cited bibliography entries resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. Compared with manuscript commit `53366efb`, only p. 4 changed. The preface now identifies the three registered theorems. All 165 labels retain their numbers and page destinations, and all 45 cited bibliography entries resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
 
 ## WSL2 verification
 
