@@ -117,6 +117,46 @@ for each $K$-algebra $\iota:KA\to A$ with $A\in\mathcal D^r$. An initial $K$-alg
 \emph{stable under parameters} if $\iota_P$ is initial for every
 $P\in\mathcal D$.
 
+\paragraph{Initial algebras from sequential colimits.}
+\label{par:initial-chain}
+Suppose $\mathcal D$ has sequential colimits and they commute with
+finite limits. Then the initial syntax and list algebras of
+Definition~\ref{def:categorical-syntax} and the initial derivation
+algebras of Appendix~\ref{app:closed-subobjects} exist in every parameter
+slice and are preserved by change of parameter.
+
+Fix a parameter object $P$ and take the coefficients and rule morphisms
+in $\mathcal D/P$. Sequential colimits in a slice are computed on
+underlying objects.
+Since a constant sequence has its constant value as colimit,
+the finite-limit hypothesis implies that pullback along any
+$u:P'\to P$ gives a functor $u^*:\mathcal D/P\to\mathcal D/P'$
+that preserves sequential colimits and that sequential colimits
+commute with finite limits in $\mathcal D/P$. Finite coproducts commute
+with sequential colimits by their universal property. The syntax and
+list endofunctors therefore preserve sequential colimits, since they
+are built from constants, finite products and finite coproducts.
+For rules with premise and conclusion morphisms $p_n:R_n\to F^n$
+and $q_n:R_n\to F$, the summand of arity $n$ at $q:Q\to F$ is the
+pullback of $p_n$ along $q^n:Q^n\to F^n$. Its conclusion morphism is
+$R_n\times_{F^n}Q^n\to R_n\xrightarrow{q_n}F$. For $n=0$ this is
+$q_0:R_0\to F$. Each summand preserves sequential colimits, as does
+their finite coproduct.
+
+For any of these endofunctors $H$, let $L$ be the colimit of the
+initial chain $0\to H0\to H^2 0\to\cdots$
+\cite[pp.~590--593]{Adamek1974}. Since $H$ preserves this colimit,
+the colimit morphisms $j_n:H^n0\to L$ induce an isomorphism
+$\lambda:HL\to L$ with $\lambda\, H j_n=j_{n+1}$, since the tail
+has the same colimit. For an algebra $h:HB\to B$, the unique
+$g_0:0\to B$ and the morphisms $g_{n+1}=h\,H g_n$ form a cocone.
+They induce $g:L\to B$. Precomposition with each $H j_n$ gives
+$g\lambda=h\,H g$, and any algebra morphism $L\to B$ agrees with $g_n$
+on every stage. Finally, pullback preserves finite limits
+and, by extensivity, finite coproducts including $0$. It thus takes
+the initial chain and its colimit to those for the pulled-back
+coefficients and rule morphisms.
+
 \subsection{Terms, formulas, and free variables}
 \label{app:first-order-syntax}
 

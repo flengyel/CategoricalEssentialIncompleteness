@@ -155,4 +155,37 @@ theorem standard_separability_counterexample :
       ArithmeticDiagonalSplitting.beta_idem]
     exact guarded_inseparable
 
+/-- The closed sentence used as the constant guard of a unary predicate. -/
+def proofExists : 𝚺₁.Semisentence 0 := .mkSigma “∃ p, !(ProofSearch.proofTarget 𝗣𝗔 ⊥).sigma p”
+
+def reflexivePredicate : Carrier := .mkSigma “x. x = x”
+
+/-- The two standard domains of the illustrative pair are empty and universal. -/
+theorem guard_reflexive_standard_domains :
+    {n : ℕ | guard.val.Evalb ![n]} = ∅ ∧
+      {n : ℕ | reflexivePredicate.val.Evalb ![n]} = Set.univ := by
+  constructor
+  · exact Set.eq_empty_iff_forall_notMem.mpr guard_nat
+  · ext n
+    simp [reflexivePredicate]
+
+/-- For the constant proof guard and x = x, universal disjointness says precisely
+that PA has no proof of falsity. This equivalence is provable in PA. -/
+theorem guard_reflexive_disjoint_iff_absence :
+    𝗣𝗔 ⊢ disjointSentence guard reflexivePredicate 🡘 ∼proofExists.val := by
+  apply complete.{0} 𝗣𝗔
+  intro M _ _
+  simp [models_iff, disjointSentence, guard, reflexivePredicate, proofExists]
+
+theorem guard_reflexive_disjoint_unprovable :
+    𝗣𝗔 ⊬ disjointSentence guard reflexivePredicate := by
+  have hcon : 𝗣𝗔 ⊢ ∼proofExists.val 🡘 𝗣𝗔.consistent.val := by
+    apply complete.{0} 𝗣𝗔
+    intro M _ _
+    have h := consequence_iff.mp (Theory.Proof.sound (proofBot_consistency_bridge 𝗣𝗔)) M inferInstance
+    simpa [models_iff, proofExists] using h
+  intro h
+  apply consistent_unprovable 𝗣𝗔
+  cl_prover [h, guard_reflexive_disjoint_iff_absence, hcon]
+
 end CategoricalEssentialIncompleteness.V46.StandardSeparability

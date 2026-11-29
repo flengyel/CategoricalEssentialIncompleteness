@@ -276,10 +276,20 @@ The construction over the theorem object applies in all three categories
 \ref{cor:miller-associated-categories} and~\ref{cor:fork-associated-theories}).
 
 Table~\ref{tab:first-order-examples} lists the first-order hypotheses
-for the three categories. In the Miller example the ordered-field
-signature with constants $c_n$ is treated separately from the presentations
-$P_X$ for arbitrary $X$. The propositional endpoint result needs no
-variable object.
+for the three categories.
+The presentations $P_X$ for arbitrary atom objects $X$ give the free
+theories of Theorem~\ref{thm:free-first-order-adjunction} and the
+inseparability criterion of Corollary~\ref{cor:signed-first-order-incompleteness}.
+Section~\ref{subsec:miller-field-theory} uses the ordered-field
+signature with the constants $c_n$. For the three-point space,
+Section~\ref{subsec:fork-propositional-theories} proves incompleteness
+at the endpoints in propositional logic. Section~\ref{subsec:fork-first-order}
+constructs a conservative first-order extension of the internal propositional
+theory.
+The last row records the additional hypothesis on parameter-dependent
+axioms used in Theorem~\ref{thm:associated-incompleteness}.
+\hyperref[par:initial-chain]{Appendix~\ref*{app:categorical-hypotheses}}
+gives a sufficient condition for all the initial algebras in the table.
 \begin{table}[htbp]
 \centering
 \caption{Hypotheses for first-order theories in the three examples.}
@@ -373,8 +383,8 @@ undecidable theory of an equivalence relation. Every consistent
 c.e.\ extension in its language is undecidable. Given a nonrecursive
 c.e.\ set $A$, he constructs
 recursively inseparable c.e.\ sets $B,C$, each of the Turing degree of $A$
-\cite[Theorem~1, p.~389]{Shoenfield}. Let $\Phi_n$ assert that some
-equivalence class has exactly $n$ elements. He adds $\Phi_n$ for $n\in B$
+\cite[Theorem~1, p.~389]{Shoenfield}. With indices starting at zero, let $\Phi_n$ assert
+that some equivalence class has exactly $n+1$ elements. He adds $\Phi_n$ for $n\in B$
 and $\neg\Phi_n$ for $n\in C$. In a
 consistent decidable extension the set of $n$ for which $\Phi_n$ is
 provable would recursively separate $B$ from $C$
@@ -470,15 +480,24 @@ arithmetic universe in the initial arithmetic universe, which Maietti
 characterizes as the initial pretopos with parameterized list objects
 \cite[Definition~2.6 and Theorem~6.3]{MaiettiLists}.
 
-Di Paola and Heller discuss the formalized L\"ob theorem for diagonalizable
-algebras and the provability logic $\mathrm{GL}$, and the obstacles to
-extending modal fixed-point theorems to numerals and quantification
-\cite[pp.~595--596]{DPH}. Ramesh calls an essentially algebraic theory
-extending the theory of categories with finite limits \emph{introspective}
-if each model comes with a homomorphism into an internal model of the same
-theory in its underlying category. For the modal operator $\Box$ on global
-presheaves, he obtains a guarded fixed point $\omega:1\to P$ for every
-$g:\Box P\to P$ \cite[Definition~2.7, p.~48, and Theorem~4.19, p.~82]{Ramesh2023}.
+Di Paola and Heller point out that diagonalizable algebras and the
+provability logic $\mathrm{GL}$ take the formalized L\"ob theorem as an
+axiom. In modal notation it is
+$\Box(\Box\varphi\to\varphi)\to\Box\varphi$, where $\Box$ expresses
+provability. They also describe obstructions to extending the
+de Jongh--Sambin fixed-point theorem to numerals and quantification
+\cite[pp.~595--596]{DPH}. Ramesh derives a categorical form of
+L\"ob's theorem for \emph{introspective theories}, corresponding to
+the inference from $\Box\varphi\vdash\varphi$ to $\vdash\varphi$.
+
+An essentially algebraic theory extending the theory of categories with finite limits
+is introspective if each model is equipped with a homomorphism into an
+internal model of the same theory in its underlying category
+\cite[Definition~2.7 and the discussion on p.~48]{Ramesh2023}.
+For the modal endofunctor $\Box$ on the category of global presheaves
+of an introspective theory, each $g:\Box P\to P$ has a unique guarded fixed
+point $\omega:1\to P$ satisfying $g\circ\Box(\omega)=\omega$, with
+$\Box 1$ identified with $1$ \cite[Theorem~4.19, p.~82]{Ramesh2023}.
 His examples include the syntactic category of $\PA$, the initial arithmetic
 universe, and full subcategories of presheaves for guarded recursion and for
 $\mathrm{GL}$ \cite[Sections~2.4 and 6.4]{Ramesh2023}.

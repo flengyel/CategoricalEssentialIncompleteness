@@ -1,0 +1,342 @@
+{
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "lean": "Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "scope": "Focused strict compilation and kernel replay of the Appendix A.1 and D.2 proof and statement-check modules",
+  "strict_options": [
+    "-DwarningAsError=true"
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "modules": {
+    "CategoricalEssentialIncompleteness.V46SequentialInitialAlgebra": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialInitialAlgebra.lean",
+      "sha256": "13aac71877bab65490f901dfdaa52be231dd4e5f9a050bb805f0909b5e37d00e",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialInitialAlgebra",
+      "axioms": {}
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialInitialAlgebraChecks": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialInitialAlgebraChecks.lean",
+      "sha256": "6ed5cf84daf20e4579620518c14fa2671e1d7c3d189dc964c289d5590ed3a71a",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialInitialAlgebraChecks",
+      "axioms": {
+        "CategoricalEssentialIncompleteness.V46.SequentialInitialAlgebra.initialAlgebra": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialInitialAlgebra.isInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialInitialAlgebra.reindexedIsInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialSliceColimits": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialSliceColimits.lean",
+      "sha256": "95118d03c79f16b02f18f30cd3541e94d4ca596dfe68bf8266c7f198009d5c45",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialSliceColimits",
+      "axioms": {}
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialSliceColimitsChecks": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialSliceColimitsChecks.lean",
+      "sha256": "012b36193cacec719868cb07b001d91e9bb165077bac8463939adee632e33d55",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialSliceColimitsChecks",
+      "axioms": {
+        "CategoricalEssentialIncompleteness.V46.SequentialSliceColimits.limPreservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSliceColimits.sliceColimPreservesFiniteLimits": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSliceColimits.pullbackPreservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialSyntaxRules": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialSyntaxRules.lean",
+      "sha256": "4cd49ad8908ec6c80d54a9ea1f823e7b20381d888985adda1767397e35bde228",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialSyntaxRules",
+      "axioms": {}
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialSyntaxRulesChecks": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialSyntaxRulesChecks.lean",
+      "sha256": "16660472867d6732af0a04b08b8466fca9728bbc5908afaf62949c9c8d104de4",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialSyntaxRulesChecks",
+      "axioms": {
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.prod_preservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.polynomial_preservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.list_preservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.finitePower_preservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.ruleSummand_preservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.inference_preservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.nullaryRuleIso": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.listInitialInSlice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.syntaxInitialInSlice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialSyntaxRules.inferenceInitialInSlice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexample": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46StandardSeparabilityCounterexample.lean",
+      "sha256": "4027a7e4de5a44cf1ba6ef637b03786305035e586a68df30c24907bc3261da32",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexample",
+      "axioms": {}
+    },
+    "CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexampleChecks": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46StandardSeparabilityCounterexampleChecks.lean",
+      "sha256": "61413499f50eb98a811e754b4a7e3914e43df756e9d856b6f3b50357dc203c56",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46StandardSeparabilityCounterexampleChecks",
+      "axioms": {
+        "FFL.FirstOrder.Arithmetic.consistent_unprovable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guardExtension_consistent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_nat": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_ext": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.standard_guard_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.map_predicate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.predicate_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.extension_guard_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guarded_inseparable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.empty_image_inseparable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.conjunction_idem": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.standard_separability_counterexample": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_reflexive_standard_domains": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_reflexive_disjoint_iff_absence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.StandardSeparability.guard_reflexive_disjoint_unprovable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialReindexing": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialReindexing.lean",
+      "sha256": "428599e209f61c8a0ce72c798b14180f85c23cad86012a189b2ae3f8ca9a31f3",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialReindexing",
+      "axioms": {}
+    },
+    "CategoricalEssentialIncompleteness.V46SequentialReindexingChecks": {
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SequentialReindexingChecks.lean",
+      "sha256": "a09ecb0ecb9750ffa718e3c8b4592c8a96d8b085ee892070fcae62f538305daf",
+      "strict_compile_exit": 0,
+      "kernel_replay_exit": 0,
+      "kernel_message": "replaying CategoricalEssentialIncompleteness.V46SequentialReindexingChecks",
+      "axioms": {
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.mappedInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.listComparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.syntaxComparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.FiniteInferenceEvaluation.comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.pullbackPreservesFiniteCoproducts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.mappedListInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.mappedSyntaxInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.mappedInferenceInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.reindexedListInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.reindexedSyntaxInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.reindexedInferenceInitial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.constantPreservesSequential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.constantMappedAlgebra_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.constantMappedListAlgebra_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.syntaxWithParameters": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.stableList": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CategoricalEssentialIncompleteness.V46.SequentialReindexing.categoricalSyntax": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "total_modules": 10,
+  "total_axiom_checks": 48
+}

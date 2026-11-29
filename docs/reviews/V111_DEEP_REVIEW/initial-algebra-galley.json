@@ -1,0 +1,205 @@
+{
+  "pdf": "d2cd11e13bbda199dd4b3f47a55106f6bdec65cd6ffc5dbbda49dc8fc9f03fc3",
+  "archive": "dd9aea80a88513ed50d72aab708bcd5dccfc40667e0f99e05994ff69942a4bb9",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 112,
+  "old_pages": 112,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 169,
+  "labels_added": [
+    "par:initial-chain"
+  ],
+  "moved_labels": {
+    "thm:comparison": [
+      [
+        "3.1",
+        13
+      ],
+      [
+        "3.1",
+        14
+      ]
+    ],
+    "app:first-order-syntax": [
+      [
+        "A.2",
+        86
+      ],
+      [
+        "A.2",
+        87
+      ]
+    ],
+    "app:substitution": [
+      [
+        "A.3",
+        88
+      ],
+      [
+        "A.3",
+        89
+      ]
+    ],
+    "eq:quantifier-fold": [
+      [
+        "24",
+        88
+      ],
+      [
+        "24",
+        89
+      ]
+    ],
+    "app:closed-subobjects": [
+      [
+        "A.4",
+        89
+      ],
+      [
+        "A.4",
+        90
+      ]
+    ],
+    "thm:least-theorem-subobject": [
+      [
+        "A.5",
+        90
+      ],
+      [
+        "A.5",
+        91
+      ]
+    ],
+    "thm:first-order-theory": [
+      [
+        "A.6",
+        91
+      ],
+      [
+        "A.6",
+        92
+      ]
+    ],
+    "app:propositional-theories": [
+      [
+        "A.6",
+        92
+      ],
+      [
+        "A.6",
+        93
+      ]
+    ],
+    "thm:fork-turing": [
+      [
+        "B.7",
+        98
+      ],
+      [
+        "B.7",
+        99
+      ]
+    ],
+    "eq:fork-turing-endpoint": [
+      [
+        "33",
+        98
+      ],
+      [
+        "33",
+        99
+      ]
+    ],
+    "prop:standard-separability-counterexample": [
+      [
+        "D.3",
+        105
+      ],
+      [
+        "D.3",
+        106
+      ]
+    ],
+    "app:reading-lean-proofs": [
+      [
+        "E",
+        106
+      ],
+      [
+        "E",
+        107
+      ]
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    19,
+    23,
+    27,
+    31,
+    32,
+    33,
+    34,
+    48,
+    52,
+    56,
+    65,
+    67,
+    75,
+    76,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "diagnostics": [
+    [],
+    []
+  ],
+  "baseline": "d9e158571481b65bc0c2912273c3a641f1767ac6",
+  "internal_links": 780,
+  "proposition_4_9_page": 25,
+  "appendix_A_7_page": 93,
+  "proposition_D_3_page": 106
+}

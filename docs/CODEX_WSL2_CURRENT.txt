@@ -15,6 +15,15 @@ single argument after `--`. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
 FORMALIZATION_STATUS_V111.md. Commit the verification reports to main.
 Palomar submission remains on hold.
 
+Appendix A.1 derives initial syntax, list and derivation algebras from
+sequential colimits commuting with finite limits. Check the construction
+in an arbitrary starting slice and its transport by every parameter map.
+Check the statement for the actual inference functor, including nullary
+rules. In the Appendix D.2 example after Proposition D.3 check separately
+the failure of reflection of disjointness in the standard model.
+The synchronized abstract restores the Di Paola–Heller program. Check
+its 1987 attribution independently of the diagonal comparison in §3.
+
 Proposition 4.9 and Appendix §A.7 are now part of the formal audit.
 Under Theorem 4.7 and decidable equality on X, the signed theory of each
 disjoint pair is consistent. Check the new production module and its duties

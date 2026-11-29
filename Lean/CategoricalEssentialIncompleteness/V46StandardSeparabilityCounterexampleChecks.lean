@@ -32,3 +32,6 @@ example : ∃ C D : Carrier, (𝗣𝗔 ⊢ (∀¹ (∼(C.val ⋏ D.val)))) ∧
 #print axioms empty_image_inseparable
 #print axioms conjunction_idem
 #print axioms standard_separability_counterexample
+#print axioms guard_reflexive_standard_domains
+#print axioms guard_reflexive_disjoint_iff_absence
+#print axioms guard_reflexive_disjoint_unprovable
