@@ -6,38 +6,40 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `8cb30b5d49d7410d0dc25ac4a37ef140caf23b8c6f77d63fa58e3a4180c7a3fe` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `74543734b705b6d241aaa2365f6e42e181203f4e100afa4a23296ae3bfd75335` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `55a87a94e72cbe2a5e1d30417f441b38a38b0db48f347a9fd4b251e648c21521` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `723e493c060686c524a5fbf5784b32852c1c09780ea98bb195f98315f75d34de` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering. 80 labels move to a different page relative to `f0eb63df`. All 45 cited bibliography entries resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review and applied edits](reviews/V111_SECOND_COPYEDIT/synthesis.md) · [Earlier v111 decisions](reviews/V111_COPYEDITS.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering. 20 label destinations change page relative to `3e987270`. All 45 cited bibliography entries resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Recheck and applied edits](reviews/V111_RECHECK/synthesis.md) · [Earlier v111 decisions](reviews/V111_SECOND_COPYEDIT/synthesis.md)
 
 ## WSL2 verification
 
-Fetch the corrected v111 on `main`. The following commands select its commit, check both artifact hashes in a detached worktree, and run the manuscript and WSL2 verification at that SHA. Record the printed SHA in the reports.
+Fetch the corrected v111 on `main`. The following commands select its commit, check both artifact hashes in a detached worktree, and run verification at that SHA. The setup script installs the pinned toolchain, fetches the dependencies and Mathlib cache into the new worktree, and invokes the full WSL2 verifier once. Record the printed SHA in the reports.
 
 ```sh
 set -e
 git fetch origin
 edition_sha=$(git log -1 --format=%H --diff-filter=AM origin/main -- manuscript/logical_consequence_and_essential_incompleteness_v111.pdf)
 : "${edition_sha:?v111 PDF missing from origin/main}"
-verification_dir="../CEI-verify-v111-$(git rev-parse --short=12 "$edition_sha")"
+verification_dir=$(mktemp -d "../CEI-verify-v111-$(git rev-parse --short=12 "$edition_sha")-XXXXXX")
 git worktree add --detach "$verification_dir" "$edition_sha"
 cd "$verification_dir"
 git rev-parse HEAD
 sha256sum --check <<'SHA256'
-8cb30b5d49d7410d0dc25ac4a37ef140caf23b8c6f77d63fa58e3a4180c7a3fe  manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
-74543734b705b6d241aaa2365f6e42e181203f4e100afa4a23296ae3bfd75335  manuscript/logical_consequence_v111_source.zip
+55a87a94e72cbe2a5e1d30417f441b38a38b0db48f347a9fd4b251e648c21521  manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+723e493c060686c524a5fbf5784b32852c1c09780ea98bb195f98315f75d34de  manuscript/logical_consequence_v111_source.zip
 SHA256
 python3 scripts/verify.py --manuscript-only
-bash scripts/verify-wsl.sh
+bash scripts/setup-wsl.sh
 ```
 
 The declarations `FiniteSigmaOne.selected_entries_PA` and `FiniteSigmaOne.selected_entries_model` prove the PA equivalence and its interpretation in every model of PA, respectively. The focused build completed 1,490 Lake jobs. Lean replayed the two proof modules and the statement checks, and verified that for `s = 0` membership is equivalent in every PA model to the sequence code being zero. The five audited declarations used only `propext`, `Classical.choice` and `Quot.sound`. [Proofs](../Lean/CategoricalEssentialIncompleteness/V46SelectorGraph.lean) · [Focused verification](V111_LEMMA_6_4_VERIFICATION.md)
 
-The focused build completed 1,235 Lake jobs. Kernel replays passed for the diagonal comparison, free adjunction and interpretation of the theorem subobject in Proposition 4.1. [Current checks](reviews/V111_SECOND_COPYEDIT/synthesis.md)
+At `3e987270` the focused build completed 1,235 Lake jobs. Kernel replays passed for the diagonal comparison, free adjunction and interpretation of the theorem subobject in Proposition 4.1. [Three focused checks](reviews/V111_SECOND_COPYEDIT/synthesis.md)
 
-At the preceding v111 commit `f0eb63df`, ten focused kernel replays passed for the comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. Lean also checked the empty-family case in every model of PA. The tested proof sources and verification configuration match the first v111 commit. [Modules and results](reviews/V111_COPYEDITS.md#verification)
+At v111 commit `f0eb63df`, ten focused kernel replays passed for the comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. Lean also checked the empty-family case in every model of PA. The tested proof sources and verification configuration match the first v111 commit. [Modules and results](reviews/V111_COPYEDITS.md#verification)
 
 The v109 focused run covered the comparison and represented-subobject modules and their checks. The last full WSL2 replay and official Comparator preflight tested v107 at `569f67d655e9c7024a0b6637ca707d43ac745bd4`. [v109 focused run](V109_FOCUSED_LEAN_VERIFICATION.md) · [v107 full replay](V107_WSL2_LEAN_VERIFICATION.md)
+
+Lean 4.35.0-rc2 replayed `CategoricalEssentialIncompleteness.EffectiveForkRecursion` with `leanchecker`. Its declaration `rangeFunctor` verifies that the inclusion in Proposition B.8 preserves restrictions, ranges, zero morphisms and the binary coproduct comparison. All 2,705 project Lean sources and the three build inputs (toolchain pin, Lake configuration and dependency manifest) match the reviewed tree at `3e987270`. All 16 checked-out dependency revisions match the manifest. [Range functor declaration](../Lean/CategoricalEssentialIncompleteness/EffectiveForkRecursion.lean#L167)
 
 The full WSL2 replay above, the two independent whole-paper readings and the official full Comparator preflight are pending for corrected v111. Each report must identify the tested SHA. Commit the completed reports directly to `main`. Palomar submission remains on hold. [Project instructions](../AGENTS.md)

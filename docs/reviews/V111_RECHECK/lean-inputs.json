@@ -1,0 +1,52 @@
+{
+  "commit": "3e98727032b00e0bfc91a6a1ad1b9cc2487f13f5",
+  "tree": "437a9610751a4159e63354a166e84b64d945b3a8",
+  "tracked_source_count": 2705,
+  "global_mismatches": {},
+  "targets": {
+    "EffectiveForkRecursion": "7b12ebee4241ea95e02341e750b3c44e3255752f1ceb2f10983102ed52ab6255",
+    "V46MillerCutDyadicBoxes": "de958adcc9b063bebc1f736703be7690ef12b2ebc36a2c47530f74de82d2d501",
+    "V46SyntacticExtension": "9d6debbbf616605eb159602b6bb4d0a078e6d8d499cfe7bf5e9cad2b754f51ba"
+  },
+  "transitive_project_source_count": 208,
+  "closure_mismatches": {},
+  "configs": {
+    "lean-toolchain": "match",
+    "lakefile.toml": "match",
+    "lake-manifest.json": "match"
+  },
+  "candidate_proof_overlay": {
+    "CEIPalomar/Challenge.lean": "match",
+    "CategoricalEssentialIncompleteness/V46SelectorGraph.lean": "match",
+    "CategoricalEssentialIncompleteness/V46LogicalComparison.lean": "match",
+    "CategoricalEssentialIncompleteness/V46LogicalChecks.lean": "match",
+    "CategoricalEssentialIncompleteness/CurrentStatementAudit.lean": "match",
+    "CategoricalEssentialIncompleteness/CurrentAxiomAudit.lean": "match",
+    "CategoricalEssentialIncompleteness/V46ComparisonChecks.lean": "match",
+    "CategoricalEssentialIncompleteness/V46Comparison.lean": "match"
+  },
+  "individual_github_and_local_tree_agreement": {
+    "EffectiveForkRecursion": "2985b6eec115d2add80ec309abe155aa73cc4184",
+    "V46MillerCutDyadicBoxes": "1fc699413016a36b8568ff55fb84f22755f7ad35",
+    "V46MillerDyadicSeparation": "99bf6d3aae75352de628dfd05a0641fb3ed42232",
+    "V46SyntacticExtension": "1290846ec789e5caef0d6fcc484536442f09b871"
+  },
+  "clean_dependency_revisions": [
+    "Foundation",
+    "mathlib",
+    "Forgive",
+    "doc-gen4",
+    "plausible",
+    "LeanSearchClient",
+    "importGraph",
+    "proofwidgets",
+    "aesop",
+    "Qq",
+    "batteries",
+    "Cli",
+    "leansqlite",
+    "UnicodeBasic",
+    "BibtexQuery",
+    "MD4Lean"
+  ]
+}

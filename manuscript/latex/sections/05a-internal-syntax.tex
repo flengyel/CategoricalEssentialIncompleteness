@@ -169,10 +169,11 @@ Every $\Gamma:C\to D$ factors through $R_\Gamma$ by the same
 graph, followed by the identity inclusion of $R_\Gamma$ into $D$.
 The first morphism is provably surjective, hence regular epic by
 the preceding argument, and the inclusion is monic.
-Conversely, a regular epimorphism factors through its predicate
-image as above; extremality of regular epimorphisms forces the
-image inclusion to be an isomorphism, which implies its provable
-surjectivity. Thus regular epimorphisms are precisely the provable
+Conversely, if $\Gamma:C\to D$ is a regular epimorphism, extremality
+makes its image inclusion an isomorphism. Hence $T$ proves
+$D(y)\to R_\Gamma(y)$ universally. By the definition of $R_\Gamma$,
+this says that $\Gamma$ is provably surjective.
+Thus regular epimorphisms are precisely the provable
 surjections, and they all split. A pullback of a split epimorphism
 $\varepsilon:C\to D$ along $\Gamma:Z\to D$ has the section
 $\langle\sigma\Gamma,1_Z\rangle:Z\to C\times_D Z$.
@@ -279,10 +280,9 @@ partial inverse.
 
 We use primitive-recursive codes for finite sequences with length,
 entry, and concatenation operations whose defining equations are
-provable in $\PA$. Each finite sequence has one code; the empty
-sequence and adjoining an entry are injective constructors with
-disjoint images. For example, encode the empty sequence by $0$
-and $(a,w)$ by $1+\langle a,w\rangle$. The tail code is smaller
+provable in $\PA$. Each finite sequence has a unique code. The empty
+sequence has code $0$, and prepending $a$ to a sequence with code $w$
+gives code $1+\langle a,w\rangle$. The tail code is smaller
 than the nonempty sequence code, so bounded traversal defines the
 sequence operations and induction in $\PA$ proves their equations.
 All arithmetical implications and equivalences in this subsection

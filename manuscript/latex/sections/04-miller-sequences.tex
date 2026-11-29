@@ -53,8 +53,9 @@ representation $p$ and the precision $k$.
 \label{sec:miller-category}
 
 \begin{lemma}\label{lem:miller-unanimity}
-There is one oracle program which, from $p\in P_z$ and numerical inputs
-$e,n$, computes the partial function $\tau_z:\N^2\rightharpoonup\N$
+One oracle program works for every $z\in Q$. With any $p\in P_z$ as
+oracle and $e,n\in\N$ as inputs, it computes the partial function
+$\tau_z:\N^2\rightharpoonup\N$
 defined by
 \[
  \tau_z(e,n)=m
@@ -90,9 +91,11 @@ A point lies outside a closed box if it violates one of its interval
 bounds. For each $\sigma$, wait until a violated bound has been found
 for every box in $\rho([\sigma])$. Dovetailing over $\sigma$ enumerates
 the cylinders $[\sigma]$ for which $z\notin\rho([\sigma])$.
-Their union is exactly
-$2^{\N}\setminus P_z$: if $\rho(q)\ne z$, a sufficiently long initial
-segment of $q$ already forces a different value in one coordinate.
+Their union is exactly $2^{\N}\setminus P_z$. Indeed, if
+$\rho(q)(k)\ne z(k)$, choose $N$ with $2^{-N}<|\rho(q)(k)-z(k)|$.
+A prefix of $q$ fixing the first $N$ digits at coordinate $k$ confines
+that coordinate to an interval of length $2^{-N}$ containing
+$\rho(q)(k)$ and excluding $z(k)$.
 
 For fixed $e,n,m$, let
 $H_{e,n,m}=\{q\in2^{\N}:\Phi_e^q(n)\mathord\downarrow=m\}$.
@@ -277,8 +280,8 @@ is above $1/2$ exactly on $U_e^1$.
 
 Given $e,k$ and $p\in2^{\N}$, take $N=k+1$ in the two
 approximations to $g_e^i(\rho(p))$. Substituting them in the formula for
-$r_e$ gives a rational with error at most $2(2^{1-N})/4=2^{-N}$.
-Search the rational enumeration for its index. This gives one oracle
+$r_e$ gives a rational $b$ with error at most $2(2^{1-N})/4=2^{-N}$.
+Search for the least $j$ with $q_j=b$. This gives one oracle
 program $\Psi$ with
 \[
  \bigl|q_{\Psi^p(e,k)}-r_e(\rho(p))\bigr|<2^{-k}

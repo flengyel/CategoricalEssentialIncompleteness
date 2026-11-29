@@ -169,8 +169,8 @@ For the injections $i_0,i_1:V\to V+V$, define
 $\ell_e=[i_1\iota_C,i_0\iota_{C'}]\chi^{-1}:V\to V+V$.
 It satisfies $\ell_e e=i_1e$ and $\ell_e e'=i_0e'$ and belongs to
 $\mathscr R_X$ by fullness. The full inclusion
-$I:\mathscr R_X\hookrightarrow\mathcal A$ is a range functor with
-$I(1_V)\ne0$ (Proposition~\ref{prop:fork-structure}).
+$I:\mathscr R_X\hookrightarrow\mathcal A$ is a range functor by
+Proposition~\ref{prop:fork-recursion}, and $I(1_V)\ne0$.
 Corollary~\ref{cor:source-conditionals} therefore gives an inseparable
 pair in $\mathscr R_X$.
 The category $\mathscr R_X$ is not restriction-equivalent to the
@@ -181,8 +181,9 @@ recursion category of partial recursive functions
 
 Let
 $\mathcal K=\operatorname{Par}(\mathcal C_{\mathrm{rec}},\operatorname{Mono})$.
-Its objects are c.e.\ numerical carriers, and its morphisms are partial
-recursive functions with c.e.\ domains contained in their sources.
+Its objects are those of $\mathcal C_{\mathrm{rec}}$. A morphism
+$C\rightharpoonup D$ is a partial recursive function
+$|C|\rightharpoonup|D|$ whose domain is a c.e.\ subset of $|C|$.
 The functor
 $\mathsf Q_{\mathrm{num}}:\operatorname{Split}(\mathrm{Rec})\to\mathcal K$
 constructed in Proposition~\ref{prop:numerical-structure} is a
@@ -249,8 +250,8 @@ $p\in\Phi_i(Y)$, if $fp=0$, then $gfp=0$. If $fp$ is total,
 $\Phi_i(g)$ is defined at $fp$ exactly when $gfp$ is total,
 and then its value is $gfp$. Thus $\Phi_i(gf)=\Phi_i(g)\Phi_i(f)$.
 Also $\Phi_i(1_Y)(p)=p$.
-Let $\lvert-\rvert:\mathcal K\to\Pfn$ send a c.e.\ numerical carrier to its
-underlying set and a partial recursive morphism to the same partial
+Let $\lvert-\rvert:\mathcal K\to\Pfn$ send a numerical object to its
+carrier and a partial recursive morphism to its underlying partial
 function. The bijections $p_y\mapsto y$ give a natural isomorphism
 $\Phi_i\cong\lvert-\rvert\circ E_i$.
 Indeed, $fp_y=p_{E_i(f)(y)}$ when $E_i(f)(y)$ is defined, and $fp_y=0$
@@ -663,6 +664,13 @@ and uniqueness in $\mathcal E/Z$.
 
 Finite lists of variables and their operations are formed
 componentwise, with identity transitions on variable names.
+For a list algebra in $\mathcal E/Z$ with carrier $Y\to Z$, evaluate a list
+at $z\in Z_j$ using the empty-list and cons operations in the fiber over $z$.
+This recursion is partial recursive and terminates on every parameter and
+list in the carrier. For $z\in Z_0$, induction on list length and naturality
+of the two operations show that $r_i^Y$ sends the value at $z$ to the value
+of the same list at $r_i^Z(z)$. Thus evaluation gives an algebra morphism
+$Z\times\List N_\Delta\to Y$ over $Z$, uniquely determined by the two clauses.
 Equality of variables is decidable because the variable object
 is $N_\Delta$. The occurrence-list and substitution constructions
 of Proposition~\ref{prop:categorical-substitution} therefore apply.
@@ -750,7 +758,8 @@ The subobject $r^*T_{\mathrm p}$ contains the generating positive
 and negative atoms. It is closed under modus ponens, and erasing
 quantification makes it closed under generalization. The first
 three logical schemes are sent to the corresponding
-propositional schemes. The remaining four schemes are sent to
+propositional schemes. For formula parameters $\varphi,\psi$, put
+$H=r(\varphi)$ and $K=r(\psi)$. The images of the remaining four schemes are
 \[
  H\Rightarrow H,\qquad
  (H\Rightarrow K)\Rightarrow(H\Rightarrow K),\qquad

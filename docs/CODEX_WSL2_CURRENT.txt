@@ -3,7 +3,8 @@ CODEX INSTRUCTIONS — CURRENT MANUSCRIPT AND LEAN FORMALIZATION
 CURRENT MANUSCRIPT — v111
 
 Fetch origin and select the commit publishing the corrected v111 PDF.
-The v111 handoff checks both artifact hashes before starting the WSL2 replay.
+The v111 handoff verifies both artifact hashes, initializes dependencies in
+the detached worktree, and starts the WSL2 replay.
 
     git fetch origin
     git log -1 --diff-filter=AM --format=%H origin/main -- manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
@@ -19,14 +20,15 @@ tag for which L and the corresponding condition both hold. The syntax
 application uses the graph of its primitive-recursive constructor-tag reader.
 
 The manuscript receipt is docs/V111_MANUSCRIPT_VERIFICATION.json.
-The latest copyedit decisions are in docs/reviews/V111_SECOND_COPYEDIT/synthesis.md.
+The latest recheck is in docs/reviews/V111_RECHECK/synthesis.md.
+The preceding review is in docs/reviews/V111_SECOND_COPYEDIT/synthesis.md.
 Earlier decisions are in docs/reviews/V111_COPYEDITS.md.
 The v111 focused build completed 1,490 Lake jobs. Three kernel replays
 passed for the finite-membership proof, the finite disjunction and the
 statement checks. Lean also checked that the empty family accepts precisely
 the empty sequence in every PA model. See docs/V111_LEMMA_6_4_VERIFICATION.md.
-Three focused kernel replays passed for the diagonal comparison, the free
-adjunction and Proposition 4.1. See the latest copyedit review above.
+At 3e987270, three focused kernel replays passed for the diagonal comparison,
+the free adjunction and Proposition 4.1. See the preceding review above.
 Ten focused kernel replays passed at f0eb63df, including the
 comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. See the
 verification section of docs/reviews/V111_COPYEDITS.md.

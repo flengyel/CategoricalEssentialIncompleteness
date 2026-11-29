@@ -213,13 +213,14 @@ image, so Proposition~\ref{prop:interpreted-theory} gives
 For an ultrapower $M=\N^I/\mathcal U$, the same conclusion
 follows from Theorem~\ref{thm:ultrapower-soundness}.
 
-Apply Theorem~\ref{thm:logical-comparison} with
-$\mathscr R=S_{\PA}$, $\mathcal A=\Pfn$ and $F=F_M$.
-The target is split, and $F_M(1_\omega)\ne0$ because $M$ is nonempty.
-Lemma~\ref{lem:arithmetic-diagonal-representation} gives the
-two reduction inequalities. Lemma~\ref{lem:arithmetic-proof-search}
-gives the partial conditional and its source lift.
-Theorem~\ref{thm:logical-comparison} shows that the interpreted theorem domain
+Take $M=\N$ or one of these ultrapowers. In either case $M\equiv\N$,
+so Lemma~\ref{lem:arithmetic-diagonal-representation} gives the two
+reduction inequalities. Pulling the disjoint theorem and refutation
+domains back along $\widehat F_M\theta$ gives the disjoint truth sets
+required by Lemma~\ref{lem:arithmetic-proof-search}. That lemma supplies
+the partial conditional and its source lift. Since $\Pfn$ is split and
+$F_M(1_\omega)\ne0$, Theorem~\ref{thm:logical-comparison} applies to
+$F_M:S_{\PA}\to\Pfn$. It shows that the interpreted theorem domain
 and its inverse image under interpreted negation have join strictly below the
 identity. In the source it gives $t_\Gamma\vee\nu^*t_\Gamma\ne1_S$.
 For $M=\N$, it supplies a total morphism $g:\omega\to\omega$
