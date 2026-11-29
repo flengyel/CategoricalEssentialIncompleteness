@@ -5,7 +5,7 @@ The diff follows the sentence breaks and uses the arXiv field’s plain-text tit
 ```diff
 --- approved abs_one14 (0c4ebd186a209da2746dbc94fb24d6b0081da413)
 +++ revised v111 arXiv abstract
-@@ -1,11 +1,9 @@
+@@ -1,11 +1,10 @@
 -From a recursion category we construct, under additional hypotheses, internal first-order theories in its restriction idempotent completion.
 -Among disjoint pairs of restriction idempotents generating consistent theories, exactly the inseparable pairs generate essentially incomplete ones: theories with no complete consistent internal extension in their language.
 -Di Paola and Heller proved diagonal domains inseparable toward an algebraization of incompleteness that never appeared.
@@ -25,5 +25,6 @@ The diff follows the sentence breaks and uses the arXiv field’s plain-text tit
 +That theory is essentially incomplete, meaning that it has no complete consistent internal extension in its language, exactly when the pair is inseparable.
 +It is also initial among consistent theories with an assignment of sentences that are provable on the first subobject and refutable on the second.
 +These initial theories assemble into a left adjoint to the functor taking a theory to its theorem and refutation subobjects.
-+We construct consistent, essentially incomplete theories using Montagna's syntactic category for Peano arithmetic (assuming that Peano arithmetic is consistent), uniform oracle computation from all binary representations of a fixed Miller sequence, and cosheaves on a three-point space.
++For each of three recursion categories, we construct a consistent, essentially incomplete theory internal to its restriction idempotent completion.
++The examples use Montagna's syntactic category for Peano arithmetic (assuming that Peano arithmetic is consistent), uniform oracle computation from all binary representations of a fixed Miller sequence, and cosheaves on a three-point space.
 ```

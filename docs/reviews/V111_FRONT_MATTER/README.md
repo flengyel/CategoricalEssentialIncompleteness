@@ -6,10 +6,10 @@ The text reviewed is the author's revision at `cb69c33e843f75459abc276d45d95b719
 
 - The abstract and Preface now say “representing computable functions in a given theory.”
 - The abstract introduces the subobjects represented by the disjoint pair of restriction idempotents. The assigned sentences are provable on the first subobject and refutable on the second. A separate sentence gives the adjunction.
-- One sentence in the abstract names all three applications. The Preface keeps Heller’s quotation and identifies one oracle program that works for every binary representation of a fixed Miller sequence.
+- The abstract states that each of the three recursion categories has a consistent, essentially incomplete theory internal to its restriction idempotent completion. The next sentence names the three examples. The Preface keeps Heller’s quotation and identifies one oracle program that works for every binary representation of a fixed Miller sequence.
 - The Preface footnote explains that Heller’s 1990 definition requires prodominicality and cites Proposition 5.1 and §9. It cites Montagna, p. 106, for the failure of dominicality. The arithmetic example cites p. 105 for the syntactic category.
 
-Counting headings, footnotes and acknowledgment with `detex -l` and `wc -w`, the final abstract has 190 words and the Preface 242, down from a combined 468 to 432.
+Counting headings, footnotes and acknowledgment with `detex -l` and `wc -w`, the abstract has 205 words and the Preface 242, down from a combined 468 to 447. The [190-word version](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/7ac59313403a46e500a643def0e59c8e13d25a36/manuscript/latex/abstract.tex) named the applications without making the common internal conclusion explicit in that sentence.
 
 [Current galley](galley.json) · [Current abstract compared with the approved arXiv field](abstract-diff.md) · [Galley before these changes](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/fa3fd12f19c56cf26b800ac2f509bd81f114a2bd/docs/reviews/V111_FRONT_MATTER/galley.json)
 
