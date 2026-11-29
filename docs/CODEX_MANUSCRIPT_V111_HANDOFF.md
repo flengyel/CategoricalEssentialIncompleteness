@@ -6,10 +6,10 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `51d006561b952370414c22f16f4a0256518a8df7b61c1f3eb986249acf6ca91c` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `55c4aa5064cce6a21224462d506487ad9285c003cd87db014efcea224810eab9` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `500273083fc73c8ba38ef4cc78467ba125cf02c54c67aed81fe7cf2f9b7ad73e` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `2372f3655c01b3f1d112b3799f2fe82d7aba867a52cf871aad63f2030a4a5801` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbers and all 45 cited bibliography entries resolve. Theorem 5.3 now identifies which implication needs a point of the theorem object. The preface distinguishes Di Paola and Heller’s 1987 diagonal result from Heller’s 1990 prodominical formulation, and explains the terminology for restriction idempotents in a footnote. Section 2.1, Proposition 8.5 and Lemma 9.3 clarify the range-axiom reference, the numeral fiber and the approximation argument. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbers and all 45 cited bibliography entries resolve. Theorem 5.3 now identifies which implication needs a point of the theorem object. The preface identifies Di Paola and Heller’s 1987 definition of a recursion category and adopts Heller’s 1990 definition. The preface is the only page differing from the edition at `7292de0`. Section 2.1, Proposition 8.5 and Lemma 9.3 clarify the range-axiom reference, the numeral fiber and the approximation argument. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
 
 ## WSL2 verification
 

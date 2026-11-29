@@ -1,6 +1,6 @@
 {
-  "pdf": "51d006561b952370414c22f16f4a0256518a8df7b61c1f3eb986249acf6ca91c",
-  "archive": "55c4aa5064cce6a21224462d506487ad9285c003cd87db014efcea224810eab9",
+  "pdf": "500273083fc73c8ba38ef4cc78467ba125cf02c54c67aed81fe7cf2f9b7ad73e",
+  "archive": "2372f3655c01b3f1d112b3799f2fe82d7aba867a52cf871aad63f2030a4a5801",
   "archive_members": 27,
   "manifest_files": 29,
   "pages": 108,
@@ -31,7 +31,12 @@
     [],
     []
   ],
-  "annotations": 795,
-  "internal_links": 731,
-  "destinations": 377
+  "annotations": 796,
+  "internal_links": 732,
+  "destinations": 377,
+  "comparison_source_commit": "88e0884c175919aa835874243530f4eed2ec6ad5",
+  "previous_source_commit": "7292de0745466f05acf928c3053649127e8ca82c",
+  "visually_changed_pages_since_previous": [
+    4
+  ]
 }
