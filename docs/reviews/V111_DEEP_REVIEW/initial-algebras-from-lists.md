@@ -1,0 +1,51 @@
+# Initial algebras for finite-arity rules from parameterized lists
+
+Let $\mathcal D$ be a regular extensive category with parameterized list objects. For each object $X$, write $L X$ for its list object. For every $a:P_0\to Y$ and $g:Y\times X\to Y$, list recursion gives a unique $P_0\times L X\to Y$ with initial value $a$ and step $g$. Maietti calls such a category a *regular locos*. Its slices have the same structure, and change of base preserves it [1, Proposition 2.7].
+
+**Proposition.** Fix a parameter object $P$ and work in $\mathcal E=\mathcal D/P$. Let $F$ be an object of $\mathcal E$. For $0\leq n\leq d$, let $R_n$ be an object of rule instances with premise morphism $p_n:R_n\to F^n$ and conclusion morphism $q_n:R_n\to F$. On an object $b:B\to F$ of $\mathcal E/F$, put
+
+$$
+H(B)=\coprod_{n=0}^d R_n\times_{F^n} B^n .
+$$
+
+The pullback uses $p_n$ and $b^n$, and the morphism to $F$ on the $n$th summand is $q_n$ after projection to $R_n$. On a morphism $h$ over $F$, use the identity on $R_n$ and $h^n$ on each tuple of premises. Then $H$ has an initial algebra. Pullback along any $P'\to P$ takes this algebra to an initial algebra for the pulled-back rule data.
+
+**Proof.** We use Maietti's construction of the free internal category on a graph and her extension of a graph action to an action of that category [1, §7, Propositions 7.3 and 7.5]. She observes at the beginning of §7 that both constructions work in a regular locos. A path is an internal finite list of composable edges, with an identity at each vertex. Maietti also constructs indexed trees for a finite decidable sketch by means of lists [2, Proposition 3.3 and Lemma 3.4]. In the path object, composability of a nonempty list is the equalizer requiring the targets of all edges but the last to agree with the sources of all edges but the first. A morphism between two graph actions commutes with the induced path actions: successive application of the edges commutes with the morphism, by induction on the length of the given path. This is the bounded iteration used in the proof of Proposition 7.5.
+
+Use $L F$ as the object of vertices and call a vertex a stack. Lists are written from bottom to top, and juxtaposition denotes concatenation. For $r$ in $R_n$, write $p_n(r)=(f_1,\ldots,f_n)$. For every stack $s$ take the edge
+
+$$
+(r,s):s[f_1,\ldots,f_n]\longrightarrow s[q_n(r)] .
+$$
+
+Thus the edge object is the finite coproduct of the $R_n\times L F$. A nullary rule appends its conclusion to $s$. Specifying an edge includes its rule instance, even when several rules have identical premises and conclusion.
+
+Let $T\to F$ be the object whose fiber at $f$ is the object of paths from $[]$ to $[f]$. Formally, pull back the source-target morphism from the path object to $L F\times L F$ along $f\mapsto([],[f])$. Prefixing every stack of a path by a fixed stack $s$ gives a path, denoted $s\cdot t$ for a path $t$. On an edge $(r,u)$ it gives $(r,su)$. Prefixing preserves identities and composition, including when $s$ varies as a parameter.
+
+To construct the $H$-algebra on $T$, take $r$ as above and paths $t_j$ from $[]$ to $[f_j]$. Run the paths in order: run $t_1$, then $[f_1]\cdot t_2$, and in general $[f_1,\ldots,f_{j-1}]\cdot t_j$. The composite ends at $[f_1,\ldots,f_n]$. Append the edge $(r,[])$. This gives a path from $[]$ to $[q_n(r)]$. For $n=0$ the path consists of that one edge.
+
+Now let $\beta:H(B)\to B$ be any algebra over $F$. There is a graph action on $L B\to L F$. Above the source of $(r,s)$ a list in $B$ splits uniquely as $v[b_1,\ldots,b_n]$, with $L b(v)=s$ and $b(b_j)=f_j$. This splitting follows by $n$ applications of the empty-list or last-entry decomposition, which $L b$ preserves. The action replaces the displayed $n$ entries by $\beta(r,b_1,\ldots,b_n)$. The equalities $b(b_j)=f_j$ give an element of the pullback on which $\beta$ is defined. No decision procedure for equality on $F$ is involved.
+
+By [1, Proposition 7.5] the action extends to paths. Starting from the empty $B$-stack, a path $t$ in $T_f$ ends in a singleton $B$-stack. Write $e_B(t)$ for its entry. Prefixing a $B$-stack by a fixed list $v$ commutes with running a path whose vertices and edges have been prefixed by $L b(v)$. This holds for one edge by the formula for the action and for a path by iteration with $v$ as parameter. It follows that evaluating the constructor above first evaluates its child paths in order and then applies $\beta$. Thus $e_B:T\to B$ is an algebra morphism over $F$.
+
+It remains to prove uniqueness without assuming that $T$ already has an induction principle. For a list of paths in $T$, concatenate its paths in order, prefixing each by the conclusions accumulated before it. Call the result the expansion of the list. Expansion is a morphism defined by list recursion, keeping as accumulator the path already obtained from $[]$; its target supplies the prefix for the next path. Expanding a singleton $[t]$ gives $t$. Under the graph action on $L T$, a rule step replaces the last $n$ paths by their composite with the rule edge, as in the constructor. Consequently expansion of the new list is expansion of the old list followed by that edge. Indeed, prefixing by the stack of preceding conclusions distributes over the composite defining the constructor. This also holds for $n=0$.
+
+Expansion therefore takes the action on $L T$ to the action on paths from $[]$ by appending edges. Running $t$ in $L T$ from the empty list and then expanding returns $t$. The final list has one entry, so $e_T(t)=t$. If $h:T\to B$ is an algebra morphism, $L h$ commutes with every rule step and hence with the path actions. Applying this to $t$ started at the empty list gives $h(t)=h(e_T(t))=e_B(t)$. This proves initiality.
+
+The graph, its path object, and the object $T$ use finite limits, finite coproducts, and parameterized lists. The path operations, prefixing, and the constructors use list recursion. Pullback preserves these data by [1, Proposition 2.7], and preserves the recursively defined morphisms by uniqueness. It therefore identifies the pulled-back algebra with the one just constructed in $\mathcal D/P'$. $\square$
+
+## Application to the three recursion categories
+
+In Appendix A of *Logical consequence and essential incompleteness in recursion categories*, take $F=1+1$ for the sorts of terms and formulas. Extensivity identifies objects over $1+1$ with pairs of objects. The variable and symbol objects label the operations, and the input and output sorts give their premise and conclusion morphisms. Taking the maximum of the signature arity bound and $2$ includes equality and implication. The proposition gives the initial algebra of the two-sorted syntax endofunctor $K=(K_1,K_2)$. Taking $F$ to be the formula object instead gives the initial algebra of the inference rules, including the axioms as nullary rules. A parameter-dependent axiom subobject gives a nullary rule object in the starting slice. The initial variable-list algebra is supplied by the list hypothesis itself. [Syntax and list functors](../../../manuscript/latex/appendices/a-syntax-and-theories.tex#L178-L197) · [Inference rules](../../../manuscript/latex/appendices/a-syntax-and-theories.tex#L414-L454)
+
+* **Syntactic arithmetic.** The proposition “List initiality with parameters” constructs the list algebra for every object $V$ of the total category $\mathcal B_T$. The codes have a $\Sigma_1$ carrier, and induction in $T$ proves totality and uniqueness of evaluation. [Arithmetic list construction](../../../manuscript/latex/sections/05a-internal-syntax.tex#L487-L519)
+* **Miller sequence.** Represent an arbitrary object $X$ of the total category by its uniformly semidecidable numerical carrier. A code belongs to $L X$ when it is a finite sequence and every entry belongs to $X$. A single oracle program runs the finitely many membership tests, accepting when all have halted. With a parameter, first check membership of the parameter and the list; then start with the specified initial value and apply the algebra operation along the list. The operations have the same values and halting domains for every binary representation of the Miller sequence. Induction on length gives totality on the carrier and uniqueness. This extends the variable-list construction to arbitrary $X$. [Numerical carriers and list evaluation](../../../manuscript/latex/sections/04-miller-sequences.tex#L496-L528)
+* **Three-point cosheaf.** For any diagram $X$ in $\mathcal C_{\mathrm{rec}}^{J}$, take lists in each component. Finite lists of entries from a c.e. numerical carrier again have a c.e. carrier. Each transition of $X$ acts on lists entry by entry. The fold for a diagram algebra commutes with transitions by induction on length and naturality of the algebra operations. The same induction keeps an arbitrary parameter, transporting it along the transition. This extends the componentwise construction for lists of variables. [The total category](../../../manuscript/latex/sections/09-three-point-space.tex#L45-L60) · [Componentwise fold](../../../manuscript/latex/sections/09-three-point-space.tex#L672-L680)
+
+Exactness would exclude the third example. Choose a c.e. nonrecursive set $K\subseteq\mathbb N$. On $\mathbb N\times\{0,1\}$ put $(n,i)\sim(m,j)$ when $n=m$ and either $i=j$ or $n\in K$. This is a c.e. equivalence relation and gives an internal equivalence relation on the constant diagram. If it were the kernel pair of a morphism $q$, then at any component $a$ one could decide whether $n\in K$ by comparing $q_a(n,0)$ and $q_a(n,1)$. These are computable values in a numerical carrier with decidable equality. Thus the constant relation is not effective.
+
+## References
+
+[1] Maria Emilia Maietti, “Joyal’s arithmetic universe as list-arithmetic pretopos,” *Theory and Applications of Categories* **24** (2010), 39–83. Proposition 2.7 gives the result on slices. Section 7, in particular Propositions 7.3 and 7.5, constructs free internal categories and extends graph actions to paths. [Full text](https://www.math.unipd.it/~maietti/papers/jartac.pdf)
+
+[2] Maria Emilia Maietti, “Reflection into models of finite decidable FP-sketches in an arithmetic universe,” *Electronic Notes in Theoretical Computer Science* **122** (2005), 105–126. [Article](https://doi.org/10.1016/j.entcs.2004.06.054)
