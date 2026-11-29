@@ -1,0 +1,25 @@
+# Independent reading of the revised v111 galley
+
+**Disposition.** No further change is required in the passages checked. The revised manuscript repairs all three defects confirmed by the original coordinator. Proposition 4.9 follows under the hypotheses it cites.
+
+**Edition examined.** The PDF has 112 printed pages and SHA-256 `8046cc43c826678da760e1840ce2be8131b1c19bd3d89e8b897877e3cfa46d22`. The source ZIP has SHA-256 `1d664bd70a4b8ce1167db0c8a6460235ae9130b7d07d5df1ee0239411fc1eb2d`. Both digests were computed independently. The original assignment at 53366ef used three nonoverlapping readings. I consulted that assignment, the coordinator's synthesis and the original filings. I read the revised mathematical arguments independently of the new editorial dispositions, earlier reader reports and Lean. This is a targeted second reading, not a new line-by-line audit of all 179 filings.
+
+## Coordinator’s three findings
+
+1. The introduction, both portions of §4 and the setup of §5 now use the same category 𝒞 = Split(ℛ). Taking total maps gives 𝒟 in each case.
+2. On p. 72, the injection is m : B → C, its partial inverse has type C ⇀ B, and composition with g : B → D gives precisely the partial morphism C ⇀ D represented by the span. The subsequent pullback computes its composite with a second partial map.
+3. On p. 35, the restriction bar covers the prime of e′. I checked a raster enlargement of the displayed type, because PDF text extraction loses the overline. The source uses an overline on the entire primed expression. The equation concerns the restriction idempotent transported along the coding isomorphism on p. 34.
+
+## Replacements with mathematical content
+
+I checked the ten findings that writing-2 designated especially liable to mislead, including the prime above. F1 names the index of the actual least-witness search (p. 34). F11 distinguishes function and relation objects from the arithmetic hierarchy (p. 37). F24 transports both ends of the premise and conclusion maps and places the predicate on the representing object (pp. 41–42). F28 keeps the evaluation relation on an entire labelled tree distinct from the program graph at a node (pp. 42–43). F31 supplies the identity transport on the formula object and identifies the proof predicate and conclusion index from the lemma (p. 43). F34 distinguishes the total interpretation functor from the graph formula, including in the regular-image computation. F40 names the regular image itself and the map whose inverse image is taken (p. 49). F47 quantifies over every natural number, as the source reduction proves (p. 52). F68 assigns the sentence object and each transported map distinct names, preserving their source and target under Q (p. 64).
+
+Writing-3 F1 and F2 now identify both index sets and the arbitrary input z ∈ Q, separately from its fixed point (p. 67). The separator may vary with the representation, as required by the proof. F19 identifies endpoints as 1 and 2 (p. 75). F39 names the two slice subobjects and gives the map whose inverse image recovers the original pair (p. 85). Its first component takes values in U and its second is the identity on the sentence object.
+
+## Proposition 4.9 and Appendix A.7
+
+The proposition (pp. 25–26) assumes decidable equality on X, disjoint subobjects a and b, and the full hypotheses of Theorem 4.7. These give free parameter-stable syntax for every atom object, including 1+A. On pp. 93–94 the two tags in the syntax fold distinguish a letter from an encoded list. The valid fiber consists of the empty constructor and a letter consed onto a valid tail. Extending any list fold by its empty-list value on the invalid fiber proves uniqueness and works in each parameter slice. No enumeration of the points of a or b is involved.
+
+For a formula and two supports, the finite test ranges over subsequences of their concatenated labels. Filtering that concatenation by membership in an arbitrary parameterized list produces an enumerated subsequence with identical membership on every label tested. The converse follows by substituting the enumerated lists as parameters. Thus the finite conjunction suffices for the universal assertion used to construct the inference algebra, without assuming a power object. Positive and negative axioms take singleton supports of the appropriate sort. Logical axioms evaluate to true in the one-element term interpretation. Generalization preserves values and modus ponens concatenates both kinds of support. The derivation fold now records supports even in families.
+
+For two contradictory derivations the union, represented by concatenation, of their positive lists satisfies both sets of requirements by disjointness. Negation forces the two Boolean injections to coincide over their parameter, making that parameter initial. Pulling back the two regular-epimorphic derivation covers makes this argument apply to the entire intersection of the theorem and refutation subobjects. This last descent justifies consistency internally, including over objects with no global points. Corollary 4.8 then yields the stated equivalence.

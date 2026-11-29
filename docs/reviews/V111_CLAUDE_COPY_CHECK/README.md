@@ -15,3 +15,5 @@ The generic restriction idempotent completion is denoted by $\mathscr C$. The no
 A separate [cross-check of the 179 dispositions](cross-check.md) reconciles the notation across all three filings and identifies the replacements that needed mathematical adjustment. Each of the 179 numbered items has a disposition.
 
 The new [Proposition 4.9 and proof](../../../manuscript/latex/sections/03b-internal-adjunctions.tex) arose from the separate finite-support investigation. Its formalization status appears in the [numbered correspondence](../../../FORMALIZATION_STATUS_V111.md#section-4).
+
+At `469a4188` a subsequent reader found one remaining occurrence of $b$ for the coproduct isomorphism $\zeta$ in the proof of Lemma 8.9. The proof now names both the Turing morphism and this isomorphism. Only p. 65 changed in the galley. The finding reset the count of clean editorial readings. [Reader’s report](reading-at-469a4188.md)

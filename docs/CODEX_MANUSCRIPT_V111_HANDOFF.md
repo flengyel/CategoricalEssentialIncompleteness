@@ -6,8 +6,8 @@ In the syntax application, $L$ is the graph of the primitive-recursive program t
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `8cfb4e2ae4b2d3bc684c648eb60590457907fefdd05702b967493af0bf55fd81` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `df3f184d8b96160f026651adf4f418b5a9f77bc33f41bf82ffad342330a85bc5` |
+| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `f3e256361fdfe883efe87b4d900b344130692d8015d1e8c8087ebee8bc17f9b1` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `6209c0a42846b41b7b1c15eea0d7a346ee0f8f2045853b4da6f4649eac89eab9` |
 
 Two clean builds, one from the source archive, reproduced the 112-page PDF byte for byte. All 165 earlier labels retain their numbers. The two new labels identify Proposition 4.9 (p. 25) and Appendix §A.7 (p. 93). All 45 bibliography entries and 761 internal PDF links resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Galley checks](reviews/V111_CLAUDE_COPY_CHECK/galley.json) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
