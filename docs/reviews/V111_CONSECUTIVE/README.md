@@ -2,7 +2,7 @@
 
 ## Standard separability and Proposition D.3
 
-The edition with Proposition D.3 includes a counterexample to reflection of recursive separability by the standard-model functor. Its [two-module Lean verification](../V111_DEEP_REVIEW/standard-separability-kernel.json) checks both unary formulas in the existential conclusion. The full formal count on this revision starts at 0/2. [Dispositions of the Deep Review](../V111_DEEP_REVIEW/assessment.md).
+The edition with Proposition D.3 includes a counterexample to reflection of recursive separability by the standard-model functor. Its [two-module Lean verification](../V111_DEEP_REVIEW/standard-separability-kernel.json) checks both unary formulas in the existential conclusion. Two consecutive independent editorial readers examined the printed [manuscript at `d9e15857`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/d9e158571481b65bc0c2912273c3a641f1767ac6). The [first reader](../V111_DEEP_REVIEW/first-reading.md), `guard_first_reading` (OpenAI `gpt-6.2-astra`), [sealed the final page and artifact check](../V111_DEEP_REVIEW/first-reading-final.md) at 05:58:48 UTC, before `guard_second_reading` (OpenAI `gpt-6.1-sol`) began the [second reading](../V111_DEEP_REVIEW/second-reading.md). Both accepted the printed counterexample and reported no further required edit in their respective checks. Both reports identify their coverage and its limits. The full formal count on this revision is 0/2 pending WSL2 and the two assertion-by-assertion formal audits. [Dispositions of the Deep Review](../V111_DEEP_REVIEW/assessment.md).
 
 ## Copyediting panel and Proposition 4.9
 
