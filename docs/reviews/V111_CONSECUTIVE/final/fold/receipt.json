@@ -1,0 +1,30 @@
+{
+  "verified_core_revision": "7fee4131b5655083d0993cf0cdc7a835a9567098",
+  "matching_sources_sha256": {
+    "V46ArithmeticSignedTotal.lean": "92fc9446e1300978af2e94ff4e7833f345c95b3c57f5af35435c27bf9a10a5ba",
+    "V46ArithmeticSignedTheory.lean": "48ab1745120d219ba874308d10d99e18568ab1fd1b54a5d22a8d4a9d22198a8e",
+    "V46ArithmeticSignedSplitGenerators.lean": "d27d678baf4f936c1028a43c69c1e2200e311de94321aa61967eb37e7464369e",
+    "V46ForkCategoricalSyntax.lean": "6057952ea584ffc43c9242212ce09ad9558f06dbbbadffe27b78aec6dbfc2799",
+    "V46NullarySyntaxAlgebra.lean": "2a0026ba72038cb4b378e512e391452e72d16e9b7b049fdc152848ec4257c185",
+    "V46NullarySyntaxAlgebraHom.lean": "3c5435ff0ad551b2843e830e9c0401a20153a9820f2b8c2cdaf37e8df40a3d36",
+    "V46NullarySyntaxParameterConstructors.lean": "d97544f56cf1f2a1ebda1c225d6cb1973061b4c24be6fe995cb9502319c7b113",
+    "V46CategoricalSyntax.lean": "7db7f87ec44658d72427bd823add7e92d044c065fff2dae7a2fef66f224da488"
+  },
+  "probes": {
+    "SignedAbstract": {
+      "source_sha256": "48be3095054a2834a9d6fc20815d3df6be21ca0c49f0851fec1c28e29727abec",
+      "strict_compilation": 0,
+      "kernel_replay": 0
+    },
+    "ForkComparison": {
+      "source_sha256": "7dc9bdfd57e50828362d83ad078012bb7e20b9771aefd45bb80bc3a3e6733a12",
+      "strict_compilation": 0,
+      "kernel_replay": 0
+    },
+    "ReducedFold": {
+      "source_sha256": "b441cbf594db7fffbf09a84d9b2329b7a19a2161e9378bcd7515ac76cc013d85",
+      "strict_compilation": 0,
+      "kernel_replay": 0
+    }
+  }
+}

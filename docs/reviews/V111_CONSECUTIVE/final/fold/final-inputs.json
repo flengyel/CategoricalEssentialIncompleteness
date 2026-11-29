@@ -1,0 +1,5 @@
+{
+  "manuscript_and_lean_revision": "e4d8627d3125f635e5f8d5996449d9a46174758a",
+  "focused_probe_receipt": "receipt.json",
+  "scope": "All eight production Lean files named in matching_sources_sha256 in the focused receipt matched the Git checkout of the manuscript and Lean revision byte for byte."
+}

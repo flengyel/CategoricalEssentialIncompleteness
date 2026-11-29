@@ -1,0 +1,7 @@
+'ForkFoldCheck.parameter_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkFoldCheck.base_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkFoldCheck.parameter_variable_iso' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkFoldCheck.unique_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ForkFoldCheck.reduced_formula_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAbstractCheck.diagonal_generation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SignedAbstractCheck.diagonal_signed_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
