@@ -1,0 +1,59 @@
+# Sealed first editorial reading of the simplified-abstract version 111
+
+The frozen simplified-abstract edition is clean at the editorial level. No required correction emerged from the independent abstract reading and exhaustive source/page comparison.
+
+Signed by independent reader one, model ID gpt-6.1-sol.
+Sealed 2026-11-29T06:54:32+00:00.
+
+## Edition and verified comparison
+
+The reviewed frozen PDF is `build/v111-simple-release/archive/manuscript/latex/main.pdf`, 112 pages, SHA-256 `96869d9eda38a766ecc78e6e305971f7745294417028a60df7e397b7303d2d1b`.
+
+The reviewed source ZIP is `build/v111-deep-edits/manuscript/logical_consequence_v111_source.zip`, SHA-256 `27029f3d0bec8c4c7e7b78a81caf984de50db81389567ced4938ed67130cd8a6`. Every one of its 27 archived files matches the frozen extraction byte for byte. The aggregate hash of the 26 TeX files, sorted by relative path and concatenated as path bytes, NUL, content bytes, NUL, is `9d62642c5cfec797845c9e97e1295e5a2988059846bfcae0b520d5bb18222a7c`.
+
+The comparison baseline is the accepted author-edition PDF in `build/v111-author-release/archive/manuscript/latex`, SHA-256 `d2cd11e13bbda199dd4b3f47a55106f6bdec65cd6ffc5dbbda49dc8fc9f03fc3`. The independent report for that edition is `build/v111-author-release/reader-one.md`, SHA-256 `b270a10f24cc654a42808334fc7118ac3a353623f0371af4e4d63039e7e3d308`.
+
+I compared every archived source file against the baseline extraction. Exactly one file differs, `abstract.tex`, and its only change is replacement of the entire abstract. All 26 other archived files are byte-identical to the baseline. I compared extracted text and rendered pixels on every one of the 112 pages. Page 1 alone differs. Pages 2–112 have identical extracted text and rendered pixels at the comparison resolution. Pagination is unchanged.
+
+## Independent scope
+
+I read the new 178-word abstract independently from its first sentence through its last, checking its mathematical claims against the manuscript results and its exposition as a continuous abstract. I inspected an enlarged render of page 1 for typography and layout. I have seen no other report on this new abstract.
+
+The prior full reading covered all sections, appendices, and bibliography of the manuscript. I retain its conclusions for material verified byte-identical in this comparison. That prior reading and its specifically documented A.1, D.1/D.2, historical Löb, Preface, and Table 1 checks remain the basis for the unchanged pages. I did not rerun a new formal audit or reread every unchanged page as fresh content in this pass.
+
+No manuscript source was modified by me. This is an editorial review with targeted mathematical checking. Confidence is high in the edition comparison and abstract checks, and medium in the exhaustiveness of the accumulated copyediting judgment.
+
+## Historical framing and reversal of order
+
+The opening credits Di Paola and Heller with an element-free algebraic formulation of recursion theory, the definition of recursion categories, and the goal of algebraizing generalized incompleteness. Those claims agree with the local primary article already inspected directly, including its introductory motivation and Definition 4.2 on printed page 601. The unchanged Preface distinguishes Heller's later prodominical definition used in the monograph.
+
+The next sentences explain the reversal from representing computation in a specified formal theory to beginning with a recursion category. They then introduce the disjoint pair as the positive and negative atomic requirements. This gives an intelligible progression from the motivation to the actual construction. The initial first-order theory is expressly located in the restriction idempotent completion and qualified by additional hypotheses.
+
+## Diagonal claim and the adjunction's domain
+
+The phrase that diagonalizing a Turing morphism “can produce” an inseparable pair is appropriately conditional. It makes no assertion that every diagonal pair in every recursion category is inseparable. This agrees with the comparison theorem's hypotheses and the missing-lift counterexample in Appendix C.
+
+The adjunction is expressly stated on pairs generating consistent theories. This is the actual restricted domain Pair_c(D) of Theorem 4.7. It does not silently replace that domain by all disjoint pairs. The target functor assigns to a consistent theory the pair formed by its theorem and refutation subobjects. Consistency makes the two subobjects disjoint, and the proof of Theorem 4.7 supplies their membership in the restricted pair category. The abstract's description is correct at its chosen level of detail.
+
+The phrase “this construction” has the generated first-order theory as its clear antecedent. The functor direction agrees with the theorem. No assertion of a larger universal property is introduced by simplifying the abstract.
+
+## Biconditional and examples
+
+The essential-incompleteness sentence concerns a consistent theory generated by the pair and states the equivalence with inseparability of that pair. This is Corollary 4.8 with its consistency restriction intact. Its parenthetical definition includes both an internal extension and the same-language requirement. The word “exactly” states the genuine converse as well as the forward implication.
+
+The final sentence gives the three applications without adding a new theorem claim. Montagna's category is identified with Peano arithmetic and the parenthetical consistency assumption clearly refers to that arithmetic. The Miller application retains uniformity across all binary representations. The third application identifies diagrams of c.e. sets presenting cosheaves on the three-point space. These descriptions agree with Sections 8–10 and do not collapse the endpoint and internal-theory constructions into an unsupported stronger claim.
+
+The omitted detailed claims from the former abstract remain in the unchanged body. Their omission makes no mathematical inconsistency within this shorter abstract. No dangling antecedent, erroneous order, or required qualification was identified.
+
+## Galley and links
+
+The title, author information, version, date, abstract heading, full abstract, and page number render cleanly on page 1. The paragraph fits comfortably with clear line breaks and no clipping or overlap. The abstract body contains 178 whitespace-separated words in the TeX source after removing its environment commands.
+
+The PDF retains 780 internal links and 66 URI links. Comparing every link's kind, destination page, named destination, URI, and ordering shows that all semantic destinations match the accepted author-edition. All unchanged-page assessments, including the Table 1 links and the updated Appendix E contents destinations, therefore carry through. The build log has no Overfull or Warning entry found by the check.
+
+## First-reader verdict
+
+Accept at the editorial level. The simplified abstract preserves the historical credit, construction order, restricted adjunction domain, conditional diagonal statement, essential-incompleteness equivalence, and scope of the examples. The complete comparison identifies no change outside the first-page abstract and no new editorial defect.
+
+Signed, independent reader one, gpt-6.1-sol.
+Sealed 2026-11-29T06:54:32+00:00.

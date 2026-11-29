@@ -1,5 +1,9 @@
 # Consecutive reviews of v111
 
+## Restored abstract and completed Deep Review revisions
+
+Two consecutive editorial readings accepted the [revised v111 at `b9315859`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/b9315859302e68c2d90ca8f22aff52d6cca783ac). Both readers and models, the order of filing, the exact PDF and archive, and the earlier findings and corrections are in the [review record](../V111_DEEP_REVIEW/final/README.md). Two full formal audits remain pending. The local check covered ten proof and statement-check modules and 48 transitive axiom reports. [Kernel receipt](../V111_DEEP_REVIEW/initial-algebra-and-separability-kernel.json)
+
 ## Standard separability and Proposition D.3
 
 The edition with Proposition D.3 includes a counterexample to reflection of recursive separability by the standard-model functor. Its [two-module Lean verification](../V111_DEEP_REVIEW/standard-separability-kernel.json) checks both unary formulas in the existential conclusion. Two consecutive independent editorial readers examined the printed [manuscript at `d9e15857`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/d9e158571481b65bc0c2912273c3a641f1767ac6). The [first reader](../V111_DEEP_REVIEW/first-reading.md), `guard_first_reading` (OpenAI `gpt-6.2-astra`), [sealed the final page and artifact check](../V111_DEEP_REVIEW/first-reading-final.md) at 05:58:48 UTC, before `guard_second_reading` (OpenAI `gpt-6.1-sol`) began the [second reading](../V111_DEEP_REVIEW/second-reading.md). Both accepted the printed counterexample and reported no further required edit in their respective checks. Both reports identify their coverage and its limits. The full formal count on this revision is 0/2 pending WSL2 and the two assertion-by-assertion formal audits. [Dispositions of the Deep Review](../V111_DEEP_REVIEW/assessment.md).
