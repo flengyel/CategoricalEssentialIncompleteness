@@ -423,9 +423,10 @@ gives the stated restriction equivalence by sending a span
 $C\xleftarrow{m}B\xrightarrow{g}D$ to $gm^\dagger:C\rightharpoonup D$.
 
 For every carrier $X$ of $\mathcal D_a$, let $\List X$ consist of the
-codes of finite lists of elements of $X$. One oracle program checks the
-code and runs the finitely many tests for membership in $X$. It halts
-exactly on $\List X$ for every representation of $a$. The recursive operations for nil and cons
+codes of finite lists of elements of $X$. One oracle program diverges on malformed list codes.
+On a list code it runs the semidecision for $X$ on each entry and
+halts when all entries have been accepted. Its halting domain is
+$\List X$ for every representation of $a$. The recursive operations for nil and cons
 restrict to these carriers. For a list algebra over $P$,
 first semidecide that the parameter belongs to $P$ and that the list
 belongs to $\List X$. Starting with the nil value at that parameter,
@@ -444,11 +445,12 @@ inference rule the arguments are the derivations of its premises.
 Conversely, apply each $n$-ary constructor to the last $n$ trees on the
 stack in their given order. These inverse recursive
 conversions preserve the constructors and, for derivations, the
-rule labels and the conclusion. Formula and term codes for this signature are recursive.
-Since equality on $V=\N$ is decidable, the occurrence-list and
-substitution recursions of Proposition~\ref{prop:categorical-substitution}
-compute the sentence predicate and the free-for test on these codes.
-Both tests are recursive. To semidecide membership in the derivation carrier, check the rule
+rule labels and the conclusion. The sets of term and formula codes for this signature are recursive.
+Testing whether the computed list of free-variable occurrences is
+empty decides the sentence predicate (Definition~\ref{def:sentence-object}).
+Since equality on $V=\N$ is decidable, the substitution recursion of
+Proposition~\ref{prop:categorical-substitution} decides whether a term
+is free for a variable in a formula. To semidecide membership in the derivation carrier, check the rule
 instances and semidecide axiom membership at each nonlogical leaf.
 A single oracle program performs these tests from every representation of
 $a$. For either

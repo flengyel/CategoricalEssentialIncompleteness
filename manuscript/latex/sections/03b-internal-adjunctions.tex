@@ -169,12 +169,15 @@ $\sigma_!A\leq B$ exactly when $A\leq\sigma^*B$.
 Combining this with Theorem~\ref{thm:first-order-reflection}
 proves the adjunction.
 
-Apply closure preservation to
-$T=\operatorname{Gen}_Q(\sigma_!A)$. The resulting inclusion
-$\sigma_!\operatorname{Gen}_P(A)
-\leq\operatorname{Gen}_Q(\sigma_!A)$, together with extensivity
-and idempotence, proves the generation identity. Composition of
-images and pullbacks then gives the two composition identities.
+Put $T=\operatorname{Gen}_Q(\sigma_!A)$. Since $\sigma^*T$ is a
+theory containing $A$, we have $\sigma_!\operatorname{Gen}_P(A)\leq T$.
+Applying $\operatorname{Gen}_Q$ and using idempotence gives
+$\sigma_\#\operatorname{Gen}_P(A)\leq\operatorname{Gen}_Q(\sigma_!A)$. Since $A\leq\operatorname{Gen}_P(A)$, monotonicity of
+$\operatorname{Gen}_Q\sigma_!$ gives the reverse inequality.
+For a $P$-theory $U$, the generation identity for $\rho$ gives
+$\rho_\#\sigma_\#(U)=\operatorname{Gen}_R(\rho_!\sigma_!U)$,
+which is $(\rho\sigma)_\#(U)$ by composition of direct images.
+The inverse-image identity is functoriality of pullback.
 \end{proof}
 
 Let $\mathsf{Ax}_V(\mathcal D)$ have pairs $(P,A)$ as objects,

@@ -324,8 +324,10 @@ $\operatorname{len}(a)=0$.
 Fix a nonnegative integer $d$. In $\mathcal B_T$ let $V$ be the
 variable object and $\mathsf{Fun}_k,\mathsf{Rel}_k$ the objects of
 $k$-ary function and relation symbols for $0\le k\le d$.
-Use the same symbols for their $\Sigma_1$ carrier formulas. Numerical equality gives decidable equality on
-$V$: the Boolean test on $V\times V$ is true at $(x,y)$ exactly when $x=y$. The diagonal and its
+For each of these objects $B$, choose a predicate presentation
+$J_T(C_B)\cong B$ as in Lemma~\ref{lem:syntactic-total-category}.
+In numerical expressions write $B(x)$ for $C_B(x)$.
+Numerical equality gives decidable equality on $V$: the Boolean test on $V\times V$ is true at $(x,y)$ exactly when $x=y$. The diagonal and its
 complement are therefore represented by the predicates
 $V(x)\land V(y)\land x=y$ and
 $V(x)\land V(y)\land x\ne y$, respectively.

@@ -1,0 +1,91 @@
+{
+  "pdf": "82dbb3cfbcc9d888df757b39cde8198dc59096ba2332215837922cd771d4c5ad",
+  "archive": "cec90a3c425071c26dc92de0fb9ceccddf32605c64d0cb437724f6310a860ac0",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 172,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "cor:fork-associated-theories": [
+      80,
+      81
+    ],
+    "app:substitution": [
+      85,
+      86
+    ],
+    "thm:least-theorem-subobject": [
+      87,
+      88
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    3,
+    19,
+    20,
+    21,
+    37,
+    54,
+    57,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    92
+  ],
+  "baseline": "050d2ee325c187cc8709a3dc4dbc970c3f3ecc11",
+  "internal_links": 797,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "identical_named_statement_environments": 82,
+  "tex_files_match_review_trial": 26,
+  "review_trial_pdf_sha256": "82dbb3cfbcc9d888df757b39cde8198dc59096ba2332215837922cd771d4c5ad",
+  "source_archive_reproduced": true,
+  "patch_sha256": "e21740570ea0176930349ff7136a8d0f2649febf124b899d7cbeb33b8df6e22a"
+}

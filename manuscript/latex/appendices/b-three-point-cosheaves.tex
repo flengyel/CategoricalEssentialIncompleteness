@@ -111,18 +111,19 @@ descent is a natural transformation. These image factorizations are stable under
 pullbacks and images in $\mathcal E$ are computed componentwise and
 images in $\mathcal C_{\mathrm{rec}}$ are stable under pullback. They give regularity of $\mathcal E$.
 
-The three objects of $\mathcal E$
+For the objects
 \[
  H_0=(\mathbf 1\leftarrow\mathbf 1\to\mathbf 1),\qquad
  H_1=(\mathbf 1\leftarrow\varnothing\to\varnothing),\qquad
  H_2=(\varnothing\leftarrow\varnothing\to\mathbf 1)
 \]
-detect component elements: total morphisms $H_j\to Y$ are in bijection
-with elements of $Y_j$. Each testing morphism $H_j\to Y$ has computable components because every
-nonempty component of $H_j$ is a singleton.
-If a morphism of $\mathcal E$ is monic,
-testing it on these morphisms proves that each component is injective.
-The converse follows by canceling those component injections.
+of $\mathcal E$, evaluation at the unique element of $(H_j)_j$ gives a
+bijection between morphisms $H_j\to Y$ and elements of $Y_j$.
+The components of these morphisms are computable since each nonempty
+component of $H_j$ is a singleton. If $f:Y\to Z$ is monic and
+$f_j(y)=f_j(y')$, the corresponding morphisms $H_j\to Y$ have equal
+composites with $f$. Monicity makes the morphisms equal, hence $y=y'$.
+Conversely, componentwise injections are monic.
 An injective morphism of $\mathcal C_{\mathrm{rec}}$ has a partial recursive inverse
 on its c.e.\ image, obtained by preimage search.
 
