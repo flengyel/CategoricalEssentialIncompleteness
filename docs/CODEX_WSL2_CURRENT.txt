@@ -19,12 +19,15 @@ tag for which L and the corresponding condition both hold. The syntax
 application uses the graph of its primitive-recursive constructor-tag reader.
 
 The manuscript receipt is docs/V111_MANUSCRIPT_VERIFICATION.json.
-The copyedit and referee decisions are in docs/reviews/V111_COPYEDITS.md.
+The latest copyedit decisions are in docs/reviews/V111_SECOND_COPYEDIT/synthesis.md.
+Earlier decisions are in docs/reviews/V111_COPYEDITS.md.
 The v111 focused build completed 1,490 Lake jobs. Three kernel replays
 passed for the finite-membership proof, the finite disjunction and the
 statement checks. Lean also checked that the empty family accepts precisely
 the empty sequence in every PA model. See docs/V111_LEMMA_6_4_VERIFICATION.md.
-Ten focused kernel replays passed for the corrected v111, including the
+Three focused kernel replays passed for the diagonal comparison, the free
+adjunction and Proposition 4.1. See the latest copyedit review above.
+Ten focused kernel replays passed at f0eb63df, including the
 comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. See the
 verification section of docs/reviews/V111_COPYEDITS.md.
 The v109 focused run covered the comparison and represented-subobject

@@ -70,10 +70,9 @@ $[\sigma]=\{p\in2^{\N}:p\mathbin{\upharpoonright}|\sigma|=\sigma\}$
 be its cylinder in Cantor space.
 The set $\rho([\sigma])$ is a finite union of closed dyadic boxes
 in $Q$, computable from $\sigma$, with restrictions on finitely
-many coordinates. For each affected coordinate $n$, complete the
-prescribed binary digits to a finite initial segment of
-$j\mapsto p(\langle n,j\rangle)$. There are only finitely many such
-completions.
+many coordinates. For each affected coordinate $n$, fill the unspecified digits through the
+largest $j$ with $\langle n,j\rangle<|\sigma|$. Each of the finitely
+many fillings determines a closed dyadic interval.
 Given $p\in P_z$, put
 \[
  b_{n,N}(p)=\sum_{j<N}p(\langle n,j\rangle)2^{-j-1}.

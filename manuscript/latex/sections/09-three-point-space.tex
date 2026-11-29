@@ -20,8 +20,9 @@ every open cover $(O_\lambda)_\lambda$ of $O$ gives a coequalizer
  \rightrightarrows \coprod_\lambda C(O_\lambda)
  \longrightarrow C(O).
 \]
-The two parallel morphisms are induced by the inclusions into the two
-members of the cover; the empty cover requires
+On the summand $C(O_\lambda\cap O_\mu)$, the two parallel morphisms are
+induced by the inclusions into $O_\lambda$ and $O_\mu$, respectively.
+The empty cover requires
 $C(\varnothing)=\varnothing$.
 The \emph{Sierpi\'nski space} has two points and exactly three open
 sets: the empty set, one singleton, and the whole space.
@@ -137,7 +138,7 @@ proved in Proposition~\ref{prop:fork-recursion}.
 Every idempotent in $\mathcal A$ splits through its image.
 Corollary~\ref{cor:fork-karoubi} gives a restriction equivalence
 $Q:\operatorname{Kar}(\mathscr R_X)\to\mathcal A$. We construct the
-formula and derivation objects in $\mathcal E$, canonically isomorphic to
+formula and derivation objects in $\mathcal E$, which is canonically isomorphic to
 $\operatorname{Tot}(\mathcal A)$.
 A quasi-inverse to $Q$ transports them to the total category of
 $\operatorname{Kar}(\mathscr R_X)$. At an endpoint $i$, the evaluation
@@ -243,10 +244,11 @@ $\Phi_i:\mathcal A\to\Pfn$ by
  \Phi_i(Y)=\operatorname{Tot}(\mathcal A)(H_i,Y),\qquad
  \Phi_i(f)(p)=fp\quad\hbox{when }fp\hbox{ is total}.
 \]
-If $fp$ is not total, it is zero, and every further composite
-remains zero. If it is total, further postcomposition has exactly
-the domain specified by the next partial function. This proves
-$\Phi_i(gf)=\Phi_i(g)\Phi_i(f)$, and $\Phi_i(1_Y)(p)=p$.
+For $f:Y\rightharpoonup Z$, $g:Z\rightharpoonup W$ and
+$p\in\Phi_i(Y)$, if $fp=0$, then $gfp=0$. If $fp$ is total,
+$\Phi_i(g)$ is defined at $fp$ exactly when $gfp$ is total,
+and then its value is $gfp$. Thus $\Phi_i(gf)=\Phi_i(g)\Phi_i(f)$.
+Also $\Phi_i(1_Y)(p)=p$.
 Let $\lvert-\rvert:\mathcal K\to\Pfn$ send a c.e.\ numerical carrier to its
 underlying set and a partial recursive morphism to the same partial
 function. The bijections $p_y\mapsto y$ give a natural isomorphism
@@ -444,9 +446,9 @@ its image under $\lambda_j$. Each nonleaf represents a modus-ponens
 inference and has two children concluding $\alpha$ and
 $\alpha\Rightarrow_j\beta$; it concludes $\beta$. Let
 $\mathrm{Prf}_j$ be the carrier of these trees. Tree shape, logical
-parameters, and premise matching are recursively decidable; the
-finitely many positive and negative axiom labels require semidecision
-of membership in $A_j$ and $B_j$. Dovetailing these tests shows that
+parameters, and premise matching are decidable.
+For each positive axiom leaf of the tree, semidecide membership of its label
+in $A_j$, and for each negative axiom leaf, semidecide membership in $B_j$. Dovetailing these tests shows that
 $\mathrm{Prf}_j$ is c.e. Reading the conclusion gives a morphism
 $c_{\mathrm p,j}:\mathrm{Prf}_j\to S_j$ of $\mathcal C_{\mathrm{rec}}$.
 
@@ -513,14 +515,13 @@ and
 \end{equation}
 \end{theorem}
 \begin{proof}
-Apply Theorem~\ref{thm:least-theorem-subobject} to the regular
-category $\mathcal E$ and the initial algebra of
-Proposition~\ref{prop:fork-proof-initial}. It identifies the image
-of $c_{\mathrm p}$ with the least subobject closed under these rules. Images
-in $\mathcal E$ are componentwise, so its components are
+For the initial algebra of Proposition~\ref{prop:fork-proof-initial}
+in the regular category $\mathcal E$, Theorem~\ref{thm:least-theorem-subobject}
+identifies the image of $c_{\mathrm p}$ with the least subobject closed
+under these rules. Images in $\mathcal E$ are computed componentwise, so
 $(D_{t_0})_j=c_{\mathrm p,j}(\mathrm{Prf}_j)\subseteq S_j$.
 Lemma~\ref{lem:range-regular-image}, applied in
-$\mathcal A=\Par(\mathcal E,\Mono)$, identifies its partial identity
+$\mathcal A=\Par(\mathcal E,\Mono)$, identifies the partial identity on this image
 with $t_0=\ran(c_{\mathrm p})$, and hence the image subfunctor with $D_{t_0}$.
 The one-node positive and negative proofs give morphisms
 $A\to\mathrm{Prf}$ and $B\to\mathrm{Prf}$ whose composites
@@ -532,9 +533,9 @@ $\varphi$ and $\nu_j\varphi$. Let $L\subseteq A_j$ be the finite
 set of labels at positive leaves of either derivation. Assign truth
 value $1$ precisely to atoms with labels in $L$, and value $0$ to
 all other atoms. Extend this assignment by Boolean negation and
-implication. Every positive leaf is true. Every negative leaf has
-its label in $B_j$, disjoint from $A_j$ and hence from $L$, so it
-is true. The three logical schemes are Boolean tautologies, and
+implication. Every positive leaf is true. The label of each negative leaf lies
+in $B_j$, which is disjoint from $L$. Thus the atom with that label is
+false and its negation is true. The three logical schemes are Boolean tautologies, and
 modus ponens preserves truth. Induction on both derivations would
 make $\varphi$ and its negation true, a contradiction. Thus
 $(D_{t_0})_j\cap\nu_j^{-1}((D_{t_0})_j)=\varnothing$ at every component, which
@@ -769,8 +770,8 @@ For example, the first two propositional schemes give
 \end{aligned}
 \]
 Two applications of modus ponens yield $H\Rightarrow H$.
-Substituting $H\Rightarrow K$ and $p_*$ for $H$ gives the second
-formula and $\top$, respectively. The first
+Taking $H\Rightarrow K$ or $p_*$ in place of $H$ proves
+$(H\Rightarrow K)\Rightarrow(H\Rightarrow K)$ or $\top$, respectively. The first
 propositional scheme and modus ponens applied to $H\Rightarrow H$ give
 $\top\Rightarrow(H\Rightarrow H)$.
 Leastness of the generated formula theory proves

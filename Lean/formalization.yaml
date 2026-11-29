@@ -50,7 +50,7 @@ sources:
     type: manuscript
     relationship: formalizes
     id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/main/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
-    location: Version 111, 28 November 2026. Theorem 4.7 (pp. 22–24, initiality clause p. 23). Corollary 4.8 and its Boolean-assignment construction (p. 24). The existential consequence of Lemma 8.9 (p. 64).
+    location: Version 111, 28 November 2026. Theorem 4.7 (pp. 23–24, initiality clause p. 23). Corollary 4.8 (p. 24) and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 64).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories
     authors: [Juvenal Murwanashyaka, Fedor Pakhomov, Albert Visser]
@@ -129,7 +129,7 @@ alignment:
       lean: CEIPalomar.essential_incomplete_iff_inseparable
       module: CEIPalomar.Solution
       note: CEIPalomar.ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains derives the restriction-idempotent equivalence from this declaration.
-    - source: Proof of Corollary 4.8 of manuscript v111 (p. 24), Boolean assignment
+    - source: Proof of Corollary 4.8 of manuscript v111 (p. 25), Boolean assignment
       lean: CEIPalomar.boolean_assignment
       module: CEIPalomar.Solution
       note: The closed, consistent, complete theory depends only on the assignment. It contains the signed theory of each pair assigned true on the first subobject and false on the second.

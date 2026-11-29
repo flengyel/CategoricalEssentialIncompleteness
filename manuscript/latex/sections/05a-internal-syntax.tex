@@ -314,7 +314,8 @@ induction in $\PA$ on the length constructs a sequence of witnesses by
 appending one witness at a time.
 The finite disjunction defining $C_L$ is $\Sigma_1$, so the first
 assertion applies to $C_L$. When $m=0$, the disjunction is false, so
-every entry satisfies $C_L$ exactly when the sequence has length zero.
+the condition that all entries satisfy $C_L$ is equivalent to
+$\operatorname{len}(a)=0$.
 \end{proof}
 
 Fix a nonnegative integer $d$ and objects
@@ -630,7 +631,7 @@ inverse images of the summands of $1+\Fm$ are represented by
  \qquad D(\varphi,x,t)\land b(\varphi,x,t)=0 .
 \]
 They are complements in the subobject order of $\Fm\times V\times\Tm$.
-For a quantified formula on this source the free-for condition is
+For $(\forall y\,\varphi,x,t)$ in this source, the free-for condition is
 \[
  y=x\quad\text{or}\quad
  \bigl(y\ne x\ \land\

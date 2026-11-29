@@ -151,8 +151,8 @@ $x$ lie in the same fiber of $q$, so $dq=h$. Surjectivity gives
 uniqueness of $d$. Hence $q$ is the coequalizer of its kernel pair.
 Conversely, a regular epimorphism
 cannot factor through a proper image monomorphism, so regular
-epimorphisms are exactly the surjections. A pullback of a surjection
-is surjective on its c.e. pullback carrier. This proves regularity.
+epimorphisms are exactly the surjections. For a surjection $q:C\to D$ and a morphism $g:B\to D$,
+the pullback projection $B\times_D C\to B$ is surjective. This proves regularity.
 
 Computable singleton maps distinguish any two elements of a carrier.
 Consequently a monomorphism $m:B\to C$ in $\mathcal C$ is
@@ -183,11 +183,10 @@ on objects by $\widetilde Q(C)=Q(C)$ and on a monic span by
 \]
 This function is defined on the coded image of $m$ and sends
 the code of $m(b)$ to the code of $g(b)$ for $b\in|B|$. An isomorphism of spans therefore leaves it
-unchanged. For two composable spans, their pullback selects
-the pairs $(b,b')$ for which the first right leg equals the second
-left leg. The same condition is the domain condition for composing
-the two partial functions. Their values then agree, proving
-preservation of composition. Identity spans give identities, and
+unchanged. For a second span $D\xleftarrow{n}B'\xrightarrow{h}E$, the
+pullback selects the pairs $(b,b')$ with $g(b)=n(b')$. Thus the partial function of the composite span and the composite of the two
+partial functions are defined on the same inputs, the codes of $m(b)$
+for which such a $b'$ exists. Both return the code of $h(b')$. Identity spans give identities, and
 the restriction span $(m,m)$ gives the partial identity on the coded image of $m$.
 
 Define a quasi-inverse
@@ -437,9 +436,9 @@ The node constructors give an algebra
 
 For any object $(Q,q)$ of $\mathcal C_{\mathrm{rec}}/\Fm$ and
 algebra $\delta:H_A(Q,q)\to(Q,q)$ in this slice,
-evaluate a valid derivation in children-before-parent order.
-Its children have been assigned values in $|Q|$ whose
-images under $q$ are their conclusions. Together with the node's
+evaluate each node of a valid derivation after its children.
+At a node, the values already assigned to the children lie in $|Q|$,
+and their images under $q$ are the children's conclusions. Together with the node's
 decoded rule instance these values belong to the corresponding pullback
 summand of $H_A(Q,q)$. The program representing $\delta$ therefore
 halts at that input and returns a value in $|Q|$ with the node's

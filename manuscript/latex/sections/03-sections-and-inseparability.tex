@@ -1,10 +1,11 @@
 \section{Diagonal comparison and complementary conditionals}\label{sec:lifting}
 
-The diagonal computation on a Turing object $U$ has two disjoint
-domains $a_0,a_1$, one for each output summand. Let $F:\mathscr R\to\mathcal A$
-be a range functor. Given disjoint domains $P\geq F(a_0)$ and
-$N\geq F(a_1)$, the comparison theorem uses a lift of a conditional
-to construct a total morphism whose range is disjoint from $P\vee N$.
+For a Turing morphism $\tau:U\times U\rightharpoonup U$ and an
+isomorphism $b:U\to U+U$, the diagonal computation $b\tau\Delta_U$
+has two disjoint domains $a_0,a_1$, one for each output summand. Let $F:\mathscr R\to\mathcal A$
+be a range functor. Given disjoint restriction idempotents $P\geq F(a_0)$ and
+$N\geq F(a_1)$ on $FU$, the comparison theorem uses a lift of a conditional
+to construct a total $g:U\to U$ such that $\ran(Fg)$ is disjoint from $P\vee N$.
 
 For a coproduct $Y+Z$, let
 $\varepsilon_0=1_Y+0_Z$ and $\varepsilon_1=0_Y+1_Z$ be its summand

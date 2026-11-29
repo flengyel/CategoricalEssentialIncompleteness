@@ -423,8 +423,9 @@ The counit $\Sigma_{\mathrm{FO}}J_{\mathrm{FO}}(P,T)\to(P,T)$
 is the translation extending $1_{S_P}:S_P\to S_P$.
 \end{theorem}
 \begin{proof}
-Let $f:X\to S_P$ assign a sentence to each propositional atom, and
-interpret variables by $V\to\Tm_P$. Initiality of the free syntax
+Fix a target theory $(P,T)$ in $\mathsf{FO}_V(\mathcal D)$ and a total
+assignment $f:X\to S_P$. Interpret variables by the constructor
+$\eta_P:V\to\Tm_P$. Initiality of the free syntax
 gives a unique term and formula interpretation $\widehat f$.
 Let $\ell:W_X\xrightarrow{\sim}W_P$ be the unique isomorphism
 of the two initial variable-list algebras. Write
@@ -457,7 +458,8 @@ over $E_X$ give
  (1_1+\widehat f_\Phi)b_X=b_P(\widehat f_\Phi\times e).
 \]
 Pulling back the success summand gives $s:\Adm_X\to\Adm_P$ with
-the two substitution equations above. These equations translate the
+$i_Ps=(\widehat f_\Phi\times e)i_X$ and $a_{F,P}s=\widehat f_\Phi a_{F,X}$.
+These equations translate the
 instantiation and equality-substitution instances, and preservation
 of the free-variable test translates quantifier distribution.
 The other four logical schemes are preserved by their constructors.

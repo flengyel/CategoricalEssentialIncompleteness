@@ -43,7 +43,7 @@ whose conclusions are sentences. Consequently
    =\{s\in G_{\N}S:\N\models\operatorname{Prov}_\Gamma(s)\}
 \]
 is the set of sentence codes derivable from $\Gamma$.
-Its refutation set is
+The codes of sentences refutable from $\Gamma$ form the set
 $\mathsf{Ref}_\Gamma=(G_{\N}\nu)^{-1}(\mathsf{Th}_\Gamma)$.
 The partial identities on these sets are
 $\widehat F_{\N}(t_\Gamma)$ and
@@ -176,8 +176,9 @@ gives an index $a_R$ for which PA proves
 Set $\ell_\Gamma=[a_R]_{\PA}:\omega\rightharpoonup\omega+\omega$.
 
 In a model where $C,C'$ are disjoint, $R$ is functional. If
-$M\models R(x,z)$, the second equivalence supplies
-an output $z'$ of the interpreted program. The first implication
+$M\models R(x,z)$, then $M\models C(x)\lor C'(x)$.
+The displayed equivalence supplies an output $z'$ of the interpreted program.
+The implication
 gives $M\models R(x,z')$, so $z'=z$. Thus the interpreted graph
 is $R$. Decoding the even and odd outputs gives the
 two inverse-image equations.
@@ -277,17 +278,16 @@ Let $P,N$ be the complementary partial identities on $C$ and
 $\N\setminus C$. The total recursive function that sends
 $n\in C$ to the second copy of $n$ and $n\notin C$ to the
 first is their conditional in $\Pfn$.
-Choose an index for this function, using the fixed numerical
-coproduct coding. Its class is a morphism
-$\ell:\omega\rightharpoonup\omega+\omega$ of $S_{\PA}$,
-and its standard interpretation is this conditional.
+Using the fixed numerical coproduct coding, choose an index $e$ for this
+function. Then $\ell=[e]_{\PA}:\omega\rightharpoonup\omega+\omega$ is
+a morphism of $S_{\PA}$ whose standard interpretation is this conditional.
 Corollary~\ref{cor:separator}, applied to $F_{\N}$ with the
 partial lift $\ell$, gives a contradiction.
 
-Let $\Delta$ present a consistent c.e.\ extension of the theory of
-$\Gamma$. Then $\mathsf{Th}_\Gamma\subseteq\mathsf{Th}_\Delta$ and
-$\mathsf{Ref}_\Gamma\subseteq\mathsf{Ref}_\Delta$. If $\Delta$ were
-complete, its two disjoint c.e.\ sets would cover the recursive set of
+Let $\Delta$ be a c.e.\ axiom set for a consistent extension of $T$.
+Then $\mathsf{Th}_\Gamma\subseteq\mathsf{Th}_\Delta$ and
+$\mathsf{Ref}_\Gamma\subseteq\mathsf{Ref}_\Delta$. If this extension
+were complete, its two disjoint c.e.\ sets would cover the recursive set of
 sentence codes. Parallel enumeration would decide which set contains
 each sentence code. Assigning false to nonsentence codes would make
 $\mathsf{Th}_\Delta$ a recursive separator of
@@ -442,7 +442,7 @@ theory
 \[
  1_U\times u:U\times U\hookrightarrow U\times S^{\pm}
 \]
-in the latter category is essentially incomplete. Its partial
+is essentially incomplete in $\Par(\mathcal B_{\PA}/U)$. Its partial
 Boolean morphism, true on the theorem domain and false on the
 refutation domain, has no total extension.
 
