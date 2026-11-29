@@ -1,0 +1,12 @@
+{
+  "v107-passages": {
+    "1 same lines": 413,
+    "1 edited or removed; alignment provisional": 77,
+    "2 same lines": 537,
+    "2 edited or removed; alignment provisional": 76,
+    "2 same complete span after whitespace normalization": 1
+  },
+  "v107-changes": {
+    "changed": 96
+  }
+}

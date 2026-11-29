@@ -1,0 +1,39 @@
+{
+  "edition": "28a969fe604787a9ac2253206a9a814cece39f34",
+  "tested_against": "7992f2d868c1778241ec9919fe9c66771ea8e1ee",
+  "prior_inventories": "b37f8908435a4c2991af5b95de4645980ac60a05",
+  "TeX_blobs_at_both_editions": {
+    "manuscript/latex/appendices/a-syntax-and-theories.tex": "956b5cbe6cb78ad7ce8b25c9f4ec634495612384",
+    "manuscript/latex/appendices/b-three-point-cosheaves.tex": "3cbc6448491116f8afc1f5888aa453926f496a65",
+    "manuscript/latex/appendices/c-section-lifting.tex": "c7447bfc86516e366d00b43887774b62743621f2",
+    "manuscript/latex/appendices/d-faithful-family.tex": "f79ec08f3f0d1158baed3652ce4f93328ac3e0eb",
+    "manuscript/latex/appendices/e-reading-lean-proofs.tex": "3da041f1b257366f9f7b65f152bf0633dfd5aeeb",
+    "manuscript/latex/sections/04-miller-sequences.tex": "56a75329028c424cd9f36508f003c1ff14b7d539",
+    "manuscript/latex/sections/05-syntactic-recursion-category.tex": "6581af16c78d4a2306b0a018a7bff1e2a464f690",
+    "manuscript/latex/sections/05a-internal-syntax.tex": "1b1005a59ad5fbef39d18d57ab4dc0f9f98c3161",
+    "manuscript/latex/sections/06-interpretation-in-models.tex": "3b703deeeae82d2a5aaad217c03ebde885ca4107",
+    "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex": "0e03257b5becf2371b56eb06f641476329e693c8",
+    "manuscript/latex/sections/08a-uniform-theories.tex": "ea1df0778314f0d52425cdbca000ccb2712689ba",
+    "manuscript/latex/sections/08b-uniform-independent-sentences.tex": "1785f726621410c020cb115d924899f7d9010c13",
+    "manuscript/latex/sections/08c-numerical-realization.tex": "fa2af397b94330f9c3f5305e558530b45298c3e3",
+    "manuscript/latex/sections/08d-numerical-incompleteness.tex": "b98e1e07e65857c2f4cd93be7cd89d3c21acdea5",
+    "manuscript/latex/sections/09-three-point-space.tex": "927379fcb8d2842579eb2f184e1e9c9f3fa2d56f"
+  },
+  "same_numbered_proof_source_paths_at_both_editions": 320,
+  "numbered_anchors": 65,
+  "declarations": {
+    "Lean #check passed": 392,
+    "current source header located": 353
+  },
+  "review_groups": 44,
+  "tagged_coverage": {
+    "reader 1: same lines": 581,
+    "reader 1: edited or removed; alignment provisional": 239,
+    "reader 1: same complete span after whitespace normalization": 3,
+    "reader 2: same lines": 1856,
+    "reader 2: same assertion after whitespace normalization": 85,
+    "reader 2: edited or removed; alignment provisional": 439,
+    "reader 2: same complete span after whitespace normalization": 6
+  },
+  "edited_rows_outside_review_group": []
+}
