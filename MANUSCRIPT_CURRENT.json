@@ -13,9 +13,9 @@
   "files": [
     {
       "path": "manuscript/latex/abstract.tex",
-      "git_blob": "0a347ff0330161b659a7754f371d14dd26c7771b",
-      "sha256": "8bf8ec0123974fe34d7b709c9c696a1f66f4f9cc09c76c1a13e997772aa16a3e",
-      "size": 1680
+      "git_blob": "c393e1eb70eaabdff8974ebe0ce61d6d32d5400f",
+      "sha256": "16c9e44f62776a68440c8a41bd6892723e56dee651aa0ba43ad899372f8cbcdd",
+      "size": 1394
     },
     {
       "path": "manuscript/latex/appendices/a-syntax-and-theories.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "7c36a597c91fd04bedbf6623d7046527d154bd6f",
-      "sha256": "6b7c2924703147da2569b7eaf79323efadaebf0c3f733ed0c416f81d41ba816a",
-      "size": 1187309
+      "git_blob": "7bed493116b311d55a507d475b3755639ef35f30",
+      "sha256": "6f990010f37b9d1f8a6b85b02866440a0e60b25cdc5cbfd6a6f7cf3ae58735f6",
+      "size": 1188257
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -73,9 +73,9 @@
     },
     {
       "path": "manuscript/latex/preface.tex",
-      "git_blob": "803275aa3c422756d36a3c3dd8b8d62d088349dc",
-      "sha256": "588f747a826e8690e600dbd4a7410888fd16a30641d2e4f7e6d2877042c1232d",
-      "size": 1981
+      "git_blob": "1135d94f7d7f217fd494d723ecfa0a61c29d7b7e",
+      "sha256": "7b9e741cd81b36e0b34e25b1346cd4a883a23bba2fd513a236aa033563cc342e",
+      "size": 2131
     },
     {
       "path": "manuscript/latex/sections/01-introduction.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "7c36a597c91fd04bedbf6623d7046527d154bd6f",
-      "sha256": "6b7c2924703147da2569b7eaf79323efadaebf0c3f733ed0c416f81d41ba816a",
-      "size": 1187309
+      "git_blob": "7bed493116b311d55a507d475b3755639ef35f30",
+      "sha256": "6f990010f37b9d1f8a6b85b02866440a0e60b25cdc5cbfd6a6f7cf3ae58735f6",
+      "size": 1188257
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "e7374e475a649ffbc2c6924a354589b2e178bbb8",
-      "sha256": "64f7df9a98d81280933c7c2b5dff2b9ffb57bed6afc7536bf8c0b3b7773bfe6f",
-      "size": 162596
+      "git_blob": "fa1b203ad25e2784ff037dad87df9b105c4e13a2",
+      "sha256": "a755039274ec8a16882bdebc3db2adacd40c73acfff8af9ad1a0f90a2cd591fe",
+      "size": 162542
     }
   ]
 }

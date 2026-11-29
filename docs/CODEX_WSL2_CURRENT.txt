@@ -23,8 +23,11 @@ rules. In the Appendix D.2 example after Proposition D.3 check separately
 the failure of reflection of disjointness in the standard model.
 The author’s revised abstract states the initiality of the generated theory
 and the three applications. Check Theorem 4.7, Corollary 4.8, Lemma 8.9,
-Theorem 9.7, and Proposition 10.8. Check the Di Paola–Heller and Montagna
-attributions against the primary sources cited by the Preface.
+Theorem 9.7, and Proposition 10.8. In Theorem 4.7 check that the assignment
+takes its values in sentences and sends the two subobjects to provable and
+refutable sentences respectively. Check the Preface’s use of Heller’s 1990
+definition and Montagna’s construction (p. 105) and failure of dominicality
+(p. 106).
 
 Proposition 4.9 and Appendix §A.7 are now part of the formal audit.
 Under Theorem 4.7 and decidable equality on X, the signed theory of each

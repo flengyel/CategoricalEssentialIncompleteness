@@ -1,6 +1,17 @@
 # Review of the author's v111 abstract and Preface
 
-The text reviewed is the author's revision at `cb69c33e843f75459abc276d45d95b719b25acc3`. The comparison text is `e3045ae`. The manuscript change following this review adds the reference to Montagna, p. 105, at the first mention of his syntactic category in the Preface. The other suggestions below are for the author's consideration.
+The text reviewed is the author's revision at `cb69c33e843f75459abc276d45d95b719b25acc3`. The comparison text is `e3045ae`. The [citation-only revision at `fa3fd12`](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/fa3fd12f19c56cf26b800ac2f509bd81f114a2bd) added Montagna, p. 105. The author then accepted the recommendations. The findings below refer to the reviewed text.
+
+## Changes adopted
+
+- The abstract and Preface now say “representing computable functions in a given theory.”
+- The abstract introduces the subobjects represented by the disjoint pair of restriction idempotents. The assigned sentences are provable on the first subobject and refutable on the second. A separate sentence gives the adjunction.
+- One sentence in the abstract names all three applications. The Preface keeps Heller’s quotation and identifies one oracle program that works for every binary representation of a fixed Miller sequence.
+- The Preface footnote explains that Heller’s 1990 definition requires prodominicality and cites Proposition 5.1 and §9. It cites Montagna, p. 106, for the failure of dominicality. The arithmetic example cites p. 105 for the syntactic category.
+
+Counting headings, footnotes and acknowledgment with `detex -l` and `wc -w`, the final abstract has 190 words and the Preface 242, down from a combined 468 to 432.
+
+[Current galley](galley.json) · [Current abstract compared with the approved arXiv field](abstract-diff.md) · [Galley before these changes](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/fa3fd12f19c56cf26b800ac2f509bd81f114a2bd/docs/reviews/V111_FRONT_MATTER/galley.json)
 
 ## Abstract
 

@@ -2,7 +2,7 @@
 
 ## Author’s revised abstract and Preface
 
-The two full editorial readings below apply to the manuscript at `b9315859`. The author revised the front matter in `324d820` and `cb69c33`. The review of that revision covers those two passages. The full formal-audit count for the revised sources is 0/2. [Front-matter galley](../V111_FRONT_MATTER/galley.json) · [WSL2 handoff](../../CODEX_MANUSCRIPT_V111_HANDOFF.md)
+The two full editorial readings below apply to the manuscript at `b9315859`. The author revised the front matter in `324d820` and `cb69c33`. The [front-matter review and adopted changes](../V111_FRONT_MATTER/README.md) cover those two passages. The full formal-audit count for the revised sources is 0/2. [Front-matter galley](../V111_FRONT_MATTER/galley.json) · [WSL2 handoff](../../CODEX_MANUSCRIPT_V111_HANDOFF.md)
 
 ## Restored abstract and completed Deep Review revisions
 

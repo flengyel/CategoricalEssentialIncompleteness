@@ -1,11 +1,11 @@
-# Author’s v111 abstract compared with the approved text
+# Revised v111 abstract compared with the approved text
 
-The diff follows the sentence breaks and uses the arXiv field’s plain-text title and quotation marks.
+The diff follows the sentence breaks and uses the arXiv field’s plain-text title.
 
 ```diff
 --- approved abs_one14 (0c4ebd186a209da2746dbc94fb24d6b0081da413)
-+++ author’s v111 abstract
-@@ -1,11 +1,12 @@
++++ revised v111 arXiv abstract
+@@ -1,11 +1,9 @@
 -From a recursion category we construct, under additional hypotheses, internal first-order theories in its restriction idempotent completion.
 -Among disjoint pairs of restriction idempotents generating consistent theories, exactly the inseparable pairs generate essentially incomplete ones: theories with no complete consistent internal extension in their language.
 -Di Paola and Heller proved diagonal domains inseparable toward an algebraization of incompleteness that never appeared.
@@ -20,13 +20,10 @@ The diff follows the sentence breaks and uses the arXiv field’s plain-text tit
 +In their 1987 paper Dominical categories: recursion theory without elements, Robert A. Di Paola and Alex Heller introduced recursion categories as the setting for an algebraization of generalized incompleteness.
 +They reserved the algebraization for subsequent work.
 +This monograph aims to realize their objective.
-+Instead of beginning with a theory and representing its computable functions, we begin with a recursion category and construct, under additional hypotheses, first-order theories internal to its restriction idempotent completion.
-+Suppose a disjoint pair of restriction idempotents generates a consistent theory.
++Instead of representing computable functions in a given theory, we begin with a recursion category and construct, under additional hypotheses, first-order theories internal to its restriction idempotent completion.
++Suppose the subobjects represented by a disjoint pair of restriction idempotents generate a consistent theory.
 +That theory is essentially incomplete, meaning that it has no complete consistent internal extension in its language, exactly when the pair is inseparable.
-+It is also initial among consistent theories with a sentence assignment sending the pair into theorems and refutations, and these initial theories assemble into a left adjoint to the functor taking a theory to its theorem and refutation subobjects.
-+For each of three recursion categories, we construct a consistent, essentially incomplete theory.
-+The first example uses Montagna's syntactic category for Peano arithmetic and assumes that Peano arithmetic is consistent.
-+The other two illustrate Heller's call for examples "substantially different in spirit from the prototype," the recursion category of partial recursive functions.
-+The second example, built from a Miller sequence, concerns what a single oracle computation can determine from every binary representation of a fixed sequence of real numbers.
-+The third uses cosheaves on a three-point space.
++It is also initial among consistent theories with an assignment of sentences that are provable on the first subobject and refutable on the second.
++These initial theories assemble into a left adjoint to the functor taking a theory to its theorem and refutation subobjects.
++We construct consistent, essentially incomplete theories using Montagna's syntactic category for Peano arithmetic (assuming that Peano arithmetic is consistent), uniform oracle computation from all binary representations of a fixed Miller sequence, and cosheaves on a three-point space.
 ```
