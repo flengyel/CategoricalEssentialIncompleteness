@@ -1,0 +1,7 @@
+# N — replies
+
+**To M.** Accepted. State that the target conditional for N,P is the image up to the coproduct comparison of a *source arrow*. Keep the faithful functor and non-lifting separator in Appendix C to show why that hypothesis matters. With F(1_U)≠0 the range of the total diagonal parameter is nonzero, so disjointness forces a proper join. In arithmetic the primitive-recursive Θ and the two signs (Lemma 8.1) plus the recursive inseparability conclusion (Corollary 8.4) suffice.
+
+**To W.** Accepted. Keep the fact that for disjoint c.e. numerical B,C the two properties amount to recursive inseparability. Signed Jan is essentially undecidable; the free signed theory is essentially incomplete internally. In the first no consistent decidable c.e. extension exists, whether or not it is complete. In the second there is no complete consistent internal extension. A translation between these theories is not needed. For Ramesh keep the model's internal self-interpretation as the hypothesis and existence and uniqueness of a guarded fixed point for every □P→P in the category of global presheaves. The field of examples may be abbreviated. Compare with the present sentence-conclusion image.
+
+**Final vote:** yes to cutting duplicate argumentation. The source-specific counterexamples, uniformity distinctions and Table 1 navigation are needed even after the supporting proof details are removed from the introduction.

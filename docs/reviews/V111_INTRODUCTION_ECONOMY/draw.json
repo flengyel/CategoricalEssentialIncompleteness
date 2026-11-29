@@ -1,0 +1,15 @@
+{
+  "eligible": [
+    1,
+    2,
+    3
+  ],
+  "method": "secrets.randbelow(3) + 1 after all three independent filings",
+  "selected": 3,
+  "utc": "2026-11-29T22:32:30.350879+00:00",
+  "initial_sha256": {
+    "m": "11291cf29abd1dd4988bb01d5cfd2b8635bf6f9adfe28dc24608c35e259a5329",
+    "n": "28c8984a622bf50b03bff1974b78283311fbaf6e615f8bb49616d4bf6837e09d",
+    "w": "6925b6588b1a8724b65b81d01a6fe3d6c1850cb8a92a144b0642e135f97da565"
+  }
+}
