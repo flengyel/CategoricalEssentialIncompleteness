@@ -1,0 +1,7 @@
+# Reciprocal review by the opening referee
+
+Frozen manuscript v111, commit `0c9ae290`, same manifest as the initial filing.
+
+**opening/C1 → middle/F1.** The proposed repair to the first occurrence of the conclusion map identifies the program's codomain as \(F'\). The frozen continuation (Lemma 6.8, lines 758–765 and 792–814 of the source) still explicitly states \(\mathcal B_T/F\), identifies the root's value with \(q_n(r)\), and compares the target program's values with \(C(d,z)\). The base, the rule inputs and the target algebra must all be expressed in the transported presentation until initiality is transferred back. A convention can rename all transported data at once. I accept the witness and the need for the original repair. I confirm middle/F2 and middle/F3.
+
+**opening/C2 → End/F1.** The filing describes the complement of the name fiber as effectively enumerable. In Lemma 9.1, lines 77–94 of the source, it is effectively open *relative to any supplied name* \(p\in P_z\), whereas the halting open set is effectively open uniformly in the machine, input and output without that oracle. The distinction matters: there are uncountably many distinct fibers and only countably many ordinary effectively open sets. The manuscript gives the oracle argument explicitly. I request a correction to the filing alone. I confirm End/F2–F4. In particular the strict containment in Proposition 10.8 is witnessed by an external two-element model at an endpoint; no effective separator or internal characteristic morphism is necessary.

@@ -197,17 +197,21 @@ $\PA$, Section~\ref{sec:arithmetic} gives a computable bijection,
 preserving conclusions, between numerical derivations and the standard
 interpretations of syntactic derivations. Interpreting program graphs
 in $\N$ or in an ultrapower of $\N$ gives a range functor from
-$S_{\PA}$ to sets and partial functions. For each consistent c.e.\
-extension of $\PA$, the corresponding internal theory and its
-interpretation are incomplete (Theorem~\ref{thm:arithmetic-internal-comparison}).
+$S_{\PA}$ to sets and partial functions. Fix a consistent c.e.\
+extension $T$ of $\PA$ and a c.e.\ axiom presentation of $T$.
+The resulting internal theory is incomplete, as are its interpretations
+in $\N$ and in every such ultrapower
+(Theorem~\ref{thm:arithmetic-internal-comparison}).
 
-In the standard interpretation the sets of codes of provable and
-refutable sentences are recursively inseparable (Corollary~\ref{cor:arithmetic}).
-Pulling a proposed recursive separator back along a primitive-recursive
+The sets of standard codes of sentences provable in $T$ and of sentences
+refutable in $T$ are recursively inseparable (Corollary~\ref{cor:arithmetic}).
+The inverse image of a recursive separator under the primitive-recursive
 map to sentence codes would separate the two numerical diagonal domains
-(Lemma~\ref{lem:arithmetic-diagonal-representation}). An index for the
-conditional deciding this inverse image gives a partial morphism of
-$S_{\PA}$ whose standard interpretation is that conditional. Corollary~\ref{cor:separator} excludes such a lift.
+(Lemma~\ref{lem:arithmetic-diagonal-representation}). A program sending
+$n$ to the second copy of $n$ on this inverse image and to the first copy
+on its complement would represent a morphism
+$\omega\rightharpoonup\omega+\omega$ in $S_{\PA}$.
+Corollary~\ref{cor:separator} excludes this lift of the numerical conditional.
 For which disjoint restriction idempotents on the numerical object of
 $S_{\PA}$ does recursive
 separability of their standard domains imply separability in $S_{\PA}$?

@@ -1,0 +1,11 @@
+'IndependentRepeat.splitZeroIdentity' depends on axioms: [propext]
+'IndependentRepeat.stageForAxiomLeaves' depends on axioms: [propext, Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.logical_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.evaluate_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.essential_incomplete_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

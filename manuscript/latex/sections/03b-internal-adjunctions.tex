@@ -425,7 +425,8 @@ is the translation extending $1_{S_P}:S_P\to S_P$.
 \begin{proof}
 Fix a target theory $(P,T)$ in $\mathsf{FO}_V(\mathcal D)$ and a total
 assignment $f:X\to S_P$. Interpret variables by the constructor
-$\eta_P:V\to\Tm_P$. Initiality of the free syntax
+$\eta_P:V\to\Tm_P$ and the nullary relation symbols by
+$j_Pf:X\to\Phi_P$. Initiality of the free syntax
 gives a unique term and formula interpretation $\widehat f$.
 Let $\ell:W_X\xrightarrow{\sim}W_P$ be the unique isomorphism
 of the two initial variable-list algebras. Write
@@ -450,6 +451,11 @@ substitution fixes its interpreting sentence by the absent-variable
 identity of Appendix~\ref{app:substitution}. At an equality $u=v$,
 substitution acts on the two terms. Put $E_X=V\times\Tm_X$,
 $E_P=V\times\Tm_P$ and $e=1_V\times\widehat f_{\Tm}:E_X\to E_P$.
+Every term of $P_X$ is a variable. For substitution of $t$ for $x$
+in a variable $v$, the morphisms $\widehat f_{\Tm}a_{T,X}$ and
+$a_{T,P}(\widehat f_{\Tm}\times e)$ both return $\widehat f_{\Tm}(t)$
+on the fiber $v=x$ and $\eta_P(v)$ on the complementary fiber.
+Thus they agree on $\Tm_X\times E_X$.
 Write $b_X:\Phi_X\times E_X\to 1+\Phi_X$ and
 $b_P:\Phi_P\times E_P\to 1+\Phi_P$ for formula substitution with
 failure in the first summand. The constructor equations and initiality

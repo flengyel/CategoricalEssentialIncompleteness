@@ -19,16 +19,24 @@ of unary Σ₁ formulas, including the empty family. Each entry must admit a
 tag for which L and the corresponding condition both hold. The syntax
 application uses the graph of its primitive-recursive constructor-tag reader.
 
+After Proposition 10.8, the manuscript proves strict inclusion at both
+endpoints. Lean proves the erasure inclusion and the restriction equality
+j* T_f = T_p. Formalize soundness of every endpoint derivation in the
+two-element structure with identity equality and with P_v true exactly
+when v belongs to A_i. Use soundness and the erasure of the sentence
+∀x ∀y (x = y) to prove strict inclusion for i = 1 and i = 2.
+
 The manuscript receipt is docs/V111_MANUSCRIPT_VERIFICATION.json.
-The latest recheck is in docs/reviews/V111_RECHECK/synthesis.md.
-The preceding review is in docs/reviews/V111_SECOND_COPYEDIT/synthesis.md.
+The repeat review is in docs/reviews/V111_REPEAT/synthesis.md.
+The previous recheck is in docs/reviews/V111_RECHECK/synthesis.md.
+The second copyedit is in docs/reviews/V111_SECOND_COPYEDIT/synthesis.md.
 Earlier decisions are in docs/reviews/V111_COPYEDITS.md.
 The v111 focused build completed 1,490 Lake jobs. Three kernel replays
 passed for the finite-membership proof, the finite disjunction and the
 statement checks. Lean also checked that the empty family accepts precisely
 the empty sequence in every PA model. See docs/V111_LEMMA_6_4_VERIFICATION.md.
 At 3e987270, three focused kernel replays passed for the diagonal comparison,
-the free adjunction and Proposition 4.1. See the preceding review above.
+the free adjunction and Proposition 4.1. See the second copyedit above.
 Ten focused kernel replays passed at f0eb63df, including the
 comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. See the
 verification section of docs/reviews/V111_COPYEDITS.md.

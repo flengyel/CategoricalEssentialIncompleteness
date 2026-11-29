@@ -1,0 +1,40 @@
+import CategoricalEssentialIncompleteness.V46LogicalComparison
+import CategoricalEssentialIncompleteness.V46AssociatedClosedTheories
+
+open CategoryTheory CategoryTheory.Limits
+
+namespace IndependentRepeat
+
+/-- Splitting a zero endomorphism always produces an object with zero identity. -/
+theorem splitZeroIdentity {C : Type*} [Category C] [HasZeroMorphisms C]
+    {A X : C} (m : A ⟶ X) (r : X ⟶ A)
+    (splitId : m ≫ r = 𝟙 A) (splitZero : r ≫ m = 0) : 𝟙 A = 0 := by
+  calc
+    𝟙 A = (m ≫ r) ≫ (m ≫ r) := by simp [splitId]
+    _ = m ≫ (r ≫ m) ≫ r := by simp only [Category.assoc]
+    _ = 0 := by simp [splitZero]
+
+/-- A finite list of extra axiom leaves has a common stage once each leaf
+has a witness in a monotone enumeration. Base axioms need no witness. -/
+theorem stageForAxiomLeaves {α : Type*} (base : α → Prop) (extra : ℕ → α → Prop)
+    (later : ∀ {s t a}, s ≤ t → extra s a → extra t a)
+    (leaves : List α) (covered : ∀ a ∈ leaves, base a ∨ ∃ s, extra s a) :
+    ∃ t, ∀ a ∈ leaves, base a ∨ extra t a := by
+  induction leaves with
+  | nil => exact ⟨0, by simp⟩
+  | cons head tail ih =>
+    obtain ⟨t, ht⟩ := ih (fun a ha => covered a (List.mem_cons_of_mem _ ha))
+    rcases covered head List.mem_cons_self with hh | ⟨s, hs⟩
+    · exact ⟨t, fun a ha => (List.mem_cons.mp ha).elim (fun he => he ▸ Or.inl hh) (ht a)⟩
+    · refine ⟨max s t, ?_⟩
+      intro a ha
+      rcases List.mem_cons.mp ha with he | ha
+      · exact he ▸ Or.inr (later (le_max_left _ _) hs)
+      · exact (ht a ha).imp_right (later (le_max_right _ _))
+
+#print axioms splitZeroIdentity
+#print axioms stageForAxiomLeaves
+#print axioms CategoricalEssentialIncompleteness.LocalConnectedness.logical_comparison
+#print axioms CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.evaluate_closed
+#print axioms CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.essential_incomplete_iff
+end IndependentRepeat

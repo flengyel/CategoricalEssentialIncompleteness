@@ -1,0 +1,135 @@
+{
+  "tested_main": "2d925c58b29ef298200bc3184562a977f17afeac",
+  "tested_tree": "4adaeeefb69e11a0ce2e9771f36a52c902b51d3e",
+  "source_blobs": {
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedAxioms.lean": "719b6ee3b7bfa69905d5a97d7bd6f16363adcca3",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedFibers.lean": "fa4e6a71fdafda038127576a1105e89cb6333d29",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedFibersAlgebraSplit.lean": "7fbac3b00644bb8354c6bbff0f3c5213959060d8",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedFibersInference.lean": "6b6ce728057f9efc80b8de407939200e5c55c2a2",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedPrintedFamily.lean": "eb37c345b1a87a0d8b8bb6f22c1f7f62b3ea2c9a",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedProvability.lean": "6520233976b6e667671fe9beaae193cff5cdac46",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticIndexedProvabilityFibers.lean": "2d3701126f2193fdcf776a627806d0dc95ab0605",
+    "Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean": "94c04b8ddd60bff6f32023ac0f022ed1078ac5f1",
+    "Lean/CategoricalEssentialIncompleteness/V46Comparison.lean": "b0fdd99a04e52979c94f3016a082a4b3d6aded87",
+    "Lean/CategoricalEssentialIncompleteness/V46EnumerableCarrierEnumeration.lean": "2df6d528835fa830fd09275ab10f161035e35c27",
+    "Lean/CategoricalEssentialIncompleteness/V46LogicalComparison.lean": "84901e68181f86b39827debd41d5cdd2cc52678c",
+    "Lean/CategoricalEssentialIncompleteness/V46RetractedClosedTheories.lean": "5053901014243a8bcb9a93464bc293e4259c0a4e",
+    "Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean": "4f9d092140d506be9b26c11e58e58656d0de8df0",
+    "Lean/CategoricalEssentialIncompleteness/V46SliceEvaluationSubobjects.lean": "4c869b96b759c023107a516aee7e1368947c8ebd",
+    "Lean/CategoricalEssentialIncompleteness/V46SyntacticDerivationRules.lean": "a16a86ff4034b169bd089f9ac2aaacb26e22eccd",
+    "Lean/CategoricalEssentialIncompleteness/V46SyntacticDerivationSuccessTransport.lean": "58d894443573d3998bd4bf529b1c8489c767691a",
+    "Lean/CategoricalEssentialIncompleteness/V46SyntacticDerivationTotal.lean": "f6c05abd89df02099499ed26cdb239eed8fed120"
+  },
+  "lake_build": "Build completed successfully (2180 jobs).",
+  "lean_version": "Lean (version 4.35.0-rc2, x86_64-unknown-linux-gnu, commit 11acb17ec6b07a8f9e9173e6845197929540936b, Release)",
+  "replayed_with_leanchecker_exit_0": [
+    "CategoricalEssentialIncompleteness.V46LogicalComparison",
+    "CategoricalEssentialIncompleteness.V46AssociatedClosedTheories",
+    "CategoricalEssentialIncompleteness.V46ArithmeticIndexedFibersInference",
+    "CategoricalEssentialIncompleteness.V46ArithmeticIndexedFibersAlgebraSplit",
+    "CategoricalEssentialIncompleteness.V46EnumerableCarrierEnumeration",
+    "CategoricalEssentialIncompleteness.V46SyntacticDerivationTotal",
+    "CategoricalEssentialIncompleteness.V46SyntacticDerivationSuccessTransport",
+    "CategoricalEssentialIncompleteness.V46SyntacticDerivationRules",
+    "CategoricalEssentialIncompleteness.V46SignedFirstOrderAdjunction"
+  ],
+  "checked_allowed_axioms": {
+    "CategoricalEssentialIncompleteness.LocalConnectedness.logical_comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.LocalConnectedness.range_witness_of_empty_preimages": [
+      "propext"
+    ],
+    "CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.evaluate_closed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.essential_incomplete_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.ArithmeticIndexedFibers.RuleBaseChange.comparison": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.ArithmeticIndexedAlgebraSplit.firstInitial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.EnumerableCarrierEnumeration.firstStages_bijOn": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.EnumerableCarrierEnumeration.exists_enumeration": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.EnumerableCarrierEnumeration.infinite_enumerable_carrier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SyntacticDerivation.SuccessTransport.conclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SyntacticDerivation.SuccessTransport.initial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SyntacticDerivation.RuleInput.nullary_carrier": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SyntacticDerivation.totalDerivationConclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SyntacticDerivation.totalDerivationInitial": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SyntacticDerivation.totalNullaryDerivation_conclusion": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.adjunction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.unit_arrow": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.counit_translation": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "independent_cases_checked": {
+    "IndependentRepeat.splitZeroIdentity": [
+      "propext"
+    ],
+    "IndependentRepeat.stageForAxiomLeaves": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

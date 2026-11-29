@@ -687,8 +687,10 @@ $u_n,v_n$ for the morphisms
 respectively. Postcomposition with $i$ identifies $\mathcal B_T/F'$
 with $\mathcal B_T/F$. Under this identification, the $j_n$ induce
 a natural isomorphism between the inference endofunctor for the
-transported rules and $H$. We use these representatives below. The
-nullary product is represented by the singleton code $0$.
+transported rules and $H$. We work over $F'$ with the transported
+rules, writing $p_n,q_n$ for their premise and conclusion morphisms and
+$H'$ for their inference endofunctor. The predicate $z=0$ represents
+the nullary product, and its unique element $0$ codes the empty tuple.
 
 Fix codes for finite ordered trees in which a node of arity
 $n\leq N$ has a numerical label $r$. Write
@@ -730,7 +732,7 @@ For a tree $d$ whose root has arity $n$ and label $r$, put
 $C(d,z)\equiv P(d)\land G_{v_n}(r,z)$.
 This abbreviates the finite disjunction over $0\leq n\leq N$
 using the primitive-recursive root projections.
-The $T$-provable totality of $q_n$ on $R_n$ shows that
+The $T$-provable totality of $q_n$ on the predicate $R_n(r)$ shows that
 $T$ proves $P(d)\to\exists!z\,C(d,z)$ and
 $C(d,z)\to F(z)$.
 The formula $C$ is $\Sigma_1$ and its functionality is already
@@ -741,7 +743,7 @@ $e_c$ for which
  \PA\vdash\forall d\forall z\,
              \bigl(G_{e_c}(d,z)\leftrightarrow C(d,z)\bigr).
 \]
-Its class represents a morphism $c:(\omega,[P]_T)\to F$ in
+Its class represents the conclusion morphism $c:(\omega,[P]_T)\to F'$ in
 $\mathcal B_T$.
 
 The constructor equations for the node list give, in $T$,
@@ -758,17 +760,17 @@ The constructor equations for the node list give, in $T$,
 For $n=0$, the last conjunct means $G_{u_0}(r,0)$.
 The right-hand side is a predicate presenting
 $B_n(P,c)$.  Consequently the constructors define a total
-morphism $\delta:H(P,c)\to(P,c)$ in $\mathcal B_T/F$:
+morphism $\delta:H'(P,c)\to(P,c)$ in $\mathcal B_T/F'$:
 its conclusion is $q_n(r)$ on this summand.
 
-Let $\alpha:H(Q,q)\to(Q,q)$ be any algebra in this slice.
+Let $\alpha:H'(Q,q)\to(Q,q)$ be any algebra in this slice.
 Represent $Q$ by $Q(y)$, $q$ by an index $b$, and $\alpha$ by
 an index $a$. The graph $G_a$ is $T$-provably total on the
-carrier of $H(Q,q)$.
+carrier of $H'(Q,q)$.
 
 For $0\leq n\leq N$, let $\operatorname{tag}_n:\N^{n+1}\to\N$
 be the primitive-recursive function obtained from the fixed tuple
-and coproduct encodings for the $n$th summand of $H(Q,q)$.
+and coproduct encodings for the $n$th summand of $H'(Q,q)$.
 Define $E_a(d,y)$ to assert that $d$ is a tree and there is a
 finite list of values, one for each node occurrence, whose root
 value is $y$, with the following property.  At a node of arity
@@ -802,7 +804,7 @@ For the induction step, the induction hypotheses give values
 $y_j$ for the immediate subtrees, with
 $q(y_j)=c(d_j)$.  Equation~\eqref{eq:syntactic-derivation-domain}
 therefore places $(r,y_1,\ldots,y_n)$ in $B_n(Q,q)$, and hence
-its code $\operatorname{tag}_n(r,y_1,\ldots,y_n)$ in $H(Q,q)$,
+its code $\operatorname{tag}_n(r,y_1,\ldots,y_n)$ in $H'(Q,q)$,
 the domain of $\alpha$. Its $T$-provable totality supplies
 $y$, and its equation as a slice morphism supplies
 $q(y)=q_n(r)=c(d)$.  Equation~\eqref{eq:syntactic-derivation-fold}
@@ -824,7 +826,7 @@ $P(d)\land E_a(d,y)$ gives a partial-recursive graph uniformly
 equivalent to it in $\PA$.  It defines a total slice morphism
 $h:(P,c)\to(Q,q)$.  Equation~\eqref{eq:syntactic-derivation-fold}
 gives the algebra-morphism equation
-$h\delta=\alpha H(h)$.
+$h\delta=\alpha H'(h)$.
 
 If $g:(P,c)\to(Q,q)$ is another algebra morphism, its
 algebra-morphism equation gives the same recursion equation
@@ -833,7 +835,9 @@ Induction on $d$, using the unique root decomposition, proves
 in $T$ that its graph on $P(d)$ is equivalent to $E_a(d,y)$.
 Outside $P$ both morphisms have empty domain, by their source
 restriction equations.  Their graphs are therefore uniformly
-$T$-provably equivalent.  Hence $g=h$, proving initiality.
+$T$-provably equivalent. Hence $g=h$, proving initiality over $F'$.
+Postcomposition with $i$ transports this initial algebra to the one
+over $F$, with conclusion morphism $ic:(\omega,[P]_T)\to F$.
 \end{proof}
 
 \begin{theorem}\label{thm:syntactic-generated-theory}

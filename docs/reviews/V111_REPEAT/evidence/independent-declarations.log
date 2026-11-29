@@ -1,0 +1,52 @@
+'CategoricalEssentialIncompleteness.LocalConnectedness.logical_comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.range_witness_of_empty_preimages' depends on axioms: [propext]
+'CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.evaluate_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.AssociatedClosedTheories.essential_incomplete_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ArithmeticIndexedFibers.RuleBaseChange.comparison' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ArithmeticIndexedAlgebraSplit.firstInitial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.EnumerableCarrierEnumeration.firstStages_bijOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.EnumerableCarrierEnumeration.exists_enumeration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.EnumerableCarrierEnumeration.infinite_enumerable_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SyntacticDerivation.SuccessTransport.conclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SyntacticDerivation.SuccessTransport.initial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SyntacticDerivation.RuleInput.nullary_carrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SyntacticDerivation.totalDerivationConclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SyntacticDerivation.totalDerivationInitial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SyntacticDerivation.totalNullaryDerivation_conclusion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SignedFirstOrder.adjunction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SignedFirstOrder.unit_arrow' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.SignedFirstOrder.counit_translation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

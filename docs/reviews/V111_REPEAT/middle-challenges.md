@@ -1,0 +1,9 @@
+# Middle seat · cross-checks
+
+Frozen v111 manuscript, manifest 766e058f785a5783cf0cba267e8392402176f20479839a732139a3f5be744477.
+
+**opening/F1 and opening/F2.** No challenge. The hypothesis on the reversed-branch lift in Theorem 3.1 is separate from its categorical data. In the source of the free translation in Theorem 4.7, variables are the only terms. On the two parts of the equality test, interpreting substitution returns the interpreted argument or the original variable constructor, respectively. Thus the proposed equation has the stated type and holds over the parameter. The composite giving the formula image of an atom is \(j_P f\). The answers to Q1 and Q3 agree with the checked source.
+
+**middle/C1, to end/F1.** The unqualified wording “the effectively enumerable complement of the name fiber” can suggest an oracle-free enumeration. In §9, lines 77–94 of `04-miller-sequences.tex`, the enumeration uses the input name \(p\in P_z\). For example, choose a noncomputable non-dyadic first coordinate and the non-dyadic value \(1/3\) at every other coordinate. Its fiber is a single noncomputable binary name. If its complement were an ordinary c.e. open set, one could decide successively which of the two possible next-bit cylinders misses this singleton, by searching for a finite cover of the disjoint cylinder. This would compute the name. The manuscript's argument obtains the required relative enumeration, so its theorem still follows.
+
+**end/F2–F4; Q2 and Q3.** No challenge. The erasure witness is a closed sentence with distinct variables and uses an ordinary model at one endpoint. In C the proposed explicit extension of a typed function is equivalent, by conjugating with the coding bijections, to the original extension of its numerical graph. No inference about the original paper was used for the oracle-dependence check.

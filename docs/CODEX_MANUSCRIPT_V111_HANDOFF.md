@@ -6,10 +6,10 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `55a87a94e72cbe2a5e1d30417f441b38a38b0db48f347a9fd4b251e648c21521` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `723e493c060686c524a5fbf5784b32852c1c09780ea98bb195f98315f75d34de` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `b68b120525b9b97f32f70d75cef558172112ab53041da103ce2087d6f90cdd76` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering. 20 label destinations change page relative to `3e987270`. All 45 cited bibliography entries resolve. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Recheck and applied edits](reviews/V111_RECHECK/synthesis.md) · [Earlier v111 decisions](reviews/V111_SECOND_COPYEDIT/synthesis.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering from manuscript commit `0c9ae290`. 16 label destinations moved to another page. All 45 cited bibliography entries resolve. The preceding edition at `0c9ae290` moved 20 label destinations relative to `3e987270`. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Repeat review](reviews/V111_REPEAT/synthesis.md) · [Previous recheck](reviews/V111_RECHECK/synthesis.md) · [Earlier v111 decisions](reviews/V111_SECOND_COPYEDIT/synthesis.md)
 
 ## WSL2 verification
 
@@ -25,8 +25,8 @@ git worktree add --detach "$verification_dir" "$edition_sha"
 cd "$verification_dir"
 git rev-parse HEAD
 sha256sum --check <<'SHA256'
-55a87a94e72cbe2a5e1d30417f441b38a38b0db48f347a9fd4b251e648c21521  manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
-723e493c060686c524a5fbf5784b32852c1c09780ea98bb195f98315f75d34de  manuscript/logical_consequence_v111_source.zip
+9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb  manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+b68b120525b9b97f32f70d75cef558172112ab53041da103ce2087d6f90cdd76  manuscript/logical_consequence_v111_source.zip
 SHA256
 python3 scripts/verify.py --manuscript-only
 bash scripts/setup-wsl.sh
@@ -41,5 +41,9 @@ At v111 commit `f0eb63df`, ten focused kernel replays passed for the comparison 
 The v109 focused run covered the comparison and represented-subobject modules and their checks. The last full WSL2 replay and official Comparator preflight tested v107 at `569f67d655e9c7024a0b6637ca707d43ac745bd4`. [v109 focused run](V109_FOCUSED_LEAN_VERIFICATION.md) · [v107 full replay](V107_WSL2_LEAN_VERIFICATION.md)
 
 The focused Lean 4.35.0-rc2 build for manuscript commit `0c9ae290bbb9074a8ca31230e384ba67d1688809` completed 2,265 Lake jobs. Kernel replay passed for all five modules covering the range-functor inclusion in Proposition B.8, the finite prefix and unanimity arguments in Lemma 9.1 for the chosen representation, and the program-index lift and diagonal pair in Corollary D.2. The ten declarations inspected depend only on `propext`, `Classical.choice` and `Quot.sound`. All 2,705 project Lean sources and the build inputs match the reviewed tree at `3e987270`. All 16 dependency revisions match the pinned manifest. The extension to an arbitrary recursive pairing is the external recoding argument in the correspondence. [Focused kernel receipt](reviews/V111_RECHECK/kernel-receipt.txt)
+
+The repeat review replayed nine project modules with the pinned Lean kernel. These include the logical comparison, the free first-order adjunction, evaluation of closed theories, the enumeration of a c.e. carrier, the transported derivation algebra, and the indexed arithmetic rules. The eighteen inspected declarations used only the permitted axioms. [Results and scope](reviews/V111_REPEAT/independent.md)
+
+For the strictness paragraph after Proposition 10.8, complete the kernel proof that the closed sentence $\forall x\,\forall y\,(x=y)$ does not belong to either endpoint theory. Link the two-element model's ordinary soundness argument to the endpoint derivations. The checked attachment already constructs the sentence and its erasure, proves membership in the pullback along erasure, and derives strictness from nonmembership. [Exact target and checked proof](reviews/V111_REPEAT/endpoint.md)
 
 The full WSL2 replay above, the two independent whole-paper readings and the official full Comparator preflight are pending for corrected v111. Each report must identify the tested SHA. Commit the completed reports directly to `main`. Palomar submission remains on hold. [Project instructions](../AGENTS.md)

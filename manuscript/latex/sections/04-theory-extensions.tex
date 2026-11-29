@@ -366,8 +366,9 @@ pairing and put
 A simulation for $s$ steps decides membership in $D$. Each $x\in A$
 occurs at exactly one such stage, so the first projection maps $D$
 bijectively onto $A$. Since $D$ is infinite and recursive, its
-increasing enumeration $d:\N\to D$ is total recursive. Thus
-$e(n)=\pi_1(d(n))$ enumerates $A$ without repetitions. The inverse
+increasing enumeration $d:\N\to D$ is total recursive. Let
+$p$ be the numerical projection defined by $p(\langle x,s\rangle)=x$.
+Then $e(n)=p(d(n))$ enumerates $A$ without repetitions. The inverse
 search $r(x)=\min\{n:e(n)=x\}$ is partial recursive, with domain $A$.
 As partial functions on $\N$ these maps satisfy
 \[

@@ -1,0 +1,5 @@
+# Middle seat · dispositions
+
+**End/C1 on middle/F2: sustain the evidentiary clarification.** In the immediate-halting example \(A=\mathbb N\), so every stage is in \(A\). The stage can be constant, whereas enumerating \(A\) without repetitions requires infinitely many distinct outputs. The example establishes failure of enumeration, which is the issue the edit fixes. Withdraw the unnecessary observation about a possible stage outside \(A\) from the finding's rationale. The replacement defines \(p(\langle x,s\rangle)=x\).
+
+**opening/C1 on middle/F1: sustain.** A local correction to the one displayed codomain would leave the proof over two different bases if no other lines changed. The enacted revision declares \(p_n,q_n\) to be the transported rule maps, names their endofunctor \(H'\), and constructs \(c:(\omega,[P]_T)\to F'\). The algebra for \(c\) and the arbitrary algebra for \(q\) lie over \(F'\), so \(q(y)=q_n(r)=c(d)\) compares values in that same presentation. The algebra equation uses \(H'\). Postcomposition with \(i\) at the end gives the conclusion \(ic:(\omega,[P]_T)\to F\).

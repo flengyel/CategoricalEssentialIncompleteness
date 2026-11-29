@@ -1,0 +1,22 @@
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.sentence_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.quantifiedEquality_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.names_distinct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.witness_in_erasedEndpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.endpoint_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.endpoint_strict_of_nonmembership' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.ForkErasureWitness.global_strict_of_endpoint' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+replaying EndpointErasureCheck

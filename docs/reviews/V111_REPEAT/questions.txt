@@ -1,0 +1,3 @@
+1. In Theorem 4.2, which object has a nonzero identity, and which morphism has nonzero range in the final step?
+2. In Theorem 5.3, what subobject is evaluated at the point of the theorem object, and which map is used?
+3. For Proposition 10.8, what are the domain and codomain of erasure on sentences, and is its inverse image of the propositional theory equal to the first-order theory?
