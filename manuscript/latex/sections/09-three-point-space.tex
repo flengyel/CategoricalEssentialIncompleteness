@@ -384,8 +384,8 @@ uniqueness.
 
 Apply the list criterion of
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
-to the one-sorted constructors of $G$. A formula tree gives a path by
-reading the children in order before recording the root constructor.
+to the one-sorted constructors of $G$. To obtain the path of a formula, read its immediate subformulas recursively
+in order, then record its outermost constructor and, for an atom, its label.
 The inverse reads a path and joins the last $n$ formula trees on its
 stack at each $n$-ary constructor. Both operations are computable on
 the component carriers, preserve constructors, and commute with
@@ -448,7 +448,7 @@ $p_2=\mu$ and $q_2=\pi_2$; $R_1=0$.
 
 At component $j$, write $(D_{\mathrm p})_j$ for the finite ordered
 derivation trees. A leaf labeled $\xi\in\mathrm{Ax}_j$ concludes
-$\lambda_j(\xi)$. A modus-ponens node with children concluding
+$\lambda_j(\xi)$. An application of modus ponens to derivations concluding
 $\alpha$ and $\alpha\Rightarrow_j\beta$, in that order, concludes
 $\beta$. Tree shape and premise matching are decidable. Dovetailing
 the membership tests in $A_j$ and $B_j$ for the corresponding atomic
@@ -472,9 +472,10 @@ $hu=c_{\mathrm p}$ and $u\delta=\eta\mathsf H(u)$.
 \begin{proof}
 Apply \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
 with judgment object $S$ and the nullary and binary rules above.
-Reading the children before their parent and reconstructing them on
-the stack, as in Proposition~\ref{prop:fork-syntax-initial}, gives
-inverse computable conversions for these labeled rule trees.
+Reading the premise derivations recursively in order before recording
+each rule application gives a path. Applying each rule to the completed
+derivations on the stack recovers the derivation tree, as in
+Proposition~\ref{prop:fork-syntax-initial}. These conversions are computable.
 They preserve each axiom label and the conclusion of each rule, and
 commute with the transitions of $D_{\mathrm p}$. Hence they identify
 $\delta$ with the initial algebra in $\mathcal E/S$.

@@ -335,8 +335,11 @@ $k$-ary function and relation symbols ($0\leq k\leq d$), equality,
 negation, implication, and universal quantification.
 Encode a node by its constructor number and, when required, its
 numerical symbol or variable label, using the fixed finite-sequence
-coding. The word for a tree consists of the words for its children, in order,
-followed by one entry for the root.
+coding. To encode a term or formula, concatenate the words for the arguments
+of its outermost constructor in argument order, then append its constructor
+record. For example, the word for an implication contains the word for
+its antecedent, the word for its consequent, and the implication record,
+in that order.
 
 Recover the tree by primitive recursion through this sequence,
 maintaining a finite sequence of completed subtrees. At a constructor
@@ -350,9 +353,9 @@ equality and implication have arity two, and negation and universal
 quantification have arity one. A universal quantifier also has a
 variable label.
 
-The sequence operations are primitive recursive. They recover each
-constructor's ordered children uniquely. Sequence length is a
-primitive-recursive size function, and every child has smaller size.
+The sequence operations are primitive recursive. They recover the arguments of each
+constructor in order. Sequence length is a primitive-recursive size
+function. The word for each argument is shorter than the whole word.
 Induction on sequence length proves these assertions in $\mathrm{PA}$.
 
 The predicate $\operatorname{Tm}(t)$ requires that $t$ parse as a term,
@@ -375,11 +378,11 @@ parsing hypothesis,
   \mathsf{Rel}_k(r)\land\bigwedge_{j=1}^k\operatorname{Tm}(t_j).
 \]
 Indeed, the label test at the root is $\mathsf{Rel}_k(r)$, and every
-remaining label lies in exactly one of the parsed children.
+remaining label lies in exactly one of the term words $t_1,\ldots,t_k$.
 The same argument gives the carrier equations for the other
-constructors. Conversely, concatenating words that each parse
-as a tree of the required sort, then appending the root node,
-recovers those children in order.
+constructors. Conversely, if the argument words parse with the required sorts, the
+parser recovers them in order from their concatenation followed by the
+constructor record.
 Write
 \[
  \Tm=(\omega,[\operatorname{Tm}]_T),\qquad
@@ -420,9 +423,9 @@ Both operations are primitive recursive. Induction in $\PA$ on the word
 length shows that the stacks on a composable path from the empty stack
 are precisely those recovered by the parser. Symbol labels are unchanged,
 so the operations preserve the carrier predicates and define inverse
-morphisms in $\mathcal B_T$. Concatenating the child words and appending
-a constructor corresponds to composing the prefixed child paths with
-its rule edge. This is an algebra isomorphism, and its pullback
+morphisms in $\mathcal B_T$. Concatenating the argument words and appending the constructor record
+corresponds to composing the prefixed paths for the arguments, in order,
+then appending the rule edge. This is an algebra isomorphism, and its pullback
 identifies the respective algebras in every parameter slice.
 \end{proof}
 
@@ -491,10 +494,11 @@ the three list operations.
 
 Write $W$ for the list object of Proposition~\ref{prop:st-list-initiality}.
 The free-variable maps $\FV_{\Tm}:\Tm\to W$ and
-$\FV_{\Fm}:\Fm\to W$ read the nodes in children-before-parent order. A variable contributes
-the singleton list. Function symbols, relation symbols, equality, and
-implication concatenate the child lists in argument order. Negation
-retains its child list, and quantification deletes the bound variable. This is a primitive-recursive traversal
+$\FV_{\Fm}:\Fm\to W$ compute the lists for the arguments before treating their constructor.
+A variable contributes the singleton list. At a function symbol, a relation
+symbol, equality, or implication, concatenate the lists in argument order.
+Negation retains the list for its operand. Quantification deletes the bound
+variable from the list for its body. This is a primitive-recursive traversal
 on finite codes. Induction in $\mathrm{PA}$ on node count proves
 that its output satisfies $\operatorname{List}_V$ and proves the
 constructor equations. These are the equations of the
@@ -527,7 +531,7 @@ with the unique morphism to $1$ on $V\times1$.
 These are the morphisms used in Appendix~\ref{app:substitution}.
 At a term variable $v$, the result is $t$ if $v=x$ and is the
 original variable term otherwise. At a function symbol, apply the
-constructor to the substituted children. At an atomic formula,
+constructor to the substituted arguments. At an atomic formula,
 apply its constructor to the substituted terms, followed by
 $\ok_{\Fm}$. At negation and implication, apply the morphisms
 just defined to the values computed for the immediate subformulas.
@@ -631,14 +635,19 @@ and $\PA$ proves their inverse equations by the pairing identities. For $n=0,1$ 
 identities. Take indices $u_n,v_n$ for $\rho_n(i^{-1})^np_nj_n$
 and $i^{-1}q_nj_n$, respectively.
 
-Encode a node with label $r$ and ordered children $d_1,\ldots,d_n$ by
+Let $r$ label an instance of an $n$-ary rule and let $d_1,\ldots,d_n$
+code the derivations of its premises in their prescribed order. The code
+for the derivation obtained by applying this rule is
 $\operatorname{node}_n(r,d_1,\ldots,d_n)=
 1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)\rangle\rangle$.
-Projections recover the label and children. Each child code is smaller,
-so primitive recursion lists the nodes in children-before-parent order.
+The pairing projections recover $r$ and the codes $d_j$ of the premise
+derivations. Each
+$d_j$ is smaller than the displayed code. Primitive recursion therefore
+lists the rule applications by processing the premise derivations in
+order and then recording the final rule application.
 Define $P(d)$ to hold when $d$ is a tree code and, at each node of
 arity $n$ and label $r$, $C_n(r)$ holds and program $u_n$ on $r$
-returns the ordered tuple of child conclusions. Program $v_n$ on $r$
+returns the tuple of conclusions of the premise derivations in that order. Program $v_n$ on $r$
 returns the node conclusion.
 At a nullary node the premise test is $G_{u_0}(r,0)$.
 Lemma~\ref{lem:st-finite-sigma1} collects the computation witnesses
@@ -670,8 +679,8 @@ Thus $\operatorname{node}_n$ gives its constructor.
 
 Apply the \hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
 using Proposition~\ref{prop:st-list-initiality}. To identify its paths
-with the specified tree codes, read a valid tree in children-before-parent
-order. At each node compute the premises and conclusion of the rule on
+with the specified tree codes, read the rule applications in the order
+just defined. At each node compute the premises and conclusion of the rule on
 its label. Remove the prescribed premises from the stack of conclusions,
 record the edge with the remaining stack, and append the conclusion.
 Equation~\eqref{eq:syntactic-derivation-domain} ensures that the stack
@@ -690,9 +699,9 @@ of tree conclusions equals the stack of formula indices.
 The ordered subtrees and root label determine the tree, and the
 sequence of rule labels determines each successive edge from the empty
 stack. Thus the same induction proves both inverse equations. The
-conclusion is the final singleton entry in both representations. Grafting the $n$ child trees runs
-their paths in order with the preceding conclusions as prefix,
-then appends the root edge. Thus the two procedures give an algebra
+conclusion is the final singleton entry in both representations. Applying a rule to $n$ premise derivations composes their paths in
+premise order, each prefixed by the preceding conclusions, and appends
+the rule edge. Thus the two procedures give an algebra
 isomorphism over $F'$. In particular, for any algebra $\alpha$ of $H'$,
 with components $\alpha_n$, the unique fold $h$ satisfies
 \begin{equation}

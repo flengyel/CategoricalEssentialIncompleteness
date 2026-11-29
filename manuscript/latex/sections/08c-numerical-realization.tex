@@ -346,7 +346,8 @@ If $R_n$ has dimension $m_n$, represent a label by a number
 $r\in\widehat{R_n}$ and decode it by $\kappa_{m_n}^{-1}$
 before applying $p_n$ or $q_n$. A code is valid when each numerical
 label belongs to $\widehat{R_n}$ for its node's arity $n$ and the
-ordered children's conclusions are the premises of its decoded rule instance.
+conclusions of its immediate premise derivations, in order, are the
+premises of the decoded rule instance.
 There are finitely many nodes. Dovetailing their membership and
 computation tests semidecides validity, giving an object
 $D_A$ of dimension one whose carrier is the
@@ -360,10 +361,11 @@ The node constructors give an algebra
 \]
 
 As in Lemma~\ref{lem:syntactic-derivation-initiality}, reading
-a valid tree in children-before-parent order records a rule path,
+the premise derivations recursively in order before recording each
+rule application gives a path,
 computing the premise and conclusion morphisms on the decoded labels.
-Conversely, each edge of arity $n$ adjoins its encoded rule label
-as the parent of the last $n$ trees on the stack. These procedures
+Conversely, at each edge of arity $n$, apply the rule with its encoded
+label to the last $n$ derivations on the stack, in their given order. These procedures
 are computable on the indicated carriers, inverse by induction on
 the traversal, and preserve constructors and conclusions.
 Hence the displayed algebra is isomorphic to the initial rule
@@ -463,7 +465,7 @@ by the representing programs of $j_n$ and $j_n^{-1}$.
 At a numerical derivation node of arity $n$ with numerical label $r$,
 replace that label by
 $\eta_n^{-1}\rho_n(\kappa_{m_n}^{-1}(r))\in C_n(\N)$ and
-recursively relabel its ordered children. The inverse replaces a
+recursively relabel the derivations of its premises in order. The inverse replaces a
 syntactic label $s\in C_n(\N)$ by
 $\kappa_{m_n}\rho_n^{-1}(\eta_n(s))\in\widehat{R_n^{\mathrm{num}}}$.
 Induction on tree size, using the two rule

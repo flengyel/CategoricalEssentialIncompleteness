@@ -6,14 +6,18 @@ Theorem 4.7 now assumes parameterized lists for every object. Appendix A.1 deriv
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 109 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `c958eec4f629234cff1e71d3cc6b59591cf3917fba8dc2f6243989abf924350d` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `b3f587ce5f17f33e71e861c4a889bc37069183d2be86783c3129453f42da1fc8` |
+| [Manuscript PDF, 109 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `5264d38fa718f6c66a349348a0030eacbfa21b4ef5ca6435e633a2262fd34e88` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `8511099f5275f6ff61652ec19e92b944701cb86a0f12ee83c1e25cd792edccec` |
 
-A clean build from the source archive reproduced the corrected PDF. All 172 labels retain their numbers. The galley has 47 cited bibliography entries and 783 internal links. Lemma 6.8 and equation (8) are on p. 41, Proposition 10.2 begins on p. 76, the list criterion is on pp. 82–83, and Proposition D.3 begins on p. 102. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Corrected galley](reviews/V111_ADDITIONS/corrected-galley.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
+A clean build from the source archive reproduced the corrected PDF. All 172 labels retain their numbers. The galley has 47 cited bibliography entries and 791 internal links. Lemma 6.8 and equation (8) are on p. 41, Proposition 10.2 begins on p. 76, the list criterion is on pp. 82–83, and Proposition D.3 begins on p. 102. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Corrected galley](reviews/V111_CORRECTED_PROOFS/galley.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
 Lemma 6.4 allows any binary $\Sigma_1$ formula $L(x,w)$ and any fixed finite family $(D_j(x))_{j<m}$ of unary $\Sigma_1$ formulas. Each sequence entry $x$ must admit some $j<m$ for which $L(x,\underline j)\land D_j(x)$ holds. The finite disjunction over $j$ is $\Sigma_1$, so the lemma’s first assertion gives a $\Sigma_1$ formula for the condition on all entries, with the equivalence provable in PA. The proof allows partial and many-valued relations. When $m=0$, the disjunction is false and the condition on all entries holds exactly at length zero. [Lemma and proof](../manuscript/latex/sections/05a-internal-syntax.tex#L293) · [Correspondence](../FORMALIZATION_STATUS_V111.md#numbered-statements)
 
 In the syntax application, $L$ is the graph of the primitive-recursive program that reads a node’s constructor number. The branch indexed by that number tests the label if the constructor requires one. Lean’s `coefficients` applies `finiteMembership` to the predicate `recordCarrier`. The term and formula predicates also require the parse to end with one tree of the requested sort. [Syntax application](../manuscript/latex/sections/05a-internal-syntax.tex#L363) · [Constructor records](../Lean/CategoricalEssentialIncompleteness/V46SyntacticSyntaxCoding.lean#L64) · [Parse condition](../Lean/CategoricalEssentialIncompleteness/V46SyntacticSyntaxAcceptance.lean#L26)
+
+## Palomar manuscript source
+
+The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-review-20261129`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
 
 ## Formalization status
 
@@ -29,7 +33,7 @@ At `3e987270` the focused build completed 1,235 Lake jobs. Kernel replays passed
 
 At v111 commit `f0eb63df`, ten focused kernel replays passed for the comparison theorems, Lemma 6.4, Theorem 5.3 and the fork. Lean also checked the empty-family case in every model of PA. The tested proof sources and verification configuration match the first v111 commit. [Modules and results](reviews/V111_COPYEDITS.md#verification)
 
-The v109 focused run covered the comparison and represented-subobject modules and their checks. The last full WSL2 replay and official Comparator preflight tested v107 at `569f67d655e9c7024a0b6637ca707d43ac745bd4`. [v109 focused run](V109_FOCUSED_LEAN_VERIFICATION.md) · [v107 full replay](V107_WSL2_LEAN_VERIFICATION.md)
+The v109 focused run covered the comparison and represented-subobject modules and their checks. The last passing full WSL2 replay and official Comparator preflight tested v107 at `569f67d655e9c7024a0b6637ca707d43ac745bd4`. [v109 focused run](V109_FOCUSED_LEAN_VERIFICATION.md) · [v107 full replay](V107_WSL2_LEAN_VERIFICATION.md)
 
 The focused Lean 4.35.0-rc2 build for manuscript commit `0c9ae290bbb9074a8ca31230e384ba67d1688809` completed 2,265 Lake jobs. Kernel replay passed for all five modules covering the range-functor inclusion in Proposition B.8, the finite prefix and unanimity arguments in Lemma 9.1 for the chosen representation, and the program-index lift and diagonal pair in Corollary D.2. The ten declarations inspected depend only on `propext`, `Classical.choice` and `Quot.sound`. All 2,705 project Lean sources and the build inputs match the reviewed tree at `3e987270`. All 16 dependency revisions match the pinned manifest. The original focused run used the canonical coding. The production modules below also check arbitrary computable coding choices. [Focused kernel receipt](reviews/V111_RECHECK/kernel-receipt.txt)
 

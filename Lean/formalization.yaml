@@ -25,12 +25,6 @@ project:
     arithmetic is consistent), uniform oracle computation from all binary
     representations of a fixed Miller sequence, and cosheaves on a
     three-point space.
-
-
-    The three statements selected for this entry are the inseparability
-    criterion for the generated theory, the construction of a complete
-    consistent extension from a Boolean assignment, and the existence of an
-    inseparable pair whose generated theory is essentially incomplete.
   authors: [Florian Lengyel]
   responsible_maintainers: [Florian Lengyel]
   license: Apache-2.0
@@ -44,7 +38,7 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/main/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-review-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
     location: Version 111, 29 November 2026. Theorem 4.7 (pp. 23–24, initiality clause p. 24). Corollary 4.8 (p. 25) and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 63).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories

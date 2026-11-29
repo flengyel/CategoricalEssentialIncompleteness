@@ -444,10 +444,11 @@ The list criterion in
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
 gives the initial algebras for syntax and derivations.
 For a recursive signature use numerical codes of finite
-ordered trees. To convert a tree to the path of the criterion, read
-its child subtrees in order before recording the root constructor.
-Conversely, at each step join the last $n$ trees on the stack as the
-children of the indicated $n$-ary constructor. These inverse recursive
+ordered trees. To obtain the corresponding path, recursively read the arguments of
+each constructor in order before recording the constructor itself. At an
+inference rule the arguments are the derivations of its premises.
+Conversely, apply each $n$-ary constructor to the last $n$ trees on the
+stack in their given order. These inverse recursive
 conversions preserve the constructors and, for derivations, the
 rule labels and the conclusion. Formula and term codes for this signature are recursive.
 Since equality on $V=\N$ is decidable, the occurrence-list and
