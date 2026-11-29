@@ -1,14 +1,14 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v110 · 28 November 2026
+**Florian Lengyel** · Manuscript v111 · 28 November 2026
 
-[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v110.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v110_source.zip)
+[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v111_source.zip)
 
-[Manuscript handoff](docs/CODEX_MANUSCRIPT_V110_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
+[Manuscript handoff](docs/CODEX_MANUSCRIPT_V111_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 77 numbered results and three numbered definitions. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V110.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 77 numbered results and three numbered definitions. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
@@ -18,7 +18,7 @@ Di Paola and Heller sought an algebraization of generalized incompleteness and p
 
 ## Build and verify
 
-The v109 comparison modules passed a focused kernel check. Version 110 corrects a historical attribution in §1.5.3. The full WSL2 replay and official Comparator preflight remain pending. [Focused Lean verification](docs/V109_FOCUSED_LEAN_VERIFICATION.md)
+Lemma 6.4 applies to an arbitrary binary $\Sigma_1$ formula and a fixed finite family of unary $\Sigma_1$ formulas. The application uses the primitive-recursive program that reads constructor numbers from parsed words. The full v111 WSL2 replay and official Comparator preflight remain pending. [Verification record](docs/CODEX_MANUSCRIPT_V111_HANDOFF.md)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. From the repository root, run the manuscript check or the full Lean build, statement checks and transitive axiom audit.
 

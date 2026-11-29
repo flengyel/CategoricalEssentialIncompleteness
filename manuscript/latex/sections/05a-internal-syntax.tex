@@ -292,14 +292,13 @@ are understood to be universally quantified.
 \label{lem:st-finite-sigma1}
 Let $C(x)$ be $\Sigma_1$, and let $a$ code a finite sequence with
 entries $a_i$. The assertion that all entries satisfy $C$ is equivalent
-in $\PA$ to a $\Sigma_1$ formula. Let $m$ be a positive integer and let
-$D_0(x),\ldots,D_{m-1}(x)$ be $\Sigma_1$ formulas. Fix a $\Sigma_1$
-graph formula $L(x,w)$ for a primitive-recursive program whose values on
-$\N$ lie in $\{0,\ldots,m-1\}$. Define the entry condition
+in $\PA$ to a $\Sigma_1$ formula. In particular, let $L(x,w)$ be a
+binary $\Sigma_1$ formula. For a fixed $m\geq 0$ and unary $\Sigma_1$
+formulas $D_j(x)$ for $j<m$, put
 \[
- C_L(x)\equiv\bigvee_{j=0}^{m-1}\bigl(L(x,\bar j)\land D_j(x)\bigr).
+ C_L(x)\equiv\bigvee_{j<m}\bigl(L(x,\bar j)\land D_j(x)\bigr).
 \]
-The assertion that all entries satisfy $C_L$ is also equivalent in $\PA$
+The assertion that all entries satisfy $C_L$ is equivalent in $\PA$
 to a $\Sigma_1$ formula.
 \end{lemma}
 \begin{proof}
@@ -357,8 +356,12 @@ that its variable labels satisfy $V$, and that each function label of
 arity $k$ satisfy $\Sigma_k$. The formula
 $\operatorname{Fm}(a)$ has the analogous conditions for formulas,
 including membership in $\Pi_k$ for relation labels and in $V$ for
-quantifier labels. Lemma~\ref{lem:st-finite-sigma1} makes these
-formulas $\Sigma_1$ by existentially quantifying membership witnesses.
+quantifier labels. In this application of Lemma~\ref{lem:st-finite-sigma1},
+$L(x,\bar j)$ says that the primitive-recursive program reading the
+constructor number of entry $x$ returns $j$.
+The corresponding $D_j(x)$ tests the label of $x$ when the constructor
+requires one and is identically true otherwise. The lemma gives
+$\Sigma_1$ formulas for membership in $\operatorname{Tm}$ and $\operatorname{Fm}$.
 For example, let $w$ be a word whose parse tree has a relation
 symbol $r$ of arity $k$ at its root and ordered term subtrees
 with words $t_1,\ldots,t_k$. Then $\PA$ proves, under this

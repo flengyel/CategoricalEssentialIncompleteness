@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46FiniteSigmaOne
 
-/-! # Finite list membership with a specified selector graph -/
+/-! # Finite list membership for a binary Σ₁ relation -/
 
 @[expose] public section
 
@@ -16,11 +16,11 @@ open FFL FFL.FirstOrder FFL.FirstOrder.Arithmetic FFL.Entailment
 
 namespace CategoricalEssentialIncompleteness.V46.FiniteSigmaOne
 
-/-- Insert a numeral in the output position of the given graph. -/
+/-- Substitute the numeral for `j` in the second argument of `L`. -/
 def selectorBranch (L : 𝚺₁.Semisentence 2) (j : ℕ) : Carrier := .mkSigma
   “x. !L.val x !!(numeralTerm j)”
 
-/-- One list entry satisfies a condition whose index its selector actually returns. -/
+/-- An entry `x` satisfies `D j` for some `j` such that `L(x,j)` holds. -/
 def selectedEntry {s : ℕ} (L : 𝚺₁.Semisentence 2) (D : Fin s → Carrier) : Carrier :=
   .mkSigma (Finset.udisj (fun j : Fin s => (selectorBranch L j.val).val ⋏ (D j).val)) (by
     simp only [Hierarchy.finset_udisj_iff, Hierarchy.and_iff]
