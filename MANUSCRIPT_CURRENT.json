@@ -13,9 +13,9 @@
   "files": [
     {
       "path": "manuscript/latex/abstract.tex",
-      "git_blob": "ef509efa2ea01e783ed8b27fa9b5e6e1cdab044d",
-      "sha256": "216596a38528388a7910f26e940fc8681ebd9542b9aa3c8a6acde039a90767dd",
-      "size": 2014
+      "git_blob": "b206b823f14a6b1809a4b4b679637e8f74bae223",
+      "sha256": "e629c42ae94c7d8816cc1134353e80bb4eeb6d6e3efded0c33ff664f64b69e13",
+      "size": 2030
     },
     {
       "path": "manuscript/latex/appendices/a-syntax-and-theories.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "1e58494ca00ca82c6e3fb74b5caae7837c223b25",
-      "sha256": "6b9248189b0d136f0a1a0c98dd6103a350ff01e2f68534b3811c6aa1928c9fb7",
-      "size": 1171860
+      "git_blob": "9edaa8dcbe94023c44077144369f905a404b49af",
+      "sha256": "9d1b0dd89362f452cdf4fba1cd310daf57ae0c5f7ef1edde4d200613a2574a82",
+      "size": 1172547
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -169,21 +169,21 @@
     },
     {
       "path": "manuscript/latex/sections/09-three-point-space.tex",
-      "git_blob": "927379fcb8d2842579eb2f184e1e9c9f3fa2d56f",
-      "sha256": "d26c0a7452f79b6f1c7d1cd6af1aed90adc4a9062f51ea32cb1a3cfc5e8bdeb7",
-      "size": 41962
+      "git_blob": "17f0ca5667c1481afd7508d4bd8295b02b1ef865",
+      "sha256": "198676929d3a68fc18e65ab980c01fb777d44e7748dab5836d741b79e7f34521",
+      "size": 42316
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "1e58494ca00ca82c6e3fb74b5caae7837c223b25",
-      "sha256": "6b9248189b0d136f0a1a0c98dd6103a350ff01e2f68534b3811c6aa1928c9fb7",
-      "size": 1171860
+      "git_blob": "9edaa8dcbe94023c44077144369f905a404b49af",
+      "sha256": "9d1b0dd89362f452cdf4fba1cd310daf57ae0c5f7ef1edde4d200613a2574a82",
+      "size": 1172547
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "88d830e3840d8831f7c859885fef5c63af5c873e",
-      "sha256": "84cf0528ca721602095cf7684f425edde19200b6c9033c56002822eecfad7903",
-      "size": 155819
+      "git_blob": "79769c9d1f8c8934ee97cf7004c5c8d5a1c1b7e6",
+      "sha256": "8b8c890cbc8fbcdebcb7a6a1224c05234dbef6604f54d68d2b66583167915f78",
+      "size": 155946
     }
   ]
 }

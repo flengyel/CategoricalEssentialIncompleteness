@@ -26,11 +26,11 @@ project:
     receiving such a translation is essentially incomplete. A theory defines a
     recursion category over its theorem object. Under further hypotheses, a
     consistent theory is essentially incomplete exactly when its constant
-    family in that category's completion is. The examples use Montagna's S_PA
-    (for consistent PA), uniform computations on binary representations of a
-    Miller sequence, and diagrams of c.e. sets presenting cosheaves on a
-    three-point space. In each we prove an internal theory consistent and
-    essentially incomplete.
+    family in that category's completion is. If PA is consistent, the diagonal
+    pair in Montagna's S_PA generates a consistent, essentially incomplete
+    theory. We obtain such theories from uniform computation on binary
+    representations of a Miller sequence and from diagrams of c.e. sets
+    presenting cosheaves on a three-point space.
 
 
     The three statements selected for this entry are the inseparability

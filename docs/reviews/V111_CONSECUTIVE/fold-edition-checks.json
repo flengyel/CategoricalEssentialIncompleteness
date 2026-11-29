@@ -1,0 +1,72 @@
+{
+  "pages": 108,
+  "old_pages": 108,
+  "labels": 165,
+  "moved": {
+    "def:categorical-syntax": [
+      "A.1",
+      85,
+      86
+    ],
+    "def:sentence-object": [
+      "A.2",
+      86,
+      87
+    ],
+    "eq:admissibility-subobjects": [
+      "25",
+      87,
+      88
+    ],
+    "def:deductively-closed": [
+      "A.4",
+      88,
+      89
+    ],
+    "thm:fork-turing": [
+      "B.7",
+      95,
+      96
+    ],
+    "eq:fork-turing-endpoint": [
+      "33",
+      95,
+      96
+    ]
+  },
+  "bookmarks": 88,
+  "destinations": 376,
+  "contents": 90,
+  "citations": 45,
+  "numbered_statements": 80,
+  "restated": {},
+  "abstract": 1997,
+  "visually_changed_pages": [
+    1,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103
+  ],
+  "pdf": "9d1b0dd89362f452cdf4fba1cd310daf57ae0c5f7ef1edde4d200613a2574a82",
+  "archive": "8b8c890cbc8fbcdebcb7a6a1224c05234dbef6604f54d68d2b66583167915f78"
+}
