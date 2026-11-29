@@ -1,0 +1,10 @@
+replaying CategoricalEssentialIncompleteness.V46ForkConservativeRestriction
+EXIT 0
+replaying CategoricalEssentialIncompleteness.V46ForkFirstOrderApplication
+EXIT 0
+replaying CategoricalEssentialIncompleteness.V46SignedFirstOrderAdjunction
+EXIT 0
+uncaught exception: Could not find any oleans for: CategoricalEssentialIncompleteness.V46ArithmeticSignedTheory
+EXIT 1
+replaying CategoricalEssentialIncompleteness.V46AssociatedClosedTheories
+EXIT 0

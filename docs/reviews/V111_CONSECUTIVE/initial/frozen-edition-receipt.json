@@ -1,0 +1,146 @@
+{
+  "scope": "Publication, input identities, manuscript reproduction and four strict source checks on native Linux.",
+  "tested_commit": "7992f2d868c1778241ec9919fe9c66771ea8e1ee",
+  "tested_tree": "c506f561cd025447c03d94da3cdc773f39fb97c1",
+  "manuscript_version": 111,
+  "publication": {
+    "main_at_check": "7992f2d868c1778241ec9919fe9c66771ea8e1ee",
+    "github_actions_workflow_runs_at_sha": 0,
+    "github_check_runs_at_sha": 0,
+    "github_commit_statuses_at_sha": 0,
+    "last_full_project_wsl2_receipt": "569f67d655e9c7024a0b6637ca707d43ac745bd4",
+    "last_official_full_preflight": {
+      "sha": "569f67d655e9c7024a0b6637ca707d43ac745bd4",
+      "id": 46112293111,
+      "conclusion": "success"
+    },
+    "activity_on_authors_host": "unobservable"
+  },
+  "manuscript": {
+    "manifest_blob": "cdd19e0f34d770046eba202afc78579f2a2c5f50",
+    "files": 29,
+    "tex_files": 26,
+    "archive_entries": 27,
+    "published_pdf_sha256": "9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb",
+    "pdf_bytes": 1171506,
+    "pages": 108,
+    "source_zip_sha256": "b68b120525b9b97f32f70d75cef558172112ab53041da103ce2087d6f90cdd76",
+    "clean_archive_pdf_byte_identical": true,
+    "pinned_manuscript_only_verifier": "pass"
+  },
+  "project_inputs": {
+    "measured": 2747,
+    "snapshot_sha256": "aa67d1ca1f583995abbbad2cb9996558dd15b66746e962710fd938a19fe1cebc",
+    "lean_sources_matching_focused_cache": 2705,
+    "dependency_worktrees_clean_at_all_pinned_revisions": 16,
+    "source_pin_files_verified": 356,
+    "prior_manuscript_pin_files_verified": 4,
+    "current_production_modules_scanned_for_forbidden_proof_tokens": 1175,
+    "current_strict_module_files_selected": 2095,
+    "retained_expected_axiom_reports": 1274,
+    "permitted_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "measured_input_diff_from_previous_full": {
+      "changed": [
+        "Lean/CategoricalEssentialIncompleteness.lean",
+        "Lean/CategoricalEssentialIncompleteness/CurrentAxiomAudit.lean",
+        "Lean/CategoricalEssentialIncompleteness/CurrentStatementAudit.lean",
+        "Lean/CategoricalEssentialIncompleteness/V46Comparison.lean",
+        "Lean/CategoricalEssentialIncompleteness/V46ComparisonChecks.lean",
+        "Lean/CategoricalEssentialIncompleteness/V46LogicalChecks.lean",
+        "Lean/CategoricalEssentialIncompleteness/V46LogicalComparison.lean",
+        "Lean/CategoricalEssentialIncompleteness/V46SelectorGraph.lean",
+        "MANUSCRIPT_CURRENT.json",
+        "manuscript/latex/abstract.tex",
+        "manuscript/latex/appendices/a-syntax-and-theories.tex",
+        "manuscript/latex/appendices/b-three-point-cosheaves.tex",
+        "manuscript/latex/appendices/c-section-lifting.tex",
+        "manuscript/latex/appendices/d-faithful-family.tex",
+        "manuscript/latex/appendices/e-reading-lean-proofs.tex",
+        "manuscript/latex/bibliography.tex",
+        "manuscript/latex/main.pdf",
+        "manuscript/latex/preamble.tex",
+        "manuscript/latex/preface.tex",
+        "manuscript/latex/sections/01-introduction.tex",
+        "manuscript/latex/sections/03-sections-and-inseparability.tex",
+        "manuscript/latex/sections/03a-internal-theories.tex",
+        "manuscript/latex/sections/03b-internal-adjunctions.tex",
+        "manuscript/latex/sections/04-miller-sequences.tex",
+        "manuscript/latex/sections/04-theory-extensions.tex",
+        "manuscript/latex/sections/05-syntactic-recursion-category.tex",
+        "manuscript/latex/sections/05a-internal-syntax.tex",
+        "manuscript/latex/sections/06-interpretation-in-models.tex",
+        "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex",
+        "manuscript/latex/sections/08a-uniform-theories.tex",
+        "manuscript/latex/sections/08c-numerical-realization.tex",
+        "manuscript/latex/sections/08d-numerical-incompleteness.tex",
+        "manuscript/latex/sections/09-three-point-space.tex"
+      ],
+      "added": [
+        "FORMALIZATION_STATUS_V111.md",
+        "Lean/CategoricalEssentialIncompleteness/V46RepresentedSubobjects.lean",
+        "Lean/CategoricalEssentialIncompleteness/V46RepresentedSubobjectsChecks.lean",
+        "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
+        "manuscript/logical_consequence_v111_source.zip"
+      ],
+      "removed": [
+        "FORMALIZATION_STATUS_V107.md",
+        "manuscript/logical_consequence_and_essential_incompleteness_v107.pdf",
+        "manuscript/logical_consequence_v107_source.zip"
+      ]
+    },
+    "v107_receipt_applicable_to_current_full_snapshot": false
+  },
+  "native_strict_sample": [
+    {
+      "module": "V46SyntacticDerivationPullbackPowers",
+      "sample_quantile": 0.25,
+      "prior_WSL2_s": 5.04,
+      "native_linux_s": 2.08,
+      "exit": 0
+    },
+    {
+      "module": "V46SyntacticSyntaxSimulation",
+      "sample_quantile": 0.5,
+      "prior_WSL2_s": 6.64,
+      "native_linux_s": 3.41,
+      "exit": 0
+    },
+    {
+      "module": "V46CategoricalFreeVariableLaws",
+      "sample_quantile": 0.75,
+      "prior_WSL2_s": 13.0,
+      "native_linux_s": 2.61,
+      "exit": 0
+    },
+    {
+      "module": "V46ForkDerivationImages",
+      "sample_quantile": 0.9,
+      "prior_WSL2_s": 23.43,
+      "native_linux_s": 2.91,
+      "exit": 0
+    }
+  ],
+  "sample_command": "lake env lean --memory=4096 -DwarningAsError=true <absolute-file-in-detached-checkout>",
+  "previous_full_wsl2": {
+    "tested_commit": "569f67d655e9c7024a0b6637ca707d43ac745bd4",
+    "commands": 2101,
+    "strict_modules": 2093,
+    "wrapper_seconds": 20892.0,
+    "strict_seconds": 20429.15
+  },
+  "project_clean_report_rule": {
+    "consecutive": 2,
+    "conditions": [
+      "independent readings of unchanged manuscript, Lean, correspondence and verification inputs",
+      "all sections and appendices, every assertion and argument input accounted for",
+      "tested SHA and links to whole-paper correspondence and whole-paper kernel receipt",
+      "zero mathematical errors, ambiguities, Lean omissions and proof gaps for each reading"
+    ],
+    "report_only_commit_can_reference_same_tested_revision": true
+  },
+  "scope_limitation": "A full WSL2 replay and the official Comparator preflight for this edition remain pending in its handoff. The native sample does not establish either result. A successor changing mathematical or Lean inputs requires its own verification."
+}

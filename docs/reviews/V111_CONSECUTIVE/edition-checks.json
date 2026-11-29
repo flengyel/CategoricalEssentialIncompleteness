@@ -1,0 +1,36 @@
+{
+  "pages": 108,
+  "old_pages": 108,
+  "labels": 165,
+  "moved": {
+    "thm:theory-extension": [
+      "5.2",
+      27,
+      26
+    ]
+  },
+  "bookmarks": 88,
+  "destinations": 376,
+  "contents": 90,
+  "citations": 45,
+  "numbered_statements": 80,
+  "restated": {},
+  "abstract": 1981,
+  "visually_changed_pages": [
+    2,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "pdf": "17a66aaea9dcbe2c861c3815b1a53d99657a7aea3e9ea3ee82a94ed3d25d0fe0",
+  "archive": "57abb8fca65543224e0cb9515e3ddab7773c140338970101765abc4a4a799705"
+}

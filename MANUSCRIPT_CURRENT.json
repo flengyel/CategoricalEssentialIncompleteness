@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "4ad7a50bbcc17b9fb08117aaa6c4920337fbd266",
-      "sha256": "9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb",
-      "size": 1171506
+      "git_blob": "37f866d3ce2ea7859b470ca2f8b87cb5330fa3fc",
+      "sha256": "17a66aaea9dcbe2c861c3815b1a53d99657a7aea3e9ea3ee82a94ed3d25d0fe0",
+      "size": 1171525
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -97,9 +97,9 @@
     },
     {
       "path": "manuscript/latex/sections/03a-internal-theories.tex",
-      "git_blob": "ed4deb48eb4123032e76a1219432d92ec75b8444",
-      "sha256": "281faa71a7515f3e44591311e753982676626727fe6443c587b86fd1412592e4",
-      "size": 11869
+      "git_blob": "8545708cd703a73d0d994277749cde0f852d1019",
+      "sha256": "e80aafe0ea72db94bda61178c300c9899a64abff3962f310d7b9c4a9e3be41fb",
+      "size": 11850
     },
     {
       "path": "manuscript/latex/sections/03b-internal-adjunctions.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "4ad7a50bbcc17b9fb08117aaa6c4920337fbd266",
-      "sha256": "9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb",
-      "size": 1171506
+      "git_blob": "37f866d3ce2ea7859b470ca2f8b87cb5330fa3fc",
+      "sha256": "17a66aaea9dcbe2c861c3815b1a53d99657a7aea3e9ea3ee82a94ed3d25d0fe0",
+      "size": 1171525
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "57ae40366d2df5f2c8878c37a7897724763576fd",
-      "sha256": "b68b120525b9b97f32f70d75cef558172112ab53041da103ce2087d6f90cdd76",
-      "size": 155718
+      "git_blob": "4c1a8149f336a372ef10987597913b09d9284966",
+      "sha256": "57abb8fca65543224e0cb9515e3ddab7773c140338970101765abc4a4a799705",
+      "size": 155698
     }
   ]
 }

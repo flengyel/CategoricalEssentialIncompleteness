@@ -6,10 +6,10 @@ In the syntax application (p. 37), $L$ is the graph of the primitive-recursive p
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `b68b120525b9b97f32f70d75cef558172112ab53041da103ce2087d6f90cdd76` |
+| [Manuscript PDF, 108 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `17a66aaea9dcbe2c861c3815b1a53d99657a7aea3e9ea3ee82a94ed3d25d0fe0` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `57abb8fca65543224e0cb9515e3ddab7773c140338970101765abc4a4a799705` |
 
-A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering from manuscript commit `0c9ae290`. 16 label destinations moved to another page. All 45 cited bibliography entries resolve. The preceding edition at `0c9ae290` moved 20 label destinations relative to `3e987270`. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Repeat review](reviews/V111_REPEAT/synthesis.md) · [Previous recheck](reviews/V111_RECHECK/synthesis.md) · [Earlier v111 decisions](reviews/V111_SECOND_COPYEDIT/synthesis.md)
+A clean build from the 27-file archive reproduced the 108-page PDF byte for byte. All 165 labels retain their numbering from manuscript commit `7992f2d8`. Theorem 5.2 moved from p. 27 to p. 26. All 45 cited bibliography entries resolve. The correction is in the definition of essential incompleteness in §4.1. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Review decisions](reviews/V111_CONSECUTIVE/README.md)
 
 ## WSL2 verification
 
@@ -25,8 +25,8 @@ git worktree add --detach "$verification_dir" "$edition_sha"
 cd "$verification_dir"
 git rev-parse HEAD
 sha256sum --check <<'SHA256'
-9df6dea2730c40977c292ad66742dadf60524809ad8935149bea87c68e3fa6eb  manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
-b68b120525b9b97f32f70d75cef558172112ab53041da103ce2087d6f90cdd76  manuscript/logical_consequence_v111_source.zip
+17a66aaea9dcbe2c861c3815b1a53d99657a7aea3e9ea3ee82a94ed3d25d0fe0  manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+57abb8fca65543224e0cb9515e3ddab7773c140338970101765abc4a4a799705  manuscript/logical_consequence_v111_source.zip
 SHA256
 python3 scripts/verify.py --manuscript-only
 bash scripts/setup-wsl.sh
