@@ -1,0 +1,7 @@
+# Challenge dispositions, mathematical-1
+
+**Accept mathematical-2/C1 and writing-1/C3 concerning mathematical-1/F2.** Use the based path accumulator C with target projection to S=List(F), and either snoc recursion or reversal before a cons fold. Prefix translation is a map in the variable prefix. The generic s in the slice over S acts on a vertex w by sw and on an edge (r,w) by (r,sw). Substituting s=target(p) in its induced path map and composing after p gives a total accumulator update C×T→C. Its contraction invariant uses the actual remaining prefix on the final edge. The clarification strengthens the exposition without changing the construction or its hypotheses.
+
+**Accept writing-1/C4.** My stand-alone answer to Q6 should state both standard images explicitly. In Appendix D.1, Proposition D.3 gives standard domains (∅,∅) for G∧α and G∧β even though PA proves disjointness and their syntactic pair is inseparable. The quotient to PA+G makes them the diagonal pair. In Appendix D.2 the different predicates G and x=x have standard domains (∅,ℕ), while their disjointness is unprovable in PA. E_T records provability at numerals, equivalently a condition in all the indicated countable T-models. The joint faithful functor has a Boolean target. Subsection D.3 treats Th(ℕ) separately.
+
+**Outcome.** I endorse the concrete correction for the premise programs in 6.8, the natural coding comparison in 10.2 and the p. 70 citation in A.1. The original referee reports and their spot answers remain intact. No reviewed general result has to change statement.

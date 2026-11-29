@@ -1,0 +1,10 @@
+# Lean source comparison for Lemma 6.8
+
+The technical reader `v111_lean_codecheck` checked the production sources at `67dd15b`. The comparison addresses the numerical witness in equation (8).
+
+1. Appendix A.1, lines 23–30, sets the powers to be left-associated. The binary predicate product in `sections/05a-internal-syntax.tex`, lines 113–123, uses the numerical pair and its projections. Thus the premise program into that chosen power returns the left-packed tuple.
+2. In `Lean/CategoricalEssentialIncompleteness/V46SyntacticDerivationTuples.lean`, lines 26–38 and 53–72, the tuple relation pairs the prefix with the last entry for both the children and their conclusions. `V46SyntacticDerivationOriginalInputs.lean`, lines 45–54, identifies this matching relation with the inference pullback.
+3. `V46SyntacticDerivationInitial.lean`, lines 27–33 and 50–77, gives the one-sorted algebra and the constructor square. `V46SyntacticSyntaxOneSortInitial.lean`, lines 23–34, uses the postfix algebra. `V46SyntacticSyntaxCoding.lean`, lines 95–101 and 161–165, concatenates the child words in order and appends the root record. Choosing left-packed tuples throughout the printed example would align the tuple convention. Lean still stores trees as postfix words. For a proof preserving the printed right-packed child codes, one can use a separate left-associated premise test in (8), or postcompose the premise index with the computable reassociation.
+4. `V46SyntacticDerivationInitialChecks.lean`, lines 23–40, and `V46SyntacticDerivationTotalChecks.lean`, lines 23–48, state the categorical result for the Lean representation. They do not supply a literal equality between its postfix words and the printed recursively paired numerical trees.
+
+Equation (9) uses the domain in (8). The two tuple encodings agree at arities zero, one and two, including all the specific Hilbert rules used later. The subsequent numerical proof using those codes is in `sections/08c-numerical-realization.tex`, lines 336–349. This comparison was a source inspection. No Lean replay was run.

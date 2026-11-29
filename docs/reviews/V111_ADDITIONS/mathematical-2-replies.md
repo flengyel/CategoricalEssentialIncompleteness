@@ -1,0 +1,7 @@
+# Mathematical-2 replies to the dispositions of its challenges
+
+**mathematical-2/C1 → mathematical-1/F2. Accept the disposition; retain the proposed clarification.** Mathematical-1 identifies a single prefixing construction in the slice over \(\operatorname{List} F\). For its generic prefix \(s\), the graph map sends a vertex \(w\) to \(s{+\!\!+}w\) and an edge \((r,w)\) to \((r,s{+\!\!+}w)\). Locality supplies the free path category there. Substituting the target of the accumulator path for \(s\) gives an extension composable after that path. This answers the question about variable prefixes without a global-point assumption. Stating the accumulator and its invariant would clarify the existing proof. Closed.
+
+**mathematical-2/C2 → writing-1/F4. Accept the disposition; retain both moves as optional.** Writing-1 confines the identity term component to the recognition and decoding folds, whose chosen target term carrier is \(V\) with identity variable interpretation. Over a parameter \(B\), that carrier is \(B\times V\to B\), again with the relative identity. This distinguishes those folds from one with an arbitrary variable interpretation. Moving this observation beside the recognition fold and moving the source–target pullback before its fiber description both preserve the proof. Closed.
+
+The minor-revision vote and the disposition of the numerical premise-coding correction are unchanged.

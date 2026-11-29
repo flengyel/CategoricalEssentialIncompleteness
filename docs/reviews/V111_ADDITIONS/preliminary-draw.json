@@ -1,0 +1,19 @@
+{
+  "drawn": 2,
+  "candidates": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "draws": 1,
+  "method": "secrets.randbelow(6) + 1, after all initial filings",
+  "initial_report_sha256": {
+    "mathematical-1": "54845e95b35345895b223ed1e5f7dd596f91d0b7cef10fd5234feab9fd69e04b",
+    "mathematical-2": "8ba4fe0f344f263eb8dfed8ce76d9f45c592b0ea07382d769b61d7d55cc0e829",
+    "writing-1": "ddb5b2e590ec6d8eeca4962ea07388e5f098451467143d9ca967c4b8c6b4883c"
+  },
+  "status": "The initial calculation preceded receipt of the finalized mathematical-2 report. Superseded before the official draw."
+}
