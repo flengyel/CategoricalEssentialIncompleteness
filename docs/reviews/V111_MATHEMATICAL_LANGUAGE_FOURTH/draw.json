@@ -1,0 +1,16 @@
+{
+  "eligible": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "draws": 1,
+  "method": "secrets.randbelow(4) + 1 after the three frozen initial filings",
+  "initial_sha256": {
+    "m": "97ad5d02a0ac2807257a7fbca8881b534fe190b14800feaa748d725fbcf2387b",
+    "w": "e366514e515a0a8b1d1a3a5b32a9bed7a954453781e1c475a650a1964fcc13a0",
+    "r": "ceed30abd17403fb73463fad8c96bd1f360a0530e5a6c651d93e1839678a6fcf"
+  },
+  "selected": 1
+}

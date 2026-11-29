@@ -1,0 +1,72 @@
+{
+  "baseline": "eac14f58b41fd2c110b6abd8288ec6626a515ddf",
+  "tex_files": 26,
+  "changed_files": [
+    "appendices/b-three-point-cosheaves.tex",
+    "sections/01-introduction.tex",
+    "sections/05a-internal-syntax.tex",
+    "sections/08-essential-incompleteness-of-arithmetic.tex",
+    "sections/08c-numerical-realization.tex",
+    "sections/09-three-point-space.tex"
+  ],
+  "baseline_named_statements": 82,
+  "draft_named_statements": 82,
+  "identical_statement_bodies": 82,
+  "statement_body_changes": {},
+  "statements_removed": [],
+  "statements_added": [],
+  "source_ref_delta": {
+    "removed": {},
+    "added": {
+      "def:sentence-object": 1,
+      "subsec:numerical-incompleteness": 1
+    }
+  },
+  "source_cite_delta": {
+    "removed": {},
+    "added": {}
+  },
+  "published_pdf": {
+    "pages": 109,
+    "bookmarks": 89,
+    "valid_named_destinations": 388,
+    "links": {
+      "external": 72,
+      "internal": 793
+    },
+    "numbered_labels": 172,
+    "unique_cited_keys": 47,
+    "warnings_or_overfull": [],
+    "underfull": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "pdf_sha256": "c1a85ba035c32df7641ac217d8c4bade6ef15acc9ebf0ec1b74ce26b4b74f677"
+  },
+  "trial_pdf": {
+    "pages": 109,
+    "bookmarks": 89,
+    "valid_named_destinations": 388,
+    "links": {
+      "external": 72,
+      "internal": 795
+    },
+    "numbered_labels": 172,
+    "unique_cited_keys": 47,
+    "warnings_or_overfull": [],
+    "underfull": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "pdf_sha256": "521752e815c8d1084cb40e13f4bedf2be1e91df37917ac77d68c3626ca284f27"
+  },
+  "removed_labels": [],
+  "added_labels": [],
+  "changed_label_numbers": {},
+  "changed_label_pages": {},
+  "cited_key_delta": {
+    "removed": {},
+    "added": {}
+  },
+  "unified_diff_hunks": 13,
+  "patch_sha256": "7f5cc1af01fef1b1d4ab824b445fede692f780abe61f6988ed0790208303fe07",
+  "reconstructed_sources_match_compiled_sources": true
+}

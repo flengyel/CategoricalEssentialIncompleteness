@@ -1,0 +1,9 @@
+# W · Writing review of the trial
+
+Approve the 13-hunk proposal in six TeX files. I compared the final wording with the frozen edition and inspected the rendered paragraphs on pp. 8, 38, 41, 51, 60, 61, 63, 76, 78, 79 and 94. The trial PDF has SHA-256 `521752e815c8d1084cb40e13f4bedf2be1e91df37917ac77d68c3626ca284f27`; the source patch has SHA-256 `7f5cc1af01fef1b1d4ab824b445fede692f780abe61f6988ed0790208303fe07`.
+
+The introductory description names both subfunctors before explaining which membership is decidable. The proof of Lemma 6.8 uses one invariant for both directions of conversion, including the reverse procedure that reads a given path. Proposition 8.8 identifies the edge by its decoded rule label and the list remaining after removal of the ordered premises. Proposition 10.2 preserves the atom label in the nullary case and specifies the order of the arguments of implication. These are distinct proofs with different rule objects.
+
+On p. 61 the axiom formula and its standard truth set appear in the two constructions at the point where their rule objects are compared. An intermediate wording repeated “inclusion” without adding information. The final version avoids that repetition. The paragraph on relabeling now gives the premise and conclusion comparisons as the reason that derivations map to derivations, and the inverse maps on labels as the reason that the procedures are inverse. In §10.3 the carrier function is used for inverse images of sets, and the categorical functor is used for the subsequent inequalities. Proposition 10.7 cites Definition A.2 for the free-variable-list pullback and Proposition A.3 for substitution. In Appendix B.2 equality at a point includes simultaneous undefinedness.
+
+The changed paragraphs fit the text column; the additional references to Section 8.5 and Definition A.2 have resolved numbers in the printed text. There is no further correction to this trial.

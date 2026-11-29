@@ -1,0 +1,5 @@
+# W · Dispositions on challenges
+
+**M/C1 on W/F4 — narrow.** The two comparison equations preserve the premises and conclusion of each rule application. Two labels can have the same premises and conclusion; the inverse composites on labels establish the separate claim of invertibility. The trial wording is “The two rule comparison equations show by induction on tree size that each procedure sends a derivation to a derivation with the same conclusion. The relabelings are inverse at each node, so the two procedures are inverse.” This retains the original objections to “validity” and repetition and distinguishes the two reasons.
+
+**R/C1 on W/F4 — narrow.** I adopt the preceding wording for the same reason. In the forward relabeling the composite on a numerical label is inverse to the reverse composite because tuple coding, the comparison on the rule objects, and the interpretation of the presentation isomorphism are each invertible. The identities on trees follow recursively. The two comparison equations alone do not imply that conclusion.
