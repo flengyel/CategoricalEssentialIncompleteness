@@ -1,0 +1,401 @@
+{
+  "pdf": "44093c71df58a711bcb1bfaa1b0ffbe28b1285e695039f4e04653ab2b8b7d5d7",
+  "archive": "7e36090e9f3c045df90eda6fe184b641da81d98347135fc99f1f837736dd59d7",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 108,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 173,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "tab:first-order-examples": [
+      7,
+      8
+    ],
+    "sec:lifting": [
+      12,
+      13
+    ],
+    "prop:disjoint-joins": [
+      14,
+      15
+    ],
+    "prop:interpreted-theory": [
+      16,
+      17
+    ],
+    "thm:first-order-reflection": [
+      18,
+      19
+    ],
+    "sec:deduction-change-of-base": [
+      20,
+      21
+    ],
+    "thm:associated-incompleteness": [
+      28,
+      29
+    ],
+    "prop:st-syntax-initiality": [
+      37,
+      38
+    ],
+    "sec:st-substitution-realization": [
+      38,
+      39
+    ],
+    "prop:st-substitution-realization": [
+      38,
+      39
+    ],
+    "prop:model": [
+      42,
+      43
+    ],
+    "lem:ultrapower-comparison": [
+      46,
+      47
+    ],
+    "cor:arithmetic": [
+      50,
+      51
+    ],
+    "thm:arithmetic-comparison-inseparability": [
+      50,
+      51
+    ],
+    "subsec:uniform-independent-sentences": [
+      54,
+      55
+    ],
+    "subsec:numerical-realization": [
+      55,
+      56
+    ],
+    "subsec:arithmetic-associated-categories": [
+      62,
+      63
+    ],
+    "sec:miller-category": [
+      64,
+      65
+    ],
+    "lem:miller-unanimity": [
+      64,
+      65
+    ],
+    "sec:cosheaves": [
+      71,
+      72
+    ],
+    "prop:endpoint": [
+      73,
+      74
+    ],
+    "subsec:fork-propositional-theories": [
+      74,
+      75
+    ],
+    "prop:fork-proof-initial": [
+      76,
+      77
+    ],
+    "thm:fork-proof-presentation": [
+      76,
+      77
+    ],
+    "eq:atomic-inequalities": [
+      76,
+      77
+    ],
+    "prop:fork-first-order-conservative": [
+      78,
+      79
+    ],
+    "app:syntax-theories": [
+      80,
+      81
+    ],
+    "app:fork-proofs": [
+      80,
+      81
+    ],
+    "app:categorical-hypotheses": [
+      80,
+      81
+    ],
+    "par:initial-lists": [
+      81,
+      82
+    ],
+    "par:lists-from-syntax": [
+      82,
+      83
+    ],
+    "eq:term-functor": [
+      83,
+      84
+    ],
+    "eq:formula-functor": [
+      83,
+      84
+    ],
+    "def:categorical-syntax": [
+      83,
+      84
+    ],
+    "def:sentence-object": [
+      84,
+      85
+    ],
+    "prop:categorical-substitution": [
+      85,
+      86
+    ],
+    "eq:admissibility-subobjects": [
+      85,
+      86
+    ],
+    "def:deductively-closed": [
+      86,
+      87
+    ],
+    "app:first-order-derivations": [
+      87,
+      88
+    ],
+    "eq:hilbert-one": [
+      87,
+      88
+    ],
+    "eq:hilbert-two": [
+      87,
+      88
+    ],
+    "eq:hilbert-three": [
+      87,
+      88
+    ],
+    "eq:hilbert-instantiation": [
+      87,
+      88
+    ],
+    "eq:hilbert-distribution": [
+      87,
+      88
+    ],
+    "eq:hilbert-reflexivity": [
+      87,
+      88
+    ],
+    "eq:hilbert-equality": [
+      87,
+      88
+    ],
+    "lem:range-regular-image": [
+      88,
+      89
+    ],
+    "app:finite-support-consistency": [
+      89,
+      90
+    ],
+    "app:fork-structure": [
+      90,
+      91
+    ],
+    "prop:fork-cosheaves": [
+      90,
+      91
+    ],
+    "prop:fork-total": [
+      91,
+      92
+    ],
+    "lem:fork-dominance": [
+      93,
+      94
+    ],
+    "app:fork-turing": [
+      94,
+      95
+    ],
+    "thm:fork-turing": [
+      94,
+      95
+    ],
+    "eq:fork-turing-endpoint": [
+      94,
+      95
+    ],
+    "eq:fork-specialization": [
+      95,
+      96
+    ],
+    "cor:fork-karoubi": [
+      96,
+      97
+    ],
+    "app:lifting-counterexample": [
+      97,
+      98
+    ],
+    "prop:standard-separability-counterexample": [
+      101,
+      102
+    ],
+    "app:reading-lean-proofs": [
+      102,
+      103
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108
+  ],
+  "baseline": "d961e9675f9a606ec7834eaf071d5a1ac9b34001",
+  "internal_links": 789,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 40,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 75,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [
+    109
+  ],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true
+}
