@@ -2,29 +2,28 @@ CODEX INSTRUCTIONS — CURRENT MANUSCRIPT AND LEAN FORMALIZATION
 
 CURRENT MANUSCRIPT — v111
 
-Fetch origin and select the commit publishing the corrected v111 PDF.
-The v111 handoff verifies both artifact hashes, initializes dependencies in
-the detached worktree, and starts the WSL2 replay.
+Fetch origin and replay the commit containing the final manuscript, Lean proofs,
+correspondence and verification inputs. From the project checkout, run
 
     git fetch origin
-    git log -1 --diff-filter=AM --format=%H origin/main -- manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    git show origin/main:scripts/verify-edition-wsl.sh | bash -s --
 
-Record that full SHA. Run verification in a clean detached worktree at that
-commit. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
-FORMALIZATION_STATUS_V111.md. Commit completed verification reports directly
-to main. Palomar submission remains on hold.
+The script records the full tested SHA and checks the active manuscript
+artifacts in a clean detached worktree before starting the full verifier.
+For a previously frozen candidate, pass its full 40-character commit as the
+single argument after `--`. Follow docs/CODEX_MANUSCRIPT_V111_HANDOFF.md and
+FORMALIZATION_STATUS_V111.md. Commit the verification reports to main.
+Palomar submission remains on hold.
 
 Lemma 6.4 allows every binary Σ₁ formula L and every fixed finite family
 of unary Σ₁ formulas, including the empty family. Each entry must admit a
 tag for which L and the corresponding condition both hold. The syntax
 application uses the graph of its primitive-recursive constructor-tag reader.
 
-After Proposition 10.8, the manuscript proves strict inclusion at both
-endpoints. Lean proves the erasure inclusion and the restriction equality
-j* T_f = T_p. Formalize soundness of every endpoint derivation in the
-two-element structure with identity equality and with P_v true exactly
-when v belongs to A_i. Use soundness and the erasure of the sentence
-∀x ∀y (x = y) to prove strict inclusion for i = 1 and i = 2.
+The production statement audit includes the recoding for Lemma 9.1 and its
+finite cylinder images. After Proposition 10.8 it includes soundness
+of the signed endpoint derivations, nonmembership of universal equality,
+strictness at each endpoint and the strict subobject inequality.
 
 The manuscript receipt is docs/V111_MANUSCRIPT_VERIFICATION.json.
 The repeat review is in docs/reviews/V111_REPEAT/synthesis.md.
