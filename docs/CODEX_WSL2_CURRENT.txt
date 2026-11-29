@@ -1,17 +1,23 @@
 CODEX INSTRUCTIONS — CURRENT MANUSCRIPT AND LEAN FORMALIZATION
 
-CURRENT MANUSCRIPT — v108
+CURRENT MANUSCRIPT — v109
 
-The author added a related-work paragraph in §1.5.3. Edition branch
-cei-manuscript-v108 identifies the source, PDF, archive and metadata.
-For a WSL2 replay, resolve the edition branch once, record its full SHA
-and use that commit throughout. Follow docs/CODEX_MANUSCRIPT_V108_HANDOFF.md.
+Edition branch cei-manuscript-v109 selects the source, PDF, archive and
+metadata. Record its full commit SHA and use that commit for every check.
+Follow docs/CODEX_MANUSCRIPT_V109_HANDOFF.md and FORMALIZATION_STATUS_V109.md.
 
-The previous intake approval named the v107 commit 569f67d655e9c7024a0b6637ca707d43ac745bd4.
-Its two independent readings identified a §2.1 Lean omission. The proof
-was added at 750ec100f8e37c93e93411f91723b725ff8bd702 and is included
-in v108. Private intake for a new SHA awaits the author’s selection.
-The v107 replay and receipts belong to their recorded commit.
+Theorem 3.1 gives a nonzero range disjoint from the join when the
+interpreted identity is nonzero. Corollaries 3.2 and 3.3 and Theorem 4.2
+use this range argument. Corollary 4.3 uses stability of binary joins
+under inverse image along total morphisms to pull back a separator.
+
+The v108 examination covers source at 496aa305df87bb9a126f9769f6c9e7613fa5d1f7.
+The last full WSL2 replay and official Comparator preflight tested v107 at
+569f67d655e9c7024a0b6637ca707d43ac745bd4. The general §2.1 correspondence
+identified by its readers entered the project at 750ec100f8e37c93e93411f91723b725ff8bd702.
+The v109 manuscript check and focused Lean build passed. See
+docs/V109_FOCUSED_LEAN_VERIFICATION.md. The v109 full replay, two independent readings and official preflight are pending.
+The previous private-intake instruction selected the v107 commit.
 
 Earlier release procedures and verification records
 ---------------------------------------------------

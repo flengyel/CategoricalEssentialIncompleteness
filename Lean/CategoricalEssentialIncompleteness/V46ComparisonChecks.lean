@@ -45,17 +45,18 @@ example (F : RangeFunctor R A) {U : R}
       Idem.pull (F.toFunctor.map g) N = ⊥ :=
   comparison_zero_inverse_images F τ hτ b P N hPN ha0 ha1 s hs0 hs1 ℓ hℓ
 
-example (F : RangeFunctor R A) {U : R}
-    (g : U ⟶ U) (hg : isTotal g) (P N : Idem (F.toFunctor.obj U))
-    (hP : Idem.pull (F.toFunctor.map g) P = ⊥)
-    (hN : Idem.pull (F.toFunctor.map g) N = ⊥)
-    (hU : F.toFunctor.map (𝟙 U) ≠ 0)
-    (hjoin : Idem.pull (F.toFunctor.map g) (P ⊔ N) =
-      Idem.pull (F.toFunctor.map g) P ⊔ Idem.pull (F.toFunctor.map g) N) :
-    P ⊔ N ≠ ⊤ :=
-  comparison_noncoverage F g hg P N hP hN hU hjoin
+example {X Y : A} (E : X ⟶ Y) (P N : Idem Y)
+    (hP : Idem.pull E P = ⊥) (hN : Idem.pull E N = ⊥) :
+    Ranges.range E ⊓ (P ⊔ N) = ⊥ :=
+  range_inf_sup_of_empty_preimages E P N hP hN
 
-example [TotalJoinInverse A] (F : RangeFunctor R A) {U : R}
+example {X Y : A} (E : X ⟶ Y) (hE : isTotal E) (hX : 𝟙 X ≠ (0 : X ⟶ X))
+    (P N : Idem Y) (hP : Idem.pull E P = ⊥) (hN : Idem.pull E N = ⊥) :
+    Ranges.range E ≠ ⊥ ∧ P ⊔ N ≠ ⊤ :=
+  ⟨(range_witness_of_empty_preimages E hE hX P N hP hN).1,
+   noncoverage_of_empty_preimages E hE hX P N hP hN⟩
+
+example (F : RangeFunctor R A) {U : R}
     (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)
     (b : U ≅ coprod U U) (hU : F.toFunctor.map (𝟙 U) ≠ 0)
     (P N : Idem (F.toFunctor.obj U)) (hPN : Complementary P N)
@@ -68,7 +69,7 @@ example [TotalJoinInverse A] (F : RangeFunctor R A) {U : R}
       F.toFunctor.map ℓ = s ≫ (F.comparison U U).hom :=
   no_lifted_complementary_separator F τ hτ b hU P N hPN ha0 ha1
 
-example [TotalJoinInverse A] (F : RangeFunctor R A) {U : R}
+example (F : RangeFunctor R A) {U : R}
     (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)
     (b : U ≅ coprod U U) (hU : F.toFunctor.map (𝟙 U) ≠ 0)
     (conditionals : ∀ c c' : Idem U, Complementary c c' →

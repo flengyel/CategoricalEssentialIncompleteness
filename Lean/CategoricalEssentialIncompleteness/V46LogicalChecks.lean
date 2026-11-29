@@ -50,7 +50,7 @@ variable [HasZeroMorphisms R] [RestrictionZero R]
 variable [HasZeroMorphisms A] [RestrictionZero A]
 variable [CoprodStruct R] [CategoryTheory.HasCoproducts R] [RestrictionCoproducts R]
 variable [CoprodStruct A] [CategoryTheory.HasCoproducts A] [RestrictionCoproducts A]
-variable [Ranges R] [Ranges A] [TotalJoinInverse A] [Splits A]
+variable [Ranges R] [Ranges A] [Splits A]
 
 example (F : RangeFunctor R A) {U : R}
     (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)

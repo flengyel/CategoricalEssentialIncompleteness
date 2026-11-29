@@ -109,7 +109,8 @@ variable [BinaryJoins C] [BinaryJoins A]
 
 omit [RestrictionZero C] [RestrictionZero A]
   [RestrictionCoproducts C] [RestrictionCoproducts A] in
-/-- Noncoverage of an interpreted theory implies source noncoverage. -/
+/-- A range functor preserves the join of the theorem and refutation domains,
+so noncoverage of an interpreted theory implies source noncoverage. -/
 theorem source_noncoverage_of_interpretation (G : RangeFunctor C A)
     {S : C} (t : Idem S) (ν : S ⟶ S)
     (h : G.mapIdem t ⊔ Idem.pull (G.toFunctor.map ν) (G.mapIdem t) ≠ ⊤) :
@@ -128,10 +129,11 @@ variable [HasZeroMorphisms R] [RestrictionZero R]
 variable [HasZeroMorphisms A] [RestrictionZero A]
 variable [CoprodStruct R] [CategoryTheory.HasCoproducts R] [RestrictionCoproducts R]
 variable [CoprodStruct A] [CategoryTheory.HasCoproducts A] [RestrictionCoproducts A]
-variable [Ranges R] [Ranges A] [BinaryJoins A] [TotalJoinInverse A]
+variable [Ranges R] [Ranges A] [BinaryJoins A]
 
-/-- The target conclusion of Theorem 4.2 for the interpreted sentence
-object, total substitution and total negation. -/
+/-- The target conclusion of Theorem 4.2. The range of the total composite
+of the diagonal witness and substitution gives noncoverage of the theorem
+and refutation domains on the interpreted sentence object. -/
 theorem logical_comparison_target (F : RangeFunctor R A) {U : R}
     (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)
     (b : U ≅ coprod U U) (hU : F.toFunctor.map (𝟙 U) ≠ 0)
@@ -159,13 +161,8 @@ theorem logical_comparison_target (F : RangeFunctor R A) {U : R}
     rw [Idem.pull_comp]; exact hP
   have hn : Idem.pull (F.toFunctor.map g ≫ θ) (Idem.pull ν t) = ⊥ := by
     rw [Idem.pull_comp]; exact hN
-  refine ⟨g, hg, hp, hn, ?_⟩
-  intro hc
-  have he := TotalJoinInverse.pull_sup (F.toFunctor.map g ≫ θ) hgt t (Idem.pull ν t)
-  rw [hc, Idem.pull_top_of_total _ hgt, hp, hn, sup_idem] at he
-  apply hU
-  rw [F.toFunctor.map_id]
-  exact congrArg Idem.hom he
+  exact ⟨g, hg, hp, hn, noncoverage_of_empty_preimages (F.toFunctor.map g ≫ θ) hgt
+    (by simpa only [F.toFunctor.map_id] using hU) t (Idem.pull ν t) hp hn⟩
 
 end Comparison
 
@@ -177,7 +174,7 @@ variable [HasZeroMorphisms R] [RestrictionZero R]
 variable [HasZeroMorphisms A] [RestrictionZero A]
 variable [CoprodStruct R] [CategoryTheory.HasCoproducts R] [RestrictionCoproducts R]
 variable [CoprodStruct A] [CategoryTheory.HasCoproducts A] [RestrictionCoproducts A]
-variable [Ranges R] [Ranges A] [BinaryJoins R] [BinaryJoins A] [TotalJoinInverse A]
+variable [Ranges R] [Ranges A] [BinaryJoins R] [BinaryJoins A]
 
 /-- Theorem 4.2 for the constructed extension by chosen splittings.
 The canonical inclusion isomorphism identifies the interpreted source

@@ -2,9 +2,9 @@
 
 The diagonal computation on a Turing object $U$ has two disjoint
 domains $a_0,a_1$, one for each output summand. Let $F:\mathscr R\to\mathcal A$
-be a range functor. The comparison theorem gives conditions under which
-disjoint domains $P\geq F(a_0)$ and $N\geq F(a_1)$ satisfy
-$P\vee N\ne1_{FU}$.
+be a range functor. Given disjoint domains $P\geq F(a_0)$ and
+$N\geq F(a_1)$, the comparison theorem uses a lift of a conditional
+to construct a total morphism whose range is disjoint from $P\vee N$.
 
 For a coproduct $Y+Z$, let
 $\varepsilon_0=1_Y+0_Z$ and $\varepsilon_1=0_Y+1_Z$ be its summand
@@ -42,8 +42,9 @@ Then there is a total morphism $g:U\to U$ such that
 \[
  (Fg)^*P=(Fg)^*N=0_{FU}.
 \]
-For any such $g$, if $F(1_U)\ne0$ and inverse image along $Fg$ preserves the join
-$P\vee N$, then $P\vee N\ne1_{FU}$.
+For every such $g$, the range $r=\ran(Fg)$ satisfies
+$r(P\vee N)=0_{FU}$. If $F(1_U)\ne0$, then $r\ne0_{FU}$ and
+$P\vee N\ne1_{FU}$.
 \end{theorem}
 \begin{proof}
 Put $u=b^{-1}\ell:U\rightharpoonup U$. Apply the Turing property
@@ -77,20 +78,24 @@ The inequalities imply
 \]
 The two inverse images are equal, and their meet is
 $E^*(PN)=0_{FU}$. Hence both are zero.
-If $P\vee N=1_{FU}$, totality of $E$ and preservation of this join
-would give
+
+Put $r=\ran(E)$. Since $\overline{PE}=E^*P=0_{FU}$, we have
+$PE=(PE)\overline{PE}=0_{FU}$, and likewise $NE=0_{FU}$.
+Range agreement gives $Pr=Nr=0_{FU}$. Restriction idempotents
+commute, so $r[P,N]=[rP,rN]=0$ on $FU+FU$. Applying range
+agreement to the copairing $[P,N]$ gives
 \[
- 1_{FU}=E^*1_{FU}=E^*(P\vee N)
-       =E^*P\vee E^*N=0_{FU},
+ r(P\vee N)=r\ran[P,N]=0_{FU}.
 \]
-contrary to $F(1_U)\ne0$.
+If $r=0_{FU}$, then $E=rE=0_{FU}$, so totality gives
+$F(1_U)=\bar E=0_{FU}$. Thus $F(1_U)\ne0$ implies $r\ne0_{FU}$,
+which rules out $P\vee N=1_{FU}$.
 \end{proof}
 
 \begin{corollary}[Lifted separators]\label{cor:separator}
 Under the hypotheses of Theorem~\ref{thm:comparison} on
 $\mathscr R$, $\mathcal A$, $F$, $\tau$, and $b$, suppose that
-$F(1_U)\ne0$ and inverse images along total morphisms in $\mathcal A$ preserve
-binary joins. A complementary pair $P,N$ on $FU$ satisfying
+$F(1_U)\ne0$. A complementary pair $P,N$ on $FU$ satisfying
 $F(a_0)\le P$ and $F(a_1)\le N$ admits no pair of morphisms
 $s:FU\rightharpoonup FU+FU$ and
 $\ell:U\rightharpoonup U+U$ with
@@ -111,8 +116,7 @@ Theorem~\ref{thm:comparison}, contradicting complementarity.
 \label{cor:source-conditionals}
 Under the hypotheses of Theorem~\ref{thm:comparison} on
 $\mathscr R$, $\mathcal A$, $F$, $\tau$, and $b$, suppose that
-$F(1_U)\ne0$ and inverse images along total morphisms in $\mathcal A$ preserve
-binary joins of restriction idempotents.
+$F(1_U)\ne0$.
 Suppose that, for every complementary pair $c,c'$ on $U$, there
 is a total morphism $\ell_c:U\to U+U$ satisfying
 \[
@@ -207,5 +211,6 @@ Now $\ran[c,d]=c\vee d=1_X$, so range agreement gives $\ran(g)=0_X$.
 Hence $g=0_X$, and totality gives $1_X=\bar g=0_X$. The two diagonal
 domains are therefore inseparable when $1_X\ne0_X$.
 In Theorem~\ref{thm:comparison}, the lift of the conditional makes the
-inverse images of $P,N$ along $Fg$ vanish. If $F(1_U)\ne 0$ and
-$(Fg)^*$ preserves $P\vee N$, this gives $P\vee N\ne 1_{FU}$.
+inverse images of $P,N$ along $Fg$ vanish. The same range argument
+in the target then gives a nonzero restriction idempotent disjoint
+from $P\vee N$ whenever $F(1_U)\ne0$.

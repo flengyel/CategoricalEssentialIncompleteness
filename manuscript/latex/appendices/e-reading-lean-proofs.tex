@@ -129,6 +129,9 @@ along this common morphism gives
 \]
 The inequalities give $(Fg)^*P=(Fg)^*N$. Since $P$ and $N$ are disjoint
 and inverse image preserves meets and zero, both inverse images are zero.\footnote{\CEIproof{CategoricalEssentialIncompleteness/V46Comparison}{L35-L89}{The two inverse images under $Fg$}.}
+The declaration \texttt{range\_inf\_sup\_of\_empty\_preimages} gives
+$\ran(Fg)(P\vee N)=0$. If $F(1_U)\ne0$, totality of $Fg$ makes
+its range nonzero, so $P\vee N\ne1_{FU}$.\footnote{\href{https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v109/Lean/CategoricalEssentialIncompleteness/V46Comparison.lean\#L30-L70}{The range of a morphism with two empty inverse images}.}
 
 In Proposition~\ref{prop:missing-lift} the output summand of the total
 conditional decides membership in a nonrecursive set. The inclusion
@@ -205,9 +208,10 @@ is the unique $\widehat\beta:D_A\to Q$ satisfying
 \[
      q\widehat\beta=c_A,\qquad \widehat\beta\delta=\beta H(\widehat\beta).
 \]
-The first equation fixes both the parameter and the conclusion. The
-second determines $\widehat\beta$ at each leaf and at each application of an
-inference rule. A logical axiom leaf at $w$ carries an instance of a
+The equation \texttt{printedFold\_conclusion} fixes both the parameter and
+the conclusion. The equation \texttt{printedFold\_constructor} determines
+$\widehat\beta$ at each leaf and at each application of an inference rule.
+A logical axiom leaf at $w$ carries an instance of a
 logical scheme. A nonlogical axiom leaf with sentence $\psi$ at $w$
 requires $(w,\psi)\in A$.\footnote{%
 \CEIproof{CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction}{L97-L126}{The inference algebra and the two equations}

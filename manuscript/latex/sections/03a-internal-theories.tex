@@ -153,9 +153,8 @@ interpreted sentence theory.
 \begin{theorem}\label{thm:logical-comparison}
 Let $\mathscr R,\mathcal A,F,U,\tau,b,a_0,a_1$ satisfy the
 categorical hypotheses and definitions of
-Theorem~\ref{thm:comparison}. Suppose that $\mathcal A$ is split,
-that inverse images along total morphisms in $\mathcal A$ preserve binary joins
-of restriction idempotents, and that $F(1_U)\ne0$.
+Theorem~\ref{thm:comparison}. Suppose that $\mathcal A$ is split and
+that $F(1_U)\ne0$.
 Let $t_A=\ran(c_{A,S})$ represent a sentence theory in
 $\Split(\mathscr R)$ as above, with total negation
 $\nu:S\to S$, and let $\theta:(U,1_U)\to S$ be total in
@@ -194,15 +193,14 @@ Theorem~\ref{thm:comparison} therefore supplies a total $g:U\to U$
 with $(Fg)^*P=(Fg)^*N=0$. Since $\widehat F$ agrees with $F$ on
 $\mathscr R$, composition of inverse images gives the two equalities.
 
-If $t\vee(\widehat F\nu)^*t=1_{\widehat F S}$, inverse image along
-the total morphism $\widehat F(\theta g):FU\to\widehat F S$ would
-give
+Put $k=\widehat F(\theta g):FU\to\widehat F S$ and $r=\ran(k)$.
+The range argument in the proof of Theorem~\ref{thm:comparison},
+applied to $k$ and the two idempotents with zero inverse image, gives
 \[
- 1_{FU}
- =(\widehat F(\theta g))^*\bigl(t\vee(\widehat F\nu)^*t\bigr)
- =0\vee0=0,
+ r\bigl(t\vee(\widehat F\nu)^*t\bigr)=0_{\widehat F S}.
 \]
-contrary to $F(1_U)\ne0$.
+Since $k$ is total and $1_{FU}=F(1_U)\ne0$, its range is nonzero.
+Thus $t\vee(\widehat F\nu)^*t\ne1_{\widehat F S}$.
 If $t_A\vee\nu^*t_A=1_S$, applying $\widehat F$ and using
 preservation of joins and inverse images would give
 $t\vee(\widehat F\nu)^*t=1_{\widehat F S}$, a contradiction.

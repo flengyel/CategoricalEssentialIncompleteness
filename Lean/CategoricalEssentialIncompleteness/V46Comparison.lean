@@ -20,6 +20,57 @@ open PCategoryStruct (nearProd diag)
 
 namespace CategoricalEssentialIncompleteness.LocalConnectedness
 
+section Ranges
+
+variable {C : Type u₁} [Category.{v₁} C] [RestrictionCategory C]
+variable [HasZeroMorphisms C] [RestrictionZero C] [Ranges C]
+variable [CoprodStruct C] [CategoryTheory.HasCoproducts C] [BinaryJoins C]
+variable {X Y : C}
+
+/-- If two domains have empty inverse images along a morphism, their join is
+disjoint from its range. -/
+theorem range_inf_sup_of_empty_preimages (E : X ⟶ Y) (P N : Idem Y)
+    (hP : Idem.pull E P = ⊥) (hN : Idem.pull E N = ⊥) :
+    Ranges.range E ⊓ (P ⊔ N) = ⊥ := by
+  have killed (a : Idem Y) (ha : Idem.pull E a = ⊥) :
+      a.hom ≫ (Ranges.range E).hom = 0 := by
+    have hEa : E ≫ a.hom = 0 := by
+      rw [← Idem.pull_commute, ha, Idem.bot_hom, zero_comp]
+    have h := Ranges.agreement E a.hom 0 (by rw [hEa, comp_zero])
+    rwa [comp_zero, (Ranges.range E).comm a] at h
+  have h := Ranges.agreement (copair P.hom N.hom) (Ranges.range E).hom 0 (by
+    rw [copair_comp, killed P hP, killed N hN, comp_zero]
+    apply CategoryTheory.HasCoproducts.hom_ext <;> simp only [i0_copair, i1_copair, comp_zero])
+  apply Idem.ext
+  rw [Idem.inf_hom, (Ranges.range E).comm (P ⊔ N), Idem.bot_hom]
+  rwa [range_copair_idem, comp_zero] at h
+
+/-- The range of a total morphism with nonzero source identity is a nonzero
+domain disjoint from the join of any two domains with empty inverse images. -/
+theorem range_witness_of_empty_preimages (E : X ⟶ Y) (hE : isTotal E)
+    (hX : 𝟙 X ≠ (0 : X ⟶ X)) (P N : Idem Y)
+    (hP : Idem.pull E P = ⊥) (hN : Idem.pull E N = ⊥) :
+    Ranges.range E ≠ ⊥ ∧ Ranges.range E ⊓ (P ⊔ N) = ⊥ := by
+  refine ⟨?_, range_inf_sup_of_empty_preimages E P N hP hN⟩
+  intro hr
+  have hz : E = 0 := by
+    simpa only [hr, Idem.bot_hom, comp_zero] using (Ranges.receives E).symm
+  apply hX
+  calc 𝟙 X = rst E := hE.symm
+       _ = 0 := by rw [hz, RestrictionZero.restrict_zero]
+
+/-- A total morphism with nonzero source identity and two empty inverse
+images rules out coverage by the two domains. -/
+theorem noncoverage_of_empty_preimages (E : X ⟶ Y) (hE : isTotal E)
+    (hX : 𝟙 X ≠ (0 : X ⟶ X)) (P N : Idem Y)
+    (hP : Idem.pull E P = ⊥) (hN : Idem.pull E N = ⊥) :
+    P ⊔ N ≠ ⊤ := by
+  obtain ⟨hne, hdis⟩ := range_witness_of_empty_preimages E hE hX P N hP hN
+  intro hcover
+  exact hne (by rwa [hcover, inf_eq_left.mpr le_top] at hdis)
+
+end Ranges
+
 section Comparison
 
 variable {R : Type u₁} {A : Type u₂} [Category.{v₁} R] [Category.{v₂} A]
@@ -88,9 +139,34 @@ theorem comparison_zero_inverse_images (F : RangeFunctor R A) {U : R}
     simpa only [Idem.pull_inf, Idem.pull_bot, ← hequal, inf_idem] using hd
   exact ⟨g, hg, hzero, hequal.symm.trans hzero⟩
 
+/-- Theorem 3.1. The same total diagonal witness has two empty inverse images
+and a nonzero range disjoint from the join of the two target domains. -/
+theorem comparison_range_witness [BinaryJoins A] (F : RangeFunctor R A) {U : R}
+    (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)
+    (b : U ≅ coprod U U) (hU : F.toFunctor.map (𝟙 U) ≠ 0)
+    (P N : Idem (F.toFunctor.obj U))
+    (hPN : P ⊓ N = ⊥) (ha0 : F.mapIdem (diagonal0 τ b) ≤ P)
+    (ha1 : F.mapIdem (diagonal1 τ b) ≤ N)
+    (s : F.toFunctor.obj U ⟶ coprod (F.toFunctor.obj U) (F.toFunctor.obj U))
+    (hs0 : Idem.pull s (summand0 (F.toFunctor.obj U) (F.toFunctor.obj U)) = N)
+    (hs1 : Idem.pull s (summand1 (F.toFunctor.obj U) (F.toFunctor.obj U)) = P)
+    (ℓ : U ⟶ coprod U U)
+    (hℓ : F.toFunctor.map ℓ = s ≫ (F.comparison U U).hom) :
+    ∃ g : U ⟶ U, isTotal g ∧
+      Idem.pull (F.toFunctor.map g) P = ⊥ ∧ Idem.pull (F.toFunctor.map g) N = ⊥ ∧
+      Ranges.range (F.toFunctor.map g) ≠ ⊥ ∧
+      Ranges.range (F.toFunctor.map g) ⊓ (P ⊔ N) = ⊥ ∧ P ⊔ N ≠ ⊤ := by
+  obtain ⟨g, hg, hP, hN⟩ :=
+    comparison_zero_inverse_images F τ hτ b P N hPN ha0 ha1 s hs0 hs1 ℓ hℓ
+  have hX : 𝟙 (F.toFunctor.obj U) ≠ 0 := by simpa only [F.toFunctor.map_id] using hU
+  obtain ⟨hne, hdis⟩ :=
+    range_witness_of_empty_preimages (F.toFunctor.map g) (F.map_total g hg) hX P N hP hN
+  refine ⟨g, hg, hP, hN, hne, hdis, ?_⟩
+  exact noncoverage_of_empty_preimages (F.toFunctor.map g) (F.map_total g hg) hX P N hP hN
+
 omit [RestrictionZero R] [RestrictionCoproducts R] [RestrictionCoproducts A] in
-/-- The noncoverage conclusion of Theorem 3.1, for the same witness.
-Only preservation of this particular join is needed. -/
+/-- A direct noncoverage criterion when the given inverse image preserves
+the join of this pair. -/
 theorem comparison_noncoverage [BinaryJoins A] (F : RangeFunctor R A) {U : R}
     (g : U ⟶ U) (hg : isTotal g) (P N : Idem (F.toFunctor.obj U))
     (hP : Idem.pull (F.toFunctor.map g) P = ⊥)
@@ -109,7 +185,7 @@ theorem comparison_noncoverage [BinaryJoins A] (F : RangeFunctor R A) {U : R}
 
 /-- Corollary 3.2: complementary target separators have no lifted
 partial conditional with the reversed summand inverse images. -/
-theorem no_lifted_complementary_separator [BinaryJoins A] [TotalJoinInverse A]
+theorem no_lifted_complementary_separator [BinaryJoins A]
     (F : RangeFunctor R A) {U : R}
     (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)
     (b : U ≅ coprod U U) (hU : F.toFunctor.map (𝟙 U) ≠ 0)
@@ -122,15 +198,14 @@ theorem no_lifted_complementary_separator [BinaryJoins A] [TotalJoinInverse A]
       Idem.pull s (summand1 (F.toFunctor.obj U) (F.toFunctor.obj U)) = P ∧
       F.toFunctor.map ℓ = s ≫ (F.comparison U U).hom := by
   rintro ⟨s, ℓ, hs0, hs1, hℓ⟩
-  obtain ⟨g, hg, hP, hN⟩ :=
-    comparison_zero_inverse_images F τ hτ b P N hPN.disjoint ha0 ha1 s hs0 hs1 ℓ hℓ
-  exact comparison_noncoverage F g hg P N hP hN hU
-    (TotalJoinInverse.pull_sup _ (F.map_total g hg) P N) hPN.cover
+  obtain ⟨_, _, _, _, _, _, hnc⟩ :=
+    comparison_range_witness F τ hτ b hU P N hPN.disjoint ha0 ha1 s hs0 hs1 ℓ hℓ
+  exact hnc hPN.cover
 
 /-- Corollary 3.3: total source conditionals on complementary pairs
 imply inseparability of the source Turing diagonal pair. -/
 theorem source_inseparable_of_complementary_conditionals
-    [BinaryJoins R] [BinaryJoins A] [TotalJoinInverse A]
+    [BinaryJoins R] [BinaryJoins A]
     (F : RangeFunctor R A) {U : R}
     (τ : nearProd U U ⟶ U) (hτ : RecursionCategory.IsTuringMorphism τ)
     (b : U ≅ coprod U U) (hU : F.toFunctor.map (𝟙 U) ≠ 0)
