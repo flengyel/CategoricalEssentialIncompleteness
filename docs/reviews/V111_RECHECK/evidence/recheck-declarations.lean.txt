@@ -1,0 +1,19 @@
+import CategoricalEssentialIncompleteness.EffectiveForkRecursion
+import CategoricalEssentialIncompleteness.V46MillerCutDyadicBoxes
+import CategoricalEssentialIncompleteness.V46MillerDyadicSeparation
+import CategoricalEssentialIncompleteness.V46MillerUnanimity
+import CategoricalEssentialIncompleteness.V46SyntacticExtension
+
+open CategoricalEssentialIncompleteness.LocalConnectedness
+open CategoricalEssentialIncompleteness.V46.Miller
+
+#print axioms EffectiveFork.Recursion.rangeFunctor
+#print axioms Cut.Boxes.cylinder_image
+#print axioms Cut.Boxes.boxesOfCylinder_primrec
+#print axioms exists_apartAt
+#print axioms Unanimity.printed_unanimity
+#print axioms SyntacticExtension.map_surjective
+#print axioms SyntacticExtension.map_isTuringMorphism
+#print axioms SyntacticExtension.diagonal0_image
+#print axioms SyntacticExtension.diagonal1_image
+#print axioms SyntacticExtension.extension_arbitrary_pair_inseparable_v46

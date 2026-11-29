@@ -48,5 +48,15 @@
     "UnicodeBasic",
     "BibtexQuery",
     "MD4Lean"
-  ]
+  ],
+  "manuscript_candidate_tree": "62864d94d471882f79c3088db918705c5e41cb35",
+  "candidate_changes_to_lean_sources_or_build_inputs": [],
+  "tested_edition": "0c9ae290bbb9074a8ca31230e384ba67d1688809",
+  "tested_edition_blobs": {
+    "EffectiveForkRecursion": "2985b6eec115d2add80ec309abe155aa73cc4184",
+    "V46MillerCutDyadicBoxes": "1fc699413016a36b8568ff55fb84f22755f7ad35",
+    "V46MillerDyadicSeparation": "99bf6d3aae75352de628dfd05a0641fb3ed42232",
+    "V46MillerUnanimity": "27820c2ba789fe6646c7dc199fa6faf56dda6b29",
+    "V46SyntacticExtension": "1290846ec789e5caef0d6fcc484536442f09b871"
+  }
 }

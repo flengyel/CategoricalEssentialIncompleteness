@@ -6,6 +6,8 @@ The correspondence covers 77 numbered results, three numbered definitions, their
 
 ## Verification of this edition
 
+At manuscript commit `0c9ae290`, all five focused Lean kernel replays passed for Proposition B.8, Lemma 9.1 with the formalized pairing, and Corollary D.2. The ten declarations inspected used only `propext`, `Classical.choice`, and `Quot.sound`. [Focused kernel receipt](docs/reviews/V111_RECHECK/kernel-receipt.txt)
+
 **Proposition B.8.** The generated full subcategory inherits zero morphisms and ranges from the ambient category. Lean's `rangeFunctor` uses the inclusion as its underlying functor, proves that restriction is inherited, and checks preservation of ranges, zeros, and the binary coproduct comparison. [Range functor](Lean/CategoricalEssentialIncompleteness/EffectiveForkRecursion.lean#L167)
 
 **Lemma 9.1.** For Lean's `Nat.pair`, `cylinder_image` identifies the image of a finite binary cylinder with a finite union of closed dyadic boxes. The proof fills a square of digit positions consistent with the prescribed prefix. The box list is primitive recursive. The finite separation lemmas exhibit prefixes whose coordinate intervals are disjoint when the represented points differ. [Cylinder image](Lean/CategoricalEssentialIncompleteness/V46MillerCutDyadicBoxes.lean#L130) · [Computable box list](Lean/CategoricalEssentialIncompleteness/V46MillerCutDyadicBoxes.lean#L270) · [Finite separation](Lean/CategoricalEssentialIncompleteness/V46MillerDyadicSeparation.lean#L137)

@@ -46,7 +46,7 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "ba10731414cf8fca65fded3a164b58c5dd76ec0ec8f1ec8f14c0368075cc0417",
+      "FORMALIZATION_STATUS_V111.md": "24e40ccec10da64a84a69dae60af855d64d793ae65a1c19ad4f73b906427b1e1",
       "MANUSCRIPT_CURRENT.json": "e115a761482e798cf073faeba4c50ccf6e57bfb59e24f8b5a596d0f82eee5b5b",
       "manuscript/latex/abstract.tex": "216596a38528388a7910f26e940fc8681ebd9542b9aa3c8a6acde039a90767dd",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "d30eb63d816cdd9dfa6c94f0f0e09a65ed35ff355f6bfb6c84b26d622758c393",

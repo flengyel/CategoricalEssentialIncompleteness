@@ -1,0 +1,36 @@
+Focused Lean verification of CEI manuscript v111
+Edition 0c9ae290bbb9074a8ca31230e384ba67d1688809
+Git tree 62864d94d471882f79c3088db918705c5e41cb35
+Lean 4.35.0-rc2 (x86_64-unknown-linux-gnu), compiler commit 11acb17ec6b07a8f9e9173e6845197929540936b.
+Tested all 2705 committed project Lean source blobs, toolchain pin, Lake configuration and dependency manifest against reviewed tree 437a9610751a4159e63354a166e84b64d945b3a8. No differences. The tested edition and the reviewed tree agree on those paths. The 16 dependency worktrees match the manifest revisions.
+The three Lake build targets were EffectiveForkRecursion, V46MillerCutDyadicBoxes and V46SyntacticExtension.
+Build completed successfully (2265 jobs). Existing source linter and deprecation warnings were reported.
+
+Each invocation lake env leanchecker -v CategoricalEssentialIncompleteness.<module> exited 0:
+EffectiveForkRecursion
+V46MillerCutDyadicBoxes
+V46MillerDyadicSeparation
+V46MillerUnanimity
+V46SyntacticExtension
+
+The following ten declarations each reported exactly [propext, Classical.choice, Quot.sound]:
+CategoricalEssentialIncompleteness.LocalConnectedness.EffectiveFork.Recursion.rangeFunctor
+CategoricalEssentialIncompleteness.V46.Miller.Cut.Boxes.cylinder_image
+CategoricalEssentialIncompleteness.V46.Miller.Cut.Boxes.boxesOfCylinder_primrec
+CategoricalEssentialIncompleteness.V46.Miller.exists_apartAt
+CategoricalEssentialIncompleteness.V46.Miller.Unanimity.printed_unanimity
+CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.map_surjective
+CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.map_isTuringMorphism
+CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.diagonal0_image
+CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.diagonal1_image
+CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.extension_arbitrary_pair_inseparable_v46
+
+The Miller results use the formalization's Nat.pair and its oracle machine numbering. An application to arbitrary recursive pairing uses the external computable recoding in the manuscript correspondence. These focused checks do not constitute a full WSL2 or Comparator run.
+
+SHA-256 of the evidence files. Decompress evidence/recheck-lean-build.log.gz before checking its digest.
+83de0920fc7f06f9ae9fd3960f5af8f0f8a779c86222daaccca340855a76fba9  evidence/recheck-lean-build.log
+e56bfdd3a04c3950ef19dc680f7c36eecc12af25c31bf4f3c9a6d315a6b043f4  evidence/recheck-lean-kernel.log
+d5f7f92f1d07cbbde124bf4120f1d32d305b48981a4df7becfedae2b4ce18122  evidence/recheck-lean-kernel-extra.log
+ed676cdb5d75fb6c4bb9b2559e89661c79135ddcd2485783d0065f6a0cfb0959  evidence/recheck-lean-axioms.log
+5d7bf42234b4380a4a1bcb1fb56f87fbd4fc69f8f63bb600c83690230a25ef6d  evidence/recheck-declarations.lean.txt
+458270c9d2aaaf8897173db98b8ca069725927556ad5fef18d2f92711024f345  lean-inputs.json

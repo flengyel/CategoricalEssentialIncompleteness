@@ -1,0 +1,30 @@
+'CategoricalEssentialIncompleteness.LocalConnectedness.EffectiveFork.Recursion.rangeFunctor' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.Miller.Cut.Boxes.cylinder_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.Miller.Cut.Boxes.boxesOfCylinder_primrec' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.Miller.exists_apartAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.V46.Miller.Unanimity.printed_unanimity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.map_surjective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.map_isTuringMorphism' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.diagonal0_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.diagonal1_image' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CategoricalEssentialIncompleteness.LocalConnectedness.SyntacticExtension.extension_arbitrary_pair_inseparable_v46' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
