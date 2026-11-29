@@ -1,6 +1,6 @@
 # Sixth mathematical and writing review of manuscript v111
 
-The nine corrections from the fifth review are in the [active manuscript](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/a4a9903398da0333c08ebb604e10f059c9ee395b/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf). This review identified eight further edits. The principal issue is the scope of the last assertion of Theorem 5.3. Its proof uses a point of the theorem object of each extension. The preceding hypothesis on a logical theorem provides that point. The author should retain that hypothesis in reading and citing the assertion. In Lemma 6.8 the proposed revision gives the witnesses establishing that the tree predicate is $\Sigma_1$. In Theorem 8.6 the revised argument dispenses with an application of first-order completeness.
+The nine corrections from the fifth review are in the [manuscript reviewed here](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/a4a9903398da0333c08ebb604e10f059c9ee395b/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf). This review identified eight further edits. The principal issue is the scope of the last assertion of Theorem 5.3. Its proof uses a point of the theorem object of each extension. The preceding hypothesis on a logical theorem provides that point. The author should retain that hypothesis in reading and citing the assertion. In Lemma 6.8 the proposed revision gives the witnesses establishing that the tree predicate is $\Sigma_1$. In Theorem 8.6 the revised argument dispenses with an application of first-order completeness.
 
 The mathematical readers reconstructed all 79 numbered proofs under their stated hypotheses. They identified no false numbered conclusion under the readings specified below. The [proof index](proof-index.md) gives the printed number, page, source and individual referee calculation for every proof and lists the three numbered definitions separately. The [outline](outline.md) follows the manuscript in reading order. These findings establish neither publication readiness nor completion of the Lean verification.
 
@@ -8,9 +8,11 @@ The mathematical readers reconstructed all 79 numbered proofs under their stated
 
 Manuscript commit `a4a9903398da0333c08ebb604e10f059c9ee395b` incorporates all nine fifth-round corrections, including the composition of generated direct images, the distinctions between fullness and faithfulness and between disjointness and pullback stability, and the uniform semidecision of lists. Independent builds from the active sources and the source archive reproduced the same 109-page PDF as the preceding trial. All seven abstract representations agree. The 26 Lean targets and two other GitHub source targets in Appendix E match the baseline, including its two intentional citations to registered v3. The author-side candidate metadata selects the fixed edition branch `cei-manuscript-v111-language5-20261129`. [Fifth review](../V111_MATHEMATICAL_LANGUAGE_FIFTH/README.md) · [Applied galley](../V111_MATHEMATICAL_LANGUAGE_FIFTH/galley.json) · [Candidate correspondence](../../CODEX_MANUSCRIPT_V111_HANDOFF.md)
 
+The author approved all eight sixth-round corrections. The subsequent edition incorporates those exact changes together with a revision of Section 1. The isolated trial below compares the eight edits with the manuscript that the referees read. [Updated manuscript](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section1-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) · [Build from the complete revised source](../V111_SECTION_1/galley.json)
+
 ## New findings on the active edition
 
-The edits in this table are in the separate [tested patch](suggested-edits.patch). The active edition contains the preceding round's corrections. The pages refer to the active edition.
+The edits in this table are in the separate [tested patch](suggested-edits.patch). The pages in the table refer to the reviewed edition at `a4a99033`.
 
 | Passage | Finding and tested correction |
 | --- | --- |
@@ -41,7 +43,7 @@ The general construction of initial algebras from lists and the converse from th
 
 ## Trial and referee reports
 
-The trial has 109 pages. Its change to the text of Theorem 5.3 makes the scope of $\lambda$ explicit. The other 81 numbered statement and definition bodies match the active source byte for byte. All 172 labels retain their numbers and pages. All 89 bookmarks, 47 cited bibliography entries, 797 internal links and 72 external links are present. The final build has no undefined references, citation warnings or overfull boxes. One underfull line in the bibliography is present in both editions. The patch reconstructs the compiled sources. [Source and build comparison](trial-check.json) · [Independent mathematical check](trial-math.md) · [Writing and galley check](trial-writing.md)
+The trial has 109 pages. Its change to the text of Theorem 5.3 makes the scope of $\lambda$ explicit. The other 81 numbered statement and definition bodies match the reviewed source byte for byte. All 172 labels retain their numbers and pages. All 89 bookmarks, 47 cited bibliography entries, 797 internal links and 72 external links are present. The final build has no undefined references, citation warnings or overfull boxes. One underfull line in the bibliography is present in both editions. The patch reconstructs the compiled sources. [Source and build comparison](trial-check.json) · [Independent mathematical check](trial-math.md) · [Writing and galley check](trial-writing.md)
 
 | Referee | Independent filing | Challenges | Dispositions | Replies |
 | --- | --- | --- | --- | --- |

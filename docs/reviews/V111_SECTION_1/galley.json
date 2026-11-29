@@ -1,0 +1,989 @@
+{
+  "pdf": "b854d9cd00b0408273e73bbb4947ccf9201e967733e1a49f22ce01da81beec40",
+  "archive": "9ef8f0a861f29ba983013ba7231f8442994e2bd61f9ad4a9d273906b1dabbe99",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 173,
+  "labels_added": [
+    "subsec:intro-generated"
+  ],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "cor:separator": [
+      14,
+      15
+    ],
+    "subsec:di-paola-heller-diagonal": [
+      15,
+      16
+    ],
+    "cor:domain-incompleteness": [
+      18,
+      19
+    ],
+    "thm:translation-galois": [
+      20,
+      21
+    ],
+    "prop:deduction-comparison": [
+      21,
+      22
+    ],
+    "thm:free-first-order-adjunction": [
+      23,
+      24
+    ],
+    "prop:finite-support-consistency": [
+      25,
+      26
+    ],
+    "lem:partial-slice-turing": [
+      26,
+      27
+    ],
+    "thm:theory-extension": [
+      27,
+      28
+    ],
+    "subsec:essential-incompleteness-slice": [
+      28,
+      29
+    ],
+    "sec:syntactic": [
+      30,
+      31
+    ],
+    "lem:arithmetized-evaluation": [
+      31,
+      32
+    ],
+    "eq:arithmetized-universal": [
+      31,
+      32
+    ],
+    "eq:arithmetized-specialization": [
+      31,
+      32
+    ],
+    "eq:composition": [
+      31,
+      32
+    ],
+    "eq:domain-order": [
+      32,
+      33
+    ],
+    "subsec:syntactic-total-splitting": [
+      33,
+      34
+    ],
+    "eq:syntactic-support": [
+      33,
+      34
+    ],
+    "eq:syntactic-totality": [
+      33,
+      34
+    ],
+    "lem:syntactic-total-category": [
+      34,
+      35
+    ],
+    "sec:st-parameterized-syntax": [
+      36,
+      37
+    ],
+    "prop:st-list-initiality": [
+      38,
+      39
+    ],
+    "subsec:syntactic-theories": [
+      40,
+      41
+    ],
+    "eq:syntactic-derivation-domain": [
+      41,
+      42
+    ],
+    "lem:switch": [
+      43,
+      44
+    ],
+    "prop:model-total-regular": [
+      44,
+      45
+    ],
+    "lem:semantic-substitution": [
+      45,
+      46
+    ],
+    "eq:semantic-substitution": [
+      45,
+      46
+    ],
+    "eq:ultrapower-predicate-comparison": [
+      47,
+      48
+    ],
+    "sec:arithmetic": [
+      48,
+      49
+    ],
+    "subsec:arithmetic-internal-comparison": [
+      48,
+      49
+    ],
+    "lem:arithmetic-diagonal-representation": [
+      49,
+      50
+    ],
+    "thm:arithmetic-internal-comparison": [
+      50,
+      51
+    ],
+    "subsec:indexed-arithmetic-theories": [
+      51,
+      52
+    ],
+    "thm:uniform-independent-sentences": [
+      55,
+      56
+    ],
+    "prop:numerical-structure": [
+      56,
+      57
+    ],
+    "par:numerical-parameterized-lists": [
+      59,
+      60
+    ],
+    "prop:arithmetic-theory-realization": [
+      59,
+      60
+    ],
+    "eq:arithmetic-domain-inclusions": [
+      62,
+      63
+    ],
+    "lem:arithmetic-signed-theory": [
+      63,
+      64
+    ],
+    "sec:miller": [
+      64,
+      65
+    ],
+    "subsec:miller-field-theory": [
+      68,
+      69
+    ],
+    "eq:miller-theory": [
+      70,
+      71
+    ],
+    "cor:miller-associated-categories": [
+      71,
+      72
+    ],
+    "cor:cosheaf-essential-incompleteness": [
+      78,
+      79
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    83,
+    84
+  ],
+  "baseline": "57712881a61488ae9e6205d2d706e61ffe06e04e",
+  "internal_links": 796,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 42,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "galley_relative_to_published": {
+    "previous_pdf_sha256": "82dbb3cfbcc9d888df757b39cde8198dc59096ba2332215837922cd771d4c5ad",
+    "previous_pages": 109,
+    "identical_label_numbers": 172,
+    "added_labels": {
+      "subsec:intro-generated": [
+        "1.1",
+        5
+      ]
+    },
+    "changed_label_pages": {
+      "cor:separator": [
+        14,
+        15
+      ],
+      "subsec:di-paola-heller-diagonal": [
+        15,
+        16
+      ],
+      "cor:domain-incompleteness": [
+        18,
+        19
+      ],
+      "thm:translation-galois": [
+        20,
+        21
+      ],
+      "prop:deduction-comparison": [
+        21,
+        22
+      ],
+      "thm:free-first-order-adjunction": [
+        23,
+        24
+      ],
+      "prop:finite-support-consistency": [
+        25,
+        26
+      ],
+      "lem:partial-slice-turing": [
+        26,
+        27
+      ],
+      "thm:theory-extension": [
+        27,
+        28
+      ],
+      "subsec:essential-incompleteness-slice": [
+        28,
+        29
+      ],
+      "sec:syntactic": [
+        30,
+        31
+      ],
+      "lem:arithmetized-evaluation": [
+        31,
+        32
+      ],
+      "eq:arithmetized-universal": [
+        31,
+        32
+      ],
+      "eq:arithmetized-specialization": [
+        31,
+        32
+      ],
+      "eq:composition": [
+        31,
+        32
+      ],
+      "eq:domain-order": [
+        32,
+        33
+      ],
+      "subsec:syntactic-total-splitting": [
+        33,
+        34
+      ],
+      "eq:syntactic-support": [
+        33,
+        34
+      ],
+      "eq:syntactic-totality": [
+        33,
+        34
+      ],
+      "lem:syntactic-total-category": [
+        34,
+        35
+      ],
+      "sec:st-parameterized-syntax": [
+        36,
+        37
+      ],
+      "prop:st-list-initiality": [
+        38,
+        39
+      ],
+      "subsec:syntactic-theories": [
+        40,
+        41
+      ],
+      "eq:syntactic-derivation-domain": [
+        41,
+        42
+      ],
+      "lem:switch": [
+        43,
+        44
+      ],
+      "prop:model-total-regular": [
+        44,
+        45
+      ],
+      "lem:semantic-substitution": [
+        45,
+        46
+      ],
+      "eq:semantic-substitution": [
+        45,
+        46
+      ],
+      "eq:ultrapower-predicate-comparison": [
+        47,
+        48
+      ],
+      "sec:arithmetic": [
+        48,
+        49
+      ],
+      "subsec:arithmetic-internal-comparison": [
+        48,
+        49
+      ],
+      "lem:arithmetic-diagonal-representation": [
+        49,
+        50
+      ],
+      "thm:arithmetic-internal-comparison": [
+        50,
+        51
+      ],
+      "subsec:indexed-arithmetic-theories": [
+        51,
+        52
+      ],
+      "thm:uniform-independent-sentences": [
+        55,
+        56
+      ],
+      "prop:numerical-structure": [
+        56,
+        57
+      ],
+      "par:numerical-parameterized-lists": [
+        59,
+        60
+      ],
+      "prop:arithmetic-theory-realization": [
+        59,
+        60
+      ],
+      "eq:arithmetic-domain-inclusions": [
+        62,
+        63
+      ],
+      "lem:arithmetic-signed-theory": [
+        63,
+        64
+      ],
+      "sec:miller": [
+        64,
+        65
+      ],
+      "subsec:miller-field-theory": [
+        68,
+        69
+      ],
+      "eq:miller-theory": [
+        70,
+        71
+      ],
+      "cor:miller-associated-categories": [
+        71,
+        72
+      ],
+      "cor:cosheaf-essential-incompleteness": [
+        78,
+        79
+      ]
+    },
+    "visually_changed_pages": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      83,
+      84
+    ],
+    "new_pages": [],
+    "removed_pages": [],
+    "citations_added": [],
+    "citations_removed": [],
+    "bookmark_counts": [
+      89,
+      89
+    ]
+  },
+  "galley_relative_to_sixth_trial": {
+    "previous_pdf_sha256": "3eb9668ce9bcd1745c2568d6f042edee882e09db22ceafced8e39fa8d992069a",
+    "previous_pages": 109,
+    "identical_label_numbers": 172,
+    "added_labels": {
+      "subsec:intro-generated": [
+        "1.1",
+        5
+      ]
+    },
+    "changed_label_pages": {
+      "cor:separator": [
+        14,
+        15
+      ],
+      "subsec:di-paola-heller-diagonal": [
+        15,
+        16
+      ],
+      "cor:domain-incompleteness": [
+        18,
+        19
+      ],
+      "thm:translation-galois": [
+        20,
+        21
+      ],
+      "prop:deduction-comparison": [
+        21,
+        22
+      ],
+      "thm:free-first-order-adjunction": [
+        23,
+        24
+      ],
+      "prop:finite-support-consistency": [
+        25,
+        26
+      ],
+      "lem:partial-slice-turing": [
+        26,
+        27
+      ],
+      "thm:theory-extension": [
+        27,
+        28
+      ],
+      "subsec:essential-incompleteness-slice": [
+        28,
+        29
+      ],
+      "sec:syntactic": [
+        30,
+        31
+      ],
+      "lem:arithmetized-evaluation": [
+        31,
+        32
+      ],
+      "eq:arithmetized-universal": [
+        31,
+        32
+      ],
+      "eq:arithmetized-specialization": [
+        31,
+        32
+      ],
+      "eq:composition": [
+        31,
+        32
+      ],
+      "eq:domain-order": [
+        32,
+        33
+      ],
+      "subsec:syntactic-total-splitting": [
+        33,
+        34
+      ],
+      "eq:syntactic-support": [
+        33,
+        34
+      ],
+      "eq:syntactic-totality": [
+        33,
+        34
+      ],
+      "lem:syntactic-total-category": [
+        34,
+        35
+      ],
+      "sec:st-parameterized-syntax": [
+        36,
+        37
+      ],
+      "prop:st-list-initiality": [
+        38,
+        39
+      ],
+      "subsec:syntactic-theories": [
+        40,
+        41
+      ],
+      "eq:syntactic-derivation-domain": [
+        41,
+        42
+      ],
+      "lem:switch": [
+        43,
+        44
+      ],
+      "prop:model-total-regular": [
+        44,
+        45
+      ],
+      "lem:semantic-substitution": [
+        45,
+        46
+      ],
+      "eq:semantic-substitution": [
+        45,
+        46
+      ],
+      "eq:ultrapower-predicate-comparison": [
+        47,
+        48
+      ],
+      "sec:arithmetic": [
+        48,
+        49
+      ],
+      "subsec:arithmetic-internal-comparison": [
+        48,
+        49
+      ],
+      "lem:arithmetic-diagonal-representation": [
+        49,
+        50
+      ],
+      "thm:arithmetic-internal-comparison": [
+        50,
+        51
+      ],
+      "subsec:indexed-arithmetic-theories": [
+        51,
+        52
+      ],
+      "thm:uniform-independent-sentences": [
+        55,
+        56
+      ],
+      "prop:numerical-structure": [
+        56,
+        57
+      ],
+      "par:numerical-parameterized-lists": [
+        59,
+        60
+      ],
+      "prop:arithmetic-theory-realization": [
+        59,
+        60
+      ],
+      "eq:arithmetic-domain-inclusions": [
+        62,
+        63
+      ],
+      "lem:arithmetic-signed-theory": [
+        63,
+        64
+      ],
+      "sec:miller": [
+        64,
+        65
+      ],
+      "subsec:miller-field-theory": [
+        68,
+        69
+      ],
+      "eq:miller-theory": [
+        70,
+        71
+      ],
+      "cor:miller-associated-categories": [
+        71,
+        72
+      ],
+      "cor:cosheaf-essential-incompleteness": [
+        78,
+        79
+      ]
+    },
+    "visually_changed_pages": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79
+    ],
+    "new_pages": [],
+    "removed_pages": [],
+    "citations_added": [],
+    "citations_removed": [],
+    "bookmark_counts": [
+      89,
+      89
+    ]
+  },
+  "published_source_comparison": {
+    "tex_files": 26,
+    "changed_files": [
+      "appendices/a-syntax-and-theories.tex",
+      "sections/01-introduction.tex",
+      "sections/03b-internal-adjunctions.tex",
+      "sections/04-theory-extensions.tex",
+      "sections/05a-internal-syntax.tex",
+      "sections/08a-uniform-theories.tex",
+      "sections/08b-uniform-independent-sentences.tex"
+    ],
+    "baseline_named_statements": 82,
+    "draft_named_statements": 82,
+    "identical_statement_bodies": 81,
+    "statement_body_changes": {
+      "thm:associated-incompleteness": "--- \n+++ \n@@ -20,7 +20,8 @@\n  \\widetilde\\delta_u\\text{ has no total extension in }\\mathscr C[U].\n \\end{aligned}\n \\]\n-If a consistent theory $t:T\\hookrightarrow S$ admits a total reduction\n+Under this hypothesis on $\\lambda$, if a consistent theory\n+$t:T\\hookrightarrow S$ admits a total reduction\n of an inseparable pair to the theorem and refutation subobjects of $t$, every\n consistent extension $u\\geq t$ has an essentially incomplete theory\n $\\widetilde u$ in its associated category. For each such extension $u$,"
+    },
+    "statements_removed": [],
+    "statements_added": [],
+    "source_ref_delta": {
+      "removed": {
+        "app:first-order-syntax": 1,
+        "sec:cosheaves": 1,
+        "thm:free-first-order-adjunction": 1,
+        "sec:theory-extensions": 1,
+        "prop:standard-code-soundness": 1
+      },
+      "added": {
+        "prop:finite-support-consistency": 1,
+        "subsec:arithmetic-internal-comparison": 1,
+        "subsec:intro-generated": 1,
+        "prop:fork-first-order-conservative": 1
+      }
+    },
+    "source_cite_delta": {
+      "removed": {},
+      "added": {}
+    }
+  },
+  "sixth_trial_source_comparison": {
+    "tex_files": 26,
+    "changed_files": [
+      "sections/01-introduction.tex"
+    ],
+    "baseline_named_statements": 82,
+    "draft_named_statements": 82,
+    "identical_statement_bodies": 82,
+    "statement_body_changes": {},
+    "statements_removed": [],
+    "statements_added": [],
+    "source_ref_delta": {
+      "removed": {
+        "app:first-order-syntax": 1,
+        "sec:cosheaves": 1,
+        "thm:free-first-order-adjunction": 1,
+        "sec:theory-extensions": 1
+      },
+      "added": {
+        "prop:finite-support-consistency": 1,
+        "subsec:intro-generated": 1,
+        "prop:fork-first-order-conservative": 1
+      }
+    },
+    "source_cite_delta": {
+      "removed": {},
+      "added": {}
+    }
+  },
+  "source_archive_reproduced": true,
+  "identical_named_statement_environments": 81,
+  "abstract_comparison": {
+    "fields": [
+      "TeX",
+      "source ZIP",
+      "printed abstract",
+      "README",
+      "arXiv",
+      "Palomar abstract",
+      "YAML description"
+    ],
+    "words": 205,
+    "normalized_sha256": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8"
+  },
+  "printed_pages": {
+    "Theorem 4.7": 24,
+    "initiality": 24,
+    "Theorem 4.7 end of proof": 25,
+    "Corollary 4.8": 25,
+    "Boolean assignment": 25,
+    "Lemma 8.9": 64,
+    "Lemma 6.8": 41,
+    "Proposition 10.2": 76,
+    "Proposition D.3": 102,
+    "Corollary 4.8 end of proof": 26,
+    "Table 1": 8
+  },
+  "appendix_E": {
+    "pages": [
+      103,
+      107
+    ],
+    "GitHub_links": {
+      "Lean": 26,
+      "correspondence": 2
+    },
+    "registry_citation_pages": {
+      "https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000009&version=3": [
+        104,
+        105
+      ]
+    }
+  },
+  "final_introduction_sha256": "c6fa2d4b57a77a970e3f04c9d5b94a6364d8a4ad1808b87242b12ee2311ad21f",
+  "visual_inspection": {
+    "introduction_pages": [
+      5,
+      11
+    ],
+    "table_page": 8,
+    "observed": "Section 1 and Table 1 render within the text margins. Table 1 is intact on p. 8. The displayed signed inequalities, section headings, and citations remain legible."
+  }
+}

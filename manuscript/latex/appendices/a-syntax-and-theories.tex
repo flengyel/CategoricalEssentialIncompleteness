@@ -164,15 +164,17 @@ path by $(\List b)(v)$ prefixes the result by $v$. This holds for one
 edge by its formula and hence along the path by iteration.
 Consequently $e_B:T\to B$ preserves the rule operations.
 
-To prove uniqueness, expand a list of paths in $T$ by a fold in
-premise order. The accumulator ranges over all paths with source
-$[]$, with target map to $\List F$, and starts at the identity of $[]$.
-Given the accumulated path $p:[]\to s$ and the next path $u:[]\to[f]$,
-follow $p$ by $u$ prefixed by $s$, obtaining a path to $s[f]$.
+To prove uniqueness, let $Z$ be the pullback of the source morphism
+of the path category along $[]:1\to\List F$. Its target morphism
+$Z\to\List F$ sends each path from $[]$ to its target list.
+Define $E:\List T\to Z$ by list recursion in premise order.
+Set $E([])=1_{[]}$.
+If $E(w):[]\to s$ and $u:[]\to[f]$, define $E(w[u]):[]\to s[f]$
+by following $E(w)$ with $u$ prefixed by $s$.
 This recursion by right append is list recursion after reversal.
-After one rule step, the expansion is the
-old expansion followed by that edge, by the definition of the operation
-on $T$. Hence after acting along $t$ from the empty list, the
+If an edge $e$ acts on $w$ to give $w'$, then $E(w')=eE(w)$
+by the definition of the rule operation on $T$.
+Hence after acting along $t$ from the empty list, the
 expansion is $t$. Expanding the resulting singleton gives
 $e_T(t)=t$. If $h:T\to B$ is an algebra morphism, then $\List h$
 commutes with each rule step and hence with evaluation on paths.
@@ -201,11 +203,13 @@ families of atoms and $I:F^2\to F$ for implication. The syntax
 algebra is an isomorphism by Lambek's lemma, so its constructors
 are monic with disjoint images. Encode the empty list by $*$ and a
 list with head $x$ and tail encoded by $v$ by $I(\ell(x),v)$.
-A formula fold $F\to(1+A)\times\Two$ recognizes these encodings.
-Its first component tags $\ell(x)$ by $x$ and takes the value in
-the first summand on every other constructor. Its second component
-is true on $*$ and on $I(u,v)$ when $u$ has a letter tag and $v$
-has second component true. It is false in all other cases.
+A formula fold $(\alpha,\beta):F\to(1+A)\times\Two$ recognizes these encodings.
+Write $i_0:1\to1+A$ and $i_1:A\to1+A$ for the coproduct injections.
+Then $\alpha\ell=i_1$ and $\alpha\circ *=i_0$. On each remaining summand
+in the constructor decomposition, $\alpha$ factors through $i_0$.
+The component $\beta$ is true on $*$ and on
+$I(u,v)$ when $\alpha(u)$ lies in the second summand and $\beta(v)$
+is true. It is false in all other cases.
 By the disjoint constructor decomposition, this true fiber is the
 coproduct of the image of $*$ and the formulas $I(\ell(x),v)$
 with $v$ in the true fiber. Writing $\List A$ for the fiber gives

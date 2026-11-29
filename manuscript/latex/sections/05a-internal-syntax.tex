@@ -643,13 +643,19 @@ derivations. Each
 $d_j$ is smaller than the displayed code. Primitive recursion therefore
 lists the rule applications by processing the premise derivations in
 order and then recording the final rule application.
-Define $P(d)$ to hold when $d$ is a tree code and, at each node of
-arity $n$ and label $r$, $C_n(r)$ holds and program $u_n$ on $r$
-returns the tuple of conclusions of the premise derivations in that order. Program $v_n$ on $r$
-returns the node conclusion.
-At a nullary node the premise test is $G_{u_0}(r,0)$.
-Lemma~\ref{lem:st-finite-sigma1} collects the computation witnesses
-for these tests into a $\Sigma_1$ formula for $P$.
+Let $P(d)$ assert that $d$ is a tree code and that there exists a
+sequence assigning one conclusion code to each node in this traversal.
+At a node of arity $n$ and label $r$, let $z$ be its assigned code and
+let $z_1,\ldots,z_n$ be the codes assigned to its premise derivations
+in order. Require
+\[
+ C_n(r)\land G_{v_n}(r,z)\land
+        G_{u_n}(r,\operatorname{tuple}_n(z_1,\ldots,z_n)).
+\]
+At a nullary node the premise tuple is $0$. The last entry of the sequence
+is the conclusion code assigned to the root.
+Lemma~\ref{lem:st-finite-sigma1} collects the membership and computation
+witnesses for these tests into a $\Sigma_1$ formula for $P$.
 
 For a tree $d$ with root label $r$ of arity $n$,
 put $C(d,z)\equiv P(d)\land G_{v_n}(r,z)$, using the finite

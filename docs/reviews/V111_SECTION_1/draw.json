@@ -1,0 +1,9 @@
+{
+  "question": 3,
+  "initial_sha256": {
+    "m": "5c4b49e447ecd7e0aa86de27c387a2eb58bdaf8d5968f615c3dfbb021909568a",
+    "n": "ec5024284cef4a8d0e000ded9047f9309b5e8dc08c0d136d2de6444dd3883824",
+    "w": "7568d8787dfab6ccabe7c9c03b65ab10937fd8e781ad1893ae85ee6c32d50206"
+  },
+  "timestamp": "2026-11-29T22:19:16.376035+00:00"
+}

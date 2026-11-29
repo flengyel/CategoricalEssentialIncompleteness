@@ -1,0 +1,7 @@
+# N — replies and vote
+
+**To M's dispositions.** Accepted. A hypothetical identity join in the source would map to the identity in the target because the split extension preserves joins and inverse images. The contrapositive suffices. Its faithfulness and reflection of consistency are irrelevant; disjointness in the interpreted target is assumed. For varying axioms, the regular-locos result supplies lists for objects living in the parameter slice itself. The path construction uses its actual rule object (nullary summand L_P+A), even when A is not constant over P. Section 1.3 should say where the initial algebra comes from without adding a second hypothesis.
+
+**To W's dispositions.** Accepted. The diagonal is self-application of program x to x. A recursive separator on ordinary numbers gives an index for a partial source morphism; the standard graph of that index implements the total tagging conditional. In Jan, a decidable consistent extension, even an incomplete one, would have a recursive set of indices n for which it proves Aₙ, separating B,C. Conversely a recursive separator chooses a decidable complete extension. The comparison concerns only the common recursive-separation criterion.
+
+**Final vote.** No substantive change is required to a conclusion of the introduction. I recommend the four initial clarifications with the internal atom-indexing revision recorded in n-dispositions.md. I accept the proof-scope clarifications identified in the reciprocal exchange. This vote concerns Section 1 and the dependencies checked in the initial report.

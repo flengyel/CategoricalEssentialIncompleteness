@@ -1,0 +1,13 @@
+{
+  "report_base": "57712881a61488ae9e6205d2d706e61ffe06e04e",
+  "sixth_review_pdf_sha256": "3eb9668ce9bcd1745c2568d6f042edee882e09db22ceafced8e39fa8d992069a",
+  "sixth_review_patch_sha256": "807d2737363f42d06886034ac9757eed6ea1c8ca1fb224b8559806d0f052f2eb",
+  "hunks": 8,
+  "source_matches": 26,
+  "prior_trial_named_statement_bodies_identical": 81,
+  "prior_trial_changed_statement": [
+    "thm:associated-incompleteness"
+  ],
+  "labels_and_pages_match_prior_edition": true,
+  "new_intro_review_snapshot_digest": "7eb3f65275b836f2306ccd97c40a3ba95dc5c49d0bdb94508c09c0e74f7b34ce"
+}

@@ -48,9 +48,12 @@ $\Gamma\dashv J$.
 Axiom introduction gives $A\leq\operatorname{Gen}(A)$, and
 leastness of $C(A)$ gives monotonicity. The deductively closed subobject
 $C(A)$ contains $j_!\operatorname{Gen}(A)$, whence
-$C(\operatorname{Gen}(A))\leq C(A)$. Pullback along $j$ and
-extensivity prove idempotence. For a theory $T$, monotonicity and $\operatorname{Gen}(T)=T$ give
-$\operatorname{Gen}(A)\leq T$ if $A\leq T$. Extensivity gives the converse. If $k:(a:A\to S)\to(b:B\to S)$ lies over $S$, then $a=bk$,
+$C(\operatorname{Gen}(A))\leq C(A)$. Pullback along $j$ gives
+$\operatorname{Gen}(\operatorname{Gen}(A))\leq\operatorname{Gen}(A)$,
+and axiom introduction gives the reverse inequality. For a theory $T$, monotonicity gives
+$\operatorname{Gen}(A)\leq\operatorname{Gen}(T)=T$ if $A\leq T$.
+The converse follows from $A\leq\operatorname{Gen}(A)$.
+If $k:(a:A\to S)\to(b:B\to S)$ lies over $S$, then $a=bk$,
 so $\im a\leq\im b$. Applying generation gives $\Gamma(k)$.
 A morphism in $\mathcal D/S$ from $a$ to $J(T)$ exists uniquely
 exactly when $\im a\leq T$.
@@ -507,9 +510,14 @@ A theory morphism $\sigma:(P_X,T_{a,b})\to(P,T)$ restricts to
 $f=\sigma_S\theta_X$. The extension satisfies $\widehat f_S\theta_X=f$,
 and uniqueness gives
 $\widehat{\sigma_S\theta_X}=\sigma$. These equations make $\sigma\mapsto\sigma_S\theta_X$
-and $f\mapsto\widehat f$ mutually inverse. For a morphism of pairs $k$ with underlying
-morphism $X'\to X$ and a theory translation $\rho:(P,T)\to(Q,U)$,
-both sides of
+and $f\mapsto\widehat f$ mutually inverse. For a morphism of pairs
+$k:(X',a',b')\to(X,a,b)$, the signed axioms give
+\[
+ a'\leq k^*a\leq(\theta_X k)^*T_{a,b},\qquad
+ b'\leq k^*b\leq(\theta_X k)^*(\nu_X^*T_{a,b}).
+\]
+Thus the extension of $\theta_X k$ is a theory morphism.
+For a theory translation $\rho:(P,T)\to(Q,U)$, both sides of
 \[
  \widehat{\rho_S f k}=\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k)
 \]

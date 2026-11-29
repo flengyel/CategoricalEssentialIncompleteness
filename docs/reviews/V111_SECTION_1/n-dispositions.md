@@ -1,0 +1,3 @@
+# N — dispositions of challenges received
+
+**M and W on the atom indices in N1.** Accepted. Writing Pₙ for n∈ℕ can be read as specifying externally only the standard names, which would understate the internal construction used by Lemma 8.9. The recommended description is “the first-order language with equality whose only nonlogical symbols are the propositional atoms indexed by the numerical object.” In the total category B_PA any generalized x:Z→ω gives the atom θ±x:Z→S±. Under a nonstandard interpretation the numerical object also has nonstandard elements. The positive and negative axiom morphisms remain the respective restrictions of θ± and ν±θ± to the split diagonal domains. Both readers and the coordinator received this correction.
