@@ -1,0 +1,20 @@
+{
+  "base": "587f8e17c9e6cbf55ad4ff7aae27e8669ffec37c",
+  "manifest_sha256": "1fcd46dbcc9a49ee8a4e75124b15ecf15392c14d929265ae14504ee63b69c407",
+  "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "method": "1 + secrets.randbelow(12), once after receipt of all three independent initial reports",
+  "question": 10
+}

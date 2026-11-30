@@ -188,6 +188,8 @@ Equivalently, $\widetilde S_T\cong i^*\widetilde S_U$ and
 $\widetilde t\leq i^*\widetilde u$.
 \end{theorem}
 \begin{proof}
+The adjunctions hold for every monomorphism $i:T\hookrightarrow U$ in
+a category with pullbacks.
 Postcomposition sends $p:X\to T$ to $ip:X\to U$ and retains each
 span. Monicity of $i$ makes commutation over $U$ equivalent to
 commutation over $T$ for spans between such objects. This proves full
@@ -314,6 +316,9 @@ $a\leq\theta^*t$ and $b\leq\theta^*(\nu^*t)$. For every consistent
 extension $u\geq t$, the theory $\widetilde u$ is essentially incomplete
 in $\mathscr C[U]$ and $\widetilde\delta_u$ has no total extension there.
 \end{theorem}
+A point of $U$ suffices for both displayed equivalences.
+For the last assertion, each inclusion $i:T\hookrightarrow U$ carries
+a point $\lambda_T:1\to T$ to the point $i\lambda_T:1\to U$.
 \begin{proof}
 On total morphisms $B_U$ is the change of base
 $B:\mathcal D\to\mathcal D/U$ along $!_U:U\to1$, with
@@ -382,8 +387,9 @@ In the numerical recursion category $\mathrm{Rec}$ of partial recursive
 functions (Section~\ref{subsec:numerical-realization}), let $\omega$ be
 the numerical object with carrier $\N$. For an infinite computably enumerable
 subset $A$ of $\N$, let $e_A:\omega\rightharpoonup\omega$ be the partial
-identity on $A$. We construct an isomorphism from $(\omega,1_{\omega})$
-to $(\omega,e_A)$ in $\Split(\mathrm{Rec})$. Fix a program that halts on $x$ exactly when $x\in A$. Encode an input and a stage by a recursive
+identity on $A$. We construct an isomorphism from $X=(\omega,1_{\omega})$
+to $X_A=(\omega,e_A)$ in $\Split(\mathrm{Rec})$. Fix a program that halts
+on $x$ exactly when $x\in A$. Encode an input and a stage by a recursive
 pairing and put
 \[
  D=\{\langle x,s\rangle:\text{the program first halts on $x$ at stage $s$}\}.
@@ -399,8 +405,11 @@ As partial functions on $\N$ these maps satisfy
 \[
      r e=1_{\N},\qquad e r=\bar r .
 \]
-These equations make $e$ and $r$ inverse total morphisms between the
-two split objects. Postcomposition with these
-morphisms identifies the slices over the two objects and hence their
-categories of partial maps.
+These equations make $e:X\to X_A$ and $r:X_A\to X$ inverse total
+morphisms. Postcomposition with $r$ identifies the slices over $X_A$
+and $X$ and hence their categories of partial maps. The partial identity
+$e_A$ represents the inclusion $j:X_A\hookrightarrow X$. If $A$ is
+proper, the argument of Theorem~\ref{thm:theory-extension} shows that
+the identity family over $X$ lies outside the essential image of
+postcomposition with $j$.
 

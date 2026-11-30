@@ -1,0 +1,10 @@
+# Independent check of Lemma 6.8, question 10
+
+**Verdict.** Yes. The inference codes give a $\Sigma_1$ carrier, and every algebra over $F$ admits exactly one fold with the stated constructor equations.
+
+Frozen base `587f8e17c9e6cbf55ad4ff7aae27e8669ffec37c`
+Frozen digest `1fcd46dbcc9a49ee8a4e75124b15ecf15392c14d929265ae14504ee63b69c407`
+
+Use the predicate presentations of §6 and the summands $R_n\times_{F^n} B^n$ of Appendix A. The fixed pairing dominates both coordinates, so each child has code strictly below its parent. Tree shape and postorder traversal are primitive recursive. At a nullary node the payload for children must be the empty tuple $0$. A certificate for $P(d)$ assigns each node a conclusion and witnesses that its label lies in $R_n$, that $q_n$ returns this conclusion, and that $p_n$ returns the ordered tuple of the children’s conclusions. One coded list holds all these witnesses. Its verification is primitive recursive, so $P$ is $\Sigma_1$. Requiring the root value to be $z$ gives a $\Sigma_1$ conclusion graph. Determinism of the program for $q_n$ gives functionality independently of the chosen certificate.
+
+For an algebra $\alpha$ on $b:B\to F$, augment a certificate by a value in $B$ at each node and a witness for the graph of $\alpha_n$ at its label and ordered child values. The resulting root-value relation is again $\Sigma_1$. Induction in $T$ along the traversal constructs these values and proves that each lies over its assigned conclusion. Indeed, the child values then satisfy precisely the pullback condition for $\alpha_n$, whose totality and slice equation supply the next value and its conclusion. This includes nullary rules. Functionality of $\alpha_n$ gives unique values by the same induction. Restricting and adjoining these records at the root proves the constructor equation. Any competing algebra morphism satisfies that equation, so induction on child codes proves equality on $P$ in $T$. This proves initiality with no decidability assumption on rule membership.

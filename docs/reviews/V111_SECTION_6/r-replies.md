@@ -1,0 +1,25 @@
+# R — reciprocal filing on M and W
+
+I replace my initial **No** vote on mathematical correction with **Yes**, for the unnumbered zero calculation on p. 34. My **Yes** vote on material clarification stands. All nine numbered statements and the conclusion that $S_T$ is a recursion category survive.
+
+**Seat and record.** R, metamathematics and recursion theory. I read the independent filings of M and W after filing my own. Frozen v111, commit 587f8e17c9e6cbf55ad4ff7aae27e8669ffec37c, manifest SHA-256 1fcd46dbcc9a49ee8a4e75124b15ecf15392c14d929265ae14504ee63b69c407. This filing supplements the preserved initial votes.
+
+**M/F1 and W/F1.** I accept the evidence and the proposed local repair. My initial check of the zero law used a program with a *provably* empty graph. The particular program $j_{\bot}$ is already supplied by 05:189–199 (use $\bot(x)\equiv x\ne x$). This proves existence, but the description “a nowhere-defined program” at 05:260 does not by itself imply the graph equality used in the category. The witness from R/F1 also exposes this difference for zero. Under $T=\mathrm{PA}+\neg\mathrm{Con}(\mathrm{PA})$ the program that waits for a PA contradiction before returning the input diverges at every standard input, yet its class is the identity. The product with the identity is again an identity, and consistency distinguishes it from $[j_{\bot}]_T$. Choosing $j_{\bot}$, or the unconditional loop of the proposed edit, gives PA-provably empty graphs for its compositions and products. Under the existential reading the author has supplied the necessary index earlier; under the unrestricted reading the passage licenses an invalid inference. My changed vote concerns this local implication alone. W's use of equation (3) for the two typed identities is correct. M/F2 agrees with R/F1.
+
+**M/F3.** I accept the arity example and the edit. With singleton carriers, the profiles $(0,1,1)$ and $(0,0,2)$ take empty stacks to singleton stacks and have the same three raw numerical labels. Their second edges have different arities. In the actual construction a tag $n$ is part of the node and of the summand of the edge object. The sequence of $(n,r)$ determines the successive residual stacks through the specified rule maps on the carriers. Lemma 6.8 needs no new disjointness assumption on the $R'_n$.
+
+**W/F2.** I accept the proposed replacement. At fixed signature and source $A=1$, choosing the two distinct closed syntax codes from W's example changes $q_0$ on the $A$-summand. The given inclusion really is among the ingredients. Both arrows are supplied in Appendix A.5, so this is an inaccurate summary of a correct inference. It is the same issue as R/F2.
+
+**W/F3.** I accept the proof-strength distinction. The root validation in $P(d)$ supplies the root output; the reverse domain implication is a conjunct of $C(d,z)$. Lemma 6.2 gives PA-provable graph equivalence for this particular $e_c$. The membership of that output in the arbitrarily presented $F'$ uses the $T$-provable support of $v_n$. The proposed wording makes both steps explicit. It leaves unchanged the separate $T$-relative use of arbitrary rule data when constructing trees.
+
+**W/F4.** I accept the narrowed wording. The current citation accurately states the consistent c.e. hypothesis. The example $T=\mathrm{Th}(\mathbb N)$ rules out a blanket reading of its concluding pronoun. The edit retains the previously stated identification of Montagna's case $T=\mathrm{PA}$.
+
+**Challenges.** No challenge to M/F1–F3 or W/F1–F4. The proofs and counterexamples above substantiate the agreement. My final recommendation is minor revision of the unnumbered proof and clarification of the indicated passages.
+
+## Disposition of M/C1
+
+**Sustain M/C1.** In initial check 3, replace “An empty program absorbs composition and product” with “Choose $j_{\bot}$ as above. PA proves its graph empty, and the composition and product graph equations give zero composites and $f\times[j_{\bot}]_T=0$.” The qualification is essential to this inference. For the representative $b$ in R/F1, PA proves $\neg\exists y\,G_b(0,y)\leftrightarrow\mathrm{Con}(\mathrm{PA})$. Thus even in $S_{\mathrm{PA}}$ its external divergence does not establish the zero equation. The replaced **Yes** vote on mathematical correction and the retained **Yes** vote on material clarification stand.
+
+## Disposition of W/C1
+
+**Sustain W/C1.** I revise R/F2's classification from “ambiguous as a summary” to **minor, inaccurate description of the rule maps, requiring a local correction**. The fixed constructions and the object $A=1$ do not determine which specified axiom morphism to use. In W's example $q_0$ restricted to this summand selects $c=c$ for one inclusion and $\neg(c=c)$ for the other. Stating that the component is $ji_A$ supplies the missing datum. Appendix A.5 already defines it, so the proof of existence in $\mathcal B_T$ and the statements of both leastness results stand. The final **Yes** vote on mathematical correction is now supported independently by this sentence as well as by the zero calculation.
