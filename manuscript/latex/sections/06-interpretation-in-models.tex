@@ -1,13 +1,14 @@
 \section{Interpretation and soundness}\label{sec:models}
 
-The restriction product of $X$ and $Y$ in $\Pfn$ has underlying set
+Let $T$ be a consistent extension of $\PA$ in the language of arithmetic.
+A model $M\models T$ interprets the morphisms of $S_T$ as partial functions.
+In $\Pfn$, the restriction product of sets $X$ and $Y$ has underlying set
 $X\times Y$. The pairing of $f:W\rightharpoonup X$ and
 $g:W\rightharpoonup Y$ sends $w$ to $(f(w),g(w))$ on
 $\operatorname{dom}(f)\cap\operatorname{dom}(g)$. The coproduct
 is the disjoint union $X\amalg Y$.
 
-Fix a model $M\models T$. Assign a set $X_M$ to each term
-$X\in\mathsf O$ by
+For each object expression $X\in\mathsf O$, define the set $X_M$ by
 \[
  X_M=|M|\quad(X=\omega),\qquad
  (X\times Y)_M=X_M\times Y_M,\qquad
@@ -27,9 +28,9 @@ and elements $x\in X_M$, $y\in Y_M$, define
  M\models G_e\bigl(\gamma_X^M(x),\gamma_Y^M(y)\bigr).
  \end{aligned}
 \end{equation}
-The standard index $e$ in $G_e$ is interpreted as its numeral in $M$.
-Traces and intermediate values in this formula range over $M$,
-including its nonstandard elements.
+In $G_e$ the numeral $\underline e$ denotes the element
+$(\underline e)^M$ of $|M|$. The computation code in $G_e$ and the
+intermediate value in~\eqref{eq:composition} range over all of $|M|$.
 
 \begin{proposition}\label{prop:model}
 For every $M\models T$, \eqref{eq:model-functor} defines a covariant
@@ -46,19 +47,25 @@ $y=(\gamma_Y^M)^{-1}(b)\in Y_M$. Conversely, an intermediate
 element $y$ gives the code $b=\gamma_Y^M(y)$. This proves preservation of composition. The identity
 graph gives the identity function on $X_M$.
 
-For $[e]_T:X\rightharpoonup Y$, the domain of definition of $F_M([e]_T)$ is
-$\{x\in X_M:M\models\exists b\,G_e(\gamma_X^M(x),b)\}$.
+For $f=[e]_T:X\rightharpoonup Y$, the restriction $\bar f$ is
+represented by the predicate $\exists b\,G_e(x,b)$. Thus $F_M(\bar f)$
+is the partial identity on the set of $x\in X_M$ at which $F_M(f)$
+is defined.
 Put $R_e(b)\equiv\exists a\,G_e(a,b)$ as in Section~\ref{sec:syntactic}.
 A witness $a\in|M|$ to $R_e(\gamma_Y^M(y))$ codes the element
 $(\gamma_X^M)^{-1}(a)$ that $F_M([e]_T)$ sends to $y$. Thus
 \[
  \{y\in Y_M:M\models R_e(\gamma_Y^M(y))\}
  =\operatorname{im}(F_M([e]_T)).
-\] Hence $F_M$ preserves ranges.
-False predicates, conjunction, and disjunction
-give zeros, intersections, and unions. The PA-provable product and
-coproduct graph equations give the corresponding operations on
-partial functions.
+\]
+Hence $F_M(\ran f)$ is the partial identity on $\operatorname{im}(F_M(f))$.
+The false graph gives the empty partial function in each type.
+Disjunction of predicates gives union of their interpretations, hence
+binary joins of restriction idempotents. The numerical projections
+and the even and odd injections interpret as the projections and
+injections of the indicated sets. The product and coproduct graph
+equations of Section~\ref{sec:syntactic} give, respectively,
+pairing on the common set of definition and copairing on the disjoint union.
 \end{proof}
 
 \subsection{Lifting complementary conditionals}
@@ -76,7 +83,8 @@ $\chi_{X,X}:X_M+X_M\to F_M(X+X)$ is the coproduct isomorphism.
 \begin{proof}
 Choose $\Sigma_1$ predicates $C(x)$ and $C'(x)$ representing
 $c$ and $c'$.
-The theory $T$ proves universally their disjointness and coverage.
+By complementarity, $T$ proves
+$\forall x\,\neg(C(x)\land C'(x))$ and $\forall x\,(C(x)\lor C'(x))$.
 For $j=0,1$, put $\iota_j(x)=2x+j$. The graph
 $z=\iota_j(x)$ represents the coproduct injection
 $i_j:X\to X+X$ on numerical codes.
@@ -114,10 +122,15 @@ $\zeta:\omega\to\omega+\omega$ in $S_T$, the restriction idempotents
 are inseparable in $S_T$.
 \end{corollary}
 \begin{proof}
-Proposition~\ref{prop:model} supplies the range functor,
-Lemma~\ref{lem:switch} supplies the total source conditionals, and
-$F_M(1_\omega)\ne0$ because $|M|$ is nonempty.
-Corollary~\ref{cor:source-conditionals} applies.
+Section~\ref{sec:syntactic} gives ranges and binary restriction
+coproducts in the recursion category $S_T$. In $\Pfn$, ranges are
+partial identities on images, zeros are empty partial functions, and
+binary restriction coproducts are disjoint unions. By
+Proposition~\ref{prop:model}, $F_M:S_T\to\Pfn$ is a range functor, and
+$F_M(1_\omega)=1_{|M|}\ne0$ because $|M|$ is nonempty.
+Lemma~\ref{lem:switch} with $X=\omega$ gives the total morphism required
+for each complementary pair. Corollary~\ref{cor:source-conditionals}
+therefore applies.
 \end{proof}
 
 
@@ -143,7 +156,7 @@ For the equivalence $J_T:\mathcal P_T\to\mathcal B_T$ of Lemma~\ref{lem:syntacti
  \mathcal G_MJ_T(C)=C(M):=\{a\in |M|:M\models C(a)\},
 \]
 and $\mathcal G_MJ_T(R):C(M)\to D(M)$ is the function whose graph
-is the interpretation of the functional graph $R:C\to D$ in $M$.
+is defined by the formula $R(x,y)$ in $M$.
 
 \begin{proposition}\label{prop:model-total-regular}
 For every $M\models T$, the total interpretation functor
@@ -172,7 +185,8 @@ over all of $|M|$.
 
 \subsection{Soundness on standard codes}
 
-Fix the arithmetic signature and the variable object
+For soundness, take $T=\PA$ and interpret the syntax and derivations in
+the standard model $\N$. Fix the arithmetic signature and the variable object
 $V=(\omega,1_\omega)\in\mathcal B_{\PA}$, so that
 $\mathcal G_{\N}V=\N$. Use the syntax of
 Section~\ref{sec:st-parameterized-syntax} and the proof-tree
@@ -201,9 +215,8 @@ as identity. Define a subobject in $\mathbf{Set}$ by
  \qquad
  \operatorname{Th}(K)=\{s\in \mathcal G_{\N}S:K\models\varphi_s\}.
 \]
-The arithmetic model $\N$ interprets the code objects and their
-morphisms; the structure $K$ interprets the decoded arithmetic
-formulas.
+Thus $\N$ supplies the sentence codes, and $K$ determines which of the
+sentences they denote are true.
 
 Let $i_{\Adm}:\Adm\hookrightarrow\Fm\times V\times\Tm$
 be the admissibility inclusion in $\mathcal B_{\PA}$.
@@ -237,10 +250,12 @@ the image of $m_{\Adm}$, then
  K,\sigma[x\mapsto\llbracket t\rrbracket^K_\sigma]
              \models\varphi.
 \end{equation}
-The substitution morphisms of
-Proposition~\ref{prop:st-substitution-realization}, interpreted by
-$\mathcal G_{\N}$, give the codes of $r[x:=t]$ and, when admissible,
-$\varphi[x:=t]$.
+Under $\mathcal G_{\N}$, the term-substitution morphism $a_T$ of
+Proposition~\ref{prop:st-substitution-realization} gives the code of
+$r[x:=t]$. For an admissible triple, let $u$ be its unique preimage
+under $m_{\Adm}$. Then $\mathcal G_{\N}(a_F)(u)$ is the code of
+$\varphi[x:=t]$, where $a_F:\Adm\to\Fm$ is the admissible
+formula-substitution morphism.
 \end{lemma}
 \begin{proof}
 First, term values and formula truth depend only on the values
@@ -264,11 +279,10 @@ Negation and implication follow from their truth clauses and the
 induction hypotheses.
 
 Consider $\varphi=\forall y\,\psi$ and put
-$a=\llbracket t\rrbracket^K_\sigma$. If $y=x$, substitution leaves
-$\varphi$ unchanged. The values of
-$\sigma[x\mapsto b]$ and
-$\sigma[x\mapsto a][x\mapsto b]$ agree for every $b$, proving
-the required equivalence. Suppose $y\ne x$. If $x$ is not free
+$a=\llbracket t\rrbracket^K_\sigma$. If $y=x$, substitution leaves $\varphi$ unchanged. For every
+$b\in|K|$, the assignments $\sigma[x\mapsto b]$ and
+$\sigma[x\mapsto a][x\mapsto b]$ are equal, so the quantified formula
+has the same truth value at $\sigma$ and $\sigma[x\mapsto a]$. Suppose $y\ne x$. If $x$ is not free
 in $\psi$, substitution leaves $\psi$ unchanged, by
 Proposition~\ref{prop:st-substitution-realization}; dependence on free variables gives the equivalence. Otherwise admissibility
 requires that $y$ is not free in $t$ and that substitution into
@@ -328,8 +342,15 @@ validity because validity of $\varphi$ includes its truth at
 $\sigma[x\mapsto b]$ for every assignment $\sigma$ and every
 $b\in|K|$.
 
-By Lemma~\ref{lem:syntactic-derivation-initiality}, each element
-of $\mathcal G_{\N}D_A$ is the code of a finite derivation tree. At each node, the rule instance satisfies its defining predicate, and the immediate subderivations conclude the premises of that instance. Induction on the tree proves that the root formula is valid in $K$. Restriction to the pullback
+The predicate $\mathrm{Prf}_A$ of Theorem~\ref{thm:syntactic-generated-theory}
+is the tree predicate of Lemma~\ref{lem:syntactic-derivation-initiality}
+for these rules. In $\N$ it represents finite derivation trees.
+At each node the assigned conclusion is the conclusion of the rule
+instance, and the conclusions assigned to its children are the premises
+in order.
+Induction on the tree, using validity of the axioms at the leaves
+and preservation of validity by the two inference rules, proves
+that the root formula is valid in $K$. Restriction to the pullback
 $\mathcal G_{\N}D_{A,S}$ gives a sentence satisfied by $K$.
 Consequently $\mathcal G_{\N}c_{A,S}$ takes values in $\operatorname{Th}(K)$; its
 corestriction is $e_K$. The inclusion $\iota_K$ is monic, proving
@@ -357,7 +378,7 @@ function $f:X\to Y$, put
 $\operatorname{Ult}_{\mathcal U}(f)[x_i]=[f(x_i)]$.
 
 For $A\subseteq X$, a class $[x_i]$ has a representative in $A^I$
-precisely when $I_A=\{i:x_i\in A\}$ belongs to $\mathcal U$.
+precisely when $I_A=\{i\in I:x_i\in A\}$ belongs to $\mathcal U$.
 Such a representative agrees with $(x_i)$ on a member of $\mathcal U$
 contained in $I_A$. Conversely, if $I_A\in\mathcal U$, take
 $j\in I_A$ and replace each entry outside $I_A$ by $x_j$.
@@ -368,7 +389,8 @@ ultrapower functor $\operatorname{Ult}_{\mathcal U}:\mathbf{Set}\to\mathbf{Set}$
 finite limits, finite coproducts, and regular images.
 \end{lemma}
 \begin{proof}
-The empty set and singleton are preserved. Coordinatewise pairing
+Since $I$ is nonempty, $\varnothing^I=\varnothing$, and the ultrapower
+of a singleton is a singleton. Coordinatewise pairing
 gives a bijection
 $\operatorname{Ult}_{\mathcal U}(X\times Y)\cong\operatorname{Ult}_{\mathcal U}(X)\times\operatorname{Ult}_{\mathcal U}(Y)$.
 Let $E\hookrightarrow X$ be the equalizer of $f,g:X\to Y$.
@@ -390,8 +412,9 @@ summand. This proves surjectivity of
 \]
 Representatives in opposite summands agree at no index. Within either
 summand equality is given by $\sim_{\mathcal U}$, so this map is injective.
-Finally, every surjection of sets has a section,
-so its image under $\operatorname{Ult}_{\mathcal U}$ is surjective. Since $\operatorname{Ult}_{\mathcal U}$ preserves finite limits, it also preserves
+By choice, every surjection of sets has a right inverse.
+Applying $\operatorname{Ult}_{\mathcal U}$ preserves that inverse equation,
+so it preserves surjections. Since $\operatorname{Ult}_{\mathcal U}$ preserves finite limits, it also preserves
 monomorphisms. It therefore takes the image factorization of a function
 to the image factorization of its ultrapower.
 \end{proof}
@@ -407,7 +430,8 @@ a nonempty set $I$. There is a natural isomorphism of functors
  \eta:\operatorname{Ult}_{\mathcal U} \mathcal G_{\N}\xRightarrow{\ \cong\ }\mathcal G_M:
              \mathcal B_{\PA}\longrightarrow\mathbf{Set}.
 \]
-On a predicate object $J_{\PA}(C)$ it is the map
+On a predicate object $J_{\PA}(C)$ the inclusion $C(\N)\subseteq\N$
+induces the component
 \begin{equation}\label{eq:ultrapower-predicate-comparison}
  \eta_{J_{\PA}(C)}:
  \operatorname{Ult}_{\mathcal U}(C(\N))\longrightarrow C(M),
@@ -459,8 +483,7 @@ Let $\Gamma$ be a computably enumerable set of arithmetic
 sentences, $i_A:A\hookrightarrow S$ its axiom subobject in
 $\mathcal B_{\PA}$, and $K\models\Gamma$. Let
 $\nu:S\to S$ be syntactic negation in $\mathcal B_{\PA}$.
-Let $I$ be nonempty,
-let $\mathcal U$ be a proper ultrafilter on $I$, and put
+Let $\mathcal U$ be a proper ultrafilter on a nonempty set $I$ and put
 $M=\N^I/\mathcal U$. Define
 \[
  \begin{aligned}
@@ -515,15 +538,23 @@ conclusions.
 \end{proof}
 
 For $s\in \mathcal G_MS$, choose a family $(s_i)_{i\in I}$ in
-$\mathcal G_{\N}S$ such that $s=\eta_S([s_i])$. Applying the criterion
-for subsets to $\operatorname{Th}(K)\subseteq\mathcal G_{\N}S$ gives
+$\mathcal G_{\N}S$ such that $s=\eta_S([s_i])$. By naturality of $\eta$ for $c_{A,S}$ and preservation
+of regular images by $\operatorname{Ult}_{\mathcal U}$, the subset criterion gives
+\[
+ s\in\im(\mathcal G_Mc_{A,S})
+ \quad\Longleftrightarrow\quad
+ \{i:s_i\in\im(\mathcal G_{\N}c_{A,S})\}\in\mathcal U.
+\]
+For the containing truth set, evaluate each standard sentence
+$\varphi_{s_i}$ in $K$. Applying the same subset criterion to
+$\operatorname{Th}(K)\subseteq\mathcal G_{\N}S$ gives
 \[
  s\in\im(\iota_{K,\mathcal U})
  \quad\Longleftrightarrow\quad
  \{i:K\models\varphi_{s_i}\}\in\mathcal U.
 \]
-Two representatives of $s$ agree on a set in $\mathcal U$,
-so the criterion is independent of the family. In particular, the
+Two representatives agree on a member of $\mathcal U$, so both
+conditions are independent of the representative. In particular, the
 map $\delta_S:\mathcal G_{\N}S\to \mathcal G_MS$, $t\mapsto\eta_S([(t)_{i\in I}])$,
 satisfies
 \[

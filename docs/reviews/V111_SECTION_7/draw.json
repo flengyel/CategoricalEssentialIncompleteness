@@ -1,0 +1,17 @@
+{
+  "base": "2f17b36c28997b29f8bc5eee1b464073e32d3235",
+  "manifest_sha256": "f58449e4489bd1b1045d76026d52fb60793c66ade8ecea9feac83423594fe2b1",
+  "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "method": "One uniform draw after all three initial reports arrived, 1 + secrets.randbelow(9).",
+  "question": 8
+}
