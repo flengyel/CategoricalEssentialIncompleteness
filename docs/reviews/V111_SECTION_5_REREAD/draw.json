@@ -1,0 +1,19 @@
+{
+  "reviewed_commit": "3f20f4380a21f3d12403018fbcbc99df8986a8fb",
+  "manifest_sha256": "1fcd46dbcc9a49ee8a4e75124b15ecf15392c14d929265ae14504ee63b69c407",
+  "population": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "selection_method": "1 + secrets.randbelow(11), one uniform draw after receipt of the three independently filed initial verdicts",
+  "question": 9
+}
