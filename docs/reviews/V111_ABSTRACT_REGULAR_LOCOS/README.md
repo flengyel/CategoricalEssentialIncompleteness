@@ -1,0 +1,15 @@
+# Weak choice and the total category in the abstract and preface
+
+The abstract and preface name the two categories on which the first-order construction depends. For a recursion category $\mathscr R$, the restriction idempotent completion $\mathscr C=\operatorname{Split}(\mathscr R)$ satisfies weak choice by hypothesis. Its total category $\mathcal D=\operatorname{Tot}(\mathscr C)$ is assumed to be a regular locos. The fixed variable object in $\mathcal D$ has decidable equality. The abstract places the internal theories in $\mathcal D$. The preface spells out the two section equations and refers to §2.2. [Abstract](../../../manuscript/latex/abstract.tex) · [Preface](../../../manuscript/latex/preface.tex) · [Definitions in §2](../../../manuscript/latex/sections/02-categorical-preliminaries.tex) · [Theorem 4.7](../../../manuscript/latex/sections/03b-internal-adjunctions.tex)
+
+## Relation to the hypothesis of Theorem 4.7
+
+Heller's weak choice gives each partial monomorphism $p:X\rightharpoonup Y$ a section $s:Y\rightharpoonup X$ with $ps=\bar s$ and $psp=p$. In a split restriction category this condition is equivalent to the hypothesis of Theorem 4.7 that every monomorphism of the total category has a partial inverse in the restriction category. [Heller, §6, p. 1261](https://doi.org/10.2307/2274486) · [Earlier check against the journal text](../V111_SECTION_2/source-heller.md)
+
+To see the implication used in the abstract, let $m:A\to X$ be monic in $\mathcal D$. If $mu=mv$ for partial morphisms $u,v$ into $A$, totality of $m$ gives $\bar u=\bar v$. Split that restriction idempotent as $ir$ with $ri=1$ and $i$ total. Both $ui$ and $vi$ are total, and monicity of $m$ in $\mathcal D$ gives $ui=vi$. Composition with $r$ gives $u=v$. Thus $m$ is a partial monomorphism and has a section $s$ by weak choice. Its identities are $ms=\bar s$ and $msm=m$. Cancellation of $m$ gives $sm=1_A$, so $s$ is the required partial inverse.
+
+Conversely, split $\bar p=ir$ with $ri=1$ for a partial monomorphism $p$. Then $pi$ is total and monic in $\mathcal D$ by partial monicity of $p$, and $p=(pi)r$. If $t$ is a partial inverse of $pi$, put $s=it$. Then $ps=(pi)t=\bar t=\bar s$ and $psp=(pi)t(pi)r=p$. This proves weak choice.
+
+The Lean source contains the construction of the inverse from a section and the converse construction of weak choice. The checks for this edition concerned the manuscript and its cross-references. [Partial inverses](../../../Lean/CategoricalEssentialIncompleteness/RestrictionSpans.lean#L29-L52) · [Weak choice](../../../Lean/CategoricalEssentialIncompleteness/V46MonoInversesChoice.lean#L26-L76) · [Correspondence](../../../FORMALIZATION_STATUS_V111.md)
+
+Independent readings checked the assignment of the two hypotheses, the section equations, the reference to §2.2, and the separate assumptions of the three examples. The reviewed parent was [b1c31832](https://github.com/flengyel/CategoricalEssentialIncompleteness/tree/b1c3183276395a5645877634dbb72a0abc5c4f56). [Galley and archive checks](galley-applied.json)

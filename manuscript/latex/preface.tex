@@ -10,9 +10,17 @@ to realize their objective. Instead of representing computable functions in
 a given theory, we begin with a recursion category\footnote{We use Heller's
 1990 definition, which requires prodominicality in place of dominicality
 \cite[Proposition~5.1 and Section~9]{Heller}. Montagna's syntactic category
-fails dominicality \cite[p.~106]{Montagna}.} and construct, under
-additional hypotheses, first-order theories internal to its restriction
-idempotent completion. For each of three recursion categories, we construct a
+fails dominicality \cite[p.~106]{Montagna}.} and form its restriction
+idempotent completion. We assume that the total morphisms of the
+completion form a regular locos. We also assume weak choice in the
+completion, meaning that every partial monomorphism $p:X\rightharpoonup Y$
+has a section $s:Y\rightharpoonup X$ satisfying $ps=\bar s$ and $psp=p$,
+where $\bar s$ is the restriction idempotent of $s$
+(Section~\ref{subsec:products-coproducts-local-connectedness}).
+For a fixed variable object with decidable equality, we construct
+first-order theories internal to the total category.
+
+For each of three recursion categories, we construct a
 consistent, essentially incomplete theory. The first example uses
 Montagna's syntactic category for Peano arithmetic~\cite[p.~105]{Montagna} and assumes that Peano
 arithmetic is consistent. The other two illustrate Heller's call for
