@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "b4837aad3e45a386e559b124bd5e8edbff380e60",
-      "sha256": "44093c71df58a711bcb1bfaa1b0ffbe28b1285e695039f4e04653ab2b8b7d5d7",
-      "size": 1165904
+      "git_blob": "9367133d227c7e285fc17c5e55d0fd4e8a0b20ba",
+      "sha256": "7cfbc8d055034d7a2613de17692ccb6065015ad13568b735ed0487d6ba27a729",
+      "size": 1167025
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -85,9 +85,9 @@
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
-      "git_blob": "ec657c3675794fc04e1f0a10fa9d356c6f1253a8",
-      "sha256": "d798ef4dbfd9ed289195bab0ecdfd3515bd396a8623693c4c834d097d5c4b248",
-      "size": 11213
+      "git_blob": "36232407482636f40097f9ec0fe989641c776813",
+      "sha256": "9401f78f5e748e19a7dccfdb17a88a73fd02626d9939251cefb74839f81c391f",
+      "size": 12167
     },
     {
       "path": "manuscript/latex/sections/03-sections-and-inseparability.tex",
@@ -115,9 +115,9 @@
     },
     {
       "path": "manuscript/latex/sections/04-theory-extensions.tex",
-      "git_blob": "c079d3439df3e3bce3870137fbfa7aedbb58c74c",
-      "sha256": "7b453d7cfbc8ab25744dd7747defd886a08bffabf7b91439006e1aca692530d2",
-      "size": 19222
+      "git_blob": "ec63d4a2da3dba2d0c646132ed106a9f435ccab1",
+      "sha256": "5d1e7771e43858fe46092354cd4fb6f998ddbd988b0ec258dadd38a5bfbdd41e",
+      "size": 19203
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "b4837aad3e45a386e559b124bd5e8edbff380e60",
-      "sha256": "44093c71df58a711bcb1bfaa1b0ffbe28b1285e695039f4e04653ab2b8b7d5d7",
-      "size": 1165904
+      "git_blob": "9367133d227c7e285fc17c5e55d0fd4e8a0b20ba",
+      "sha256": "7cfbc8d055034d7a2613de17692ccb6065015ad13568b735ed0487d6ba27a729",
+      "size": 1167025
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "857ded39d3df389369e771b8241dd9b348a11a0f",
-      "sha256": "7e36090e9f3c045df90eda6fe184b641da81d98347135fc99f1f837736dd59d7",
-      "size": 158549
+      "git_blob": "5328e8ba511ed19d5341b364f3a9dc94f38866d1",
+      "sha256": "a5e076a373c448a75abc47bb0d64bfe702f30e977a9d7ae728a6e8b691b62a9d",
+      "size": 158848
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Review of §2, “Categorical preliminaries”
 
+**Disposition.** All four recommended edits and all three source clarifications below were applied to the active v111 manuscript. Section 2 gives both implications for the subobject order and both implications relating Heller’s zero convention to restriction zeros. It states the scope of a section, the compatibility of a $P$-category structure with the given restriction, and the conventions for local connectedness and the type of a Turing morphism. Lemma 5.1 chooses the Turing morphism in the source and identifies a Turing object in the slice. An independent reader checked each revision against the cited definitions and the uses in the proofs. [Revised §2](../../../manuscript/latex/sections/02-categorical-preliminaries.tex) · [Revised Lemma 5.1](../../../manuscript/latex/sections/04-theory-extensions.tex#L49) · [Manuscript build and pagination](galley-applied.json)
+
 **Minor revision.** The mathematical, recursion-category and writing referees all found §2 reliable for its uses in the monograph. The most important changes concern the factorization in §2.1 and the terminology that Lemma 5.1 takes from §2.3. Neither changes a theorem or requires a new proof. The review covers the printed introduction to restriction, range and recursion categories on pp. 10–13 of v111 and checks selected uses in later sections. [Reviewed manuscript](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/55c08b3a30583d55076e45c2b2efda75c0b7272e/manuscript/latex/main.pdf#page=10)
 
 ## Recommended edits
