@@ -1,23 +1,23 @@
 \section{Theory extensions and recursion categories}
 \label{sec:theory-extensions}
 
-To an internal theory $t:T\hookrightarrow S$ we associate the category of
-partial maps in the slice of the total category over $T$.
+Let $\mathscr R$ be a recursion category, let $\mathscr C=\Split(\mathscr R)$
+be its restriction idempotent completion, and put $\mathcal D=\Tot(\mathscr C)$.
+To an internal theory $t:T\hookrightarrow S$ in $\mathcal D$ we associate
+the category of partial maps in the slice $\mathcal D/T$.
 An inclusion of theories induces a fully
 faithful functor between their associated categories. By
 Theorem~\ref{thm:associated-incompleteness}, essential incompleteness of
 the constant family $1_T\times t:T\times T\hookrightarrow T\times S$
 over $T$ implies essential incompleteness of $t$. For the converse,
 we evaluate each extension of the family at a point of the theorem
-object $T$, that is, a total morphism $1\to T$ from the restriction
-terminal object of the completion.
+object $T$, that is, a total morphism $1\to T$ in $\mathscr C$. Under
+the hypotheses of Lemma~\ref{lem:partial-slice-turing}, $1$ is terminal
+in $\mathcal D$ and restriction terminal in $\mathscr C$.
 
 \subsection{Categories associated with internal theories}
 
-Let $\mathscr R$ be a recursion category, put
-$\mathscr C=\Split(\mathscr R)$ and $\mathcal D=\Tot(\mathscr C)$,
-and assume that $\mathcal D$ is regular with disjoint stable finite
-coproducts. Assume also that every monomorphism $m:A\hookrightarrow X$
+Assume that $\mathcal D$ is regular with disjoint stable finite coproducts. Assume also that every monomorphism $m:A\hookrightarrow X$
 of $\mathcal D$ has a partial inverse $m^\dagger:X\rightharpoonup A$
 with $m^\dagger m=1_A$ and $mm^\dagger=\overline{m^\dagger}$.
 A monic span $X\xleftarrow{m}A\xrightarrow{f}Y$ in $\mathcal D$
@@ -119,6 +119,14 @@ Since $\mathscr R[T]$ is full and $\mathscr C[T]$ is split,
 the inclusion $\mathscr R[T]\hookrightarrow\mathscr C[T]$ induces
 the claimed restriction equivalence.
 \end{proof}
+
+If $\Tot(\mathscr R)$ had a terminal object, isotypicality would make
+the Turing object $Q$ terminal there. Then $1_Q$ would be the only
+total parameter $Q\to Q$. The projection $\pi_2$ and the zero morphism
+from $Q\times Q$ to $Q$ would therefore both equal
+$\tau(1_Q\times 1_Q)$. Composing with the diagonal gives $1_Q=0_Q$.
+Since every object of $\mathscr R$ is isomorphic to $Q$, every morphism
+of $\mathscr R$ would be zero (cf.~\cite[Section~3.6]{CockettHofstra}).
 
 Fix a propositional or first-order deductive system in $\mathcal D$
 as in Section~\ref{sec:internal-theories}, with sentence object $S$

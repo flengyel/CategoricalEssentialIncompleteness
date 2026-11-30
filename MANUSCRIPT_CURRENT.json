@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "310028a1ddcf9bce81b8d62f258bf927e70a68b8",
-      "sha256": "e1b09921913a504ee016eda90d9cfa8ae969d4e7fd833ee0f2e14470d033ffb2",
-      "size": 1172253
+      "git_blob": "73e61255b43330eccd124c09db8ec15f3c203049",
+      "sha256": "6d9851b35a14522dbbb03c2d33c40862506f20f9e19f0319438b73fd840a6e5e",
+      "size": 1173070
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -115,9 +115,9 @@
     },
     {
       "path": "manuscript/latex/sections/04-theory-extensions.tex",
-      "git_blob": "749d97b9a114e58cc1cd4bd51ca6d540bef0a83e",
-      "sha256": "821bdbb8101c7d9816fcdea684524ef8c4b361f746bc4e3af9388093153142c2",
-      "size": 19872
+      "git_blob": "37f54695115c8d1f26f1865513d2087d596ba8f7",
+      "sha256": "4a1ef108b9253dcd01ecf276179705c17f6f60f769960db2211406494c93ef17",
+      "size": 20483
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "310028a1ddcf9bce81b8d62f258bf927e70a68b8",
-      "sha256": "e1b09921913a504ee016eda90d9cfa8ae969d4e7fd833ee0f2e14470d033ffb2",
-      "size": 1172253
+      "git_blob": "73e61255b43330eccd124c09db8ec15f3c203049",
+      "sha256": "6d9851b35a14522dbbb03c2d33c40862506f20f9e19f0319438b73fd840a6e5e",
+      "size": 1173070
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "30704a500c84efbb274fd4f2f64323848cd42a31",
-      "sha256": "b7a3aaae6322ad13b02ab0ef4ff9c9cc43d83b9ca8cc4f14af3335e355ae7a83",
-      "size": 160280
+      "git_blob": "c2fdfd740801a5d1ad195e654553372af3b5f3c6",
+      "sha256": "1de909f45210e24abf629ec649ff70b8d98ad54e3e08d8390272daa343180ada",
+      "size": 160456
     }
   ]
 }
