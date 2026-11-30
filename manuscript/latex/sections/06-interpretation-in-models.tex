@@ -33,8 +33,8 @@ $(\underline e)^M$ of $|M|$. The computation code in $G_e$ and the
 intermediate value in~\eqref{eq:composition} range over all of $|M|$.
 
 \begin{proposition}\label{prop:model}
-For every $M\models T$, \eqref{eq:model-functor} defines a covariant
-functor $F_M:S_T\to\Pfn$ preserving restrictions, zeros, binary
+For every $M\models T$, \eqref{eq:model-functor} defines a functor
+$F_M:S_T\to\Pfn$ preserving restrictions, zeros, binary
 restriction products and coproducts, ranges, and finite joins of
 restriction idempotents.
 \end{proposition}
@@ -350,10 +350,11 @@ instance, and the conclusions assigned to its children are the premises
 in order.
 Induction on the tree, using validity of the axioms at the leaves
 and preservation of validity by the two inference rules, proves
-that the root formula is valid in $K$. Restriction to the pullback
-$\mathcal G_{\N}D_{A,S}$ gives a sentence satisfied by $K$.
-Consequently $\mathcal G_{\N}c_{A,S}$ takes values in $\operatorname{Th}(K)$; its
-corestriction is $e_K$. The inclusion $\iota_K$ is monic, proving
+that the root formula is valid in $K$.
+For $p\in\mathcal G_{\N}D_{A,S}$, put $s=\mathcal G_{\N}(c_{A,S})(p)$.
+The root formula of the derivation coded by $p$ is the sentence
+$\varphi_s$, so $K\models\varphi_s$. Thus $\mathcal G_{\N}c_{A,S}$
+takes values in $\operatorname{Th}(K)$, and its corestriction is $e_K$. The inclusion $\iota_K$ is monic, proving
 uniqueness.
 
 By Proposition~\ref{prop:st-substitution-realization} and the
@@ -477,7 +478,7 @@ Taking $f=1_B$ and using two presentations of $B$ in this calculation
 gives equality of the two formulas for $\eta_B$.
 \end{proof}
 
-\begin{theorem}[Soundness in the arithmetic ultrapower]
+\begin{theorem}[Ultrapower of the soundness factorization]
 \label{thm:ultrapower-soundness}
 Let $\Gamma$ be a computably enumerable set of arithmetic
 sentences, $i_A:A\hookrightarrow S$ its axiom subobject in
@@ -553,8 +554,8 @@ $\operatorname{Th}(K)\subseteq\mathcal G_{\N}S$ gives
  \quad\Longleftrightarrow\quad
  \{i:K\models\varphi_{s_i}\}\in\mathcal U.
 \]
-Two representatives agree on a member of $\mathcal U$, so both
-conditions are independent of the representative. In particular, the
+Two families representing $s$ agree on a member of $\mathcal U$, so
+both criteria are independent of the chosen family. In particular, the
 map $\delta_S:\mathcal G_{\N}S\to \mathcal G_MS$, $t\mapsto\eta_S([(t)_{i\in I}])$,
 satisfies
 \[

@@ -1,0 +1,17 @@
+{
+  "base": "f4ee2f148fe90cff9038c7a628ad27f1f55f7aee",
+  "manifest_sha256": "0e4afbedda5e9fe245ddbe236bbadfd6a283eece2fd1cb44a60410ce7eafe2e9",
+  "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "method": "Uniform draw after independent filings, 1 + secrets.randbelow(9).",
+  "question": 5
+}

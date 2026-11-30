@@ -1,0 +1,265 @@
+{
+  "pdf": "4388c757b5a1a3f2747c5f00dc65e35e238ad60596ae07bec1cd7ae66adcee9a",
+  "archive": "0f22e843f41c690df416a4a31c1de42a6ef3c008ab3f3baaa62aeaf5ed3fa7e2",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 111,
+  "old_pages": 111,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 174,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {},
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    44,
+    45,
+    46,
+    48,
+    49,
+    50
+  ],
+  "baseline": "f4ee2f148fe90cff9038c7a628ad27f1f55f7aee",
+  "internal_links": 817,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 42,
+    "eq:syntactic-derivation-domain": 42,
+    "prop:fork-syntax-initial": 78,
+    "par:initial-lists": 84,
+    "par:lists-from-syntax": 85,
+    "lem:partial-slice-turing": 27,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 65,
+    "prop:standard-separability-counterexample": 104,
+    "sec:models": 44,
+    "eq:model-functor": 44,
+    "prop:model": 44,
+    "lem:switch": 45,
+    "cor:model-pair": 45,
+    "prop:model-total-regular": 46,
+    "lem:semantic-substitution": 47,
+    "eq:semantic-substitution": 47,
+    "prop:standard-code-soundness": 47,
+    "lem:ultrapower-regular": 48,
+    "lem:ultrapower-comparison": 49,
+    "eq:ultrapower-predicate-comparison": 49,
+    "thm:ultrapower-soundness": 49,
+    "eq:ultrapower-soundness-factorization": 49,
+    "sec:syntactic": 31,
+    "lem:arithmetized-evaluation": 32,
+    "eq:arithmetized-universal": 32,
+    "eq:arithmetized-specialization": 32,
+    "eq:composition": 32,
+    "eq:uniform": 33,
+    "eq:domain-order": 33,
+    "subsec:syntactic-total-splitting": 34,
+    "eq:syntactic-support": 34,
+    "eq:syntactic-totality": 34,
+    "lem:syntactic-functional-search": 35,
+    "lem:syntactic-total-category": 35,
+    "sec:st-parameterized-syntax": 37,
+    "lem:st-finite-sigma1": 38,
+    "prop:st-syntax-initiality": 39,
+    "prop:st-list-initiality": 39,
+    "sec:st-substitution-realization": 40,
+    "prop:st-substitution-realization": 40,
+    "subsec:syntactic-theories": 41,
+    "eq:syntactic-derivation-fold": 43,
+    "thm:syntactic-generated-theory": 43,
+    "sec:theory-extensions": 26,
+    "thm:theory-extension": 28,
+    "subsec:essential-incompleteness-slice": 29,
+    "thm:associated-incompleteness": 30,
+    "sec:internal-adjunctions": 19,
+    "thm:first-order-reflection": 19,
+    "thm:translation-galois": 20,
+    "sec:deduction-change-of-base": 21,
+    "prop:deduction-comparison": 21,
+    "sec:free-first-order-theories": 23,
+    "prop:finite-support-consistency": 26,
+    "subsec:intro-generated": 5,
+    "app:categorical-hypotheses": 83,
+    "app:finite-support-consistency": 92,
+    "subsec:products-coproducts-local-connectedness": 11,
+    "lem:miller-parameterized-deduction": 72
+  },
+  "valid_named_destinations": 390,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "auxiliary_page_exceptions": [
+      {
+        "label": "lem:miller-parameterized-deduction",
+        "number": "9.6",
+        "auxiliary_page": 71,
+        "printed_heading_and_link_destination_page": 72,
+        "sources_of_numbered_links": [
+          [
+            73,
+            "9.6"
+          ],
+          [
+            108,
+            "9.6,"
+          ]
+        ],
+        "printed_page_references": 0
+      }
+    ],
+    "pdf_sha256": "4388c757b5a1a3f2747c5f00dc65e35e238ad60596ae07bec1cd7ae66adcee9a",
+    "resolved_tex_ref_labels": 141,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  },
+  "theorem_object_point": {
+    "definition_page": 26,
+    "theorem_5_3_converse_page": 30,
+    "total_morphisms_verified_in_pdf": true
+  },
+  "restriction_terminal_object": {
+    "ambient_categories_verified_on_page": 26,
+    "lemma_5_1_cross_reference_page": 27,
+    "restriction_terminal_proof_page": 27,
+    "original_category_collapse_argument_page": 27,
+    "original_category_citation": {
+      "key": "cite.CockettHofstra",
+      "section": "3.6",
+      "source_page": 27,
+      "bibliography_page": 109
+    }
+  },
+  "section_7_numbered_results": [
+    {
+      "number": "7.1",
+      "label": "prop:model",
+      "page": 44
+    },
+    {
+      "number": "7.2",
+      "label": "lem:switch",
+      "page": 45
+    },
+    {
+      "number": "7.3",
+      "label": "cor:model-pair",
+      "page": 45
+    },
+    {
+      "number": "7.4",
+      "label": "prop:model-total-regular",
+      "page": 46
+    },
+    {
+      "number": "7.5",
+      "label": "lem:semantic-substitution",
+      "page": 47
+    },
+    {
+      "number": "7.6",
+      "label": "prop:standard-code-soundness",
+      "page": 47
+    },
+    {
+      "number": "7.7",
+      "label": "lem:ultrapower-regular",
+      "page": 48
+    },
+    {
+      "number": "7.8",
+      "label": "lem:ultrapower-comparison",
+      "page": 49
+    },
+    {
+      "number": "7.9",
+      "label": "thm:ultrapower-soundness",
+      "page": 49
+    }
+  ],
+  "appendix_d_named_results": [
+    {
+      "number": "D.1",
+      "label": "thm:faithful",
+      "page": 102
+    },
+    {
+      "number": "D.2",
+      "label": "cor:pair",
+      "page": 103
+    },
+    {
+      "number": "D.3",
+      "label": "prop:standard-separability-counterexample",
+      "page": 104
+    }
+  ],
+  "appendix_d_links_into_section_7": [
+    {
+      "citing_page": 102,
+      "result": "7.1",
+      "destination_page": 44
+    },
+    {
+      "citing_page": 102,
+      "result": "7.1",
+      "destination_page": 44
+    },
+    {
+      "citing_page": 103,
+      "result": "7.3",
+      "destination_page": 45
+    },
+    {
+      "citing_page": 103,
+      "result": "7.3",
+      "destination_page": 45
+    },
+    {
+      "citing_page": 103,
+      "result": "7.2",
+      "destination_page": 45
+    }
+  ],
+  "section_7_revised_passages": {
+    "proposition_7_1_functor": [
+      44
+    ],
+    "proposition_7_6_root_sentence": [
+      48
+    ],
+    "theorem_7_9_title": [
+      49
+    ],
+    "membership_tests": [
+      50
+    ]
+  }
+}

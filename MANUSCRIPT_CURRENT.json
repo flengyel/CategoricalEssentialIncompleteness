@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "633e23fd9e7f78b70d646845eda9bf879e7d61cb",
-      "sha256": "6addd2fcd7bb39182ada42d2c35e29298614908e8fa9e035e11d5b9895c35314",
-      "size": 1182001
+      "git_blob": "d0dda081ca548b5fe0de5b0c219e0197c9737246",
+      "sha256": "4388c757b5a1a3f2747c5f00dc65e35e238ad60596ae07bec1cd7ae66adcee9a",
+      "size": 1182148
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -133,9 +133,9 @@
     },
     {
       "path": "manuscript/latex/sections/06-interpretation-in-models.tex",
-      "git_blob": "17941fbf20e264250779cf692d086d5ea6408ac5",
-      "sha256": "66ec6dd809caffcf52f130d2c0e6f67194c591bff02a4a8f25508dbe6296fc9e",
-      "size": 25821
+      "git_blob": "ab30b5955486fe7250abaada143cd6052715dcbe",
+      "sha256": "39c39c04b0a9282524ee54a0ab7d923928833bdf5d0b591be39d0c0a2032737f",
+      "size": 25901
     },
     {
       "path": "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "633e23fd9e7f78b70d646845eda9bf879e7d61cb",
-      "sha256": "6addd2fcd7bb39182ada42d2c35e29298614908e8fa9e035e11d5b9895c35314",
-      "size": 1182001
+      "git_blob": "d0dda081ca548b5fe0de5b0c219e0197c9737246",
+      "sha256": "4388c757b5a1a3f2747c5f00dc65e35e238ad60596ae07bec1cd7ae66adcee9a",
+      "size": 1182148
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "eeb6bc750c87859be27eedb49cbc682b3021a7f4",
-      "sha256": "575d9e456f77fdee13c704bbb26469e5b264565f06b3cbac0c7764500fa88a18",
-      "size": 161935
+      "git_blob": "07cca7008d65b846516684dfe161a97bb1cae639",
+      "sha256": "0f22e843f41c690df416a4a31c1de42a6ef3c008ab3f3baaa62aeaf5ed3fa7e2",
+      "size": 161974
     }
   ]
 }

@@ -1,6 +1,6 @@
 # WSL2 Codex prompt for a synchronized Palomar release
 
-The author selected manuscript v111 for source and metadata synchronization. Its edition branch is `cei-manuscript-v111-section7-interpretation-20261130`. The author has suspended Lean development, builds, replays, Comparator and submission. The release instructions below apply when the author explicitly resumes that work. [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
+The author selected manuscript v111 for source and metadata synchronization. Its edition branch is `cei-manuscript-v111-section7-reread-20261130`. The author has suspended Lean development, builds, replays, Comparator and submission. The release instructions below apply when the author explicitly resumes that work. [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
 
 ## Reusable prompt
 
