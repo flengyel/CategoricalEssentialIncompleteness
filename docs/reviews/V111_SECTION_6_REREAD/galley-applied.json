@@ -249,5 +249,29 @@
       "source_page": 27,
       "bibliography_page": 108
     }
+  },
+  "section_6_revised_passages": {
+    "set_presentation": [
+      33
+    ],
+    "primed_composition": [
+      33
+    ],
+    "typed_identity_and_syntactic_zero": [
+      34
+    ],
+    "substitution_support": [
+      41
+    ],
+    "validating_sequence_and_root": [
+      42
+    ],
+    "path_sources_and_arity": [
+      42,
+      43
+    ],
+    "rule_table": [
+      43
+    ]
   }
 }
