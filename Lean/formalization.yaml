@@ -11,23 +11,23 @@ project:
     representing computable functions in a given theory, we begin with a
     recursion category and form its restriction idempotent completion.
     We assume that the total morphisms of the completion form a regular
-    locos and that the completion satisfies weak choice. Every
-    monomorphism of the total category then has a partial inverse in the
-    completion. For a fixed variable object with decidable equality, we
-    construct first-order theories internal to the total category.
-    Suppose the subobjects represented by a disjoint pair of restriction
-    idempotents generate a consistent theory. That theory is essentially
-    incomplete, meaning that it has no complete consistent internal
-    extension in its language, exactly when the pair is inseparable. It
-    is also initial among consistent theories with an assignment of
-    sentences that are provable on the first subobject and refutable on
-    the second. These initial theories assemble into a left adjoint to
-    the functor taking a theory to its theorem and refutation
-    subobjects. For each of three recursion categories, we construct a
-    consistent, essentially incomplete theory internal to its
-    restriction idempotent completion. The examples use Montagna's
-    syntactic category for Peano arithmetic (assuming that Peano
-    arithmetic is consistent), uniform oracle computation from all
+    locos and that the completion satisfies weak choice. Thus
+    restriction idempotents represent all subobjects in the total
+    category. For a variable object with decidable equality, two
+    disjoint restriction idempotents generate a first-order theory
+    internal to this category. The first subobject indexes the atoms to
+    assert and the second the atoms to refute. Suppose this theory is
+    consistent. It is essentially incomplete, meaning that it has no
+    complete consistent internal extension in its language, exactly when
+    the pair is inseparable. It is initial among consistent theories
+    with an assignment of sentences that are provable on the first
+    subobject and refutable on the second. These initial theories
+    assemble into a left adjoint to the functor taking a theory to its
+    theorem and refutation subobjects. For each of three recursion
+    categories, we construct a consistent, essentially incomplete theory
+    internal to its restriction idempotent completion. The examples use
+    Montagna's syntactic category for Peano arithmetic (assuming that
+    Peano arithmetic is consistent), uniform oracle computation from all
     binary representations of a fixed Miller sequence, and cosheaves on
     a three-point space.
   authors: [Florian Lengyel]
@@ -43,7 +43,7 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-abstract-regular-locos-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section-4-review-20261130/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
     location: Version 111, 29 November 2026. Theorem 4.7 (statement and initiality clause p. 23, proof pp. 24–25). Corollary 4.8 and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 63).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories

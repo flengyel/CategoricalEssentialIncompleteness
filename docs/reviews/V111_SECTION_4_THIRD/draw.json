@@ -1,0 +1,23 @@
+{
+  "questions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "draws": 1,
+  "method": "secrets.randbelow(10)+1 after all three initial reports",
+  "selected": 4,
+  "utc": "2026-11-30T05:02:35.243056+00:00",
+  "filings": {
+    "m-initial.md": "b5b3c82675b55ee8efdd91fde0455a09ce790987d266b1e3c291a37ff5d9248a",
+    "r-initial.md": "240f8554737a5a3d988bc69f9545b38be4b7c8751c83b2845a051186a590f4cd",
+    "w-initial.md": "50677b1e580944541af8efd672e9857049c5bbaace51fe3d4ec509bbb8943a5a"
+  }
+}
