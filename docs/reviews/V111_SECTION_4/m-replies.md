@@ -1,0 +1,17 @@
+# M — peer challenges and replies
+
+Frozen v111, commit 166533fba26b3d35c7c59afde59ce0615827d214, manifest 7352f62589663e873a31cee1245849fea8978824fe7d78813c7768e8ff6e8e4f. Both R’s and W’s independent initial reports received and reviewed after my own filing.
+
+**M/C1 to W, W/F1.** The proposed phrase “Under their axiom enumerating partial functions, Kirst and Peters reduce a diagonal pair … and obtain” risks presenting the reducing assignment into any base system as a consequence of the enumeration axiom. Their Axiom 13 supplies the universal partial function for Fact 19. Definition 17 and Theorem 20 separately assume the existence of a reduction into the given system. For example, a formal system with no provable sentences is semidecidable and consistent but cannot strongly separate the diagonal pair. Proposed replacement: “Assuming enumerability of partial functions, Kirst and Peters show that if a formal system strongly separates the diagonal pair, each consistent extension with semidecidable provability admits an independent sentence.” No objection to citing Axiom 13 or to the Visser scope clarification. [Kirst and Peters, §§3–4](https://www.ps.uni-saarland.de/Publications/documents/KirstPeters_2023_Goedel.pdf)
+
+**M/C2 to R, R/F2 and its R/Q10 source link.** Its link text names §3.4 for Lemma 23 of the published Visser paper. Section 3.5 starts before Theorem 18, and Lemma 23 follows Corollary 22 in that subsection. Replace the reference in a supplement by “§§2.1 and 3.5, Lemma 23.” The source supports the comparison and the proposed manuscript wording. [Visser, published article](https://link.springer.com/article/10.1007/s00153-024-00911-y)
+
+**Remaining peer findings.** R/F1 coincides with M/F1. W/F2 independently identified the same version discrepancy as M/F2. W/F3 correctly distinguishes equality of downward functors and the natural transformation for the upward ones. W/F4’s unrestricted choice of $X$ demonstrates independence of the syntax construction from the signed pair, without strengthening the theorem. W/F5 preserves the distinction between unrestricted syntax assignments and the signed requirement on theory morphisms. The source calls its objects hierarchies of sets (Definition 1). No challenge on those points.
+
+**Coordinator’s three clarifications.** The converse concerns parameter-stable *initial* two-sorted algebras for the nullary family with atom object $1+A$ for every $A$, as verified in M/Q9. For the converse use of Corollary 4.3 in 4.8, a binary join is the regular image of the copairing, and pulling this back preserves the image and the coproduct decomposition of its domain. In 4.9 two separate inverse-image covers of the proposed intersection give, by their fiber product, the common regular epimorphic cover on which the two required derivations exist. All three are sound. The last two may be stated again at the application without imposing extra assumptions; the appendix already proves the cover argument.
+
+Signed, M — mathematical referee.
+
+**M/R2 on M/C2 — ACCEPT.** R sustained the challenge and supplied the correct section number in the separate filing. The pinpoint now agrees with the published article; the substantive description of Lemma 23 stands. Signed, M.
+
+**M/R1 on M/C1 — ACCEPT.** W sustained the challenge and revised the comparison so that enumerability supplies the diagonal argument and strong separation remains a separate hypothesis on the formal system. This matches Axiom 13, Fact 19 and Theorem 20. Signed, M.

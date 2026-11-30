@@ -1,0 +1,19 @@
+# Referee R — exchange
+
+Manuscript v111, commit `166533fba26b3d35c7c59afde59ce0615827d214`. I read both complete initial filings after filing my own. My affirmative vote on the need for at least one manuscript correction stands.
+
+## Challenges and peer review
+
+**R/C1 to W/F1 — distinguish the two hypotheses in the proposed wording.** I agree that the EPF axiom is relevant. The replacement's “Under their axiom ... Kirst and Peters reduce a diagonal pair ... and obtain” could ascribe the reduction for a formal system to the enumeration axiom. Their Theorem 20 assumes that the given system strongly separates the two predicates in the sense of Definition 17. Axiom 13 and Fact 19 supply a divergent input for a candidate separator. Suggested wording: “Under their axiom enumerating partial functions, Kirst and Peters show that a reduction of their diagonal pair to provability and refutability yields an independent sentence in each consistent extension with semidecidable provability.” This challenge concerns only the proposed wording. [Kirst and Peters, Axiom 13, Definition 17, Fact 19 and Theorem 20](https://www.ps.uni-saarland.de/Publications/documents/KirstPeters_2023_Goedel.pdf).
+
+**M/F1–2, W/F2–5.** No challenge. M/F1 matches the printed punctuation. I separately compared the ending of the introductory paragraph of Maietti's §7. Page 70 of the journal says the regular-locos hypotheses suffice. Page 32 of the linked author version passes directly from Proposition 4.4 to §7.1. The bibliographic correction in M/F2 and W/F2 is supported. W/F3 moves the two distinct assertions to precede the diagram and preserves the direction of the comparison. W/F4 states explicitly the independent quantification used to construct the right adjoint, and W/F5 correctly calls the objects of the reference's underlying category hierarchies of sets (Definition 1). I agree with the ten mathematical checks in both filings. [Published Maietti article](https://www.kurims.kyoto-u.ac.jp/EMIS/journals/TAC/volumes/24/3/24-03.pdf) · [Author version linked in v111](https://www.math.unipd.it/~maietti/papers/jartacrev.pdf) · [Voutsadakis, Definitions 1–3 and Theorem 7](https://www.voutsadakis.com/RESEARCH/PUBLISHED/fol.pdf).
+
+**Coordinator's three clarifications.** The converse near Theorem 4.7 assumes parameter-stable initiality for the family of two-sorted syntax algebras and constructs parameterized lists by recognizing and decoding formula chains. In the forward direction of Corollary 4.8, a subobject join is the regular image of a copair. Pullback preserves that image and the input coproduct, so the union of the pulled-back complementary pair is top. Appendix A.7 concludes Proposition 4.9 by taking the fiber product over the intersection of the two pullback covers of the theorem object. The resulting regular-epi cover supplies both derivations over the same parameter. These are already present or follow under the hypotheses identified in R/Q7–9.
+
+## Dispositions
+
+**W/C1 and M/C2 on the R/Q10 pinpoint supporting R/F2 — sustain both challenges.** The link text in R/Q10 incorrectly gives §3.4 for Visser's Lemma 23. In the published article §3.5 begins before Theorem 18. Lemma 23 follows Corollary 22 within that subsection. The corrected reference is “Visser, §§2.1 and 3.5, Lemma 23.” The manuscript itself cites the correct lemma number. The scope determination and R/F2 are unaffected. This correction is appended here to preserve the initial filing. [Visser, published article](https://doi.org/10.1007/s00153-024-00911-y).
+
+## Reply on R/C1
+
+**R/C1 — accept W's disposition.** The revised conditional makes strong separation an independent hypothesis on the formal system. The enumeration axiom retains its role in constructing the divergent input. That resolves the scope issue in W/F1. No maintained challenge from R.

@@ -13,8 +13,8 @@ subobject $i_A:A\hookrightarrow S$, suppose the inference
 endofunctor $H_A:\mathcal D/\Phi\to\mathcal D/\Phi$ of
 Appendix~\ref{app:first-order-derivations} has an initial algebra
 with derivation object $D_A$ and conclusion morphism $c_A:D_A\to\Phi$.
-Parameterized list objects on all objects of $\mathcal D$ suffice
-for both the syntax and the derivation algebras
+For a variable object with decidable equality, parameterized list objects
+on all objects of $\mathcal D$ suffice for both the syntax and the derivation algebras
 (\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}).
 The pullback in $\mathcal D$
 \[
@@ -111,7 +111,7 @@ $\widehat F(a\vee b)=\widehat F(a)\vee\widehat F(b)$.
 
 \begin{proposition}[Interpretation of a sentence theory]\label{prop:interpreted-theory}
 Let $F:\mathscr R\to\mathcal A$ be a range functor with split
-target, let $\widehat F:\Split(\mathscr R)\to\mathcal A$ be the
+target, and let $\widehat F:\Split(\mathscr R)\to\mathcal A$ be the
 extension by chosen splittings. Let $c_{A,S}:D_{A,S}\to S$ send a
 derivation from the axioms $A\hookrightarrow S$ to its sentence
 conclusion, and let $m_A:T_{A,S}\hookrightarrow S$ represent its image.
@@ -249,15 +249,20 @@ If $t\vee\nu^*t=1_S$, the disjoint pair $t,\nu^*t$ would
 itself be such a complementary separator.
 \end{proof}
 
-Visser proves essential undecidability when a recursive function maps
-two recursively inseparable sets into the provable and the refutable
-sentences, respectively \cite[Lemma~23]{VisserEHU}.
-In synthetic computability, Kirst and Peters use a reduction of a
-diagonal pair to provability and refutability to find an independent
-sentence in each consistent extension with semidecidable provability
-\cite[Definitions~7, 17 and Theorem~20]{KirstPeters}.
-Corollary~\ref{cor:domain-incompleteness} gives inseparability of
-the theorem and refutation domains. In the split case, let
+Let $U$ be a computably enumerable theory of classical predicate logic
+in a finite signature. Visser proves that $U$ is essentially undecidable
+if a recursive function sends two recursively inseparable sets into
+the provable and refutable sentences of $U$, respectively
+\cite[Section~2.1 and Lemma~23]{VisserEHU}.
+In synthetic computability, Kirst and Peters assume a universal enumeration
+of partial functions. If a sentence assignment sends the two sets of their
+diagonal pair into the provable and refutable sentences, respectively,
+they construct an independent sentence in each consistent extension
+with semidecidable provability
+\cite[Definition~7, Axiom~13, Definitions~17--18, Fact~19 and Theorem~20]{KirstPeters}.
+Corollary~\ref{cor:domain-incompleteness} gives inseparability of the
+restriction idempotents $t$ and $\nu^*t$ for provability and refutability.
+In the split case, let
 $w:J\hookrightarrow S$ represent their join $t\vee\nu^*t$.
 Properness means that $1_S:S\to S$ does not factor through $w$.
 In a category with terminal object $1$, there can be a proper subobject

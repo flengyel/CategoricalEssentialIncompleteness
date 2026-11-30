@@ -242,7 +242,9 @@ functor on theory orders satisfying
  L^{\mathrm{th}}\operatorname{Gen}_1=\operatorname{Gen}_2L,
  \qquad \Gamma_2K=L^{\mathrm{th}}\Gamma_1.
 \]
-In the diagram
+The downward square in the following diagram commutes. In the upward
+direction, factorization through the generated theory gives a natural
+transformation $KJ_1\to J_2L^{\mathrm{th}}$.
 \[
 \begin{tikzcd}[column sep=large,row sep=large]
  \mathcal D_1/S_1\arrow[r,"K"]
@@ -252,11 +254,8 @@ In the diagram
    \arrow[u,shift right=.8ex,"J_1"'] &
  \operatorname{Th}_2\arrow[u,shift right=.8ex,"J_2"']
 \end{tikzcd}
-\qquad \Gamma_i\dashv J_i
+\qquad \Gamma_i\dashv J_i .
 \]
-the square with downward morphisms $\Gamma_1,\Gamma_2$ commutes.
-Factorization through the generated theory gives a natural
-transformation $KJ_1\to J_2L^{\mathrm{th}}$.
 If $L\dashv R$ on subobject orders, $R$ sends theories to theories
 and $L^{\mathrm{th}}\dashv R|_{\operatorname{Th}_2}$.
 \end{proposition}
@@ -358,8 +357,8 @@ has a parameterized list object. By
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}},
 the initial syntax and derivation algebras for this signature exist and
 are stable under change of parameter. Write $P_X$ for the resulting
-presentation. Conversely, parameter-stable term and formula algebras
-for all these signatures suffice to construct lists on every object $A$.
+presentation. Conversely, initial term and formula algebras stable under
+parameters for all these signatures give a parameterized list object for every $A$.
 The construction encodes a list of elements of $A$ as a formula with
 atom object $1+A$
 (\hyperref[par:lists-from-syntax]{Appendix~\ref*{app:categorical-hypotheses}}).
@@ -399,9 +398,12 @@ The functor $\Sigma_{\mathrm{FO}}$ sends $f$ to the logical translation
 $P_X\to P_Y$ extending $\theta_Yf$, and $J_{\mathrm{FO}}$ sends $\sigma$ to
 $\sigma_S$.
 
-Voutsadakis gives an adjunction for relational signatures in which
-morphisms substitute formulas for relation symbols
-\cite[Theorem~7]{Voutsadakis}.
+In Voutsadakis's adjunction between hierarchies of sets and relational
+signatures, an assignment of formulas to relation symbols that respects
+the finite variable contexts extends by substitution to all formulas
+\cite[Definition~3 and Theorem~7]{Voutsadakis}.
+Here an assignment of sentences to the nullary predicates extends to a
+translation of theories when it respects the positive and negative axioms.
 
 Fix $(X,a,b)$ in $\mathsf{Pair}_c(\mathcal D)$. An object of the
 comma category $(X,a,b)\downarrow J_{\mathrm{FO}}$ is a pair $((Q,U),f)$,
@@ -434,8 +436,9 @@ The counit $\Sigma_{\mathrm{FO}}J_{\mathrm{FO}}(P,T)\to(P,T)$
 is the translation extending $1_{S_P}:S_P\to S_P$.
 \end{theorem}
 \begin{proof}
-Fix a target theory $(P,T)$ in $\mathsf{FO}_V(\mathcal D)$ and a total
-assignment $f:X\to S_P$. Interpret variables by the constructor
+Let $X$ be any object of $\mathcal D$, let $(P,T)$ be a theory in
+$\mathsf{FO}_V(\mathcal D)$, and let $f:X\to S_P$ be a total assignment.
+Interpret variables by the constructor
 $\eta_P:V\to\Tm_P$ and the nullary relation symbols by
 $j_Pf:X\to\Phi_P$. Initiality of the free syntax
 gives a unique term and formula interpretation $\widehat f$.
@@ -555,8 +558,10 @@ Axiom introduction and monotonicity of inverse image give
  b\leq\theta_X^*\nu_X^*T_{a,b}\leq\theta_X^*\nu_X^*U .
 \]
 If $U$ were complete, $U$ and $\nu_X^*U$ would be complementary.
-Their inverse images under $\theta_X$ would separate $a,b$, as in
-Corollary~\ref{cor:domain-incompleteness}. Thus inseparability
+Binary joins of subobjects are images of copairings, and both regular images
+and finite coproducts in $\mathcal D$ are stable under pullback. Hence
+$\theta_X^*U$ and $\theta_X^*\nu_X^*U$ would be complementary and
+would separate $a,b$, as in Corollary~\ref{cor:domain-incompleteness}. Thus inseparability
 implies essential incompleteness.
 
 Conversely, let $m:C\hookrightarrow X$ and $n:D\hookrightarrow X$
@@ -613,14 +618,22 @@ Then $T_{a,b}$ is consistent. It is essentially incomplete exactly
 when $(a,b)$ is inseparable in $\mathscr C$.
 \end{proposition}
 \begin{proof}
-Given two derivations, assign truth to precisely those atoms that
-occur as positive nonlogical axioms in either derivation.
+Given two derivations over the same parameter object, assign truth to
+precisely those atoms that occur as positive nonlogical axioms in either derivation.
 Decidable equality on $X$ gives the membership test for this finite
 list. Disjointness of $a$ and $b$ makes every negative nonlogical
 axiom in either derivation true under the same assignment.
-Appendix~\ref{app:finite-support-consistency} collects the axiom labels
-and proves soundness for both derivations, including families of
-derivations over an arbitrary parameter object. Hence
-$T_{a,b}\wedge\nu_X^*T_{a,b}=0$. Corollary~\ref{cor:signed-first-order-incompleteness}
-gives the equivalence.
+Appendix~\ref{app:finite-support-consistency} constructs the lists of
+positive axiom labels and proves that both conclusions are true under this assignment.
+
+Let $m:M\hookrightarrow S_X$ represent $T_{a,b}\wedge\nu_X^*T_{a,b}$.
+Both $m$ and $\nu_Xm$ factor through $T_{a,b}$. Pulling the regular
+epimorphism from sentence derivations onto $T_{a,b}$ back along these
+factorizations gives two covers of $M$. On their fiber product a
+sentence and its negation are true under the same assignment. Its
+two constant morphisms to $\Two$ with values $\mathbf t$ and $\mathbf f$
+therefore agree. Since the coproduct injections $\mathbf t,\mathbf f:1\to\Two$
+are disjoint and the initial object is strict, the fiber product is initial.
+It covers $M$, so $M$ is zero.
+Corollary~\ref{cor:signed-first-order-incompleteness} gives the equivalence.
 \end{proof}
