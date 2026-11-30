@@ -81,7 +81,7 @@ Let $\Theta:\N\to\N$ be the primitive-recursive function
 $\Theta(n)=\ulcorner\alpha(\underline n)\urcorner$, and choose a
 primitive-recursive extension $\operatorname{Neg}:\N\to\N$
 of negation on formula codes. On a formula code $s$,
-$\operatorname{Neg}(s)$ adjoins the fixed unary negation constructor
+$\operatorname{Neg}(s)$ adjoins the negation constructor
 at the root. The values of $\Theta$ belong to the sentence-code
 subset $\mathcal G_{\N}S$.
 In arithmetic formulas,
@@ -210,15 +210,19 @@ follows from Theorem~\ref{thm:ultrapower-soundness}.
 
 Take $M=\N$ or one of these ultrapowers. In either case $M\equiv\N$,
 so Lemma~\ref{lem:arithmetic-diagonal-representation} gives the two
-reduction inequalities. Pulling the disjoint theorem and refutation
-domains back along $\widehat F_M\theta$ gives the disjoint truth sets
-required by Lemma~\ref{lem:arithmetic-proof-search}. That lemma supplies
-the partial conditional and its source lift. Since $\Pfn$ is split and
-$F_M(1_\omega)\ne0$, Theorem~\ref{thm:logical-comparison} applies to
-$F_M:S_{\PA}\to\Pfn$. It shows that the interpreted theorem domain
-and its inverse image under interpreted negation have join strictly below the
-identity. In the source it gives $t_\Gamma\vee\nu^*t_\Gamma\ne1_S$.
-For $M=\N$, it supplies a total morphism $g:\omega\to\omega$
+inequalities for $t_M=\widehat F_M(t_\Gamma)$. Since
+$t_M$ and $(\widehat F_M\nu)^*t_M$ are disjoint, so are their inverse
+images $P=(\widehat F_M\theta)^*t_M$ and
+$N=(\widehat F_M\theta)^*(\widehat F_M\nu)^*t_M$.
+Lemma~\ref{lem:arithmetic-proof-search} gives a conditional $s_\Gamma$
+for $N,P$ with $F_M(\ell_\Gamma)=\chi_{\omega,\omega}s_\Gamma$.
+Since $\Pfn$ is split and $F_M(1_\omega)\ne0$,
+Theorem~\ref{thm:logical-comparison} applied to $F_M:S_{\PA}\to\Pfn$ gives
+\[
+ t_M\vee(\widehat F_M\nu)^*t_M\ne1_{\widehat F_M S},
+ \qquad t_\Gamma\vee\nu^*t_\Gamma\ne1_S.
+\]
+For $M=\N$, the same theorem supplies a total morphism $g:\omega\to\omega$
 in $S_{\PA}$. With $k=F_{\N}(g)$, the two inverse-image
 equalities in that theorem become
 \[
@@ -313,7 +317,7 @@ of $\mathrm{Rec}$ satisfying $J_{\mathrm{rec}}(f)(A)\subseteq P$ and
 $J_{\mathrm{rec}}(f)(B)\subseteq N$. Identities and composition are inherited
 from $\mathrm{Rec}$. The assignment
 $T\mapsto(\omega,\mathrm{Thm}_T^\alpha,\mathrm{Ref}_T^\alpha)$, with the identity function for theory
-inclusions, is a covariant functor from the poset of consistent
+inclusions, is a functor from the poset of consistent
 computably enumerable extensions of $\PA$ to
 $\operatorname{Pair}(\mathrm{Rec})$.
 The inclusions in \eqref{eq:arithmetic-domain-inclusions} give the morphism
@@ -358,7 +362,7 @@ $\mathcal B_{\PA}$.
 
 The splitting objects $A_i=(\omega,a_i)$ of the syntactic idempotents
 $a_i$ are $J_{\PA}(\alpha)$ for $i=0$ and $J_{\PA}(\beta)$ for $i=1$.
-The inclusions $m_i:A_i\hookrightarrow\omega$ retain the numerical index.
+Write $m_i:A_i\hookrightarrow\omega$ for the splitting inclusions.
 The nonlogical axioms have the presentation
 \[
  \mathrm{ax}=[\theta^{\pm}m_0,\nu^{\pm}\theta^{\pm}m_1]:
@@ -418,9 +422,10 @@ theory
 \[
  1_U\times u:U\times U\hookrightarrow U\times S^{\pm}
 \]
-is essentially incomplete in $\Par(\mathcal B_{\PA}/U)$. Its partial
-Boolean morphism, true on the theorem domain and false on the
-refutation domain, has no total extension.
+is essentially incomplete in $\Par(\mathcal B_{\PA}/U)$. The partial
+Boolean morphism $\widetilde\delta_u:U\times S^{\pm}\rightharpoonup
+U\times\Two$ over $U$, true on $1_U\times u$ and false on
+$1_U\times(\nu^{\pm})^*u$, has no total extension.
 
 Let $\mathscr R_{\PA}[U]$ be the full restriction subcategory of
 $\Par(\mathcal B_{\PA}/U)$ on the objects
@@ -450,14 +455,18 @@ is $(P\times L)+A$, with $L$ the object of logical axiom instances.
 This gives the required initial derivation algebra over $P\times\Fm^{\pm}$.
 
 Let $v_0$ be the variable
-with code $0$. The fixed sentence
+with code $0$. The sentence
 $\forall v_0\,(v_0=v_0)$ is a logical theorem, so its morphism
 $1\to S^{\pm}$ factors through every $u$ under consideration.
 Lemma~\ref{lem:arithmetic-signed-theory} and
 Corollary~\ref{cor:domain-incompleteness} give inseparability of
-the theorem and refutation domains of $u$.
-The conclusions follow from
-Theorems~\ref{thm:theory-extension} and
-\ref{thm:associated-incompleteness}.
+$u$ and $(\nu^{\pm})^*u$.
+Theorem~\ref{thm:theory-extension} gives the assertions about $\Sigma_i$.
+Theorem~\ref{thm:associated-incompleteness} gives essential incompleteness
+of $1_U\times u$ and rules out a total extension of $\widetilde\delta_u$.
+Lemma~\ref{lem:partial-slice-turing} gives the Turing morphism and the
+equivalence with the restriction idempotent completion. Pullback along
+the point of $U$ recovers each $f$ from $1_U\times f$ up to the
+canonical isomorphisms, so the functor from $S_{\PA}$ is faithful.
 \end{proof}
 

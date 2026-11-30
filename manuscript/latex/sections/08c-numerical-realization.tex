@@ -306,8 +306,8 @@ Take the syntax codes of Section~\ref{sec:st-parameterized-syntax}.
 Parsing and membership in the recursive signature objects decide the
 carriers of $\Tm$ and $\Fm$. Recording and erasing the intermediate
 sort stacks are the inverse constructor-preserving recodings of
-Proposition~\ref{prop:st-syntax-initiality}. They identify these
-numerical objects with the two sorts of the path algebra.
+Proposition~\ref{prop:st-syntax-initiality}. They identify $\Tm$ and $\Fm$ with the term and formula objects
+constructed in Appendix~\ref{app:categorical-hypotheses}.
 Let $W$ be the numerical list object on $V$, and $w_0$ its empty-list code.
 
 The free-variable and substitution algorithms in
@@ -368,7 +368,7 @@ stack $s$, and append the conclusion $q_n(u)$.
 Conversely, at each edge of arity $n$, apply the rule with its encoded
 label to the last $n$ derivations on the stack, in their given order. These procedures
 are computable on the indicated carriers, inverse by induction on
-the traversal, and preserve constructors and conclusions.
+the number of rule applications processed, and preserve constructors and conclusions.
 Hence the displayed algebra is isomorphic to the initial rule
 algebra of \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}.
 \end{proof}
@@ -439,9 +439,9 @@ On a nonlogical axiom, retain its sentence code.
 For a logical scheme, decode its parameters and encode them in the
 target product. Instantiation requires that substitution succeed,
 equality substitution requires success for both terms, and quantifier
-distribution requires that the variable be absent from the antecedent.
-The common substitution and occurrence-list computations above
-preserve these tests in both directions. Reversing the product
+distribution in \eqref{eq:hilbert-distribution} requires that $x$ not
+occur free in $\varphi$. The free-variable and substitution computations
+preserve these conditions in both directions. Reversing the product
 encodings therefore gives the inverse on each summand. These
 procedures are computable on the carriers. Let
 $\chi_n:\mathcal G_{\N}((\Fm^{\mathrm{syn}})^n)\xrightarrow{\cong}|\Fm|^n$

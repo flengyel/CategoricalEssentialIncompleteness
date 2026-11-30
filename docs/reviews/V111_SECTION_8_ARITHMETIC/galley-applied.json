@@ -1,0 +1,921 @@
+{
+  "pdf": "210783b8053990c9b73b75f7161dc656070ccf936d8f8db2856cef6ecb754e8e",
+  "archive": "9a8ff9aa379f38ad2408f5c1a07b004fd180b96a3c10d70fea2cd3e1e1748831",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 110,
+  "old_pages": 111,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 174,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "lem:arithmetic-proof-search": [
+      52,
+      51
+    ],
+    "subsec:uniform-independent-sentences": [
+      57,
+      55
+    ],
+    "thm:uniform-independent-sentences": [
+      57,
+      55
+    ],
+    "subsec:numerical-realization": [
+      58,
+      56
+    ],
+    "prop:numerical-structure": [
+      58,
+      57
+    ],
+    "par:numerical-parameterized-lists": [
+      61,
+      60
+    ],
+    "prop:arithmetic-theory-realization": [
+      61,
+      60
+    ],
+    "sec:numerical-incompleteness": [
+      64,
+      62
+    ],
+    "subsec:numerical-incompleteness": [
+      64,
+      62
+    ],
+    "eq:arithmetic-domain-inclusions": [
+      64,
+      63
+    ],
+    "subsec:arithmetic-associated-categories": [
+      65,
+      63
+    ],
+    "lem:arithmetic-signed-theory": [
+      65,
+      64
+    ],
+    "cor:arithmetic-associated-categories": [
+      65,
+      64
+    ],
+    "sec:miller": [
+      66,
+      65
+    ],
+    "eq:miller-property": [
+      67,
+      65
+    ],
+    "sec:miller-category": [
+      67,
+      65
+    ],
+    "lem:miller-unanimity": [
+      67,
+      65
+    ],
+    "prop:miller-category": [
+      68,
+      66
+    ],
+    "eq:miller-diagonal-pair": [
+      68,
+      67
+    ],
+    "sec:miller-cuts": [
+      69,
+      67
+    ],
+    "lem:miller-cut-reduction": [
+      69,
+      67
+    ],
+    "cor:miller-cuts-inseparable": [
+      70,
+      68
+    ],
+    "subsec:miller-field-theory": [
+      70,
+      69
+    ],
+    "prop:miller-theory-realization": [
+      70,
+      69
+    ],
+    "lem:miller-parameterized-deduction": [
+      72,
+      70
+    ],
+    "eq:miller-theory": [
+      72,
+      71
+    ],
+    "thm:miller-incompleteness": [
+      72,
+      71
+    ],
+    "cor:miller-associated-categories": [
+      73,
+      72
+    ],
+    "sec:cosheaves": [
+      74,
+      73
+    ],
+    "eq:universal-fork": [
+      75,
+      73
+    ],
+    "subsec:fork-complementary-domains": [
+      75,
+      74
+    ],
+    "eq:endpoint-functor": [
+      76,
+      74
+    ],
+    "prop:endpoint": [
+      76,
+      75
+    ],
+    "eq:probe-domain": [
+      76,
+      75
+    ],
+    "subsec:fork-propositional-theories": [
+      77,
+      76
+    ],
+    "prop:fork-syntax-initial": [
+      78,
+      76
+    ],
+    "prop:fork-proof-initial": [
+      79,
+      78
+    ],
+    "thm:fork-proof-presentation": [
+      79,
+      78
+    ],
+    "eq:atomic-inequalities": [
+      79,
+      78
+    ],
+    "thm:cosheaf-observation": [
+      80,
+      78
+    ],
+    "cor:cosheaf-essential-incompleteness": [
+      80,
+      79
+    ],
+    "subsec:fork-first-order": [
+      80,
+      79
+    ],
+    "prop:fork-first-order-realization": [
+      80,
+      79
+    ],
+    "prop:fork-first-order-conservative": [
+      81,
+      80
+    ],
+    "cor:fork-associated-theories": [
+      82,
+      81
+    ],
+    "app:syntax-theories": [
+      83,
+      82
+    ],
+    "app:fork-proofs": [
+      83,
+      82
+    ],
+    "app:categorical-hypotheses": [
+      83,
+      82
+    ],
+    "par:initial-lists": [
+      84,
+      83
+    ],
+    "par:lists-from-syntax": [
+      85,
+      84
+    ],
+    "par:initial-chain": [
+      85,
+      84
+    ],
+    "app:first-order-syntax": [
+      85,
+      84
+    ],
+    "eq:term-functor": [
+      86,
+      85
+    ],
+    "eq:formula-functor": [
+      86,
+      85
+    ],
+    "def:categorical-syntax": [
+      86,
+      85
+    ],
+    "def:sentence-object": [
+      87,
+      86
+    ],
+    "app:substitution": [
+      87,
+      86
+    ],
+    "eq:quantifier-fold": [
+      87,
+      86
+    ],
+    "prop:categorical-substitution": [
+      88,
+      87
+    ],
+    "eq:admissibility-subobjects": [
+      88,
+      87
+    ],
+    "app:closed-subobjects": [
+      88,
+      87
+    ],
+    "def:deductively-closed": [
+      89,
+      88
+    ],
+    "thm:least-theorem-subobject": [
+      89,
+      88
+    ],
+    "app:first-order-derivations": [
+      90,
+      89
+    ],
+    "eq:hilbert-one": [
+      90,
+      89
+    ],
+    "eq:hilbert-two": [
+      90,
+      89
+    ],
+    "eq:hilbert-three": [
+      90,
+      89
+    ],
+    "eq:hilbert-instantiation": [
+      90,
+      89
+    ],
+    "eq:hilbert-distribution": [
+      90,
+      89
+    ],
+    "eq:hilbert-reflexivity": [
+      90,
+      89
+    ],
+    "eq:hilbert-equality": [
+      90,
+      89
+    ],
+    "thm:first-order-theory": [
+      90,
+      89
+    ],
+    "lem:range-regular-image": [
+      91,
+      90
+    ],
+    "app:propositional-theories": [
+      91,
+      90
+    ],
+    "app:finite-support-consistency": [
+      92,
+      91
+    ],
+    "app:fork-structure": [
+      92,
+      91
+    ],
+    "prop:fork-cosheaves": [
+      92,
+      91
+    ],
+    "prop:fork-total": [
+      93,
+      92
+    ],
+    "prop:fork-structure": [
+      94,
+      93
+    ],
+    "prop:fork-local": [
+      95,
+      94
+    ],
+    "lem:fork-dominance": [
+      95,
+      94
+    ],
+    "lem:fork-frames": [
+      96,
+      95
+    ],
+    "app:fork-turing": [
+      96,
+      95
+    ],
+    "thm:fork-turing": [
+      97,
+      96
+    ],
+    "eq:fork-turing-endpoint": [
+      97,
+      96
+    ],
+    "eq:fork-turing-check": [
+      97,
+      96
+    ],
+    "eq:fork-specialization": [
+      97,
+      96
+    ],
+    "prop:fork-recursion": [
+      98,
+      97
+    ],
+    "cor:fork-karoubi": [
+      98,
+      97
+    ],
+    "prop:fork-distinction": [
+      99,
+      98
+    ],
+    "app:lifting-counterexample": [
+      99,
+      98
+    ],
+    "prop:missing-lift": [
+      100,
+      99
+    ],
+    "app:faithful-family": [
+      102,
+      101
+    ],
+    "thm:faithful": [
+      102,
+      101
+    ],
+    "cor:pair": [
+      103,
+      102
+    ],
+    "prop:standard-separability-counterexample": [
+      104,
+      103
+    ],
+    "eq:observation": [
+      104,
+      103
+    ],
+    "eq:faithful-observation": [
+      104,
+      103
+    ],
+    "app:reading-lean-proofs": [
+      105,
+      104
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    3,
+    45,
+    46,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "baseline": "885cd8b4d5224b3311c67ef2fd333768d5b8acb6",
+  "internal_links": 821,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 42,
+    "eq:syntactic-derivation-domain": 42,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 83,
+    "par:lists-from-syntax": 84,
+    "lem:partial-slice-turing": 27,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 64,
+    "prop:standard-separability-counterexample": 103,
+    "sec:models": 44,
+    "eq:model-functor": 44,
+    "prop:model": 44,
+    "lem:switch": 45,
+    "cor:model-pair": 45,
+    "prop:model-total-regular": 46,
+    "lem:semantic-substitution": 47,
+    "eq:semantic-substitution": 47,
+    "prop:standard-code-soundness": 47,
+    "lem:ultrapower-regular": 48,
+    "lem:ultrapower-comparison": 49,
+    "eq:ultrapower-predicate-comparison": 49,
+    "thm:ultrapower-soundness": 49,
+    "eq:ultrapower-soundness-factorization": 49,
+    "sec:arithmetic": 50,
+    "subsec:arithmetic-internal-comparison": 50,
+    "lem:arithmetic-diagonal-representation": 51,
+    "lem:arithmetic-proof-search": 51,
+    "thm:arithmetic-internal-comparison": 52,
+    "cor:arithmetic": 53,
+    "thm:arithmetic-comparison-inseparability": 53,
+    "subsec:arithmetic-associated-categories": 63,
+    "cor:arithmetic-associated-categories": 64,
+    "subsec:indexed-arithmetic-theories": 53,
+    "prop:arithmetic-theory-fibers": 54,
+    "subsec:uniform-independent-sentences": 55,
+    "thm:uniform-independent-sentences": 55,
+    "subsec:numerical-realization": 56,
+    "prop:numerical-structure": 57,
+    "par:numerical-parameterized-lists": 60,
+    "prop:arithmetic-theory-realization": 60,
+    "sec:numerical-incompleteness": 62,
+    "subsec:numerical-incompleteness": 62,
+    "eq:arithmetic-domain-inclusions": 63,
+    "sec:syntactic": 31,
+    "lem:arithmetized-evaluation": 32,
+    "eq:arithmetized-universal": 32,
+    "eq:arithmetized-specialization": 32,
+    "eq:composition": 32,
+    "eq:uniform": 33,
+    "eq:domain-order": 33,
+    "subsec:syntactic-total-splitting": 34,
+    "eq:syntactic-support": 34,
+    "eq:syntactic-totality": 34,
+    "lem:syntactic-functional-search": 35,
+    "lem:syntactic-total-category": 35,
+    "sec:st-parameterized-syntax": 37,
+    "lem:st-finite-sigma1": 38,
+    "prop:st-syntax-initiality": 39,
+    "prop:st-list-initiality": 39,
+    "sec:st-substitution-realization": 40,
+    "prop:st-substitution-realization": 40,
+    "subsec:syntactic-theories": 41,
+    "eq:syntactic-derivation-fold": 43,
+    "thm:syntactic-generated-theory": 43,
+    "sec:theory-extensions": 26,
+    "thm:theory-extension": 28,
+    "subsec:essential-incompleteness-slice": 29,
+    "thm:associated-incompleteness": 30,
+    "sec:internal-adjunctions": 19,
+    "thm:first-order-reflection": 19,
+    "thm:translation-galois": 20,
+    "sec:deduction-change-of-base": 21,
+    "prop:deduction-comparison": 21,
+    "sec:free-first-order-theories": 23,
+    "prop:finite-support-consistency": 26,
+    "subsec:intro-generated": 5,
+    "app:categorical-hypotheses": 82,
+    "app:finite-support-consistency": 91,
+    "subsec:products-coproducts-local-connectedness": 11,
+    "lem:miller-parameterized-deduction": 70
+  },
+  "valid_named_destinations": 389,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [
+    111
+  ],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "auxiliary_page_exceptions": [],
+    "pdf_sha256": "210783b8053990c9b73b75f7161dc656070ccf936d8f8db2856cef6ecb754e8e",
+    "resolved_tex_ref_labels": 141,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  },
+  "theorem_object_point": {
+    "definition_page": 26,
+    "theorem_5_3_converse_page": 30,
+    "total_morphisms_verified_in_pdf": true
+  },
+  "restriction_terminal_object": {
+    "ambient_categories_verified_on_page": 26,
+    "lemma_5_1_cross_reference_page": 27,
+    "restriction_terminal_proof_page": 27,
+    "original_category_collapse_argument_page": 27,
+    "original_category_citation": {
+      "key": "cite.CockettHofstra",
+      "section": "3.6",
+      "source_page": 27,
+      "bibliography_page": 108
+    }
+  },
+  "section_8_numbered_results": [
+    {
+      "number": "8.1",
+      "label": "lem:arithmetic-diagonal-representation",
+      "page": 51,
+      "numbered_reference_pages": {
+        "7": 1,
+        "52": 1,
+        "53": 2,
+        "56": 2,
+        "62": 1,
+        "63": 1,
+        "64": 1
+      }
+    },
+    {
+      "number": "8.2",
+      "label": "lem:arithmetic-proof-search",
+      "page": 51,
+      "numbered_reference_pages": {
+        "6": 1,
+        "19": 1,
+        "52": 1
+      }
+    },
+    {
+      "number": "8.3",
+      "label": "thm:arithmetic-internal-comparison",
+      "page": 52,
+      "numbered_reference_pages": {
+        "7": 1
+      }
+    },
+    {
+      "number": "8.4",
+      "label": "cor:arithmetic",
+      "page": 53,
+      "numbered_reference_pages": {
+        "7": 1
+      }
+    },
+    {
+      "number": "8.5",
+      "label": "prop:arithmetic-theory-fibers",
+      "page": 54,
+      "numbered_reference_pages": {
+        "55": 1,
+        "56": 1
+      }
+    },
+    {
+      "number": "8.6",
+      "label": "thm:uniform-independent-sentences",
+      "page": 55,
+      "numbered_reference_pages": {
+        "7": 1,
+        "106": 1
+      }
+    },
+    {
+      "number": "8.7",
+      "label": "prop:numerical-structure",
+      "page": 57,
+      "numbered_reference_pages": {
+        "60": 1,
+        "74": 1,
+        "92": 1,
+        "98": 1
+      }
+    },
+    {
+      "number": "8.8",
+      "label": "prop:arithmetic-theory-realization",
+      "page": 60,
+      "numbered_reference_pages": {
+        "61": 1
+      }
+    },
+    {
+      "number": "8.9",
+      "label": "lem:arithmetic-signed-theory",
+      "page": 64,
+      "numbered_reference_pages": {
+        "7": 1,
+        "64": 1,
+        "105": 2
+      }
+    },
+    {
+      "number": "8.10",
+      "label": "cor:arithmetic-associated-categories",
+      "page": 64,
+      "numbered_reference_pages": {
+        "7": 1
+      }
+    }
+  ],
+  "section_8_headings": [
+    {
+      "destination": "section.8",
+      "heading": "Essential incompleteness of arithmetic",
+      "page": 50
+    },
+    {
+      "destination": "subsection.8.1",
+      "heading": "Comparison in the fixed syntactic category",
+      "page": 50
+    },
+    {
+      "destination": "subsection.8.2",
+      "heading": "An indexed family of arithmetic theories",
+      "page": 53
+    },
+    {
+      "destination": "subsection.8.3",
+      "heading": "Uniform independent sentences",
+      "page": 55
+    },
+    {
+      "destination": "subsection.8.4",
+      "heading": "The numerical realization",
+      "page": 56
+    },
+    {
+      "destination": "subsection.8.5",
+      "heading": "Numerical incompleteness",
+      "page": 62
+    },
+    {
+      "destination": "subsection.8.6",
+      "heading": "Numeral instances and theory extension",
+      "page": 63
+    },
+    {
+      "destination": "subsection.8.7",
+      "heading": "The associated recursion categories",
+      "page": 63
+    }
+  ],
+  "section_7_numbered_results": [
+    {
+      "number": "7.1",
+      "label": "prop:model",
+      "page": 44
+    },
+    {
+      "number": "7.2",
+      "label": "lem:switch",
+      "page": 45
+    },
+    {
+      "number": "7.3",
+      "label": "cor:model-pair",
+      "page": 45
+    },
+    {
+      "number": "7.4",
+      "label": "prop:model-total-regular",
+      "page": 46
+    },
+    {
+      "number": "7.5",
+      "label": "lem:semantic-substitution",
+      "page": 47
+    },
+    {
+      "number": "7.6",
+      "label": "prop:standard-code-soundness",
+      "page": 47
+    },
+    {
+      "number": "7.7",
+      "label": "lem:ultrapower-regular",
+      "page": 48
+    },
+    {
+      "number": "7.8",
+      "label": "lem:ultrapower-comparison",
+      "page": 49
+    },
+    {
+      "number": "7.9",
+      "label": "thm:ultrapower-soundness",
+      "page": 49
+    }
+  ],
+  "appendix_d_named_results": [
+    {
+      "number": "D.1",
+      "label": "thm:faithful",
+      "page": 101
+    },
+    {
+      "number": "D.2",
+      "label": "cor:pair",
+      "page": 102
+    },
+    {
+      "number": "D.3",
+      "label": "prop:standard-separability-counterexample",
+      "page": 103
+    }
+  ],
+  "appendix_d_links_into_section_7": [
+    {
+      "citing_page": 101,
+      "result": "7.1",
+      "destination_page": 44
+    },
+    {
+      "citing_page": 101,
+      "result": "7.1",
+      "destination_page": 44
+    },
+    {
+      "citing_page": 102,
+      "result": "7.3",
+      "destination_page": 45
+    },
+    {
+      "citing_page": 102,
+      "result": "7.3",
+      "destination_page": 45
+    },
+    {
+      "citing_page": 102,
+      "result": "7.2",
+      "destination_page": 45
+    }
+  ],
+  "section_8_revised_passages": {
+    "domain of definition in Lemma 7.2": [
+      45
+    ],
+    "interpretation of a predicate morphism": [
+      46
+    ],
+    "Theorem 8.3 source and interpreted conclusions": [
+      52
+    ],
+    "Proposition 8.5 identification of powers, parameter change and regular image": [
+      54,
+      55
+    ],
+    "Proposition 8.8 quantifier distribution": [
+      61
+    ],
+    "Corollary 8.10 Boolean morphism and recovery of faithfulness": [
+      64,
+      65
+    ]
+  },
+  "section_8_proof_cross_references": [
+    {
+      "citing_page": 55,
+      "printed_link": "6.3",
+      "pdf_destination": "theorem.6.3",
+      "target_page": 35
+    },
+    {
+      "citing_page": 55,
+      "printed_link": "6.6",
+      "pdf_destination": "theorem.6.6",
+      "target_page": 39
+    },
+    {
+      "citing_page": 55,
+      "printed_link": "Appendix A.1",
+      "pdf_destination": "section*.8",
+      "target_page": 83
+    },
+    {
+      "citing_page": 61,
+      "printed_link": "30",
+      "pdf_destination": "equation.30",
+      "target_page": 89
+    },
+    {
+      "citing_page": 65,
+      "printed_link": "5.1",
+      "pdf_destination": "theorem.5.1",
+      "target_page": 27
+    },
+    {
+      "citing_page": 64,
+      "printed_link": "5.2",
+      "pdf_destination": "theorem.5.2",
+      "target_page": 28
+    },
+    {
+      "citing_page": 64,
+      "printed_link": "5.3",
+      "pdf_destination": "theorem.5.3",
+      "target_page": 30
+    }
+  ],
+  "approved_source_sha256": {
+    "manuscript/latex/sections/06-interpretation-in-models.tex": "e338fa1976444ec251fc258873defa30f4f646611611c660a9eb241425923a70",
+    "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex": "1b05ed5e23f7cc4c4daf8686f56378c6b6a42b3fbee9b428ad18b4de5aa2994b",
+    "manuscript/latex/sections/08a-uniform-theories.tex": "3cff9c76573f040caa533d2693e3963d02e5a6a03e8ac2533e638ba1b43b3901",
+    "manuscript/latex/sections/08c-numerical-realization.tex": "afe5191783c4de6ab3869cfd9a107f0ab08ca17b71a1bc785f21d9f2beb62109"
+  }
+}

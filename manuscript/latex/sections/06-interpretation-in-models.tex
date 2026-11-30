@@ -105,9 +105,8 @@ $M\models C(\gamma_X^M(x))$ and under the first when
 $M\models C'(\gamma_X^M(x))$.
 These conditions partition $X_M$, so
 $\chi_{X,X}^{-1}F_M(s)$ is the partial inverse of
-$\nabla_{X_M}(F_M(c')+F_M(c))$. The latter partial function is injective
-on its domain and has range $X_M$, so its partial inverse is its
-unique section.
+$\nabla_{X_M}(F_M(c')+F_M(c))$. The restricted codiagonal is injective on its domain of definition
+and has range $X_M$, so its partial inverse is its unique section.
 \end{proof}
 
 \begin{corollary}\label{cor:model-pair}
@@ -136,27 +135,29 @@ therefore applies.
 
 \subsection{The total interpretation functor}
 
-For a model $M\models T$, split each interpreted restriction
-idempotent in $\Pfn$ by its domain inclusion. Restricting the resulting
+For a model $M\models T$ and a split object $(X,e)$, put
+$D_e=\operatorname{dom}F_M(e)\subseteq X_M$.
+The inclusion $D_e\hookrightarrow X_M$ splits $F_M(e)$ in $\Pfn$.
+Restricting the resulting
 functor $\widehat F_M:\Split(S_T)\to\Pfn$ to total morphisms gives
 \[
  \mathcal G_M:\mathcal B_T\longrightarrow\mathbf{Set},
  \qquad \mathcal B_T=\Tot(\Split(S_T)).
 \]
-Explicitly, put $D_e=\operatorname{dom}F_M(e)\subseteq X_M$ for a
-split object $(X,e)$. A morphism
+A morphism
 $f:(X,e)\rightharpoonup(Y,d)$ satisfies $f=dfe$.
 Thus $\widehat F_M(X,e)=D_e$, and
 $\widehat F_M(f):D_e\rightharpoonup D_d$ sends $x$ to $F_M(f)(x)$
 where this value is defined. For a total split morphism,
-$\bar f=e$, so the domain is all of $D_e$. This restriction of
+$\bar f=e$, so $F_M(f)$ is defined on all of $D_e$. This restriction of
 $F_M(f)$ is the function $\mathcal G_M(f):D_e\to D_d$.
-For the equivalence $J_T:\mathcal P_T\to\mathcal B_T$ of Lemma~\ref{lem:syntactic-total-category}, $J_T(C)=(\omega,[C]_T)$. Splitting by domain inclusions gives
+For the equivalence $J_T:\mathcal P_T\to\mathcal B_T$ of Lemma~\ref{lem:syntactic-total-category}, $J_T(C)=(\omega,[C]_T)$. This splitting gives
 \[
- \mathcal G_MJ_T(C)=C(M):=\{a\in |M|:M\models C(a)\},
+ \mathcal G_MJ_T(C)=C(M):=\{a\in |M|:M\models C(a)\}.
 \]
-and $\mathcal G_MJ_T(R):C(M)\to D(M)$ is the function whose graph
-is defined by the formula $R(x,y)$ in $M$.
+If $f:C\to D$ in $\mathcal P_T$ is represented by $R(x,y)$, then
+$\mathcal G_MJ_T(f):C(M)\to D(M)$ is the function whose graph
+is defined by $R(x,y)$ in $M$.
 
 \begin{proposition}\label{prop:model-total-regular}
 For every $M\models T$, the total interpretation functor
@@ -546,8 +547,7 @@ of regular images by $\operatorname{Ult}_{\mathcal U}$, the subset criterion giv
  \quad\Longleftrightarrow\quad
  \{i:s_i\in\im(\mathcal G_{\N}c_{A,S})\}\in\mathcal U.
 \]
-For the containing truth set, evaluate each standard sentence
-$\varphi_{s_i}$ in $K$. Applying the same subset criterion to
+Applying the same subset criterion to
 $\operatorname{Th}(K)\subseteq\mathcal G_{\N}S$ gives
 \[
  s\in\im(\iota_{K,\mathcal U})

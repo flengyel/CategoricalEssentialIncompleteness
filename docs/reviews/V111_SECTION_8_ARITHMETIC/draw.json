@@ -1,0 +1,21 @@
+{
+  "population": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "method": "Uniform secrets.randbelow(10) + 1, once, after all three initial reports were filed",
+  "result": 7,
+  "initial_reports": {
+    "m-initial.md": "09d2a2646b19c37d20b741ffd61ad44c39825c6a94c91c1ccad1319d4f07e0d1",
+    "r-initial.md": "4ce7658d2bb85043bfcf1bdd78bd8e6cd6886c5582c8956fa7b3d5e8b6df59eb",
+    "w-initial.md": "e38b9cd95f7c845d70efa7be6ffb6731bdec089c9801fc370c038c8526df6101"
+  }
+}
