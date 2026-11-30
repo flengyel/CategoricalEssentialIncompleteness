@@ -38,8 +38,8 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section-2-reread-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
-    location: Version 111, 29 November 2026. Theorem 4.7 (statement and initiality clause p. 23, proof pp. 23–24). Corollary 4.8 and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 63).
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section-3-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    location: Version 111, 29 November 2026. Theorem 4.7 (statement and initiality clause p. 23, proof pp. 23–25). Corollary 4.8 and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 63).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories
     authors: [Juvenal Murwanashyaka, Fedor Pakhomov, Albert Visser]

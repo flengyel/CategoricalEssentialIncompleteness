@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "6d2e46c3663686a1d1eb2f7e59746e026886701e",
-      "sha256": "bfbb792dff2f0bfb217d5c1db21c7d658dbeb3c2543f266c0b0692d6c0a8975c",
-      "size": 1167410
+      "git_blob": "0f571ba912a33a6179cb6a62e5aef3a90786e0be",
+      "sha256": "231f000552879a23858365b6e4f452a003416e1d2339d31218016dcbcd133e3f",
+      "size": 1168489
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -91,9 +91,9 @@
     },
     {
       "path": "manuscript/latex/sections/03-sections-and-inseparability.tex",
-      "git_blob": "aacf7576a8da9051d6d061a87ad75280564b2cf1",
-      "sha256": "2d1af64e549e7db33dbace3541ff1900814edf6a17705367cb2cda1d58a3b9a4",
-      "size": 9224
+      "git_blob": "61013a37a59613c1081c56d1d162aa746088f7c2",
+      "sha256": "e491e074b9707c82ad2b6598aba8ae2280d77060dd9bcce617a64757ad6e593d",
+      "size": 9962
     },
     {
       "path": "manuscript/latex/sections/03a-internal-theories.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "6d2e46c3663686a1d1eb2f7e59746e026886701e",
-      "sha256": "bfbb792dff2f0bfb217d5c1db21c7d658dbeb3c2543f266c0b0692d6c0a8975c",
-      "size": 1167410
+      "git_blob": "0f571ba912a33a6179cb6a62e5aef3a90786e0be",
+      "sha256": "231f000552879a23858365b6e4f452a003416e1d2339d31218016dcbcd133e3f",
+      "size": 1168489
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "b1e423f26b61061cc0fdb96ea1c8ba21a5c36520",
-      "sha256": "6246dd2733ab1a1290373e14fba91eb8740779a1cd0e7d84a78e432cc9c8e113",
-      "size": 158932
+      "git_blob": "be1bca7069391a10b6009f4a755accad98440c4a",
+      "sha256": "8b1c9ae0dce3648c46981ac3814a78cb66eafe696ba0e852887ceb835949a842",
+      "size": 159199
     }
   ]
 }

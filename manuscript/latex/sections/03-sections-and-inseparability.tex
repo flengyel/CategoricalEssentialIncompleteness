@@ -3,23 +3,28 @@
 For a Turing morphism $\tau:U\times U\rightharpoonup U$ and an
 isomorphism $\zeta:U\to U+U$, let $a_0,a_1$ be the inverse images under
 $\zeta\tau\Delta_U$ of the first and second summand restriction idempotents
-on $U+U$, respectively. These inverse images are disjoint. Let $F:\mathscr R\to\mathcal A$
-be a range functor. Given disjoint restriction idempotents $P\geq F(a_0)$ and
-$N\geq F(a_1)$ on $FU$, a conditional for $N,P$ is a partial morphism
+on $U+U$, respectively. These inverse images are disjoint.
+Let $F:\mathscr R\to\mathcal A$ be a range
+functor. Given disjoint restriction idempotents $P\geq F(a_0)$ and
+$N\geq F(a_1)$ on $FU$, a \emph{conditional} for $N,P$ is a partial morphism
 $s:FU\rightharpoonup FU+FU$ whose inverse images of the first and second
-summand idempotents are $N$ and $P$, respectively. The comparison
-theorem uses a lift $\ell:U\rightharpoonup U+U$ with
-$F\ell=\chi_{U,U}s$ to construct a total $g:U\to U$ such that $\ran(Fg)$ is disjoint from $P\vee N$.
+summand idempotents are $N$ and $P$, respectively. Thus the first
+inverse image under $s$ contains $F(a_1)$ and the second contains
+$F(a_0)$. The comparison theorem uses this reversal to show that if
+$s$ lifts along $F$, some total $g:U\to U$ has $\ran(Fg)$ disjoint
+from $P\vee N$.
 
-For a coproduct $Y+Z$, let
-$\varepsilon_0=1_Y+0_Z$ and $\varepsilon_1=0_Y+1_Z$ be its summand
-restriction idempotents. For the coproduct injections $i_j$, one has
+For a binary restriction coproduct $Y+Z$, put
+$\varepsilon_0=1_Y+0_Z$ and $\varepsilon_1=0_Y+1_Z$.
+For the coproduct injections $i_j$, one has
 $\varepsilon_j i_j=i_j$ and $\varepsilon_k i_j=0$ for $k\ne j$.
-Thus $\varepsilon_0\varepsilon_1$ vanishes on both injections.
+Hence $\overline{\varepsilon_k}i_j=i_j\overline{\varepsilon_k i_j}
+=\varepsilon_k i_j$ for both injections, so each $\varepsilon_k$ is a
+restriction idempotent. The product $\varepsilon_0\varepsilon_1$ is
+zero since it vanishes on both injections.
 Any upper bound $r$ of $\varepsilon_0,\varepsilon_1$ satisfies
 $r i_j=r\varepsilon_j i_j=i_j$ for both $j$. The coproduct property
-therefore gives $\varepsilon_0\varepsilon_1=0_{Y+Z}$ and
-$\varepsilon_0\vee\varepsilon_1=1_{Y+Z}$.
+gives $r=1_{Y+Z}$, so $\varepsilon_0\vee\varepsilon_1=1_{Y+Z}$.
 
 \subsection{The comparison theorem}
 
@@ -76,7 +81,7 @@ The two prescribed inverse images under $s$ give
 \[
  E^*F(a_0)=E^*N,\qquad E^*F(a_1)=E^*P.
 \]
-The inequalities imply
+Applying $E^*$ to $F(a_0)\le P$ and $F(a_1)\le N$ gives
 \[
  E^*N=E^*F(a_0)\le E^*P,\qquad
  E^*P=E^*F(a_1)\le E^*N.
@@ -84,7 +89,8 @@ The inequalities imply
 Thus $E^*N=E^*P$, and their meet is
 $E^*(PN)=0_{FU}$. Hence both are zero.
 
-Put $r=\ran(E)$. Since $\overline{PE}=E^*P=0_{FU}$, we have
+Now let $g:U\to U$ be any total morphism with $(Fg)^*P=(Fg)^*N=0_{FU}$,
+and put $E=Fg$ and $r=\ran(E)$. Since $\overline{PE}=E^*P=0_{FU}$, we have
 $PE=(PE)\overline{PE}=0_{FU}$, and likewise $NE=0_{FU}$.
 Range agreement gives $Pr=Nr=0_{FU}$. Restriction idempotents
 commute, so $r[P,N]=[rP,rN]=0_{FU+FU,FU}$. Applying range
@@ -133,7 +139,7 @@ Theorem~\ref{thm:comparison} are inseparable in $\mathscr R$.
 \end{corollary}
 \begin{proof}
 Put $\varepsilon_0=1_U+0_U$ and $\varepsilon_1=0_U+1_U$.
-The diagonal domains are disjoint, since
+The restriction idempotents $a_0,a_1$ are disjoint, since
 \[
  a_0a_1=h^*(\varepsilon_0\varepsilon_1)=h^*0_{U+U}=0_U.
 \]
@@ -177,29 +183,30 @@ is total and satisfies $\ell_cc=i_1c$ and $\ell_cc'=i_0c'$.
 \end{proposition}
 \begin{proof}
 The restrictions of $i_1c$ and $i_0c'$ are $c$ and $c'$ because
-the injections are total. The upper-bound equations for the join
-give $\ell_cc=i_1c$ and $\ell_cc'=i_0c'$.
-Both $c$ and $c'$ lie below $\bar\ell_c$, so
-$1_X=c\vee c'\le\bar\ell_c$ and $\ell_c$ is total.
+the injections are total. Any common upper bound $k$ of these
+morphisms satisfies $kc=i_1c$ and $kc'=i_0c'$ by the definition of
+the restriction order. Thus $c,c'\le\bar k$, so $1_X=c\vee c'\le\bar k$
+and $k$ is total. This applies in particular to their join $\ell_c$.
 \end{proof}
 
 Appendix~\ref{app:lifting-counterexample} gives a faithful range functor
 $F$ and complementary restriction idempotents $P,N$ on $FU$ separating
-$F(a_0),F(a_1)$. No conditional for $N,P$ lifts along $F$.
+$F(a_0),F(a_1)$. A conditional for $N,P$ exists in the target,
+but no conditional for this pair lifts along $F$.
 
 \subsection{Di Paola and Heller's diagonal theorem}
 \label{subsec:di-paola-heller-diagonal}
 
-Di Paola and Heller assume throughout their Section~8 that the category
-is a recursion category \cite[p.~621]{DPH}. For Theorem~8.15 they
-assume a dominical category with binary coproducts and, for each
-$f:Y\rightharpoonup Z$, a section $s:Z\rightharpoonup Y$ satisfying
+Di Paola and Heller work in a dominical recursion category throughout
+their Section~8 \cite[pp.~597, 601, 621]{DPH}. Their Theorem~8.15
+assumes that the category is $c^+$-dominical. Thus every morphism
+$f:Y\rightharpoonup Z$ has a section $s:Z\rightharpoonup Y$ satisfying
 $fs=\bar s$ and $fsf=f$. The restriction idempotent $fs=\bar s$
 fixes $f$, and $uf=vf$ implies $u(fs)=v(fs)$ for parallel
 $u,v:Z\rightharpoonup W$. Thus $\ran(f)=fs$
 \cite[p.~612, Definitions~6.1--6.2]{DPH}.
-They also assume that $f+g$ is total whenever $f$ and $g$ are total
-and that the canonical morphisms
+The category has binary coproducts for which $f+g$ is total whenever
+$f$ and $g$ are total, and the canonical morphisms
 $(X\times Y)+(X\times Z)\to X\times(Y+Z)$ are isomorphisms
 \cite[p.~615, Definition~7.1]{DPH}.
 
@@ -207,16 +214,20 @@ Let $\tau:X\times X\rightharpoonup X+X$ be a Turing morphism in their
 sense: for every $p:X\times X\rightharpoonup X+X$ there is a total
 $k:X\to X$ with $p=\tau(k\times 1_X)$ \cite[p.~601, Definition~4.1]{DPH}.
 Put $h=\tau\Delta_X$. Its two summand inverse images
-$h^*(1_X+0_X)$ and $h^*(0_X+1_X)$ are disjoint. If a complementary
-pair $c,d$ separated these inverse images, Di Paola and Heller's diagonal
-argument would give a total
-$g:X\to X$ with $g^*c=g^*d=0_X$
-\cite[pp.~625--626, Theorem~8.15]{DPH}. The range calculation in the
-proof of Theorem~\ref{thm:comparison}, applied to $g,c,d$, gives
-$\ran(g)(c\vee d)=0_X$. Since $c\vee d=1_X$, we have $\ran(g)=0_X$,
-hence $g=\ran(g)g=0_X$. Totality gives $1_X=\bar g=0_X$. The two diagonal
-domains are therefore inseparable when $1_X\ne0_X$.
-In Theorem~\ref{thm:comparison}, the lift of the conditional makes the
-inverse images of $P,N$ along $Fg$ vanish. The same range argument
-in the target then gives a nonzero restriction idempotent disjoint
-from $P\vee N$ whenever $F(1_U)\ne0$.
+$h^*(1_X+0_X)$ and $h^*(0_X+1_X)$ are disjoint. Suppose a
+complementary pair $c,d$ separates them in this order. The proof of
+Di Paola and Heller's Proposition~7.7, applied to $d$, gives a total
+$f:X\to X+X$ whose first and second summand inverse images are $d$ and
+$c$, respectively \cite[pp.~617, 625--626]{DPH}. Applying the Turing
+property to $f\pi_2$ gives a total $g:X\to X$ with $hg=fg$, as in the
+proof of Theorem~\ref{thm:comparison}. The separator inequalities then
+give $g^*c=g^*d=0_X$. Inverse image preserves binary joins in their
+category \cite[pp.~615--616, Proposition~7.2(iii)]{DPH}. Since $g$ is
+total, $1_X=g^*(c\vee d)=g^*c\vee g^*d=0_X$. Thus the two diagonal
+inverse images are inseparable when $1_X\ne0_X$
+\cite[pp.~625--626, Theorem~8.15]{DPH}.
+
+Theorem~\ref{thm:comparison} uses range agreement in the target,
+first on $Fg$ and then on $[P,N]$. Applied here to $g$ and $[c,d]$,
+the same calculation gives $\ran(g)(c\vee d)=0_X$. Since $c\vee d=1_X$,
+this gives $g=\ran(g)g=0_X$ and hence $1_X=\bar g=0_X$.

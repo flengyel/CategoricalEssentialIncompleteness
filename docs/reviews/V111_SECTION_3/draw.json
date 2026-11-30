@@ -1,0 +1,11 @@
+{
+  "questions": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "draws": 1,
+  "method": "secrets.randbelow(4) + 1 after the three independent reports",
+  "selected": 4
+}

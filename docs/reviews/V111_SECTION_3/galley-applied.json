@@ -1,0 +1,102 @@
+{
+  "pdf": "231f000552879a23858365b6e4f452a003416e1d2339d31218016dcbcd133e3f",
+  "archive": "8b1c9ae0dce3648c46981ac3814a78cb66eafe696ba0e852887ceb835949a842",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 173,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "sec:internal-theories": [
+      15,
+      16
+    ],
+    "subsec:theories-and-interpretation": [
+      15,
+      16
+    ],
+    "sec:free-first-order-theories": [
+      22,
+      23
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    2,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "baseline": "70117336690c3af8c5bc7103975b698d0fd0e908",
+  "internal_links": 795,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83,
+    "lem:partial-slice-turing": 26,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 63,
+    "prop:standard-separability-counterexample": 102,
+    "thm:comparison": 13,
+    "cor:separator": 14,
+    "cor:source-conditionals": 14,
+    "prop:disjoint-joins": 15,
+    "subsec:di-paola-heller-diagonal": 15,
+    "sec:internal-theories": 16
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "pdf_sha256": "231f000552879a23858365b6e4f452a003416e1d2339d31218016dcbcd133e3f",
+    "resolved_tex_ref_labels": 140,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  }
+}
