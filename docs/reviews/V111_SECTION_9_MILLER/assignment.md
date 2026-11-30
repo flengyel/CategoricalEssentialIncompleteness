@@ -1,0 +1,14 @@
+# Section 9, Miller sequences and essential incompleteness
+
+Base b41e4901e09917876b40716518239c362741f8f4. The frozen snapshot contains manuscript/latex at that commit. SHA-256 of SHA256SUMS is a0f0fdad3cdeb066b58cb59f48e09c6a9e225e4dc783430f7c1b066c9145f856. Reconstruct the snapshot with git archive on this path. Seats M (categorical algebra) and R (computable analysis and logic) each check all eight numbered conclusions and the intervening assertions. Seat W (mathematical writing) reads all four subsections, their opening, and their dependencies for clarity, antecedents, mathematical terminology, notation, and argument. All three independently consult the original sources of the Miller-index property and the Stanford KLR text. Two votes: Does a numbered conclusion require a mathematical correction? Does the section need a change to a proof or exposition? The majority is two of the three for each question. Ten minutes from receipt for initial reports, then five minutes from receipt for each exchange, excluding host delays and extended for notice. One participation point deducted per missed stage without notice. One question is sampled uniformly from the following list after all initial filings and referred to an independent fourth reader.
+
+1. In 9.1 does the same program compute the indicated partial value from each representation, including dyadic expansions and oracle disagreements?
+2. In 9.2 do the programs give every claimed category operation, local connectedness, the stated choice condition and the Turing parameter at the printed types?
+3. In 9.3 do the finite covers, distances, approximation error and fixed-index property together give both exact inverse images, including diagonal divergence?
+4. In 9.4 can each single representation decide a separator while there is no one invariant separator computable uniformly, and does its inverse image exclude preservation of the Turing morphism?
+5. In 9.5 do the regular factorizations and partial inverses give the claimed equivalence and do parameterized lists yield the specified initial algebras, including arbitrary axiom monomorphisms?
+6. In 9.6 do variable atom carriers and parameter-dependent axiom subobjects yield the stated initial algebra stable under change of parameter?
+7. In 9.7 does the strict-bound theory give the two reductions for both signs and incompleteness for every extension specified, using exactly its uniform axiom-semidecision?
+8. In 9.8 do the hypotheses yield essential incompleteness of the family over U, the slice inseparability and the nonextendible Boolean morphism, with the extension functor as stated?
+
+Check the Miller and Bauer–Hanson formulations against their actual statements and proofs, especially program indexing and the type of real names. Separate set-theoretic reasoning on oracle presentations from categorical results. Use the manuscript first; no Lean replays.

@@ -1,12 +1,13 @@
 \section{Miller sequences and essential incompleteness}\label{sec:miller}
 
-For any sequence $a:\N\to[0,1]$ satisfying~\eqref{eq:miller-property},
-each binary representation of $a$ computes a separator of the index sets
-$L_a=\{n:a(n)<1/2\}$ and $R_a=\{n:a(n)>1/2\}$. No single separator
-is computable uniformly from all representations. The inseparability
-of $L_a$ and $R_a$ under uniform computation gives incompleteness for
-an extension of the theory of real closed ordered fields by rational
-bounds on the coordinates of $a$.
+Each binary representation of a Miller sequence $a:\N\to[0,1]$
+computes a separator of the index sets
+$L_a=\{n:a(n)<1/2\}$ and $R_a=\{n:a(n)>1/2\}$. No single set
+separating $L_a$ and $R_a$ is decidable by one program from every
+representation of $a$. Adjoin to the theory of real closed ordered fields
+the rational bounds on constants denoting the coordinates of $a$.
+Every consistent extension in the same language is incomplete if one
+oracle program semidecides its axioms from every representation of $a$.
 
 Let $2^{\N}=\{0,1\}^{\N}$ be Cantor space, the set of infinite binary
 sequences with the product topology of the discrete space $\{0,1\}$.
@@ -32,14 +33,14 @@ The map $\rho$ is continuous and onto, so every $P_z$ is nonempty
 and compact.
 
 Miller's fixed-point argument uses names of points in the computable
-metric space $Q$ \cite[proof of Theorem~6.3 and the following paragraph]{Miller2004}.
-In the binary representation of Bauer and Hanson
-\cite[pp.~6--9, (2.2), Definition~2.1 and Theorem~2.2]{BauerHanson},
-for an input $z\in Q$ the fixed-point construction uses the finite
-oracle computations of program $d$ to define the interval at coordinate
-$d$. If program $d$ computes $r\in[0,1]$ from every $p\in P_z$, that
-interval is $\{r\}$. Thus there is a
-sequence $a\in Q$ such that, for every $d\in\N$ and $r\in[0,1]$,
+metric space $Q$ \cite[Lemma~6.2, proof of Theorem~6.3 and the following paragraph]{Miller2004}.
+For binary representations, Bauer and Hanson associate to each
+$z\in Q$ and program index $d$ a closed interval $J_d(z)\subseteq[0,1]$.
+If program $d$ computes $r\in[0,1]$ from every $p\in P_z$, then
+$J_d(z)=\{r\}$. Their fixed point is a sequence $a\in Q$ with
+$a(d)\in J_d(a)$ for every $d$
+\cite[pp.~6--10, (2.2), Definition~2.1 and proof of Theorem~2.2]{BauerHanson}.
+Thus for every $d\in\N$ and $r\in[0,1]$,
 \begin{equation}\label{eq:miller-property}
  \left[
   (\forall p\in P_a)(\forall k\in\N)(\exists j\in\N)\;
@@ -55,17 +56,15 @@ representation $p$ and the precision $k$.
 \label{sec:miller-category}
 
 \begin{lemma}\label{lem:miller-unanimity}
-One oracle program works for every $z\in Q$. With any $p\in P_z$ as
-oracle and $e,n\in\N$ as inputs, it computes the partial function
-$\tau_z:\N^2\rightharpoonup\N$
-defined by
+There is an oracle program with index $u$ such that for every $z\in Q$,
+$p\in P_z$ and $e,n,m\in\N$,
 \[
- \tau_z(e,n)=m
+ \Phi_u^p(\langle e,n\rangle)\mathord\downarrow=m
  \quad\Longleftrightarrow\quad
  (\forall p'\in P_z)\;\Phi_e^{p'}(n)\mathord\downarrow=m.
 \]
-Its value and its domain of definition depend only on $z$, not on the
-chosen binary representation $p$.
+Write $\tau_z:\N^2\rightharpoonup\N$ for the partial function
+so defined on pairs $(e,n)$.
 \end{lemma}
 \begin{proof}
 For a finite binary sequence $\sigma$, let
@@ -113,7 +112,7 @@ nonempty, at most one $m$ satisfies this condition. Thus the search
 computes $\tau_z$ from every binary representation of $z$.
 \end{proof}
 
-The objects of $\mathcal E_a$ are generated from $\N$ by binary
+Fix a Miller sequence $a$. The objects of $\mathcal E_a$ are generated from $\N$ by binary
 Cartesian products and disjoint unions. Fix for each object $X$ a
 recursive bijection $\gamma_X:X\to\N$. Take $\gamma_{\N}=1_{\N}$
 and $\gamma_{X\times Y}(x,y)=\langle\gamma_X(x),\gamma_Y(y)\rangle$.
@@ -318,12 +317,12 @@ and one beginning with $1$ represents a number at least $1/2$. Hence
  L_a\subseteq C_p\subseteq\N\setminus R_a
  \qquad(p\in P_a).
 \]
-One program decides $C_p$ by reading the first digit. At $a(n)=1/2$
-the two expansions $0.0111\ldots$ and $0.1000\ldots$ give different
-answers. If a single set $C$ separating $L_a$ and $R_a$ were decided by one
+One program decides $C_p$ by reading the first digit. If program $d$ ignores its oracle and returns a code for $1/2$ at every precision,
+\eqref{eq:miller-property} gives $a(d)=1/2$. Its two binary
+expansions $0.0111\ldots$ and $0.1000\ldots$ give representations
+whose separators differ at $d$. If a single set $C$ separating $L_a$ and $R_a$ were decided by one
 program for every $p\in P_a$, the complementary partial identities
 $1_C$ and $1_{\N\setminus C}$ would separate $1_{L_a}$ and $1_{R_a}$ in $\mathcal E_a$.
-
 \end{proof}
 
 If $J_p\tau_a$ were a Turing morphism, Corollary~\ref{cor:source-conditionals},
@@ -338,7 +337,7 @@ morphism, although $\mathrm{Rec}^{p}$ has a Turing morphism.
 \subsection{A theory of real closed fields}
 \label{subsec:miller-field-theory}
 
-A subset $D\subseteq X$ is \emph{$\mathcal E_a$-semidecidable} if
+For an object $X$ of $\mathcal E_a$, a subset $D\subseteq X$ is \emph{$\mathcal E_a$-semidecidable} if
 its partial identity $1_D$ belongs to $\mathcal E_a$. In the chosen
 coding this says
 \[
@@ -435,42 +434,50 @@ Each operation preserves the fiber and has the same value for every
 representation. Induction on length gives totality on $P\times\List X$
 and uniqueness of the algebra morphism.
 
-The list criterion in
+Thus $\mathcal D_a$ is a regular locos. The list construction of
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
-gives the initial algebras for syntax and derivations.
-For a recursive signature use numerical codes of finite
-ordered trees. To obtain the corresponding path, recursively read the arguments of
-each constructor in order before recording the constructor itself. At an
-inference rule the arguments are the derivations of its premises.
-Conversely, apply each $n$-ary constructor to the last $n$ trees on the
-stack in their given order. These inverse recursive
-conversions preserve the constructors and, for derivations, the
-rule labels and the conclusion. The sets of term and formula codes for this signature are recursive.
-Testing whether the computed list of free-variable occurrences is
-empty decides the sentence predicate (Definition~\ref{def:sentence-object}).
-Since equality on $V=\N$ is decidable, the substitution recursion of
-Proposition~\ref{prop:categorical-substitution} decides whether a term
-is free for a variable in a formula. To semidecide membership in the derivation carrier, check the rule
-instances and semidecide axiom membership at each nonlogical leaf.
-A single oracle program performs these tests from every representation of
-$a$. For either
-conversion, first semidecide membership in its source carrier, so that
-its program halts exactly on that carrier.
+gives the initial syntax and derivation algebras. For a recursive
+signature, the term and formula trees have recursive sets of codes.
+Testing whether the free-variable list is empty decides the sentence
+predicate. Decidable equality on $V=\N$ makes the substitution test of
+Proposition~\ref{prop:categorical-substitution} recursive for these codes.
+
+Represent an axiom monomorphism $i_A:A\hookrightarrow S$ by the
+inclusion of its image. The image is $\mathcal E_a$-semidecidable,
+and $i_A^\dagger$ identifies it with $A$. At each nonlogical axiom
+leaf, semidecide membership of its sentence code in that image. At
+the other nodes check the logical rule instance and its ordered
+premises. Together these tests semidecide the finite derivation codes
+from every representation of $a$.
+
+To identify these trees with the paths of Appendix~\ref{app:categorical-hypotheses},
+process the children of each node in order. Record the constructor or
+rule instance together with the stack below its premises, as in
+Proposition~\ref{prop:st-syntax-initiality} and
+Lemma~\ref{lem:syntactic-derivation-initiality}. Conversely, at an
+edge of arity $n$ apply the recorded constructor or rule to the last
+$n$ trees in order. Induction on the number of nodes processed gives
+inverse conversions preserving the constructors and conclusions.
+Restrict each program to its source carrier by first running the
+semidecision for that carrier.
 \end{proof}
 
 \begin{lemma}\label{lem:miller-parameterized-deduction}
 Let $X$ be an object of $\mathcal D_a$. The first-order language
-with variable object $\N$, equality, and propositional atoms specified
-by $X$ has the syntax and list algebras of
+with variable object $\N$, equality, and $X$ as its object of
+nullary predicate symbols has the syntax and list algebras of
 Definition~\ref{def:categorical-syntax}, stable under parameters.
 For this language and for every recursive signature covered by
 Proposition~\ref{prop:miller-theory-realization}, finite derivation
 algebras are also stable under parameters. More precisely, if $P$
 is an object of $\mathcal D_a$, $\mathsf{Fm}$ is the formula object,
 $S$ is the sentence object, and
-$A\hookrightarrow P\times S$ is an axiom subobject over $P$, the
+$i_A:A\hookrightarrow P\times S$ is an axiom subobject over $P$, the
 corresponding inference endofunctor on
 $\mathcal D_a/(P\times\mathsf{Fm})$ has an initial algebra.
+For every $g:P'\to P$, its pullback along $g\times1_{\mathsf{Fm}}$
+is initial for the rules over $P'$ with axiom subobject
+$(g\times1_S)^*i_A$.
 \end{lemma}
 \begin{proof}
 In the language with atom object $X$, the term and formula functor is
@@ -491,33 +498,36 @@ Over $P$, their rule objects, including the additional axioms, are
  R_0^P=(P\times L)+A,\qquad R_1^P=P\times R_1,\qquad
  R_2^P=P\times R_2.
 \]
-Their premise and conclusion morphisms retain the parameter.
-The list criterion in $\mathcal D_a/P$ gives the initial derivation
-algebra over $P\times\mathsf{Fm}$ and its preservation by change of
-parameter. At a nonlogical axiom leaf with parameter $w$ and sentence
-$\varphi$, run the semidecision for $(w,\varphi)\in A$.
+For $n=1,2$, let $p_n:R_n\to\mathsf{Fm}^n$ and
+$q_n:R_n\to\mathsf{Fm}$ give the ordered premises and conclusion.
+Over $P$ these morphisms are $1_P\times p_n$ and $1_P\times q_n$.
+The product comparison $P\times\mathsf{Fm}^n\to(P\times\mathsf{Fm})^n$
+repeats the parameter in each component. Hence the premise pullback
+agrees with the one formed using powers over $P$, as in the proof
+of Proposition~\ref{prop:arithmetic-theory-fibers}. For arity zero both
+constructions give $(P\times L)+A$. Appendix~\ref{app:categorical-hypotheses}
+in $\mathcal D_a/P$ gives the initial derivation algebra and its
+preservation by change of parameter. In the numerical presentation,
+a nonlogical axiom leaf with parameter $w$ and sentence code $s$ is
+recognized by the semidecision for $(w,s)\in\im(i_A)$.
 \end{proof}
 
 Consider the language of ordered fields with additional constants
 $(c_n)_{n\in\N}$. Its symbol carriers are recursive and its arities
 are at most two, so Proposition~\ref{prop:miller-theory-realization}
-applies. Write $S$ for the object of sentence codes. Let
-$\Gamma_a\subseteq S$ consist of a recursive axiomatization of
-real closed ordered fields together with the sentences
+applies. Write $S$ for the object of sentence codes. For an integer $j$,
+write $\underline j$ for its ring term. Let $\Gamma_a\subseteq S$
+consist of the codes of a recursive axiomatization of real closed ordered
+fields and of the following sentences for all $n\in\N$, $u\in\mathbb Z$
+and positive integers $v$:
 \begin{equation}\label{eq:miller-theory}
- q<c_n\quad\text{if }q<a(n),\qquad
- c_n<q\quad\text{if }a(n)<q,
- \qquad(q\in\mathbb Q, n\in\N).
+ \underline{u}<\underline{v}\,c_n\quad\text{if }u/v<a(n),\qquad
+ \underline{v}\,c_n<\underline{u}\quad\text{if }a(n)<u/v.
 \end{equation}
-For each $q=u/v$ with $u\in\mathbb Z$ and $v$ a positive integer,
-the two bounds stand for the sentences
-$\underline{u}<\underline{v}\,c_n$ and
-$\underline{v}\,c_n<\underline{u}$, respectively, where $\underline{j}$
-is the ring term for the integer $j$.
 From any $p\in P_a$, enumerate the recursive field axioms and
 dovetail the two strict-inequality tests of
 Lemma~\ref{lem:miller-unanimity} over all $n,u,v$ with $v>0$.
-Whenever a test succeeds, enumerate its sentence. For each $p\in P_a$
+Whenever a test succeeds, enumerate the code of its sentence. For each $p\in P_a$
 this enumerates exactly $\Gamma_a$, so $\Gamma_a$ is
 $\mathcal E_a$-semidecidable. Let $T_a$ be the sentence theory
 generated by $\Gamma_a$. The real field with $c_n$ interpreted as $a(n)$
@@ -565,9 +575,9 @@ The inverse image $\nu^*t_T$ is the partial identity on the set of
 sentence codes whose negations are provable in $T$.
 
 Let $T\supseteq T_a$ be a consistent extension with
-$\mathcal E_a$-semidecidable axioms. Every member of $\Gamma_a$ is derivable in $T$. Replacing the uses of those
+$\mathcal E_a$-semidecidable axioms. Every axiom coded in $\Gamma_a$ is derivable in $T$. Replacing the uses of those
 axioms in a finite derivation gives $t_{T_a}\le t_T$. For $n\in L_a$, the
-sentence $2c_n<1$ belongs to $\Gamma_a$. For $n\in R_a$, the
+code $\theta(n)$ of $2c_n<1$ belongs to $\Gamma_a$. For $n\in R_a$, the
 axiom $1<2c_n$ and asymmetry of the strict order give
 $\neg(2c_n<1)$.
 Thus
@@ -575,7 +585,8 @@ Thus
  1_{L_a}\le\theta^*t_{T_a}\le\theta^*t_T,\qquad
  1_{R_a}\le\theta^*\nu^*t_{T_a}\le\theta^*\nu^*t_T .
 \]
-The partial identities on $L_a$ and $R_a$ remain inseparable in the splitting by
+The partial identities on $L_a$ and $R_a$ remain inseparable in
+$\Split(\mathcal E_a)$ by
 Corollary~\ref{cor:miller-cuts-inseparable}, since the restriction
 idempotents and their order on $(\N,1_{\N})$ are those of $\mathcal E_a$.
 Consistency gives $t_T\nu^*t_T=0_S$. Corollary~\ref{cor:domain-incompleteness}
@@ -585,10 +596,9 @@ is the code of a sentence $\varphi$ for which
 \[
  T\nvdash\varphi \qquad\text{and}\qquad T\nvdash\neg\varphi .
 \]
-
 \end{proof}
 
-\subsection{The associated recursion categories}
+\subsection{Turing categories associated with the field theories}
 
 Write $\mathscr C_a=\Split(\mathcal E_a)$, and let
 $t_a:\mathsf T_a\hookrightarrow S$ be the inclusion representing $T_a$. A sentence theory $u:U\hookrightarrow S$ in
@@ -605,10 +615,11 @@ is a Turing category, and its internal theory
 \[
  1_U\times u:U\times U\hookrightarrow U\times S
 \]
-is essentially incomplete. Its theorem and refutation domains are
-inseparable. Let $\delta_u:S\rightharpoonup\Two$ be the partial
-morphism with domain $u\vee\nu^*u$ taking the value true on $u$
-and false on $\nu^*u$. Then
+is essentially incomplete. The theorem and refutation subobjects of this family,
+$1_U\times u$ and $1_U\times(\nu^*u)$, are inseparable in
+$\mathscr C_a[U]$. Let $\delta_u:S\rightharpoonup\Two$ be the
+partial Boolean morphism true on $u$ and false on $\nu^*u$, with
+restriction represented by $u\vee\nu^*u$. Then
 $1_U\times\delta_u:U\times S\rightharpoonup U\times\Two$
 has no total extension in $\mathscr C_a[U]$.
 
@@ -636,15 +647,15 @@ $1_{L_a},1_{R_a}$ to these subobjects, as in the proof of
 Theorem~\ref{thm:miller-incompleteness}.
 Corollary~\ref{cor:domain-incompleteness} therefore applies to
 every consistent internal sentence theory extending $t_a$.
-In particular, $u$ is essentially incomplete and its theorem and
-refutation domains are inseparable.
+Thus $u$ and $\nu^*u$ are inseparable. Every consistent internal
+extension of $u$ also extends $t_a$ and is therefore incomplete.
 
-The point $\lambda:1\to S$ selecting the code of $0=0$ factors through
-$u$, since $T_a$ proves $0=0$. Theorem~\ref{thm:associated-incompleteness}
+Reflexivity gives a point $\lambda_U:1\to U$ whose composite with
+$u$ is the sentence $0=0$. Theorem~\ref{thm:associated-incompleteness}
 therefore gives essential incompleteness of $1_U\times u$ and excludes
-a total extension of $1_U\times\delta_u$. A complementary separator in
-the slice would give such an extension by assigning true and false to its
-two summands. Lemma~\ref{lem:partial-slice-turing} gives the Turing
+a total extension of $1_U\times\delta_u$. The constant Boolean values true and false on the two summands of
+a complementary separator in the slice would define a total extension of
+$1_U\times\delta_u$. Lemma~\ref{lem:partial-slice-turing} gives the Turing
 category, and Theorem~\ref{thm:theory-extension} gives the assertions
 about $\Sigma_i$.
 \end{proof}

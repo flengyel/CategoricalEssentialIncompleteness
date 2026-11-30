@@ -1,0 +1,19 @@
+{
+  "population": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "method": "One uniform sample via secrets.randbelow(8) + 1, following all three initial reports",
+  "result": 4,
+  "initial_reports": {
+    "m-initial.md": "dcec05bd73b6b949ce9782c7a6724fa1afc81c5c3ae287eca8011fdcbef4f560",
+    "r-initial.md": "eb155055c05c311ca100ce8650a7f979f2b769162f2e8dae0e7fd2716c06ef85",
+    "w-initial.md": "0f56f2c08f8669bb784fe182b5d75c229a70641a19cc52eeeed69ae4c86bea17"
+  }
+}
