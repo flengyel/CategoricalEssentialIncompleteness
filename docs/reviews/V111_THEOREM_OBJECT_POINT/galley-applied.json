@@ -94,5 +94,10 @@
   "preface_citation_destination_pages": {
     "CockettLists": 107,
     "MaiettiLists": 109
+  },
+  "theorem_object_point": {
+    "definition_page": 26,
+    "theorem_5_3_converse_page": 29,
+    "total_morphisms_verified_in_pdf": true
   }
 }
