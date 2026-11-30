@@ -9,8 +9,8 @@ In the syntactic recursion category $S_T$ of Montagna and
 Di Paola--Montagna~\cite{Montagna,DPM}, we use formal product and
 coproduct objects. Let $\mathsf O$ be the set of terms generated
 by the constant $\omega$ and the binary operations $\times$ and $+$,
-with syntactic equality. Assign a set $|X|$ to each
-$X\in\mathsf O$ by
+with syntactic equality. In the category of sets, assign a set $|X|$
+to each expression $X\in\mathsf O$ by
 \[
  |\omega|=\N,\qquad
  |X\times Y|=|X|\times|Y|,\qquad
@@ -19,8 +19,8 @@ $X\in\mathsf O$ by
 where $A\amalg B=(A\times\{0\})\cup(B\times\{1\})$.
 Use the primitive-recursive pairing
 $\langle a,b\rangle=2^a(2b+1)-1$ for products and the even and
-odd codings for coproducts. These determine recursive bijections
-$\gamma_X:|X|\to\N$ by
+odd codings for coproducts. Define the bijections
+$\gamma_X:|X|\to\N$ by recursion on $X$:
 \[
  \begin{aligned}
  \gamma_\omega&=1_\N,\\
@@ -32,18 +32,20 @@ $\gamma_X:|X|\to\N$ by
 \]
 The arithmetic formulas below use the single sort of PA.
 The numerical pairing, its two projections, and division with
-remainder by $2$ are primitive recursive; PA proves their defining
+remainder by $2$ are primitive recursive. PA proves their defining
 and inverse equations.
 
-Use a deterministic form of Kleene's computation predicate as in
-Montagna~\cite[p.~115, Note~1]{Montagna}. Let $E(e,x,h)$ be the primitive-recursive bounded evaluator for program
-$e$ on input $x$. At stage $h$ it returns $0$ if no output has been
-found and $y+1$ for output $y$.
-Write $\operatorname{pair}(a,x)$ for the pairing of programs and inputs in
+Montagna uses Kleene's computation predicate and its output
+function~\cite[p.~115, Note~1]{Montagna}. For the coding used here,
+let $E(e,x,h)$ be the primitive-recursive function that is $0$ if
+program $e$ on input $x$ has not halted by stage $h$, and $y+1$ if
+it has halted with output $y$ by that stage.
+Write $\operatorname{pair}(a,x)$ for the numerical pairing used by
 the computation predicate, with
 primitive-recursive projections whose inverse equations are provable
-in $\PA$. A halting trace has code $t=\operatorname{pair}(h,y)$, where $h$ is its
-first successful stage and $y$ its output. The projections are
+in $\PA$. For a computation that halts, let $h$ be the least stage with
+$E(e,x,h)\ne0$ and $y$ its output. Encode this pair by
+$t=\operatorname{pair}(h,y)$. The projections are
 $\mathsf{st}(t)=h$ and $\mathsf{out}(t)=y$. Thus
 \[
  \mathsf{Tr}(e,x,t)\quad\Longleftrightarrow\quad
@@ -57,7 +59,7 @@ The graph of evaluation is
  \qquad G_e(x,y)=G(\underline e,x,y).
 \]
 Primitive-recursive symbols abbreviate their defining formulas in
-PA, as in \cite[p.~644]{DPM}; the expanded graph formula is $\Sigma_1$.
+PA as in \cite[p.~644]{DPM}. The graph $G$ is PA-provably equivalent to a $\Sigma_1$ formula.
 For $X,Y\in\mathsf O$, let $\mathcal I(X,Y)=\N$.
 An index $e\in\mathcal I(X,Y)$ is interpreted using
 $\gamma_X$ for inputs and $\gamma_Y$ for outputs.
@@ -102,7 +104,7 @@ The inverse equations for the two pairings give in $\PA$
 \[
  G_v(\operatorname{pair}(e,\operatorname{pair}(a,x)),y)\longleftrightarrow G(e,\langle a,x\rangle,y).
 \]
-Two applications of the parameter equation now give
+Two applications of the parameter equation give
 \eqref{eq:arithmetized-specialization} for the primitive-recursive
 function $\operatorname{s}(e,a)=s_0(s_0(v,e),a)$.
 Choose an index $c$ whose program, on input
@@ -116,11 +118,13 @@ $\operatorname{comp}(f,e)=\operatorname{s}(c,\langle f,e\rangle)$,
 which is primitive recursive. PA proves that the code of any
 witnessing pair bounds the search, and that a successful search
 supplies witnesses to both graphs, with intermediate value
-$\mathsf{out}(t)$. Two traces for the same input have the same least successful stage
-and the same value of $E$ there. Thus $\PA$ proves functionality of
+$\mathsf{out}(t)$. If $\mathsf{Tr}(e,x,t)$ and
+$\mathsf{Tr}(e,x,t')$, then $\mathsf{st}(t)$ and $\mathsf{st}(t')$
+are both the least $h$ with $E(e,x,h)\ne0$. The two outputs are
+therefore equal. Thus $\PA$ proves functionality of
 $G$, and all witnessing pairs give the same output, proving~\eqref{eq:composition}.
 For $k_e$, use an index for the primitive-recursive function
-$a\mapsto\operatorname{s}(e,a)$; its defining equation and
+$a\mapsto\operatorname{s}(e,a)$, whose defining equation and
 totality are provable in PA.
 \end{proof}
 
@@ -137,7 +141,7 @@ Write $[e]_T$ for the class of $e\in\mathcal I(X,Y)$.
 
 For $e\in\mathcal I(X,Y)$ and $f\in\mathcal I(Y,Z)$, define
 $[f]_T[e]_T=[\operatorname{comp}(f,e)]_T$.
-Substitution of T-provably equivalent graphs in
+Substitution of $T$-provably equivalent graphs in
 \eqref{eq:composition} proves independence of representatives.
 Choose an index $i$ for the identity program, so that
 $\PA\vdash\forall x\forall y\,(G_i(x,y)\leftrightarrow y=x)$.
@@ -151,14 +155,14 @@ Cartesian products and the displayed disjoint unions
 \cite[p.~105]{Montagna}. Let $S_T^{\mathrm{set}}$ denote that
 presentation of $S_T$, using the computation
 formulas and the induced numerical codings fixed above
-\cite[p.~646]{DPM}. For this set presentation take von Neumann
-naturals and Kuratowski ordered pairs. Each $|X|$ is infinite, by
+\cite[p.~646]{DPM}. In this presentation use von Neumann natural numbers and Kuratowski ordered pairs. Each $|X|$ is infinite, by
 the bijection $\gamma_X$. The element $0=\varnothing$ belongs to
 $\N$ and is no ordered pair, so $\N$ is neither a product nor a
 tagged union of these sets. The set of second coordinates is $B$ for $A\times B$ and
 $\{0,1\}$ for $A\amalg B$. Since $B$ is infinite, these sets differ.
 The sets of first and second coordinates recover the factors of a product.
-The first coordinates in each tag fiber recover the summands of a tagged union. Induction
+In $A\amalg B$, the first coordinates of the pairs with second
+coordinate $0$ recover $A$, and those with second coordinate $1$ recover $B$. Induction
 therefore shows that $|X|=|Y|$ implies $X=Y$. In particular, each
 object of the set presentation has a unique coding $\gamma_X$
 given by the displayed recursion. There is a functor
@@ -180,11 +184,10 @@ $e,f\in\mathcal I(X,Y)$ when, for every standard input code $n$,
 \]
 Montagna's $S'$ is the case
 $T=\PA$ of Di Paola and Montagna's $S'_T$ \cite{Montagna,DPM}.
-\emph{Pointwise provable equality and the failure of composition}
-\cite[Corollary 2]{Composition} proves that the proposed composition
-is not independent of representatives for any consistent c.e.\
-extension $T$ of $\PA$. Thus these primed systems do not define
-categories with that composition.
+Corollary~2 of \emph{Pointwise provable equality and the failure of
+composition}~\cite{Composition} shows that, for every consistent
+c.e.\ extension $T$ of $\PA$, the proposed composition on $S'_T$
+depends on the choice of representatives.
 
 For $X\in\mathsf O$ and a $\Sigma_1$ arithmetic formula $C(x)$,
 where $x$ is the numerical code variable for $X$, choose
@@ -193,8 +196,8 @@ an index $j_C$ for which
  \PA\vdash\forall x\forall y\,
  \bigl(G_{j_C}(x,y)\leftrightarrow(C(x)\land y=x)\bigr).
 \]
-Such an index searches increasing bounds for a witness to $C(x)$
-and returns $x$ when a witness is found
+A program with index $j_C$ searches for a witness to $C(x)$
+and returns $x$ upon finding one
 \cite[p.~109, equation~$(*)$]{Montagna}. Write
 $[C]_T=[j_C]_T:X\rightharpoonup X$.
 For two such formulas,
@@ -253,11 +256,28 @@ proves that $r$ is total and gives a PA-proof of
 for all numerical codes $a,x,y$.
 The composition and product graph equations therefore give
 $f=\tau_T(r\times1_\omega)$ in $S_T$.
-Thus $\tau_T$ is a Turing morphism. The class of $i$ in
-$S_T(X,\omega)$ represents $\gamma_X$ on the decoded sets.
-The same program in $S_T(\omega,X)$ represents $\gamma_X^{-1}$.
-Both composites have identity graph by~\eqref{eq:composition}.
-The product of any morphism with a nowhere-defined program has
-empty graph. Hence $S_T$ is a recursion category.
+Thus $\tau_T$ is a Turing morphism. With source $X$ and target
+$\omega$, the identity program $i$ computes $\gamma_X$ on $|X|$.
+With source $\omega$ and target $X$, it computes $\gamma_X^{-1}$.
+By~\eqref{eq:composition} its two classes are inverse in $S_T$.
+
+Take $C(x)$ to be $x\ne x$ in the construction of $j_C$, and put
+$z=j_C$. Thus $\PA\vdash\forall x\forall y\,\neg G_z(x,y)$.
+Since $\mathcal I(X,Y)=\N$, the same index defines
+$0_{X,Y}=[z]_T:X\rightharpoonup Y$ for every $X,Y$.
+For $f=[a]_T:X\rightharpoonup Y$, the graphs of $0_{Y,Z}f$ and
+$f0_{W,X}$ are given by~\eqref{eq:composition} as
+\[
+ \exists v\,(G_a(x,v)\land G_z(v,y)),\qquad
+ \exists v\,(G_z(x,v)\land G_a(v,y)).
+\]
+PA proves the universal negation of each formula. The graph of
+$f\times 0_{U,V}$ on input $\langle x,u\rangle$ and output
+$\langle y,v\rangle$ is $G_a(x,y)\land G_z(u,v)$, which PA also
+refutes universally. The restriction of $0_{X,Y}$ is represented by
+$\exists y\,G_z(x,y)$. Hence $\overline{0_{X,Y}}=0_{X,X}$.
+By~\eqref{eq:uniform}, $0_{Y,Z}f=0_{X,Z}$, $f\,0_{W,X}=0_{W,Y}$,
+and $f\times 0_{U,V}=0_{X\times U,Y\times V}$.
+Thus $S_T$ is a recursion category.
 
 

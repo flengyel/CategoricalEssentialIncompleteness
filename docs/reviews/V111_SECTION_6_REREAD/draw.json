@@ -1,0 +1,16 @@
+{
+  "base": "7f4b111d1421a0c3d747a47141d5136e83ec83d3",
+  "manifest_sha256": "f39b5412610c31c7abc2246aeb07f53fb52c19352fa43a623b4c37be7a24ce1e",
+  "eligible": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "method": "1 + secrets.randbelow(8), one draw after receipt of all initial reports",
+  "question": 8
+}
