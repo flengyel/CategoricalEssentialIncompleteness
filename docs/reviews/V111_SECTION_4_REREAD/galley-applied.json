@@ -1,0 +1,201 @@
+{
+  "pdf": "6ed5144eda54b6685a8555d8fcfab3824d1043fb3fb540713e61cd5953a18ca8",
+  "archive": "bcc73284bc8466b11e8fa7c8ac877f80428e6718704005f9f05f26fa044ee203",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 173,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "prop:finite-support-consistency": [
+      25,
+      26
+    ],
+    "sec:syntactic": [
+      30,
+      31
+    ],
+    "subsec:syntactic-total-splitting": [
+      33,
+      34
+    ],
+    "prop:st-list-initiality": [
+      38,
+      39
+    ],
+    "subsec:syntactic-theories": [
+      40,
+      41
+    ],
+    "prop:fork-structure": [
+      93,
+      92
+    ],
+    "prop:fork-local": [
+      94,
+      93
+    ],
+    "lem:fork-frames": [
+      95,
+      94
+    ],
+    "eq:fork-turing-check": [
+      96,
+      95
+    ],
+    "prop:fork-recursion": [
+      97,
+      96
+    ],
+    "prop:fork-distinction": [
+      98,
+      97
+    ],
+    "prop:missing-lift": [
+      99,
+      98
+    ],
+    "app:faithful-family": [
+      101,
+      100
+    ],
+    "thm:faithful": [
+      101,
+      100
+    ],
+    "cor:pair": [
+      102,
+      101
+    ],
+    "eq:observation": [
+      103,
+      102
+    ],
+    "eq:faithful-observation": [
+      103,
+      102
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    2,
+    3,
+    5,
+    6,
+    16,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    82,
+    83,
+    84,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "baseline": "3819ddeb306254503d272ebbe2980978b784baa9",
+  "internal_links": 802,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83,
+    "lem:partial-slice-turing": 26,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 63,
+    "prop:standard-separability-counterexample": 102,
+    "sec:internal-theories": 16,
+    "subsec:theories-and-interpretation": 16,
+    "prop:interpreted-theory": 17,
+    "thm:logical-comparison": 17,
+    "cor:domain-incompleteness": 18,
+    "sec:internal-adjunctions": 19,
+    "thm:first-order-reflection": 19,
+    "thm:translation-galois": 20,
+    "sec:deduction-change-of-base": 21,
+    "prop:deduction-comparison": 21,
+    "sec:free-first-order-theories": 23,
+    "prop:finite-support-consistency": 26,
+    "subsec:intro-generated": 5,
+    "app:categorical-hypotheses": 81,
+    "app:finite-support-consistency": 90
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "pdf_sha256": "6ed5144eda54b6685a8555d8fcfab3824d1043fb3fb540713e61cd5953a18ca8",
+    "resolved_tex_ref_labels": 140,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  }
+}

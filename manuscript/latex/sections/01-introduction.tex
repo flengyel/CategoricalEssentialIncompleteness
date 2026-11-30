@@ -32,13 +32,16 @@ theory with no such extension is called \emph{essentially incomplete}.
 Let $\mathscr C=\Split(\mathscr R)$ be the restriction idempotent
 completion of a recursion category $\mathscr R$, and let
 $\mathcal D=\Tot(\mathscr C)$ be its category of total morphisms.
-Assume that $\mathcal D$ is regular and extensive, and that every
-monomorphism in $\mathcal D$ has a partial inverse in $\mathscr C$.
+A \emph{locos} is a category with finite limits, disjoint pullback-stable
+finite coproducts, and a parameterized list object for each object
+\cite[p.~1]{CockettLists}. A \emph{regular locos} is a locos that is
+also a regular category \cite[Definition~2.5]{MaiettiLists}.
+Assume that $\mathcal D$ is a regular locos and that every monomorphism
+in $\mathcal D$ has a partial inverse in $\mathscr C$.
 Splitting then identifies the restriction idempotents on $X$ with the
 subobjects of $X$ in $\mathcal D$
 (Section~\ref{subsec:restriction-idempotents}). Fix a common variable
-object with decidable equality, and assume that every object of
-$\mathcal D$ has a parameterized list object. These lists suffice to
+object with decidable equality. The parameterized lists in $\mathcal D$ suffice to
 construct syntax for first-order signatures of bounded finite arity and
 derivations in every parameter slice
 (\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}).

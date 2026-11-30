@@ -117,15 +117,14 @@ $P\in\mathcal D$.
 Suppose every object $X$ of $\mathcal D$ has a parameterized list
 object $\List X$, an initial algebra for $Y\mapsto1+X\times Y$
 stable under parameters
-\cite[Lemma 2.2 and Definition 2.3]{CockettLists}.
-Then the initial syntax and list algebras of
-Definition~\ref{def:categorical-syntax} and the initial derivation algebras of
-Appendix~\ref{app:closed-subobjects} exist in every slice $\mathcal D/P$
-and are preserved by change of parameter. Under the standing regularity
-and coproduct hypotheses, $\mathcal D$ is what Maietti calls a
-\emph{regular locos}. Each slice has the same structure and every
-pullback functor between slices preserves it
-\cite[Definitions 2.4--2.5 and Proposition 2.7]{MaiettiLists}.
+\cite[Lemma~2.2 and Definition~2.3]{CockettLists}.
+Under the standing hypotheses $\mathcal D$ is then a regular locos
+(Section~\ref{subsec:intro-generated}). Each slice $\mathcal D/P$ is
+again a regular locos, and pullback between slices preserves this
+structure \cite[Proposition~2.7]{MaiettiLists}. We construct the initial
+syntax algebras of Definition~\ref{def:categorical-syntax} and the
+initial derivation algebras of Appendix~\ref{app:closed-subobjects} in
+these slices and show that pullback preserves them.
 
 Work in $\mathcal D/P$. Fix an object $F$ and an integer $N\geq0$.
 Let $p_n:R_n\to F^n$ and $q_n:R_n\to F$
@@ -751,89 +750,71 @@ composite $\nu\theta i_-x:Z\to S$.
 \subsection{Finite supports for signed axioms}
 \label{app:finite-support-consistency}
 
-We prove the consistency assertion of
-Proposition~\ref{prop:finite-support-consistency}. Write
-$i_a:a\hookrightarrow X$ and $i_b:b\hookrightarrow X$ for the
-inclusions. Denote concatenation by $u+\!+v$ and apply morphisms to lists
-entrywise. Decidable equality on $X$ gives membership
-$\mem:X\times\List X\to\Two$ as in Appendix~\ref{app:first-order-syntax}.
-Let $o(\varphi)$ list the atom labels of $\varphi\in\Phi_X$.
-The occurrence fold gives the singleton at an atom, the empty list
-at an equality, concatenation at implication, and the list of the
-body at negation and quantification. For $K\in\List X$, give an
-atom $x$ the value $\mem(x,K)$. Interpret all terms in $1$,
-equality as true, the propositional connectives by their Boolean
-operations, and quantification by the value of the body. Syntax
-initiality over $\List X$ gives one morphism
-$v:\List X\times\Phi_X\to\Two$. Write $v_K(\varphi)=v(K,\varphi)$.
-Syntax induction shows that lists agreeing on membership for every
-entry of $o(\varphi)$ give the same value to $\varphi$.
+Write $i_a:a\hookrightarrow X$ and $i_b:b\hookrightarrow X$ for the
+inclusions in Proposition~\ref{prop:finite-support-consistency}. Put
+$F=\Phi_X$, $A=A_{a,b}$, and let $c:D\to F$ be the conclusion morphism
+of the initial derivation algebra for $H_A$
+(Appendix~\ref{app:first-order-derivations}).
+The maps $j_X\theta_X$ and $j_X\nu_X\theta_X$ are monic with
+disjoint images by the constructor decomposition. By extensivity,
+$[\theta_X i_a,\nu_X\theta_X i_b]$ is monic and represents $A$.
+Over a parameter object $W$, an index $u:W\to a$ gives the positive
+axiom $\theta_X i_a u$, and $w:W\to b$ gives the negative axiom
+$\nu_X\theta_X i_b w$.
 
-For $P\in\List a$ and $N\in\List b$, let $C(P,N;K)$ be the
-Boolean test that $K$ contains every entry of $i_aP$ and none of
-$i_bN$. Put $J=o(\varphi)+\!+i_aP+\!+i_bN$. Form the list
-$\operatorname{subseq}(J)$ of all subsequences of $J$ by recursion. For the empty list take the
-singleton list containing the empty list. For a head $x$ and tail
-$u$, concatenate the list of subsequences of $u$ with the list
-obtained by prepending $x$ to each of them. Define a subobject
-$Q\hookrightarrow\Phi_X\times\List a\times\List b$ by the test
+Give $F\times\List a\times\List b\to F$ the following $H_A$-algebra
+structure. The first coordinate is the conclusion of the rule.
+A positive axiom at $u$ has lists $([u],\nil)$, a negative axiom
+at $w$ has lists $(\nil,[w])$, and a logical axiom has two empty
+lists. Generalization retains the lists of its premise. Modus ponens
+concatenates the positive lists of its premises and concatenates
+their negative lists. Initiality gives a morphism $(c,P,N)$ from $D$.
+Thus $P(d)$ and $N(d)$ record the positive and negative nonlogical
+axioms used in a derivation $d$.
+
+Put $L=\List X$. Decidable equality on $X$ gives the list membership
+morphism $\mem:X\times L\to\Two$ by list recursion.
+Interpret terms in $1$, equality as true, the connectives by their
+Boolean operations, and quantification by the value of the body.
+With these operations, syntax recursion gives $v:L\times F\to\Two$
+with $v(K,j_X\theta_X x)=\mem(x,K)$ on $L\times X$.
+Two list folds define $C:L\times\List a\times\List b\to\Two$.
+$C(K,p,n)$ tests whether $K$ contains every entry of $i_ap$ and
+none of $i_bn$, where $i_a$ and $i_b$ act entrywise.
+
+Write $\Rightarrow_2$ for Boolean implication on $\Two=1+1$.
+Let $E\hookrightarrow L\times D$ be the pullback of
+$\mathbf t:1\to\Two$ along the morphism
 \[
- \bigwedge_{K'\in\operatorname{subseq}(J)}
- \bigl(C(P,N;K')\Rightarrow v_{K'}(\varphi)\bigr)=\mathbf t ,
+ (K,d)\longmapsto C(K,P(d),N(d))\Rightarrow_2 v(K,c(d)).
 \]
-where the conjunction is a list fold. A family $(\varphi,P,N)$
-factors through $Q$ if and only if, after every change of parameter,
-every list $K$ satisfying $C(P,N;K)$ gives $v_K(\varphi)=\mathbf t$.
-Let $J_K$ be the list of entries of $J$ retained by $\mem(-,K)$, in order.
-We prove by induction on $J$ that $\operatorname{subseq}(J)$ is the
-concatenation of a prefix, the singleton list $[J_K]$, and a suffix.
-When $J=[]$, $\operatorname{subseq}(J)=[[]]$, so both the prefix and
-the suffix are empty. At a head $x$, the split for
-the tail gives a position in the first half if $x$ is omitted.
-If $x$ is retained, prepend $x$ to each entry of that split to obtain
-the position in the second half. By list induction the filtered list's
-membership test
-agrees with that of $K$ on every entry of $J$, including repetitions.
-Thus the tests on the two supports agree, as do the values of
-$\varphi$. Conversely, apply the condition with a variable list $K$
-as an extra parameter. The Boolean implication is then constantly
-true, so its conjunction on the enumerated list is true by list
-induction.
+We show that $E$ is a subalgebra of the derivation algebra over
+$L\times F$. For each signed axiom its singleton test is its truth
+value. All seven logical schemes have value true by the substitution
+argument of Corollary~\ref{cor:signed-first-order-incompleteness}
+with parameter $K$. Generalization preserves the test and the value
+of its premise. At modus ponens the combined support test is the
+conjunction of the two premise tests. On its true fiber both premises
+have value true at the same $K$, so the conclusion has value true.
+On its false fiber the displayed implication is true.
 
-We give $Q\to\Phi_X$ the inference algebra of
-Appendix~\ref{app:first-order-derivations}. The morphisms
-$j_X\theta_X,j_X\nu_X\theta_X:X\to\Phi_X$ are monic with disjoint
-images by the constructor decomposition. Define $h:a+b\to S_X$ by
-$h=[\theta_X i_a,\nu_X\theta_X i_b]$. By extensivity
-$j_Xh$ is monic. Hence $h$ is monic and represents its image
-$A_{a,b}\hookrightarrow S_X$.
-Give a positive axiom at $u\in a$ the supports $([u],\nil)$ and
-a negative axiom at $w\in b$ the supports $(\nil,[w])$. Their
-tests hold by the definition of $C$. Give every logical axiom
-two empty supports. The substitution induction in the proof of
-Corollary~\ref{cor:signed-first-order-incompleteness} applies over
-the parameter $K$. Admissible substitution preserves values, so the
-seven logical schemes have value true. Generalization retains the
-supports and the value of its premise. For modus ponens, concatenate
-the positive supports of the two premises and concatenate their
-negative supports. Any $K$ satisfying the combined test satisfies
-both premise tests. Boolean implication then makes the conclusion
-true. The characterization of $Q$ proves that all these operations
-factor through it. The unique algebra morphism from the initial derivation algebra to $Q$
-over $\Phi_X$ preserves conclusions. Its composites with the two list
-projections assign the supports $(P_d,N_d)$ to every generalized derivation $d$.
+By Appendix~\ref{app:categorical-hypotheses}, pullback along
+$L\times F\to F$ makes $1_L\times c:L\times D\to L\times F$
+initial for the reindexed rules in $\mathcal D/(L\times F)$.
+The unique algebra morphism from $L\times D$ to $E$ is therefore
+a right inverse of the inclusion, which is thus an isomorphism.
+The displayed implication holds for every $K$ and $d$ over a common
+parameter object.
 
-Suppose two derivations over a parameter object $W$ conclude a
-sentence and its negation. Take $K=i_aP_d+\!+i_aP_e$ for these
-derivations $d,e$. The equality test on $X$ is constantly false on
-$a\times b$ since $a\times_X b=0$. Consequently, by list induction,
-$K$ misses both negative supports and contains both positive supports.
-Both conclusions have value true under $v_K$. The negation equation
-then gives $\mathbf t\,!_W=\mathbf f\,!_W$. The two
-injections $1\rightrightarrows\Two$ have initial pullback, so $W$
-is initial by strictness of the initial object. Finally, let $M=T_{a,b}\wedge\nu_X^*T_{a,b}$. The
-conclusion morphism on sentence derivations covers its image
-$T_{a,b}$ by a regular epimorphism. Pull this cover back over $M$
-once for the sentence and once for its negation. The fiber product
-of the two covers over $M$ is a regular epimorphic cover supporting
-both derivations. Its source is initial, hence its image $M$ is zero.
+Suppose $d,e:W\to D$ conclude a sentence and its negation.
+Let $K:W\to L$ be the concatenation of $i_aP(d)$ and $i_aP(e)$.
+It contains both positive supports. The equality test on $X$ is
+constantly false on $a\times b$ since $a\times_X b=0$. By list
+induction $K$ therefore misses both negative supports. Applying the
+implication to $(K,d)$ and $(K,e)$ gives both conclusions value true.
+The negation equation gives $\mathbf t\,!_W=\mathbf f\,!_W$. Since
+the two injections $1\rightrightarrows\Two$ are disjoint and the
+initial object is strict, $W$ is initial. Taking $W$ to be the
+regular-epimorphic cover of $T_{a,b}\wedge\nu_X^*T_{a,b}$ constructed
+in Proposition~\ref{prop:finite-support-consistency} shows that this
+meet is zero.

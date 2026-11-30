@@ -350,17 +350,17 @@ reduces an inseparable pair to the theorem and refutation subobjects
 of the theory
 (Corollary~\ref{cor:domain-incompleteness}).
 
-Fix a variable object $V$ with decidable equality. For each
+Assume now that $\mathcal D$ is a regular locos, and fix a variable
+object $V$ with decidable equality. For each
 $X\in\mathcal D$, use the signature with $\mathsf{Rel}_0=X$ and all
-other signature objects initial. Assume that every object of $\mathcal D$
-has a parameterized list object. By
+other signature objects initial. By
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}},
 the initial syntax and derivation algebras for this signature exist and
 are stable under change of parameter. Write $P_X$ for the resulting
 presentation. Conversely, initial term and formula algebras stable under
 parameters for all these signatures give a parameterized list object for every $A$.
-The construction encodes a list of elements of $A$ as a formula with
-atom object $1+A$
+The construction realizes $\List A$ as a subobject of the formula
+object $\Phi_{1+A}$
 (\hyperref[par:lists-from-syntax]{Appendix~\ref*{app:categorical-hypotheses}}).
 
 For the syntax of $P_X$ we abbreviate the subscript $P_X$ to $X$,
@@ -415,7 +415,7 @@ $\sigma:(Q,U)\to(Q',U')$ with $\sigma_S f=f'$.
 \begin{theorem}[Free first-order adjunction]
 \label{thm:free-first-order-adjunction}
 Let $\mathscr C$ be a split restriction category whose total category
-$\mathcal D$ is regular and extensive and has parameterized list objects.
+$\mathcal D$ is a regular locos (Section~\ref{subsec:intro-generated}).
 Suppose every monomorphism of $\mathcal D$ has a partial inverse in
 $\mathscr C$. Fix a variable object $V$ with decidable equality. Then
 \[
@@ -520,13 +520,13 @@ $k:(X',a',b')\to(X,a,b)$, the signed axioms give
  b'\leq k^*b\leq(\theta_X k)^*(\nu_X^*T_{a,b}).
 \]
 Thus the extension of $\theta_X k$ is a theory morphism.
-For a theory translation $\rho:(P,T)\to(Q,U)$, both sides of
+For a theory translation $\rho:(P,T)\to(Q,U)$, the sentence component
+of $\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k)$ composed with
+$\theta_{X'}$ is $\rho_S f k$. Uniqueness of extension gives
 \[
- \widehat{\rho_S f k}=\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k)
+ \widehat{\rho_S f k}=\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k),
 \]
-take each propositional atom to the same sentence in $Q$.
-Uniqueness of extension gives the equation, proving naturality in both
-variables. The same uniqueness gives the functor laws for
+proving naturality in both variables. The same uniqueness gives the functor laws for
 $\Sigma_{\mathrm{FO}}$. For $J_{\mathrm{FO}}$ they follow from
 composition of sentence morphisms.
 The unit at $(X,a,b)$ gives the object $((P_X,T_{a,b}),\theta_X)$ of
@@ -534,6 +534,14 @@ $(X,a,b)\downarrow J_{\mathrm{FO}}$. For each object $((P,T),f)$, the
 hom-set bijection gives the unique theory morphism $\sigma$ with
 $\sigma_S\theta_X=f$, proving initiality.
 \end{proof}
+
+For any regular locos $\mathcal D$ and variable object $V$ with
+decidable equality, the theorem applies with
+$\mathscr C=\Par(\mathcal D,\Mono)$. Both functors are defined using
+objects, subobjects and morphisms of $\mathcal D$.
+In a given split restriction category, partial inverses
+of monomorphisms identify the subobjects in the adjunction with
+restriction idempotents (Section~\ref{subsec:restriction-idempotents}).
 
 The initial derivation algebra gives $T_{a,b}$ as the image of the
 conclusion morphism on derivations ending in sentences.
@@ -618,13 +626,16 @@ Then $T_{a,b}$ is consistent. It is essentially incomplete exactly
 when $(a,b)$ is inseparable in $\mathscr C$.
 \end{proposition}
 \begin{proof}
-Given two derivations over the same parameter object, assign truth to
-precisely those atoms that occur as positive nonlogical axioms in either derivation.
-Decidable equality on $X$ gives the membership test for this finite
-list. Disjointness of $a$ and $b$ makes every negative nonlogical
-axiom in either derivation true under the same assignment.
-Appendix~\ref{app:finite-support-consistency} constructs the lists of
-positive axiom labels and proves that both conclusions are true under this assignment.
+Given two derivations over the same parameter object, form a list $K$
+of the indices in $X$ of their positive nonlogical axioms. Assign
+$\theta_X(x)$ the value true exactly when $x$ occurs in $K$.
+Decidable equality on $X$ gives this membership test. Since $a$ and $b$
+are disjoint, every negative nonlogical axiom of either derivation is
+also true under this assignment.
+Appendix~\ref{app:finite-support-consistency} proves that whenever
+such a valuation makes the signed axioms used in a derivation true,
+it makes the conclusion true. The valuation determined by $K$ thus
+makes both conclusions true.
 
 Let $m:M\hookrightarrow S_X$ represent $T_{a,b}\wedge\nu_X^*T_{a,b}$.
 Both $m$ and $\nu_Xm$ factor through $T_{a,b}$. Pulling the regular

@@ -38,7 +38,7 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section-4-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section-4-reread-20261129/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
     location: Version 111, 29 November 2026. Theorem 4.7 (statement and initiality clause p. 23, proof pp. 24–25). Corollary 4.8 and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 63).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories
@@ -98,10 +98,13 @@ fidelity:
     applies the subobject theorem in the total category and transports it along
     this isomorphism. CEIPalomar.IsNullaryCalculus specifies the nullary syntax
     and deduction data. ManuscriptChecks.isNullaryCalculus_of_data supplies this
-    hypothesis from the presentation data. The manuscript derives these data
-    from parameterized list objects in Appendix A.1. The generic construction
+    hypothesis from the presentation data. Appendix A.1 derives these data
+    from the parameterized lists of a regular locos. The generic construction
     from lists and the converse from parameter-stable syntax for all atom objects
-    remain to be formalized.
+    remain to be formalized. The printed proof of the arithmetic example uses Proposition 4.9.
+    The Lean theorem for Proposition 4.9 assumes soundness for one derivation under a list valuation.
+    Appendix A.7 proves this by induction on derivations with the list as a parameter.
+    Lean proves the arithmetic consistency assertion directly for coded derivations.
 
 review:
   status: agent-reviewed

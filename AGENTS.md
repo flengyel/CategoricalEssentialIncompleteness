@@ -60,6 +60,8 @@ Use `morphism` and `Turing morphism`. Define notation before use, state morphism
 types, and remove empty modifiers, repeated definitions, and defensive asides.
 Preserve mathematical hypotheses and substantive counterexamples.
 
+In categorical proofs, interpret generalized elements over an arbitrary parameter object. Express subobject and image assertions by their categorical universal properties. Distinguish the rules for deriving a formula from its truth under a specified valuation. Identify the model or numerical setting when an example or metatheoretic argument uses ordinary sets.
+
 Apply the mathematical writing standard to project-owned Lean module documentation,
 docstrings, comments and declaration names. Use the term from the manuscript, the
 mathematical literature or Mathlib. When the paper introduces a concept, cite

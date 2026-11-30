@@ -8,7 +8,7 @@
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. The Lean proof of the free first-order adjunction uses the initial syntax and derivation algebras. Appendix A.1 proves in the manuscript that the existence of these algebras for all atom objects is equivalent to the parameterized-list hypothesis of Theorem 4.7. Both directions of this equivalence and the finite truth-table argument in Proposition 4.9 remain to be formalized. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. The Lean proof of the free first-order adjunction uses the initial syntax and derivation algebras. Appendix A.1 proves in the manuscript that the existence of these algebras for all atom objects is equivalent to the parameterized-list hypothesis of Theorem 4.7. Both directions of this equivalence remain to be formalized. For Proposition 4.9, Lean proves consistency assuming soundness for one derivation under a list valuation. Appendix A.7 proves this premise by induction with the list as a parameter. That induction remains to be formalized. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V111.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
