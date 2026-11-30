@@ -1,0 +1,13 @@
+# Second review of Section 3
+
+**Accept Section 3 as submitted at `bc3953ac`.** Three fresh readers independently reconstructed Theorem 3.1, Corollaries 3.2 and 3.3, and Proposition 3.4. Each found all four sound and recommended retaining the revised exposition. The historical comparison and the use of Appendix C also survived the second reading. No manuscript correction was requested. [Reviewed manuscript, pp. 13–15](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/bc3953ac00a53e2a6bb1c1d27d276ed48ae244c7/manuscript/latex/main.pdf#page=13) · [First review and revisions](../V111_SECTION_3/README.md)
+
+| Passage | Result of the second reading |
+|---|---|
+| Theorem 3.1 | The diagonal equality is obtained in the source before applying $F$. The coproduct isomorphism and preservation of restrictions identify the two target inverse images. For any partial $E$ with $E^*P=E^*N=0$, range agreement twice gives $\operatorname{ran}(E)(P\vee N)=0$. Totality of $E=Fg$ and $F(1_U)\ne0$ then ensure its range is nonzero. |
+| Corollary 3.2 | A target conditional $s$ for a complementary pair is necessarily total, since $P,N\le\bar s$ and $P\vee N=1$. A source lift is allowed to be partial. This distinction is used explicitly in the arithmetic application. |
+| Corollary 3.3 and Proposition 3.4 | If $c,c'$ are complementary, any common upper bound $k$ of $i_1c$ and $i_0c'$ has the two prescribed restrictions. Its restriction idempotent majorizes $c\vee c'=1$, so $k$ is total. If the morphism join exists, it is therefore total and equals every common upper bound. In the setting with ranges, agreement on $[c,c']$ also gives uniqueness directly. |
+| Di Paola–Heller, §3.3 | The proof of Proposition 7.7 is applied to the complement, denoted by $d$ in the manuscript. Their proof of Theorem 8.15 uses preservation of binary joins by inverse image. The manuscript distinguishes this from its range argument and states $1_X\ne0_X$, the condition under which $1_X=0_X$ is a contradiction. |
+| Appendix C | A target conditional with the indicated summand inverse images exists. The tag of any source lift would decide the nonrecursive set $A$. The example also supplies a separator in the source and therefore contradicts the conclusion of the 2006 Theorem 4.1 as stated. |
+
+A fresh build from the committed source archive reproduced both copies of the 109-page PDF byte for byte. The review covers the printed mathematics in Section 3 and the specified uses. Lean verification remains on hold. [Build record](reproduction.json) · [Reports and dispositions](synthesis.md) · [Scope of the totality assumptions](coordinator.md)

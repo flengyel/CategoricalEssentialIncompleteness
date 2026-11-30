@@ -1,0 +1,14 @@
+{
+  "source_commit": "bc3953ac00a53e2a6bb1c1d27d276ed48ae244c7",
+  "manifest_verified": 29,
+  "archive_members_checked": 27,
+  "tex_sources": 26,
+  "pages": 109,
+  "new_pdf_equals_both_committed_copies": true,
+  "pdf_sha256": "231f000552879a23858365b6e4f452a003416e1d2339d31218016dcbcd133e3f",
+  "zip_sha256": "8b1c9ae0dce3648c46981ac3814a78cb66eafe696ba0e852887ceb835949a842",
+  "fresh_build_warnings_or_errors": [],
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ]
+}
