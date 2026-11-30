@@ -342,7 +342,17 @@ $p_A$ with components $h\,Gk_A$ and $\sigma Gc_{A,S_1}$.
 \label{sec:free-first-order-theories}
 
 Assume additionally that every monomorphism of $\mathcal D$ has a
-partial inverse in $\mathscr C$. The correspondence of
+partial inverse in $\mathscr C$. Weak choice in $\mathscr C$
+(Section~\ref{subsec:products-coproducts-local-connectedness}) implies this
+condition. Indeed, let $m:A\hookrightarrow X$ be monic in $\mathcal D$
+and suppose $mu=mv$ for $u,v:W\rightharpoonup A$. Since $m$ is total,
+$\bar u=\bar v$. Split this idempotent as $ir$ with $ri=1$ and $i$ total.
+Then $ui$ and $vi$ are total, so monicity gives $ui=vi$. Composing with
+$r$ gives $u=v$. Thus $m$ is a partial monomorphism and weak choice gives
+a section $s:X\rightharpoonup A$. The section equations give $ms=\bar s$
+and $msm=m$. Cancelling $m$ gives $sm=1_A$, so $s$ is a partial inverse.
+
+The correspondence of
 Section~\ref{subsec:restriction-idempotents} then takes restriction
 idempotents on $X$ in $\mathscr C$ to all subobjects of $X$ in
 $\mathcal D$. A consistent sentence theory is essentially incomplete if a total morphism

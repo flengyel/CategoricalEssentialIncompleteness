@@ -120,18 +120,24 @@ the claimed restriction equivalence.
 
 Fix a propositional or first-order deductive system in $\mathcal D$
 as in Section~\ref{sec:internal-theories}, with sentence object $S$
-and negation $\nu:S\to S$. In each slice $\mathcal D/P$, take the
-syntax with constant family of sentences $P\times S\to P$ and the
-logical rules with parameter $P$. Assume an initial derivation algebra
-for every axiom subobject of this sentence family.
+and negation $\nu:S\to S$. In each slice $\mathcal D/P$, take the syntax
+and logical rules obtained by pullback along $!_P:P\to 1$. The sentence
+object is $P\times S\to P$. If $p_n:R_n\to\Phi^n$ and $q_n:R_n\to\Phi$
+give the premises and conclusion of an $n$-premise logical rule on
+the formula object $\Phi$, the corresponding morphisms in the slice are
+$1_P\times p_n$ and $1_P\times q_n$. Assume an initial derivation algebra
+for every axiom subobject of $P\times S\to P$, including those that vary
+with the parameter.
 For a sentence theory $t:T\hookrightarrow S$, take $P=T$ and define the
 sentence family and the constant family of theorems
 \[
  \widetilde S_T=(T\times S\xrightarrow{\pi_1}T),\qquad
  \widetilde t=1_T\times t:T\times T\hookrightarrow T\times S.
 \]
-The logical operations and rules retain the first coordinate.
-Thus $\widetilde t$ is an internal theory in $\mathscr C[T]$.
+Pullback along $!_T:T\to1$ preserves deductively closed sentence
+theories, as shown in the proof of Theorem~\ref{thm:associated-incompleteness}.
+Thus $\widetilde t$ is a sentence theory in $\mathcal D/T$, the total
+category of $\mathscr C[T]$.
 
 \subsection{Functoriality under theory extension}
 
@@ -140,8 +146,9 @@ Thus $\widetilde t$ is an internal theory in $\mathscr C[T]$.
 Let $\mathscr R,\mathscr C,\mathcal D$ satisfy the hypotheses of
 Lemma~\ref{lem:partial-slice-turing}. Fix a propositional or first-order
 deductive system with sentence object $S$. In each slice $\mathcal D/P$,
-assume the rules retain the parameter and every axiom subobject of
-$P\times S\to P$ has an initial derivation algebra. For internal theories
+take the syntax and logical rules obtained by pullback along $!_P:P\to1$,
+and assume an initial derivation algebra for every axiom subobject of
+$P\times S\to P$. For internal theories
 $t:T\hookrightarrow S$ and $u:U\hookrightarrow S$, let
 $i:T\hookrightarrow U$ satisfy $t=ui$. Postcomposition defines a
 fully faithful restriction functor
@@ -290,12 +297,12 @@ consistent internal sentence theory. Then for each such $u$,
  \widetilde\delta_u\text{ has no total extension in }\mathscr C[U].
 \end{aligned}
 \]
-Under this hypothesis on $\lambda$, if a consistent theory
-$t:T\hookrightarrow S$ admits a total reduction
-of an inseparable pair to the theorem and refutation subobjects of $t$, every
-consistent extension $u\geq t$ has an essentially incomplete theory
-$\widetilde u$ in its associated category. For each such extension $u$,
-the partial morphism $\widetilde\delta_u$ has no total extension.
+Under this hypothesis on $\lambda$, let $t:T\hookrightarrow S$ be
+a consistent theory. Suppose $a,b$ are inseparable restriction
+idempotents on $X$ and a total morphism $\theta:X\to S$ satisfies
+$a\leq\theta^*t$ and $b\leq\theta^*(\nu^*t)$. For every consistent
+extension $u\geq t$, the theory $\widetilde u$ is essentially incomplete
+in $\mathscr C[U]$ and $\widetilde\delta_u$ has no total extension there.
 \end{theorem}
 \begin{proof}
 On total morphisms $B_U$ is the change of base
@@ -361,12 +368,12 @@ incompleteness of $\widetilde u$, and inseparability of $u,\nu^*u$ excludes a
 total extension of $\widetilde\delta_u$.
 \end{proof}
 
-In the numerical recursion category of partial recursive functions
-(Section~\ref{subsec:numerical-realization}), let $A\subseteq\N$ be
-infinite and computably enumerable.
-The partial identity of $\N$ on $A$ splits through an object with carrier $A$.
-To construct an isomorphism with $\N$, fix a program that halts on $x$
-exactly when $x\in A$. Encode an input and a stage by a recursive
+In the numerical recursion category $\mathrm{Rec}$ of partial recursive
+functions (Section~\ref{subsec:numerical-realization}), let $\omega$ be
+the numerical object with carrier $\N$. For an infinite computably enumerable
+subset $A$ of $\N$, let $e_A:\omega\rightharpoonup\omega$ be the partial
+identity on $A$. We construct an isomorphism from $(\omega,1_{\omega})$
+to $(\omega,e_A)$ in $\Split(\mathrm{Rec})$. Fix a program that halts on $x$ exactly when $x\in A$. Encode an input and a stage by a recursive
 pairing and put
 \[
  D=\{\langle x,s\rangle:\text{the program first halts on $x$ at stage $s$}\}.
@@ -382,8 +389,8 @@ As partial functions on $\N$ these maps satisfy
 \[
      r e=1_{\N},\qquad e r=\bar r .
 \]
-In the restriction splitting they give inverse total morphisms between
-$\N$ and the object with carrier $A$. Postcomposition with these
+These equations make $e$ and $r$ inverse total morphisms between the
+two split objects. Postcomposition with these
 morphisms identifies the slices over the two objects and hence their
 categories of partial maps.
 

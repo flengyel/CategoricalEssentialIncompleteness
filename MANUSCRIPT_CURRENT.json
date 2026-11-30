@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "7a7fdefd6324f23e2f6a74afb2b9bd8aa66683ba",
-      "sha256": "5f10d9e34061cf74892f18a5d128d7d85848d8090813f6787cb9e221b38eaa37",
-      "size": 1169110
+      "git_blob": "a1bf0b44540dafd5bfa7cd9976a5535aca47b259",
+      "sha256": "549cd2dec288940aa7aac6bb94bf720c562291ebc300159f41687f71251722a3",
+      "size": 1172169
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -103,9 +103,9 @@
     },
     {
       "path": "manuscript/latex/sections/03b-internal-adjunctions.tex",
-      "git_blob": "38aa68f928ec10860399a6c6a367dc68a042503a",
-      "sha256": "9fce364d2a0d2feb715a5be3e9c2b7f0dc2c79d019d0bcdf3220d7a90ba19ddc",
-      "size": 31579
+      "git_blob": "518c0702917ebaa5d48f292792a92fa27e036eaf",
+      "sha256": "64e13ed6345968712a461f3f516cbf3044bd3851ca54e5902f5bd429d947cbbc",
+      "size": 32191
     },
     {
       "path": "manuscript/latex/sections/04-miller-sequences.tex",
@@ -115,9 +115,9 @@
     },
     {
       "path": "manuscript/latex/sections/04-theory-extensions.tex",
-      "git_blob": "ec63d4a2da3dba2d0c646132ed106a9f435ccab1",
-      "sha256": "5d1e7771e43858fe46092354cd4fb6f998ddbd988b0ec258dadd38a5bfbdd41e",
-      "size": 19203
+      "git_blob": "6ad1fbab57680fd22379b699ed4b93409303d971",
+      "sha256": "0fec12a4df7fcc88f827a4f42613b6b8098feb264dd1d536f39b2bfa5bb6f4d1",
+      "size": 19754
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "7a7fdefd6324f23e2f6a74afb2b9bd8aa66683ba",
-      "sha256": "5f10d9e34061cf74892f18a5d128d7d85848d8090813f6787cb9e221b38eaa37",
-      "size": 1169110
+      "git_blob": "a1bf0b44540dafd5bfa7cd9976a5535aca47b259",
+      "sha256": "549cd2dec288940aa7aac6bb94bf720c562291ebc300159f41687f71251722a3",
+      "size": 1172169
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "af052b3727cb92f8532c7805c89471d54a96ea4a",
-      "sha256": "6404a18c1f9da53fedff947aea1f8e3668fcb802f9c4ea7ebe8c9220e9a7de21",
-      "size": 159848
+      "git_blob": "fc8cf339c6975fe3e1133cff10d2067e69f63756",
+      "sha256": "2a7864bf01b8f23eb8e26e3e281f1a219fe92020537e967333e66a3a837e0f76",
+      "size": 160259
     }
   ]
 }

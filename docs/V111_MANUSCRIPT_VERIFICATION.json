@@ -46,8 +46,8 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "f0567a6c5d67b6371fb5e05b883a276475baf56b2b34173de76ac2bd382c73b4",
-      "MANUSCRIPT_CURRENT.json": "51ee3dd1006d46faacd6a5332acfc853a80134e9e9a886589cd6986bd52d9c3d",
+      "FORMALIZATION_STATUS_V111.md": "906835b8ddd5c92e93725ae7661ba34320dede3003e70ac61fd76510c74e12e7",
+      "MANUSCRIPT_CURRENT.json": "85b6bf550b8fb8d6672580ccf2d7d3c8681edf75d08ad7f819b7f73869b70bf1",
       "manuscript/latex/abstract.tex": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "8e9a772f23bd9e80c9a5e5923583d23fa9f63ae1f09025288d7c6d806fbfcb64",
       "manuscript/latex/appendices/b-three-point-cosheaves.tex": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
@@ -55,7 +55,7 @@
       "manuscript/latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
       "manuscript/latex/appendices/e-reading-lean-proofs.tex": "162a7e4f48d23aa9ca9acec2992aea658051aab7b66a470ce0b7f5954e27edb5",
       "manuscript/latex/bibliography.tex": "e2b73a34fb2c148437f30a2433d8574e607561684aeb2ca4aa08456bf10ffe07",
-      "manuscript/latex/main.pdf": "5f10d9e34061cf74892f18a5d128d7d85848d8090813f6787cb9e221b38eaa37",
+      "manuscript/latex/main.pdf": "549cd2dec288940aa7aac6bb94bf720c562291ebc300159f41687f71251722a3",
       "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
       "manuscript/latex/preamble.tex": "d015b34e47dd0f664b075e4cd8605afc1a1d48189818b87bc3f847f60fdbfbdc",
       "manuscript/latex/preface.tex": "3e6c5a4a08d149c200a145a2ae8ed4f9c2a74deb6ccec5739493e9ae8f8d2129",
@@ -63,9 +63,9 @@
       "manuscript/latex/sections/02-categorical-preliminaries.tex": "301a3e03bd886899700909f1a67b7c6f6ea0c870b757950cd09d6cb2e100b725",
       "manuscript/latex/sections/03-sections-and-inseparability.tex": "e491e074b9707c82ad2b6598aba8ae2280d77060dd9bcce617a64757ad6e593d",
       "manuscript/latex/sections/03a-internal-theories.tex": "0e58f79e27cb2d1d85b1027248aafcb796baf0d6f141266d2894d127ba9faa93",
-      "manuscript/latex/sections/03b-internal-adjunctions.tex": "9fce364d2a0d2feb715a5be3e9c2b7f0dc2c79d019d0bcdf3220d7a90ba19ddc",
+      "manuscript/latex/sections/03b-internal-adjunctions.tex": "64e13ed6345968712a461f3f516cbf3044bd3851ca54e5902f5bd429d947cbbc",
       "manuscript/latex/sections/04-miller-sequences.tex": "edacc4e5ef1d3e777b9052d2afae7d44309c7f9061fc4c1f649a6f1db6f62272",
-      "manuscript/latex/sections/04-theory-extensions.tex": "5d1e7771e43858fe46092354cd4fb6f998ddbd988b0ec258dadd38a5bfbdd41e",
+      "manuscript/latex/sections/04-theory-extensions.tex": "0fec12a4df7fcc88f827a4f42613b6b8098feb264dd1d536f39b2bfa5bb6f4d1",
       "manuscript/latex/sections/05-syntactic-recursion-category.tex": "5e8159d4de60c7a51a9a49cef223818ed76998a64a3d6a442711bb63858d0e90",
       "manuscript/latex/sections/05a-internal-syntax.tex": "f6ef3a8170c8eb52a8e8574f81be5ccfa382b2b050a5dba0f6b0a28f7d3c0804",
       "manuscript/latex/sections/06-interpretation-in-models.tex": "fe8b6e5e68f0745c3083a3e5cbb48e0e54526ecf9496130b65cb87d6062c6da6",
@@ -75,8 +75,8 @@
       "manuscript/latex/sections/08c-numerical-realization.tex": "3c1ce79cff0b2dd1c5c43e235736013db7b4e020de7f3bab5ffba377a7dc5e90",
       "manuscript/latex/sections/08d-numerical-incompleteness.tex": "b1bf80b1ed662f12a8da1f2b7ab2e83f3a56bbb716aa5ebd811607fbbaf57e30",
       "manuscript/latex/sections/09-three-point-space.tex": "5bc0633a0ff725b8a0c636ab6071c945fcd77ee25b30a9278e12e260f7fadc13",
-      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "5f10d9e34061cf74892f18a5d128d7d85848d8090813f6787cb9e221b38eaa37",
-      "manuscript/logical_consequence_v111_source.zip": "6404a18c1f9da53fedff947aea1f8e3668fcb802f9c4ea7ebe8c9220e9a7de21"
+      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "549cd2dec288940aa7aac6bb94bf720c562291ebc300159f41687f71251722a3",
+      "manuscript/logical_consequence_v111_source.zip": "2a7864bf01b8f23eb8e26e3e281f1a219fe92020537e967333e66a3a837e0f76"
     }
   }
 }
