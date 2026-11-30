@@ -43,7 +43,7 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-section-5-review-20261130/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v111-theorem-object-point-20261130/manuscript/logical_consequence_and_essential_incompleteness_v111.pdf
     location: Version 111, 29 November 2026. Theorem 4.7 (statement and initiality clause pp. 23–24, proof pp. 24–25). Corollary 4.8 and its Boolean-assignment construction (p. 25). The existential consequence of Lemma 8.9 (p. 64).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories
