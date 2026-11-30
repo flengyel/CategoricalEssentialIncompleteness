@@ -77,7 +77,9 @@ with a partial inverse $r:X\rightharpoonup A$ satisfying
 $rm=1_A$ and $mr=\bar r$.
 A restriction idempotent $e$ on $X$ \emph{splits} if
 $e=mr$ for a total $m:A\to X$ and $r:X\rightharpoonup A$
-with $rm=1_A$. The category is \emph{split} when every restriction
+with $rm=1_A$. Since $m$ is total, $\bar r=\overline{mr}=\bar e=e$,
+so $r$ is the partial inverse of $m$.
+The category is \emph{split} when every restriction
 idempotent splits.
 
 In a split restriction category $\mathcal C$, sending $e=mr$ to the
@@ -207,8 +209,10 @@ A \emph{partial monomorphism} $p:X\rightharpoonup Y$ satisfies
 $pu=pv\Rightarrow\bar p u=\bar p v$ for all
 $u,v:W\rightharpoonup X$.
 \emph{Weak choice} means that every partial monomorphism has a section.
-In $\Pfn$, a partial monomorphism $p$ is injective on its domain of
-definition. Its inverse on $\im(p)$ is such a section.
+In $\Pfn$, a partial function $s$ is a section of $p$ if and only if it assigns
+to each point of $\im(p)$ one of its preimages under $p$ and is undefined
+elsewhere. If $p$ is a partial monomorphism, it is injective on its domain of
+definition, so its inverse on $\im(p)$ is its unique section.
 
 \subsection{Recursion categories}
 

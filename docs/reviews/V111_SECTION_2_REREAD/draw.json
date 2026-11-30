@@ -1,0 +1,16 @@
+{
+  "eligible": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "method": "secrets.randbelow(4), single draw after three independent filings",
+  "selected": 3,
+  "time_utc": "2026-11-30T01:00:30.052364+00:00",
+  "initial_sha256": {
+    "m": "00145e8a63e2b69a5c36e5aa53060f29c69dabae7c66be1e49e294687701e5b5",
+    "r": "1eda0785b06939d3c215f2e5a3cf58220a09e8cbfe430951af7bdcb96b152c26",
+    "w": "6e8b9a8cae3124dc4d881350326f6ca7619dd925578e02d7f37d45cd21787f16"
+  }
+}

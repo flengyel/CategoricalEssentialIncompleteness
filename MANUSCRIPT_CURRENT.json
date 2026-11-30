@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "9367133d227c7e285fc17c5e55d0fd4e8a0b20ba",
-      "sha256": "7cfbc8d055034d7a2613de17692ccb6065015ad13568b735ed0487d6ba27a729",
-      "size": 1167025
+      "git_blob": "6d2e46c3663686a1d1eb2f7e59746e026886701e",
+      "sha256": "bfbb792dff2f0bfb217d5c1db21c7d658dbeb3c2543f266c0b0692d6c0a8975c",
+      "size": 1167410
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -85,9 +85,9 @@
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
-      "git_blob": "36232407482636f40097f9ec0fe989641c776813",
-      "sha256": "9401f78f5e748e19a7dccfdb17a88a73fd02626d9939251cefb74839f81c391f",
-      "size": 12167
+      "git_blob": "640f46a37a13c3876cad24992589e10d3482c18a",
+      "sha256": "4146a4df56423453d22522b2007e8e100783dec3ba64be7a006c33b1c84d52b8",
+      "size": 12429
     },
     {
       "path": "manuscript/latex/sections/03-sections-and-inseparability.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "9367133d227c7e285fc17c5e55d0fd4e8a0b20ba",
-      "sha256": "7cfbc8d055034d7a2613de17692ccb6065015ad13568b735ed0487d6ba27a729",
-      "size": 1167025
+      "git_blob": "6d2e46c3663686a1d1eb2f7e59746e026886701e",
+      "sha256": "bfbb792dff2f0bfb217d5c1db21c7d658dbeb3c2543f266c0b0692d6c0a8975c",
+      "size": 1167410
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "5328e8ba511ed19d5341b364f3a9dc94f38866d1",
-      "sha256": "a5e076a373c448a75abc47bb0d64bfe702f30e977a9d7ae728a6e8b691b62a9d",
-      "size": 158848
+      "git_blob": "b1e423f26b61061cc0fdb96ea1c8ba21a5c36520",
+      "sha256": "6246dd2733ab1a1290373e14fba91eb8740779a1cd0e7d84a78e432cc9c8e113",
+      "size": 158932
     }
   ]
 }
