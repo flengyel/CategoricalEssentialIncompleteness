@@ -6,10 +6,10 @@ Theorem 4.7 assumes that the total category is a regular locos, a regular extens
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 110 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `0617b70614590aa90e6aea580f8b22b9ace7510770e0d334fa402bbd53ba6f03` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `dc467a3088a45ed8422f4b49c9b379e0edf34220ae2f691e6f9657a99676be38` |
+| [Manuscript PDF, 110 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `977c9f7b25d0c28f7746f25bde5bf6bc855952f95a8bdf6f9c79a81118479be1` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `5343b07d7a4d5c2b441a8202dd365f701f7488f585eadc1b177fa0e2076077fe` |
 
-A clean build from the source archive reproduced the revised PDF. All 174 existing labels retain their numbers. The PDF contains 47 cited bibliography entries and 825 internal links. Corollary 4.8 and its Boolean-assignment construction appear on p. 25. Lemma 6.8 and equation (8) appear on p. 42, Proposition 10.2 begins on p. 76, the two implications of the list criterion begin on pp. 83–84, and Proposition D.3 begins on p. 103. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Current galley](reviews/V111_SECTION_9_MILLER/galley-applied.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
+A clean build from the source archive reproduced the revised PDF. All 174 existing labels retain their numbers. The PDF contains 47 cited bibliography entries and 825 internal links. Corollary 4.8 and its Boolean-assignment construction appear on p. 25. Lemma 6.8 and equation (8) appear on p. 42, Proposition 10.2 begins on p. 76, the two implications of the list criterion begin on pp. 83–84, and Proposition D.3 begins on p. 103. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Current galley](reviews/V111_SECTION_10_COSHEAVES/galley-applied.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
 Lemma 6.4 allows any binary $\Sigma_1$ formula $L(x,w)$ and any fixed finite family $(D_j(x))_{j<m}$ of unary $\Sigma_1$ formulas. Each sequence entry $x$ must admit some $j<m$ for which $L(x,\underline j)\land D_j(x)$ holds. The finite disjunction over $j$ is $\Sigma_1$, so the lemma’s first assertion gives a $\Sigma_1$ formula for the condition on all entries, with the equivalence provable in PA. The proof allows partial and many-valued relations. When $m=0$, the disjunction is false and the condition on all entries holds exactly at length zero. [Lemma and proof](../manuscript/latex/sections/05a-internal-syntax.tex#L296) · [Correspondence](../FORMALIZATION_STATUS_V111.md#numbered-statements)
 
@@ -27,9 +27,11 @@ Section 2 proves totality of the factor in the subobject order, specifies which 
 
 ## Palomar manuscript source
 
-The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-section9-miller-20261130`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
+The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-section10-cosheaves-20261130`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
 
 ## Formalization status
+
+The Section 10 review identifies two Lean obligations for when work resumes. In Proposition 10.7 identify the pullback of the chosen derivation algebra along an arbitrary parameter morphism as initial for the pulled-back axiom subobject. In Proposition 10.8 apply the propositional undecided-atom theorem to the inverse image of the first-order endpoint theorem set and transport the witness along the embedding, which preserves atoms and negation. The existing first-order declaration concludes that a sentence is undecided. [Section 10 review](reviews/V111_SECTION_10_COSHEAVES/synthesis.md) · [Declarations and types](../FORMALIZATION_STATUS_V111.md#section-10-and-the-endpoint-formula)
 
 Lemma 9.6 proves that reindexing the initial derivation algebra along every parameter morphism preserves initiality. The Lean statement proves initiality for each parameter and axiom family. The comparison with the reindexed algebra remains unverified. [Lemma 9.6 correspondence](../FORMALIZATION_STATUS_V111.md#section-9)
 

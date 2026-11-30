@@ -1,0 +1,376 @@
+{
+  "pdf": "977c9f7b25d0c28f7746f25bde5bf6bc855952f95a8bdf6f9c79a81118479be1",
+  "archive": "5343b07d7a4d5c2b441a8202dd365f701f7488f585eadc1b177fa0e2076077fe",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 110,
+  "old_pages": 110,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 174,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {
+    "par:initial-chain": [
+      84,
+      85
+    ],
+    "app:first-order-syntax": [
+      84,
+      85
+    ],
+    "eq:quantifier-fold": [
+      86,
+      87
+    ],
+    "app:closed-subobjects": [
+      87,
+      88
+    ],
+    "thm:first-order-theory": [
+      89,
+      90
+    ],
+    "app:propositional-theories": [
+      90,
+      91
+    ],
+    "app:fork-structure": [
+      91,
+      92
+    ],
+    "prop:fork-cosheaves": [
+      91,
+      92
+    ],
+    "prop:fork-total": [
+      92,
+      93
+    ],
+    "lem:fork-dominance": [
+      94,
+      95
+    ],
+    "app:fork-turing": [
+      95,
+      96
+    ],
+    "eq:fork-specialization": [
+      96,
+      97
+    ],
+    "cor:fork-karoubi": [
+      97,
+      98
+    ],
+    "app:lifting-counterexample": [
+      98,
+      99
+    ]
+  },
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    3,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "baseline": "a1b4da1dfb81313e08c78998b6d4b9fb10902b97",
+  "internal_links": 825,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 42,
+    "eq:syntactic-derivation-domain": 42,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 83,
+    "par:lists-from-syntax": 84,
+    "lem:partial-slice-turing": 27,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 64,
+    "prop:standard-separability-counterexample": 103,
+    "sec:cosheaves": 73,
+    "eq:universal-fork": 73,
+    "subsec:fork-complementary-domains": 74,
+    "eq:endpoint-functor": 74,
+    "prop:endpoint": 75,
+    "eq:probe-domain": 75,
+    "subsec:fork-propositional-theories": 76,
+    "prop:fork-proof-initial": 78,
+    "thm:fork-proof-presentation": 78,
+    "eq:atomic-inequalities": 78,
+    "thm:cosheaf-observation": 78,
+    "cor:cosheaf-essential-incompleteness": 79,
+    "subsec:fork-first-order": 79,
+    "prop:fork-first-order-realization": 79,
+    "prop:fork-first-order-conservative": 80,
+    "cor:fork-associated-theories": 81,
+    "sec:miller": 65,
+    "eq:miller-property": 65,
+    "sec:miller-category": 65,
+    "lem:miller-unanimity": 65,
+    "prop:miller-category": 66,
+    "eq:miller-diagonal-pair": 67,
+    "sec:miller-cuts": 67,
+    "lem:miller-cut-reduction": 67,
+    "cor:miller-cuts-inseparable": 68,
+    "subsec:miller-field-theory": 69,
+    "prop:miller-theory-realization": 69,
+    "lem:miller-parameterized-deduction": 70,
+    "eq:miller-theory": 71,
+    "thm:miller-incompleteness": 71,
+    "cor:miller-associated-categories": 72,
+    "sec:models": 44,
+    "eq:model-functor": 44,
+    "prop:model": 44,
+    "lem:switch": 45,
+    "cor:model-pair": 45,
+    "prop:model-total-regular": 46,
+    "lem:semantic-substitution": 47,
+    "eq:semantic-substitution": 47,
+    "prop:standard-code-soundness": 47,
+    "lem:ultrapower-regular": 48,
+    "lem:ultrapower-comparison": 49,
+    "eq:ultrapower-predicate-comparison": 49,
+    "thm:ultrapower-soundness": 49,
+    "eq:ultrapower-soundness-factorization": 49,
+    "sec:arithmetic": 50,
+    "subsec:arithmetic-internal-comparison": 50,
+    "lem:arithmetic-diagonal-representation": 51,
+    "lem:arithmetic-proof-search": 51,
+    "thm:arithmetic-internal-comparison": 52,
+    "cor:arithmetic": 53,
+    "thm:arithmetic-comparison-inseparability": 53,
+    "subsec:arithmetic-associated-categories": 63,
+    "cor:arithmetic-associated-categories": 64,
+    "subsec:indexed-arithmetic-theories": 53,
+    "prop:arithmetic-theory-fibers": 54,
+    "subsec:uniform-independent-sentences": 55,
+    "thm:uniform-independent-sentences": 55,
+    "subsec:numerical-realization": 56,
+    "prop:numerical-structure": 57,
+    "par:numerical-parameterized-lists": 60,
+    "prop:arithmetic-theory-realization": 60,
+    "sec:numerical-incompleteness": 62,
+    "subsec:numerical-incompleteness": 62,
+    "eq:arithmetic-domain-inclusions": 63,
+    "sec:syntactic": 31,
+    "lem:arithmetized-evaluation": 32,
+    "eq:arithmetized-universal": 32,
+    "eq:arithmetized-specialization": 32,
+    "eq:composition": 32,
+    "eq:uniform": 33,
+    "eq:domain-order": 33,
+    "subsec:syntactic-total-splitting": 34,
+    "eq:syntactic-support": 34,
+    "eq:syntactic-totality": 34,
+    "lem:syntactic-functional-search": 35,
+    "lem:syntactic-total-category": 35,
+    "sec:st-parameterized-syntax": 37,
+    "lem:st-finite-sigma1": 38,
+    "prop:st-syntax-initiality": 39,
+    "prop:st-list-initiality": 39,
+    "sec:st-substitution-realization": 40,
+    "prop:st-substitution-realization": 40,
+    "subsec:syntactic-theories": 41,
+    "eq:syntactic-derivation-fold": 43,
+    "thm:syntactic-generated-theory": 43,
+    "sec:theory-extensions": 26,
+    "thm:theory-extension": 28,
+    "subsec:essential-incompleteness-slice": 29,
+    "thm:associated-incompleteness": 30,
+    "sec:internal-adjunctions": 19,
+    "thm:first-order-reflection": 19,
+    "thm:translation-galois": 20,
+    "sec:deduction-change-of-base": 21,
+    "prop:deduction-comparison": 21,
+    "sec:free-first-order-theories": 23,
+    "prop:finite-support-consistency": 26,
+    "subsec:intro-generated": 5,
+    "app:categorical-hypotheses": 82,
+    "app:finite-support-consistency": 91,
+    "subsec:products-coproducts-local-connectedness": 11
+  },
+  "valid_named_destinations": 389,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "auxiliary_page_exceptions": [],
+    "pdf_sha256": "977c9f7b25d0c28f7746f25bde5bf6bc855952f95a8bdf6f9c79a81118479be1",
+    "resolved_tex_ref_labels": 140,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  },
+  "section_10_numbered_results": [
+    {
+      "number": "10.1",
+      "label": "prop:endpoint",
+      "page": 75,
+      "numbered_reference_pages": {
+        "76": 2
+      }
+    },
+    {
+      "number": "10.2",
+      "label": "prop:fork-syntax-initial",
+      "page": 76,
+      "numbered_reference_pages": {
+        "8": 1,
+        "79": 1
+      }
+    },
+    {
+      "number": "10.3",
+      "label": "prop:fork-proof-initial",
+      "page": 78,
+      "numbered_reference_pages": {
+        "78": 1
+      }
+    },
+    {
+      "number": "10.4",
+      "label": "thm:fork-proof-presentation",
+      "page": 78,
+      "numbered_reference_pages": {
+        "80": 1
+      }
+    },
+    {
+      "number": "10.5",
+      "label": "thm:cosheaf-observation",
+      "page": 78,
+      "numbered_reference_pages": {
+        "79": 1
+      }
+    },
+    {
+      "number": "10.6",
+      "label": "cor:cosheaf-essential-incompleteness",
+      "page": 79,
+      "numbered_reference_pages": {
+        "7": 1,
+        "81": 1
+      }
+    },
+    {
+      "number": "10.7",
+      "label": "prop:fork-first-order-realization",
+      "page": 79,
+      "numbered_reference_pages": {
+        "8": 1,
+        "82": 1
+      }
+    },
+    {
+      "number": "10.8",
+      "label": "prop:fork-first-order-conservative",
+      "page": 80,
+      "numbered_reference_pages": {
+        "7": 1,
+        "9": 2,
+        "82": 1
+      }
+    },
+    {
+      "number": "10.9",
+      "label": "cor:fork-associated-theories",
+      "page": 81,
+      "numbered_reference_pages": {
+        "7": 1
+      }
+    }
+  ],
+  "section_10_headings": [
+    {
+      "destination": "section.10",
+      "heading": "A recursion category from a three-point space",
+      "page": 73
+    },
+    {
+      "destination": "subsection.10.1",
+      "heading": "Complementary restriction idempotents and inseparability",
+      "page": 74
+    },
+    {
+      "destination": "subsection.10.2",
+      "heading": "Evaluation functors",
+      "page": 74
+    },
+    {
+      "destination": "subsection.10.3",
+      "heading": "Propositional theories and component theorem sets",
+      "page": 76
+    },
+    {
+      "destination": "subsection.10.4",
+      "heading": "First-order theories in the functor category",
+      "page": 79
+    },
+    {
+      "destination": "subsection.10.5",
+      "heading": "Turing categories associated with theory extensions",
+      "page": 81
+    }
+  ]
+}

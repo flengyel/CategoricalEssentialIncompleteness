@@ -1,19 +1,20 @@
 \section{A recursion category from a three-point space}\label{sec:cosheaves}
 
-We construct a recursion category $\mathscr R_X$ from set-valued
-cosheaves in the sense of Curry~\cite[Definition~2.6]{CurryCosheaves}
-on a three-point space $X$. A cosheaf on $X$ is determined up to isomorphism
-by a diagram of shape $J=(1\leftarrow 0\to 2)$. We construct an internal
-propositional theory of $\operatorname{Kar}(\mathscr R_X)$ whose evaluations
-at the endpoints $1$ and $2$ of $J$ are consistent. At each endpoint, the indices of provable
-atoms and those of refutable atoms contain, respectively, the two members
-of a recursively inseparable pair. Every consistent extension in that language
-with a c.e.\ axiom set leaves an atom undecided. The internal first-order
-theory of Section~\ref{subsec:fork-first-order} restricts to this propositional theory.
+A set-valued cosheaf on the three-point space $X$ below is determined,
+up to isomorphism, by a diagram of shape $J=(1\leftarrow 0\to 2)$.
+From diagrams of this shape in the category of computably enumerable
+sets and computable functions we construct a recursion category
+$\mathscr R_X$. Its restriction idempotent completion admits a consistent,
+essentially incomplete first-order theory. At each endpoint $i=1,2$,
+the labels of provable atoms and the labels of refutable atoms in
+the propositional fragment form a recursively inseparable pair.
+Every consistent extension of the endpoint theory in its first-order
+language with a c.e.\ axiom set leaves a nullary atom undecided. The same
+holds for consistent extensions of its propositional fragment with c.e.\ axioms.
 
 For a topological space $X$, let $\mathcal O(X)$ be the category
-of open sets and inclusions. A \emph{set-valued cosheaf} is a
-covariant functor $C:\mathcal O(X)\to\mathbf{Set}$ for which
+of open sets and inclusions. A \emph{set-valued cosheaf}~\cite[Definition~2.6]{CurryCosheaves}
+is a covariant functor $C:\mathcal O(X)\to\mathbf{Set}$ for which
 every open cover $(O_\lambda)_\lambda$ of $O$ gives a coequalizer
 \[
  \coprod_{\lambda,\mu} C(O_\lambda\cap O_\mu)
@@ -24,8 +25,8 @@ On the summand $C(O_\lambda\cap O_\mu)$, the two parallel morphisms are
 induced by the inclusions into $O_\lambda$ and $O_\mu$, respectively.
 The empty cover requires
 $C(\varnothing)=\varnothing$.
-The \emph{Sierpi\'nski space} has two points and exactly three open
-sets: the empty set, one singleton, and the whole space.
+The open sets of the two-point \emph{Sierpi\'nski space} are the
+empty set, one singleton, and the whole space.
 
 Let $X=\{a,b,c\}$ have opens
 $\varnothing,\{c\},\{a,c\},\{b,c\},X$.
@@ -45,11 +46,10 @@ $C(\{a,c\})\leftarrow C(\{c\})\to C(\{b,c\})$
 Use the category $\mathcal C_{\mathrm{rec}}$ of
 Section~\ref{subsec:numerical-realization}. Its objects are pairs
 $C=(m,|C|)$, where the carrier $|C|$ is a c.e.\ subset of $\N^m$.
-Its morphisms are total computable functions on the carriers.
-When the ambient power $\N^m$ is fixed, we also write $|C|$ for
-the object $(m,|C|)$. Membership, subset and image expressions,
-and elementwise computations involving numerical objects refer
-to their carriers.
+A morphism $C\to C'$ is a function $|C|\to|C'|$ computed by a
+partial recursive program defined on every input in $|C|$.
+When the ambient power is fixed, we use the same notation for a
+numerical object and its carrier.
 
 Put $\mathcal E=\mathcal C_{\mathrm{rec}}^J$.
 An object is a covariant functor $Y:J\to\mathcal C_{\mathrm{rec}}$,
@@ -89,7 +89,7 @@ $r_i^V=V(0\to i)$:
  \end{gathered}
 \end{equation}
 For $A=(m,|A|)$ in $\mathcal C_{\mathrm{rec}}$, put
-$m(A)=m$. Thus $|A|\subseteq\N^{m(A)}$,
+$m(A)=m$, the dimension of $A$. Thus $|A|\subseteq\N^{m(A)}$,
 $m(V_0)=4$, and $m(V_1)=m(V_2)=2$.
 Fix recursive numerical encodings of nonempty finite sequences of tuples,
 \[
@@ -133,18 +133,17 @@ satisfying $s_Y^\dagger s_Y=1_Y$ and
 $s_Ys_Y^\dagger=\overline{s_Y^\dagger}$
 (Lemma~\ref{lem:fork-dominance}). Thus $V$ is a
 \emph{universal object} of $\mathcal A$.
-These embeddings give the equivalence
-$\operatorname{Split}(\mathscr R_X)\simeq\mathcal A$
-proved in Proposition~\ref{prop:fork-recursion}.
-Every idempotent in $\mathcal A$ splits through its image.
-Corollary~\ref{cor:fork-karoubi} gives a restriction equivalence
-$Q:\operatorname{Kar}(\mathscr R_X)\to\mathcal A$. We construct the
-formula and derivation objects in $\mathcal E$, which is canonically isomorphic to
-$\operatorname{Tot}(\mathcal A)$.
-A quasi-inverse to $Q$ transports them to the total category of
-$\operatorname{Kar}(\mathscr R_X)$. At each endpoint $i\in\{1,2\}$, applying $E_iQ$ to the transported object recovers its original
-$i$th component up to the counit isomorphism, where $E_i$ is component
-evaluation \eqref{eq:endpoint-functor}.
+Proposition~\ref{prop:fork-recursion} uses these morphisms to give a
+restriction equivalence $\Split(\mathscr R_X)\simeq\mathcal A$.
+Every idempotent in $\mathcal A$ splits through its image, so the
+inclusion also extends to a restriction equivalence
+$Q:\operatorname{Kar}(\mathscr R_X)\to\mathcal A$
+(Corollary~\ref{cor:fork-karoubi}). We identify $\mathcal E$ with $\Tot(\mathcal A)$.
+The formula and derivation objects constructed in $\mathcal E$ thus
+give internal theories in $\Split(\mathscr R_X)$ and in
+$\operatorname{Kar}(\mathscr R_X)$. If $L$ is a quasi-inverse to
+$Q$, the counit $QLY\cong Y$ identifies the $i$th component of
+$QLY$ with $Y_i$ for each $Y\in\mathcal A$ and $i=1,2$.
 
 \subsection{Complementary restriction idempotents and inseparability}
 \label{subsec:fork-complementary-domains}
@@ -167,8 +166,9 @@ It satisfies $\ell_e e=i_1e$ and $\ell_e e'=i_0e'$ and belongs to
 $\mathscr R_X$ by fullness. The full inclusion
 $I:\mathscr R_X\hookrightarrow\mathcal A$ is a range functor by
 Proposition~\ref{prop:fork-recursion}, and $I(1_V)\ne0$.
-Corollary~\ref{cor:source-conditionals} therefore gives an inseparable
-pair in $\mathscr R_X$.
+For the Turing morphism $\tau$ and the chosen isomorphism $V\cong V+V$,
+Corollary~\ref{cor:source-conditionals} therefore gives inseparability
+of the two diagonal restriction idempotents on $V$.
 The category $\mathscr R_X$ is not restriction-equivalent to the
 recursion category of partial recursive functions
 (Proposition~\ref{prop:fork-distinction}).
@@ -179,7 +179,7 @@ Let
 $\mathcal K_{\mathrm{rec}}=\operatorname{Par}(\mathcal C_{\mathrm{rec}},\operatorname{Mono})$.
 Its objects are those of $\mathcal C_{\mathrm{rec}}$. A morphism
 $C\rightharpoonup D$ is a partial recursive function
-$|C|\rightharpoonup|D|$ whose domain is a c.e.\ subset of $|C|$.
+$|C|\rightharpoonup|D|$ defined on a c.e.\ subset of $|C|$.
 The functor
 $\mathsf Q_{\mathrm{num}}:\operatorname{Split}(\mathrm{Rec})\to\mathcal K_{\mathrm{rec}}$
 constructed in Proposition~\ref{prop:numerical-structure} is a
@@ -206,27 +206,31 @@ in $\mathcal K_{\mathrm{rec}}$.
 Component evaluation preserves identities, monomorphisms, and
 pullbacks in the total categories. Consequently \eqref{eq:endpoint-functor}
 is independent of the representative span and preserves partial-map
-composition. At each vertex, restriction and range are the partial identities on the
-domain of definition and the image, respectively. A zero morphism has
-empty domain of definition. Products and coproducts are computed by
-products and disjoint unions of the components. A finite join of
-restriction idempotents is the partial identity on the union of their domains of definition.
+composition. At vertex $j$, a span represented by $D\hookrightarrow Y$ and
+$f:D\to Z$ has restriction the partial identity on $D_j$ and range
+the partial identity on $f_j(D_j)$. Zeros use empty subfunctors,
+products and coproducts are computed componentwise, and finite
+joins of restriction idempotents correspond to componentwise unions.
 
 Use the recursive bijection $\operatorname{encode}_2:\N^2\to\N$,
 its inverse $\operatorname{decode}_2:\N\to\N^2$, and the acceptable numbering
 $(\varphi_p)_{p\in\N}$ chosen in the construction of $\tau$ in
 Appendix~\ref{app:fork-structure}. For $i=1,2$, the component $\tau_i$ is given by
 \eqref{eq:fork-turing-endpoint}.
-For a partial recursive map
-$F:Z\times\N^2\rightharpoonup\N^2$ with c.e.\ carrier $Z$,
-the parameter theorem gives a total recursive map $s:Z\to\N$ such that
+Let $Z=(m,|Z|)$ be a numerical object and let
+$F:Z\times\N^2\rightharpoonup\N^2$ be a partial morphism with
+defining c.e.\ subset $D_F\subseteq |Z|\times\N^2$.
+On input $(z,t)\in\N^m\times\N$, wait for
+$(z,\operatorname{decode}_2(t))$ to appear in an enumeration of $D_F$,
+then compute and encode the value of $F$ there. The parameter theorem
+gives a total recursive $s:\N^m\to\N$ such that, for $z\in |Z|$,
 \[
  \varphi_{s(z)}
  =\operatorname{encode}_2\circ F(z,-)\circ\operatorname{decode}_2
- :\N\rightharpoonup\N
- \qquad(z\in Z).
+ :\N\rightharpoonup\N .
 \]
-Thus $z\mapsto(0,s(z)):Z\to\N^2$ is the required total parameter morphism.
+By \eqref{eq:fork-turing-endpoint}, $z\mapsto(0,s(z))$ is a total
+parameter morphism $Z\to\N^2$ for $F$.
 \end{proof}
 
 For $i\in\{1,2\}$, let $H_i:J\to\mathcal C_{\mathrm{rec}}$
@@ -266,8 +270,10 @@ for every $x\in V_0$. Naturality of $D_\tau\to V$ then gives
 \[
  r_1^V F(x)=\tau_1(r_1^V P,r_1^Vx).
 \]
-The right-hand side is unchanged when only the $z$ coordinate
-of $x=(k,z,x_1,x_2)$ changes, whereas the left-hand side is $(0,z)$.
+For $x=(0,0,0,0)$ and $x'=(0,1,0,0)$, the images
+$r_1^Vx$ and $r_1^Vx'$ agree, whereas
+$r_1^V F(x)=(0,0)$ and $r_1^V F(x')=(0,1)$. This contradicts the
+displayed equation.
 
 \subsection{Propositional theories and component theorem sets}
 \label{subsec:fork-propositional-theories}
@@ -281,10 +287,10 @@ $\varepsilon^V_0,\varepsilon^V_1:V\rightharpoonup V$ by
  \varepsilon^V_0=\zeta^{-1}(1_V+0_V)\zeta,\qquad
  \varepsilon^V_1=\zeta^{-1}(0_V+1_V)\zeta.
 \]
-Put $d=\tau\Delta_V:V\rightharpoonup V$. Let $A,B\subseteq V$ be the
-c.e.\ subfunctors on which the restriction idempotents
-$d^*\varepsilon^V_0,d^*\varepsilon^V_1$ are the partial identities
-$1_A,1_B$, respectively. These idempotents are inseparable by
+Put $d=\tau\Delta_V:V\rightharpoonup V$,
+$a=d^*\varepsilon^V_0$, and $b=d^*\varepsilon^V_1$.
+Write $A,B\subseteq V$ for the c.e.\ subfunctors on which $a,b$
+are the partial identities, respectively. These idempotents are inseparable by
 Corollary~\ref{cor:source-conditionals} for the full inclusion
 $\mathscr R_X\hookrightarrow\mathcal A$. They remain inseparable
 in $\mathcal A$: fullness leaves the restriction idempotents on $V$, their order,
@@ -296,32 +302,15 @@ By Proposition~\ref{prop:endpoint},
  A_i&=\{x:d_i(x)\text{ is defined with even first coordinate}\},\\
  B_i&=\{x:d_i(x)\text{ is defined with odd first coordinate}\}.
 \end{align*}
-Let $\mathcal K_2$ be the full subcategory of $\mathcal K_{\mathrm{rec}}$ on the
-objects obtained from $\N^2$ by the chosen binary restriction
-products and coproducts. Every object of $\mathcal K_2$ is recursively
-isomorphic to $\N^2$. The restriction products, coproducts, and
-prodominical zero law restrict to this subcategory. By fullness,
-$E_i\tau$ and the total parameter morphisms of
-Proposition~\ref{prop:endpoint} belong to $\mathcal K_2$ whenever
-their sources do. Thus $\mathcal K_2$ is a recursion category.
-
-On $\mathcal K_2$, the underlying-set functor preserves
-restrictions, zeros, and ranges, since it sends each morphism to its
-underlying partial function. It also preserves the chosen products
-and coproducts, so it is a range functor.
-For complementary restriction idempotents $e,e':W\rightharpoonup W$
-in $\mathcal K_2$, the construction in
-Section~\ref{sec:numerical-incompleteness} gives a total recursive
-morphism $\ell_e:W\to W+W$ with
-$\ell_e e=i_1e$ and $\ell_e e'=i_0e'$.
-It belongs to $\mathcal K_2$ by fullness. With the componentwise coproduct
-identification, $E_i\zeta:\N^2\to\N^2+\N^2$ is a coproduct
-isomorphism in $\mathcal K_2$.
-Since the identity on $\N^2$ is nonzero,
-Corollary~\ref{cor:source-conditionals} makes the partial identities
-on $A_i,B_i$ inseparable in $\mathcal K_2$. A recursive separator
-would define a complemented restriction idempotent on $\N^2$ in
-this full subcategory. Hence $A_i,B_i$ are recursively inseparable.
+Suppose $C\subseteq\N^2$ is a recursive separator, with
+$A_i\subseteq C$ and $B_i\cap C=\varnothing$.
+Define $g:\N^2\to\N^2$ by $g(x)=(1,0)$ for $x\in C$ and
+$g(x)=(0,0)$ otherwise. By Proposition~\ref{prop:endpoint} with
+parameter object $1$, there is a $p\in\N^2$ such that
+$\tau_i(p,x)=g(x)$ for every $x$. Hence $d_i(p)=g(p)$.
+If $p\in C$, the first coordinate of $d_i(p)$ is odd, so $p\in B_i$.
+If $p\notin C$, it is even, so $p\in A_i$.
+Both cases contradict separation. Thus $A_i,B_i$ are recursively inseparable.
 
 The category $\mathcal E$ is regular with finite coproducts, and its
 images are componentwise images (Proposition~\ref{prop:fork-total}).
@@ -355,35 +344,37 @@ $\alpha:G(Z)\to Z$ in $\mathcal E$, there is a unique morphism
 $u:S\to Z$ in $\mathcal E$ satisfying $u\iota=\alpha G(u)$.
 \end{proposition}
 \begin{proof}
-For a diagram $X$, take $\List X=1+X^\#$. At vertex $j$, put $m=m(X_j)$.
-The isomorphism to the list object of
-\hyperref[par:numerical-parameterized-lists]{Section~\ref*{subsec:numerical-realization}}
-sends the first summand to the empty sequence and
-$\operatorname{code}_m(a_1,\ldots,a_n)$ in the second to the sequence
-with entries $\kappa_m(a_1),\ldots,\kappa_m(a_n)$.
-Its computable inverse tests for the empty sequence and otherwise
-decodes the entries and applies $\operatorname{code}_m$ in the second summand.
-This comparison commutes with transitions because both apply $r_i^X$
-entrywise to the underlying tuples. For a list algebra over a diagram
-$Z$, take the component evaluations over $Z_j$. By induction on length
-and naturality of nil and cons, each transition takes the value at
-$z\in Z_0$ to the value of the relabeled list at the image of $z$.
-Thus the evaluations form a morphism over $Z$, unique by componentwise
-uniqueness.
+For $X\in\mathcal E$, take $\List X=1+X^\#$, with nil the empty
+word and cons given by prepending an entry. For a parameter diagram
+$Z$ and a list algebra with carrier $q:Y\to Z$ in $\mathcal E/Z$,
+write $b:Z\to Y$ for nil and $a:X\times Y\to Y$ for cons, with
+$qb=1_Z$ and $qa=q\pi_2$. At vertex $j$ define $v_j:Z_j\times(\List X)_j\to Y_j$ by
+\[
+ v_j(z,[])=b_j(z),\qquad
+ v_j(z,xw)=a_j(x,v_j(z,w)),
+\]
+where $xw$ has first entry $x$ and tail $w$. Recursion on word length
+computes $v_j$. Induction gives $q_j v_j(z,w)=z$ and, by naturality
+of $a$ and $b$,
+\[
+ r_i^Y v_0(z,w)=v_i(r_i^Z z,(\List X)(0\to i)(w))\qquad(i=1,2).
+\]
+The two recursion equations determine each $v_j$ uniquely. Thus
+$Z\times\List X\to Z$, with its nil and cons operations, is the
+initial list algebra on $Z\times X\to Z$ in $\mathcal E/Z$.
 
-Apply the list criterion of
-\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
-to the one-sorted constructors of $G$. To obtain the path of a formula, read its immediate subformulas recursively
-in order, then record its outermost constructor and, for an atom, its label.
-Reading the path in order, the inverse appends $\theta_j(x)$ at an
-atom labeled $x$. At a negation or implication it replaces the last
-one or two trees, respectively, by that constructor applied to them
-in their given order. Both operations are computable on
-the component carriers, preserve constructors, and commute with
-relabeling atoms. They identify $\iota$ with the initial algebra.
+For a $G$-algebra $\alpha:G(Z)\to Z$, let $u_j:S_j\to Z_j$ evaluate
+a formula tree by applying the atom, negation, or implication
+operation of $\alpha_j$ after evaluating the immediate subformulas.
+For example, if $h_j:Z_j^2\to Z_j$ is its implication operation, then
+$u_j(\varphi\Rightarrow_j\psi)=h_j(u_j(\varphi),u_j(\psi))$.
+These evaluations are computable by recursion on finite trees.
+Induction on the tree and naturality of $\alpha$ give
+$r_i^Z u_0=u_i\sigma_i$ for $i=1,2$. The three constructor equations
+give $u\iota=\alpha G(u)$ and determine $u$ uniquely.
 \end{proof}
 
-The logical axiom schemes define morphisms
+The three propositional axiom schemes define morphisms
 $\Lambda_1,\Lambda_3:S^2\to S$ and $\Lambda_2:S^3\to S$.
 For $\alpha,\beta,\gamma\in S_j$, their components are
 \begin{align*}
@@ -433,9 +424,13 @@ $\kappa_h=\pi_2w_h:M(Y,h)\to S$. Define
  \mathsf H(Y,h)=
        (\mathrm{Ax}+M(Y,h),[\lambda,\kappa_h]).
 \]
-In the notation of Appendix~\ref{app:closed-subobjects}, the rules
-are $R_0=\mathrm{Ax}$ with $q_0=\lambda$, and $R_2=S^2$ with
-$p_2=\mu$ and $q_2=\pi_2$; $R_1=0$.
+For $f:(Y,h)\to(Y',h')$ over $S$, the equality $h'f=h$ gives a
+morphism $M(f):M(Y,h)\to M(Y',h')$ with components
+$(p_1,p_2,\alpha,\beta)\mapsto(f_j(p_1),f_j(p_2),\alpha,\beta)$.
+Put $\mathsf H(f)=1_{\mathrm{Ax}}+M(f)$. These assignments preserve
+identities and composition. The nullary and binary rules of
+Appendix~\ref{app:closed-subobjects} are $(R_0,q_0)=(\mathrm{Ax},\lambda)$
+and $(R_2,p_2,q_2)=(S^2,\mu,\pi_2)$. There are no unary rules.
 
 At component $j$, write $(D_{\mathrm p})_j$ for the finite ordered
 derivation trees. A leaf labeled $\xi\in\mathrm{Ax}_j$ concludes
@@ -461,15 +456,19 @@ unique morphism $u:D_{\mathrm p}\to Y$ of $\mathcal E$ with
 $hu=c_{\mathrm p}$ and $u\delta=\eta\mathsf H(u)$.
 \end{proposition}
 \begin{proof}
-Apply \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
-with judgment object $S$ and the nullary and binary rules above.
-Reading the premise derivations recursively in order before recording
-each rule application gives a path. Applying each rule to the completed
-derivations on the stack recovers the derivation tree, as in
-Proposition~\ref{prop:fork-syntax-initial}. These conversions are computable.
-They preserve each axiom label and the conclusion of each rule, and
-commute with the transitions of $D_{\mathrm p}$. Hence they identify
-$\delta$ with the initial algebra in $\mathcal E/S$.
+At vertex $j$ define $u_j:(D_{\mathrm p})_j\to Y_j$ by recursion
+on derivations. At a leaf with label $\xi$, apply the
+$\mathrm{Ax}_j$-summand of $\eta_j$ to $\xi$. At a modus-ponens node with
+premise derivations $p_1,p_2$ concluding $\alpha$ and
+$\alpha\Rightarrow_j\beta$, apply the other summand to
+$(u_j(p_1),u_j(p_2),\alpha,\beta)$. Inductively the first two
+entries have the required images under $h_j$, so this tuple belongs
+to $M(Y,h)_j$. Since $\eta$ lies over $S$, the value at the node
+has image $\beta$. This recursive evaluation is computable and
+satisfies $h_j u_j=c_{\mathrm p,j}$. Naturality of $\eta$ shows by
+induction on derivations that evaluation commutes with both
+transitions. The leaf and modus-ponens equations give
+$u\delta=\eta\mathsf H(u)$ and determine $u$ on every derivation.
 \end{proof}
 
 For a restriction idempotent $t$ on $S$, let $D_t\subseteq S$
@@ -482,8 +481,8 @@ containing the logical axioms and the positive and negative atomic axioms and
 closed under modus ponens. Its component theories are consistent,
 and
 \begin{equation}\label{eq:atomic-inequalities}
- 1_A\le\theta^*t_{\mathrm p},\qquad
- 1_B\le\theta^*\nu^*t_{\mathrm p},\qquad t_{\mathrm p}\nu^*t_{\mathrm p}=0_S.
+ a\le\theta^*t_{\mathrm p},\qquad
+ b\le\theta^*\nu^*t_{\mathrm p},\qquad t_{\mathrm p}\nu^*t_{\mathrm p}=0_S.
 \end{equation}
 \end{theorem}
 \begin{proof}
@@ -515,7 +514,6 @@ is $t_{\mathrm p}\nu^*t_{\mathrm p}=0_S$ because restriction operations in
 $\mathcal A$ are componentwise.
 \end{proof}
 
-Write $\sigma_i=S(0\to i):S_0\to S_i$ for $i=1,2$.
 A compatible family of c.e.\ theory extensions consists of c.e.\ sets
 $T_j\subseteq S_j$, for $j=0,1,2$, containing $(D_{t_{\mathrm p}})_j$ and closed
 under modus ponens, with $\sigma_i(T_0)\subseteq T_i$ for $i=1,2$.
@@ -546,11 +544,12 @@ $T\mapsto(\omega\times\omega,P_{i,T},N_{i,T})$, sending extension
 inclusions to the identity of $\omega\times\omega$, is a
 covariant functor from the poset of these families, ordered by componentwise
 inclusion, to $\operatorname{Pair}(\mathrm{Rec})$.
-The theory with theorem set $T_i$ is incomplete.
+Some $x\in\N^2$ satisfies
+$\theta_i(x)\notin T_i$ and $\nu_i\theta_i(x)\notin T_i$.
 \end{theorem}
 \begin{proof}
 The category $\mathcal A$ has restriction zeros and joins of restriction idempotents
-preserved by inverse images along total morphisms. Its restriction idempotents $1_A,1_B$ are inseparable,
+preserved by inverse images along total morphisms. The restriction idempotents $a,b$ on $V$ are inseparable,
 and \eqref{eq:atomic-inequalities} gives the hypotheses of
 Corollary~\ref{cor:domain-incompleteness}. Hence $t_T,\nu^*t_T$ are
 inseparable.
@@ -571,15 +570,17 @@ By the definitions of the two inverse images,
 \]
 Thus an atomic sentence is undecided at endpoint $i$.
 
-If $T\subseteq T'$, monotonicity gives inclusions of both component
-sets, so the identity of $\omega\times\omega$ is the required pair morphism.
+If $T\subseteq T'$, then $P_{i,T}\subseteq P_{i,T'}$ and
+$N_{i,T}\subseteq N_{i,T'}$. Thus the identity of $\omega\times\omega$
+is a morphism of the indicated pairs.
 The functor laws follow from the identity maps.
 \end{proof}
 
 \begin{corollary}\label{cor:cosheaf-essential-incompleteness}
 For each $i\in\{1,2\}$, the propositional theory with theorem set
-$(D_{t_{\mathrm p}})_i$ is essentially incomplete: every consistent extension in
-the same language with a computably enumerable axiom set is incomplete.
+$(D_{t_{\mathrm p}})_i$ is essentially incomplete. Every consistent
+extension in the same language with a computably enumerable axiom set
+leaves an atomic sentence undecided.
 \end{corollary}
 \begin{proof}
 Let $U\subseteq S_i$ be the deductive closure of such an axiom set.
@@ -590,7 +591,8 @@ $(D_{t_{\mathrm p}})_i$.
 Set $T_i=U$ and $T_j=(D_{t_{\mathrm p}})_j$ for $j\ne i$.
 This family is consistent. Since $D_{t_{\mathrm p}}$ is a subfunctor and
 $T_i$ contains its $i$th component, the family is compatible.
-Theorem~\ref{thm:cosheaf-observation} therefore makes $U$ incomplete.
+Theorem~\ref{thm:cosheaf-observation} supplies an atom at $i$ such that
+neither the atom nor its negation belongs to $U$.
 \end{proof}
 
 \subsection{First-order theories in the functor category}
@@ -600,13 +602,18 @@ Let $N_\Delta=\Delta\N$ be the constant functor on $J$ with value
 $\N$ and identity transition morphisms. We use $N_\Delta$ as the
 object of variables. For an object $D$ of $\mathcal E$, consider
 the first-order language with equality whose only nonlogical symbols
-are the propositional atoms specified by $D$. Its terms are variables.
+are nullary predicates indexed by $D$. Its terms are variables.
 
 \begin{proposition}\label{prop:fork-first-order-realization}
-For every $D\in\mathcal E$, this language has the syntax,
-substitution, and initial derivation algebras of
-Appendix~\ref{app:syntax-theories}. The syntax and derivation
-constructions are stable under parameters in $\mathcal E$.
+For every atom object $D\in\mathcal E$, the first-order language above
+has a term object $N_\Delta$, a formula object $F_D$ and a sentence
+subobject $S_D\hookrightarrow F_D$, with substitution on admissible
+inputs as in Appendix~\ref{app:syntax-theories}. The initial syntax
+algebra is stable under parameters. For every $Z\in\mathcal E$ and
+axiom subobject $\Gamma\hookrightarrow Z\times S_D$, the inference
+endofunctor over $Z\times F_D$ has an initial derivation algebra.
+For $g:Z'\to Z$, its pullback along $g\times1_{F_D}$ is initial
+for the axiom subobject $(g\times1_{S_D})^*\Gamma$.
 \end{proposition}
 \begin{proof}
 With variable object $N_\Delta$ and atom object $D$, the two-sorted
@@ -631,18 +638,28 @@ substitution. By Definition~\ref{def:sentence-object},
 $S_D\hookrightarrow F_D$ is the inverse image of the empty list under
 the morphism assigning to each formula its list of free-variable occurrences.
 
-For $\Gamma\hookrightarrow Z\times S_D$ work in $\mathcal E/Z$.
-Use the schemes, generalization and modus ponens from
-Appendix~\ref{app:first-order-derivations} with their parameters
-in $Z$, and include $\Gamma$ in the nullary rule object.
-The list criterion gives the initial derivation algebra over
-$Z\times F_D$, preserved by change of parameter.
-At component $j$, check tree shape, rule instances and premise matching.
-Semidecide membership of each atom label in $D_j$ and of
-$(z,\varphi)$ in $\Gamma_j$ at each nonlogical axiom leaf.
-Together these checks semidecide membership in the derivation object. The transitions of $D$ relabel the atoms,
-and the inclusions $\Gamma_j\subseteq Z_j\times(S_D)_j$ form a
-subfunctor, so relabeling preserves the axiom leaves.
+Work in $\mathcal E/Z$ and represent $\Gamma\hookrightarrow Z\times S_D$
+by its componentwise image inclusion
+(Proposition~\ref{prop:fork-total}). Use the seven logical schemes,
+generalization and modus ponens of Appendix~\ref{app:first-order-derivations},
+with the same parameter at each premise and conclusion. Adjoin
+$\Gamma$ to the nullary rule object. The list construction in
+\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
+gives the initial algebra of these rules. Pullback along $g$
+preserves that construction and replaces $\Gamma$ by
+$(g\times1_{S_D})^*\Gamma$.
+
+At vertex $j$, a candidate derivation consists of a parameter code $z$
+and a finite tree of rule instances sharing that parameter. Semidecide
+$z\in Z_j$. Check the tree shape, the rule parameters
+(including the free-variable and substitution conditions), and the
+matches between premises and conclusions. Semidecide membership in
+$D_j$ for the atom labels and in $\Gamma_j$ for the pairs
+$(z,\varphi)$ at nonlogical axiom leaves. These finitely many tests
+semidecide the derivation carrier. Along $0\to i$ the parameter becomes
+$r_i^Z(z)$ and each atom label $v$ becomes $r_i^D(v)$. Naturality of
+the constructors preserves the rule instances, and the subfunctor
+condition on $\Gamma$ preserves the nonlogical axioms.
 \end{proof}
 
 Take $D=V$. Write $F_{\mathrm f}$ for the formula object,
@@ -651,15 +668,15 @@ its sentence inclusion, and $\theta_{\mathrm f}:V\to S_{\mathrm f}$
 for its atomic constructor. The propositional formula
 object is $S$. Preserving atoms, negation, and implication defines
 a monomorphism $\mathrm{in}_{\mathrm p}:S\hookrightarrow S_{\mathrm f}$.
-Let $T_{\mathrm p}=D_{t_{\mathrm p}}\hookrightarrow S$ be the
+Write $T_{\mathrm p}=D_{t_{\mathrm p}}\subseteq S$ for the
 propositional theory of Theorem~\ref{thm:fork-proof-presentation}.
 Let $T_{\mathrm f}^F\hookrightarrow F_{\mathrm f}$ be the
-formula theory generated by the positive atoms from $A$ and the
-negative atoms from $B$, and put
+formula theory generated by the atoms with labels in $A$ and the
+negations of atoms with labels in $B$, and put
 $T_{\mathrm f}=s_{\mathrm f}^*T_{\mathrm f}^F$.
 
 \begin{proposition}\label{prop:fork-first-order-conservative}
-The theory $T_{\mathrm f}$ is consistent and essentially
+The first-order theory $T_{\mathrm f}$ is consistent and essentially
 incomplete in $\mathcal A$. Its restriction to the propositional
 language is $T_{\mathrm p}$, that is,
 \[
@@ -667,12 +684,13 @@ language is $T_{\mathrm p}$, that is,
 \]
 At either endpoint $i=1,2$, every consistent extension of
 $(T_{\mathrm f})_i$ in its first-order language with a c.e.\ axiom set
-is incomplete.
+leaves a nullary atom undecided.
 \end{proposition}
 \begin{proof}
 The components
 $(0,0,0,0)$, $(0,0)$, and $(0,0)$ give a global element of $V$.
-Let $p_*$ be its propositional atom and put
+Composing this point with $\theta$ gives a propositional atom
+$p_*:1\to S$. Put
 $\top=(p_*\Rightarrow p_*)$. Define a morphism
 $r:F_{\mathrm f}\to S$ by the following clauses, writing $P_v$
 for the first-order atom with label $v$:
@@ -691,12 +709,14 @@ $r s_{\mathrm f}\mathrm{in}_{\mathrm p}=1_S$. Induction on formulas gives
 \]
 whenever the substitution is admissible.
 
-The subobject $r^*T_{\mathrm p}$ contains the generating positive
-and negative atoms. It is closed under modus ponens. Since $r(\forall x\,\varphi)=r(\varphi)$,
-it is also closed under generalization. The first
-three logical schemes are sent to the corresponding
-propositional schemes. For formula parameters $\varphi,\psi$, put
-$\alpha=r(\varphi)$ and $\beta=r(\psi)$. The images of the remaining four schemes are
+The subobject $r^*T_{\mathrm p}$ contains each generating positive
+atom and the negation of each atom labeled in $B$. It is closed under modus ponens. Since $r(\forall x\,\varphi)=r(\varphi)$,
+it is also closed under generalization. The three schemes
+\eqref{eq:hilbert-one}--\eqref{eq:hilbert-three} map to the
+corresponding propositional schemes. For formula parameters $\varphi,\psi$, put
+$\alpha=r(\varphi)$ and $\beta=r(\psi)$. By substitution invariance of $r$, the images of
+\eqref{eq:hilbert-instantiation}--\eqref{eq:hilbert-equality}, in
+that order, are
 \[
  \alpha\Rightarrow \alpha,\qquad
  (\alpha\Rightarrow \beta)\Rightarrow(\alpha\Rightarrow \beta),\qquad
@@ -743,25 +763,29 @@ Section~\ref{subsec:fork-propositional-theories},
 Corollary~\ref{cor:signed-first-order-incompleteness} gives essential
 incompleteness of $T_{\mathrm f}$ in $\mathcal A$.
 
-For the endpoint assertion, let $U_i$ be the deductive closure
-of a consistent c.e.\ set of first-order axioms, and suppose
-$(T_{\mathrm f})_i\subseteq U_i$. The inverse image $(\mathrm{in}_{\mathrm p})_i^*U_i$ is a
-consistent c.e.\ propositional theory extending
-$(T_{\mathrm p})_i$. Completeness of $U_i$ would imply
-completeness of $(\mathrm{in}_{\mathrm p})_i^*U_i$, since $(\mathrm{in}_{\mathrm p})_i$ preserves negation.
-This contradicts Corollary~\ref{cor:cosheaf-essential-incompleteness}.
+At endpoint $i$, let $U_i\subseteq(S_{\mathrm f})_i$ be the set of
+sentence consequences of a consistent c.e.\ axiom set, with
+$(T_{\mathrm f})_i\subseteq U_i$. Enumerating finite derivations
+and retaining their closed conclusions enumerates $U_i$.
+Its inverse image under $(\mathrm{in}_{\mathrm p})_i$ is a consistent
+c.e.\ propositional theory containing $(T_{\mathrm p})_i$, since the
+inclusion preserves the propositional schemes, modus ponens and
+negation. This theory is its own c.e.\ axiom set. By
+Corollary~\ref{cor:cosheaf-essential-incompleteness} it leaves an atom
+undecided. The corresponding nullary atom and its negation therefore
+both lie outside $U_i$.
 \end{proof}
 
-For the sentence erasure $k:S_{\mathrm f}\to S$, the inclusion
+For the morphism $k=r s_{\mathrm f}:S_{\mathrm f}\to S$, the inclusion
 $T_{\mathrm f}\leq k^*T_{\mathrm p}$ is strict at each endpoint.
 Take distinct variables $x,y$ and put $\chi=\forall x\,\forall y\,(x=y)$.
 At either endpoint $i$, $k_i(\chi)=\top_i\in(T_{\mathrm p})_i$.
-On a two-element domain, interpret equality as identity and $P_v$ as
+In a structure with two elements, interpret equality as identity and $P_v$ as
 true exactly when $v\in A_i$. Since $A_i\cap B_i=\varnothing$, this
 structure satisfies all signed axioms at $i$ and falsifies $\chi$.
 Soundness gives $\chi\notin(T_{\mathrm f})_i$.
 
-\subsection{Categories associated with theory extensions}
+\subsection{Turing categories associated with theory extensions}
 
 \begin{corollary}\label{cor:fork-associated-theories}
 Let $t:T_{\mathrm f}\hookrightarrow S_{\mathrm f}$ be the
@@ -784,8 +808,8 @@ surjective when $n$ is not an isomorphism. The theory
 \[
  1_U\times u:U\times U\hookrightarrow U\times S_{\mathrm f}
 \]
-is essentially incomplete in $\mathcal A[U]$. Its theorem and
-refutation domains are inseparable there.
+is essentially incomplete in $\mathcal A[U]$. The subobjects $1_U\times u$ and $1_U\times(\nu_{\mathrm f}^*u)$
+of $U\times S_{\mathrm f}\to U$ are inseparable.
 \end{corollary}
 \begin{proof}
 Propositions~\ref{prop:fork-total} and
@@ -794,18 +818,29 @@ extensive and $\mathcal A$ as its split partial-map category.
 Proposition~\ref{prop:fork-recursion} identifies
 $\mathcal A\simeq\Split(\mathscr R_X)$.
 Proposition~\ref{prop:fork-first-order-realization} supplies the
-parameter-stable syntax and deduction required by the general
-theorem. The global sentence $\mathrm{in}_{\mathrm p}(\top)$ is a logical theorem, so
-there is a total morphism $\lambda_U:1\to U$ with $u\lambda_U=\mathrm{in}_{\mathrm p}(\top)$.
-Proposition~\ref{prop:fork-first-order-conservative} and
-Corollary~\ref{cor:domain-incompleteness} show that every such
-$u$ is essentially incomplete and that its theorem and
-refutation domains are inseparable in $\mathcal A$. If the slice subobjects $1_U\times u$ and
-$1_U\times(\nu_{\mathrm f}^*u)$ had a separator, its inverse image along
-$\langle \lambda_U !_{S_{\mathrm f}},1_{S_{\mathrm f}}\rangle:
- S_{\mathrm f}\to U\times S_{\mathrm f}$ would separate $u$ and
-$\nu_{\mathrm f}^*u$ in $\mathcal A$.
-Theorems~\ref{thm:theory-extension} and
-\ref{thm:associated-incompleteness} give the assertions about the
-comparison functor and essential incompleteness.
+syntax and derivation algebras in the parameter slices.
+Lemma~\ref{lem:partial-slice-turing} gives the two Turing categories.
+Theorem~\ref{thm:theory-extension} gives full faithfulness of
+$\Sigma_n$ and the failure of essential surjectivity for a proper
+inclusion $n$.
+
+Every consistent extension of $u$ extends $t$, so
+Proposition~\ref{prop:fork-first-order-conservative} gives essential
+incompleteness of $u$. The logical theorem
+$\mathrm{in}_{\mathrm p}(\top):1\to S_{\mathrm f}$ factors through $t$
+and hence through $u$, giving a point $\lambda_U:1\to U$.
+Theorem~\ref{thm:associated-incompleteness} now gives essential
+incompleteness of $1_U\times u$.
+
+Axiom introduction and $t=un$ give
+$a\leq\theta_{\mathrm f}^*u$ and
+$b\leq\theta_{\mathrm f}^*\nu_{\mathrm f}^*u$, identifying subobjects
+with their partial identities. By Corollary~\ref{cor:domain-incompleteness}, $u$ and
+$\nu_{\mathrm f}^*u$ are inseparable.
+Pullback along $\lambda_U:1\to U$ takes a complementary pair in
+$\mathcal E/U$ to a complementary pair in $\mathcal E/1\simeq\mathcal E$,
+since finite coproducts are disjoint and stable under pullback.
+It takes $1_U\times u$ and $1_U\times(\nu_{\mathrm f}^*u)$ to
+$u$ and $\nu_{\mathrm f}^*u$, respectively. A separator in the slice
+would therefore give a separator in $\mathcal E$.
 \end{proof}
