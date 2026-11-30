@@ -1,0 +1,80 @@
+{
+  "pdf": "f0294012996791ce620ef7f109fc821625e92706a7dac97be08d09ab86ac3885",
+  "archive": "6e28b0bcf6f7a52467db6afd827093675580b2eef6bc8fb27c7b0cd1a6f7f4c5",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 174,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {},
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    1
+  ],
+  "baseline": "730281f78294cdb1a236e098186e1c5e28e66290",
+  "internal_links": 803,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83,
+    "lem:partial-slice-turing": 26,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 63,
+    "prop:standard-separability-counterexample": 102,
+    "subsec:intro-generated": 5,
+    "app:categorical-hypotheses": 81,
+    "app:finite-support-consistency": 90,
+    "subsec:products-coproducts-local-connectedness": 11
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "pdf_sha256": "f0294012996791ce620ef7f109fc821625e92706a7dac97be08d09ab86ac3885",
+    "resolved_tex_ref_labels": 141,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  },
+  "preface_cross_reference": {
+    "page": 4,
+    "label": "subsec:products-coproducts-local-connectedness",
+    "text": "2.2",
+    "destination": "subsection.2.2",
+    "destination_page": 11
+  },
+  "abstract_matches_pdf_and_registration": true
+}
