@@ -1,0 +1,127 @@
+{
+  "pdf": "40c949f8b4263bf1356bf1d3939c43cba841d9bdfd7b5eb1afb0261d5b02a295",
+  "archive": "b69ef0e02730e44ad208b5660ab9c02c1c2b168470171f26de7ae289f1ab23b0",
+  "archive_members": 27,
+  "manifest_files": 29,
+  "pages": 109,
+  "old_pages": 109,
+  "clean_pdf_rebuilt_from_archive": true,
+  "labels": 174,
+  "labels_added": [],
+  "labels_removed": {},
+  "number_changes": {},
+  "moved_labels": {},
+  "bookmarks": 89,
+  "cited_entries": 47,
+  "visually_changed_pages": [
+    1,
+    4
+  ],
+  "baseline": "eb97fee6106b07a7a9e4f02ad5a4abd2930c3e94",
+  "internal_links": 805,
+  "urls": 72,
+  "statement_pages": {
+    "lem:syntactic-derivation-initiality": 41,
+    "eq:syntactic-derivation-domain": 41,
+    "prop:fork-syntax-initial": 76,
+    "par:initial-lists": 82,
+    "par:lists-from-syntax": 83,
+    "lem:partial-slice-turing": 26,
+    "sec:preliminaries": 10,
+    "sec:lifting": 13,
+    "thm:free-first-order-adjunction": 23,
+    "cor:signed-first-order-incompleteness": 25,
+    "lem:arithmetic-signed-theory": 63,
+    "prop:standard-separability-counterexample": 102,
+    "subsec:intro-generated": 5,
+    "app:categorical-hypotheses": 81,
+    "app:finite-support-consistency": 90,
+    "subsec:products-coproducts-local-connectedness": 11
+  },
+  "valid_named_destinations": 388,
+  "underfull_boxes": {
+    "baseline": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ],
+    "corrected": [
+      "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+    ]
+  },
+  "tex_warnings_or_errors": [
+    [],
+    []
+  ],
+  "archived_source_timestamp_utc": "2026-11-29T00:00:00Z",
+  "new_pages": [],
+  "removed_pages": [],
+  "paper_size_pt": [
+    [
+      612.0,
+      792.0
+    ]
+  ],
+  "source_archive_reproduced": true,
+  "all_archive_entries_match_source": true,
+  "appendix_e_links": {
+    "pdf_sha256": "40c949f8b4263bf1356bf1d3939c43cba841d9bdfd7b5eb1afb0261d5b02a295",
+    "resolved_tex_ref_labels": 141,
+    "distinct_appendix_e_pdf_references": 12,
+    "pinned_appendix_e_source_links": 28,
+    "registered_v3_source_links": 2,
+    "v3_entry_citations_in_pdf": 2
+  },
+  "preface_cross_reference": {
+    "page": 4,
+    "label": "subsec:products-coproducts-local-connectedness",
+    "text": "2.2",
+    "destination": "subsection.2.2",
+    "destination_page": 11
+  },
+  "abstract_matches_pdf_and_registration": true,
+  "unchanged_abstract_against_accepted_commit": "e874c63f1f48b61ba58b6a1c3a9485ba94c0c631",
+  "preface_citation_destination_pages": {
+    "CockettLists": 107,
+    "MaiettiLists": 108
+  },
+  "locos_reference_checks": [
+    {
+      "section": "Preface",
+      "page": 4,
+      "reference": "CockettLists",
+      "destination_page": 107
+    },
+    {
+      "section": "Preface",
+      "page": 4,
+      "reference": "MaiettiLists",
+      "destination_page": 108
+    },
+    {
+      "section": "1.1",
+      "page": 5,
+      "reference": "CockettLists",
+      "destination_page": 107
+    },
+    {
+      "section": "1.1",
+      "page": 5,
+      "reference": "MaiettiLists",
+      "destination_page": 108
+    },
+    {
+      "section": "A.1",
+      "page": 82,
+      "reference": "CockettLists",
+      "destination_page": 107
+    },
+    {
+      "section": "A.1",
+      "page": 82,
+      "reference": "MaiettiLists",
+      "destination_page": 108
+    }
+  ],
+  "visually_changed_pages_against_accepted_commit": [
+    4
+  ]
+}
