@@ -1,0 +1,17 @@
+# Section 2 review, 29 November 2026
+
+All three referees voted yes on the stated question, whether §2 is mathematically reliable for the uses checked. All three recommended minor revision. The review covered every subsection on pp. 10–13 and followed the definitions into Theorem 3.1, §3.3, Lemma 5.1 and selected examples and appendices. It was a manuscript review. The active edition was v111 at commit `55c08b3a30583d55076e45c2b2efda75c0b7272e`. The [assignment](assignment.md) and [digests of the 28 manuscript files](SHA256SUMS) identify the material reviewed.
+
+| Referee | Independent report | Final disposition |
+|---|---|---|
+| M, restriction categories | [Mathematical report](m-readable.md) | [Findings and responses](m-replies.md) |
+| N, recursion categories and source comparison | [Mathematical report](n-initial.md) | [Findings and responses](n-replies.md) |
+| W, mathematical writing and definition order | [Writing report](w-initial.md) | [Findings and responses](w-replies.md) |
+
+M, N and W each checked four mathematical questions before exchanging reports. All three supplied the inference proving that the subobject factor is total. M and W independently identified the terminology in Lemma 5.1. W identified the change in the scope of “section” between §§2.2 and 3.3. During the exchange M qualified the statement about a compatible $P$-structure after W exhibited the two-element meet monoid. With its usual restriction the monoid has binary restriction products. With the trivial restriction an ordinary product would be required, although its two-element hom-set cannot be in bijection with its four-element square. The counterexample establishes that the qualification is necessary if the sentence is read as an assertion about the underlying category alone. All three accepted the correction.
+
+The historical checks led to three short explanatory suggestions, recorded in the [review](README.md). The longer examples distinguishing the conventions belong in the review record. The referees retained the comparison theorem’s hypotheses and the two-label example on p. 12. They recommended keeping the section order. The writing concerns centered on the scope of a bound variable, an unexplained totality inference and repetition of the binary product assumption.
+
+After independent submission, one of the four questions was [drawn at random](draw.json) and [answered independently](spot.md). For the retract equation $r_Xm_X=1_X$, the section $m_X$ is total and $r_X$ can be partial. In partial functions the empty set is a retract of a singleton and there is no total map back to the empty set. The answer agreed with all three initial reports. Both challenges were resolved, with no outstanding dissent or missed filing.
+
+The source readers checked [Heller and Lengyel](source-heller.md) and [restriction, range and Turing categories](source-restriction.md). The [coordinator’s calculations](coordinator-checks.md) give direct proofs or examples for the points that determine the verdict. The source for Lengyel (2006) was the author’s project copy. The CUNY catalog identifies the deposited report, but the deposited PDF was unavailable for comparison. N’s reply corrects the citation of Heller’s isotype definition to §3, p. 1256. The original M filing had damaged formula typography. Its [base64 copy](m-initial-as-filed.b64) decodes to the hash recorded at the draw. The linked mathematical report gives legible formulas.

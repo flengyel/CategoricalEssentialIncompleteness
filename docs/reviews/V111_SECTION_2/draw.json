@@ -1,0 +1,16 @@
+{
+  "eligible": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "selected": 3,
+  "method": "secrets.randbelow(4), drawn once after all three independent reports",
+  "drawn_utc": "2026-11-29T23:54:27.029209+00:00",
+  "initial_sha256": {
+    "m": "4ac05b0e03822a158f864aa099bf644af5f35d8950baaba4ae999390bb08ff0f",
+    "n": "9819aeca45cf76c29d5e6113ebb8a2bf9807ed8ace584ac9d2db92dece4bf2ca",
+    "w": "39e2d600f4efd28d44fc219b8d4916555cac3763a6ca48b7ba1e31cdbbe8952a"
+  }
+}
