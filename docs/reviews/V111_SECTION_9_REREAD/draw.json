@@ -1,0 +1,17 @@
+{
+  "base": "d47d7fb4b1d2cc68f20fed68b42661d8af5832cd",
+  "method": "One uniform draw using secrets.choice after the initial reports were filed.",
+  "questions": [
+    "1. In Bauer and Hanson, does a fixed index compute the same real or the same sequence of rational approximants on the entire fiber?",
+    "2. In Lemma 9.3, how does the truncation length N=k+1 guarantee strict error less than 2^{-k}, including k=0?",
+    "3. In Lemma 9.6, what is the object of nullary rules after pullback along an arbitrary parameter morphism g:P'\u2192P?",
+    "4. In Corollary 9.8, which point gives the change of base from slice theories over U to theories in the base category?"
+  ],
+  "selected": "4. In Corollary 9.8, which point gives the change of base from slice theories over U to theories in the base category?",
+  "initial_report_sha256": {
+    "oracles.md": "75f78eda108e497770afded26464429d495e003727bbf317b896c5dcede65a1c",
+    "theory.md": "c30fa7f41b85d8105a7f50c1fbf6bf897abf10c175127bfaee6e4e0829404453",
+    "counter.md": "cee5e50a7aa1d941badb8fee322bc7619d23917e020614fa62988ce17a42b94c",
+    "writing.md": "1c1e24a70da23376aa00a0275656d850b7aee872fd6b5ae925ab956c9ee7dcf3"
+  }
+}

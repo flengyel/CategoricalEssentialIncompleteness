@@ -67,49 +67,47 @@ Write $\tau_z:\N^2\rightharpoonup\N$ for the partial function
 so defined on pairs $(e,n)$.
 \end{lemma}
 \begin{proof}
-For a finite binary sequence $\sigma$, let
-$[\sigma]=\{p\in2^{\N}:p\mathbin{\upharpoonright}|\sigma|=\sigma\}$
-be its cylinder in Cantor space.
-The set $\rho([\sigma])$ is a finite union of closed dyadic boxes
-in $Q$, computable from $\sigma$, with restrictions on finitely
-many coordinates. For each affected coordinate $n$, fill the unspecified digits through the
-largest $j$ with $\langle n,j\rangle<|\sigma|$. Each of the finitely
-many fillings determines a closed dyadic interval.
+For a finite binary sequence $\sigma$, let $[\sigma]$ be the set of its
+infinite extensions, a cylinder in Cantor space. For fixed $e,n,m$, finite halting computations
+enumerate cylinders whose union is
+$\{p'\in2^{\N}:\Phi_e^{p'}(n)\mathord\downarrow=m\}$.
+Let $H^t_{e,n,m}$ be the finite union enumerated by stage $t$, starting
+with $H^0_{e,n,m}=\varnothing$, and put
+\[
+ K^t_{e,n,m}=\rho(2^{\N}\setminus H^t_{e,n,m}).
+\]
+To compute $K^t_{e,n,m}$, refine the listed cylinders to a common
+length, using length zero for the empty list. The remaining cylinders
+of that length form the complement. The image of each remaining
+cylinder $[\sigma]$ is a finite union of closed dyadic boxes in $Q$.
+Indeed, on each coordinate $i$ affected by $\sigma$, fill the
+unspecified digits through the largest $j$ with
+$\langle i,j\rangle<|\sigma|$. Each filling gives a closed dyadic
+interval on that coordinate. Take products of the resulting intervals,
+leaving unaffected coordinates unrestricted. This gives a finite list
+of boxes for $K^t_{e,n,m}$, uniformly in $e,n,m,t$.
+
 Given $p\in P_z$, put
 \[
- b_{n,N}(p)=\sum_{j<N}p(\langle n,j\rangle)2^{-j-1}.
+ b_{i,N}(p)=\sum_{j<N}p(\langle i,j\rangle)2^{-j-1}.
 \]
-Then $b_{n,N}(p)\le z(n)\le b_{n,N}(p)+2^{-N}$. For $\lambda\in\mathbb Q$,
+Then $b_{i,N}(p)\le z(i)\le b_{i,N}(p)+2^{-N}$. For $\lambda\in\mathbb Q$,
 \[
  \begin{aligned}
- \lambda<z(n)&\iff(\exists N)\ \lambda<b_{n,N}(p),\\
- z(n)<\lambda&\iff(\exists N)\ b_{n,N}(p)+2^{-N}<\lambda .
+ \lambda<z(i)&\iff(\exists N)\ \lambda<b_{i,N}(p),\\
+ z(i)<\lambda&\iff(\exists N)\ b_{i,N}(p)+2^{-N}<\lambda .
  \end{aligned}
 \]
-These tests use finitely many bits for each $N$ and work for every
-$p\in P_z$, including either expansion of a dyadic coordinate.
-A point lies outside a closed box if it violates one of the box's interval
-bounds. For each $\sigma$, wait until a violated bound has been found
-for every box in $\rho([\sigma])$. Dovetailing over $\sigma$ enumerates
-the cylinders $[\sigma]$ for which $z\notin\rho([\sigma])$.
-Their union is exactly $2^{\N}\setminus P_z$. Indeed, if
-$\rho(p')(n)\ne z(n)$, choose $N$ with $2^{-N}<|\rho(p')(n)-z(n)|$.
-A prefix of $p'$ fixing the first $N$ digits at coordinate $n$ confines
-that coordinate to an interval of length $2^{-N}$ containing
-$\rho(p')(n)$ and excluding $z(n)$.
+These tests work with either expansion of a dyadic coordinate. They
+semidecide $z\notin K^t_{e,n,m}$ by searching for a violated bound
+in every listed box. The test succeeds immediately if the list is empty.
 
-For fixed $e,n,m$, let
-$H_{e,n,m}=\{p'\in2^{\N}:\Phi_e^{p'}(n)\mathord\downarrow=m\}$.
-Finite halting computations enumerate this open set as a union of
-cylinders, uniformly in $e,n,m$. For each $m$, search for a finite cover
-of Cantor space by cylinders from $H_{e,n,m}$ and
-$2^{\N}\setminus P_z$, dovetailing these searches over $m$. Whether finitely
-many cylinders cover Cantor space is decidable. For a nonempty list,
-check whether every word of the maximum listed length extends a listed
-prefix. Such a cover exists
-exactly when $P_z\subseteq H_{e,n,m}$, by compactness. Since $P_z$ is
-nonempty, at most one $m$ satisfies this condition. Thus the search
-computes $\tau_z$ from every binary representation of $z$.
+By definition, $z\notin K^t_{e,n,m}$ exactly when $P_z\subseteq H^t_{e,n,m}$.
+The sets $H^t_{e,n,m}$ are open and increase with $t$. By compactness,
+some stage satisfies this inclusion if and only if
+$\Phi_e^{p'}(n)\mathord\downarrow=m$ for every $p'\in P_z$. Dovetail the tests over $m,t$ and return
+the first successful $m$. Since $P_z$ is nonempty, at most one $m$
+can succeed.
 \end{proof}
 
 Fix a Miller sequence $a$. The objects of $\mathcal E_a$ are generated from $\N$ by binary
@@ -141,10 +139,10 @@ is a Turing morphism.
 \begin{proof}
 Composition of the representing programs gives the same composite
 partial function for every binary representation of $a$.
-The recursive projections, pairings,
-coproduct injections, and functions defined separately on the two
-summands give the restriction
-products and coproducts. For $f\in\mathcal E_a(X,Y)$, compute
+The projections and coproduct injections are recursive. To pair two
+morphisms, run both programs and pair their outputs when both halt.
+To copair morphisms, run the program selected by the summand tag.
+These operations give the restriction products and coproducts. For $f\in\mathcal E_a(X,Y)$, compute
 $\bar f$ at $x\in X$ by running a program for $f(x)$ and returning $x$
 if it halts. To compute $\ran(f)$ at $y\in Y$, dovetail the computations $f(x)$ over all coded inputs $x$ and
 return $y$ when one returns $y$. Different representations may yield different preimages in this search.
@@ -156,8 +154,9 @@ computation finishes first. These operations also give zero morphisms and
 the prodominical law $f\times0=0$.
 
 For every input $x$, the singleton partial identity $1_{\{x\}}$ is
-recursive. It is connected, and these partial identities detect
-inequality of partial functions, so the category is locally connected.
+recursive. The only restriction idempotents below it are zero and itself,
+so it is connected. Two partial functions agreeing on every singleton
+agree on their domains and values. Thus the category is locally connected.
 A partial monomorphism here is injective on its domain of definition: a failure of
 injectivity would be detected by two recursive constant morphisms. For an
 injective morphism $f$, the same preimage search returns the unique $x$
@@ -166,18 +165,18 @@ gives the partial inverse. This proves weak choice.
 
 By Lemma~\ref{lem:miller-unanimity}, a single oracle program computes
 $\tau_a$ from every $p\in P_a$, so $\tau_a$ is a morphism of $\mathcal E_a$.
-Let $f:X\times\N\rightharpoonup\N$ have index $d$. The parameter
-theorem for oracle programs gives a total recursive map $s_d:\N\to\N$
-with
+Let $f:X\times\N\rightharpoonup\N$ be a morphism of $\mathcal E_a$,
+and let $d$ be an index representing $f$ from every $p\in P_a$.
+The parameter theorem for oracle programs gives a total recursive map
+$s_d:\N\to\N$ with
 \[
- \Phi_{s_d(u)}^p(n)\simeq\Phi_d^p(\langle u,n\rangle)
- \qquad(u,n\in\N,\ p\in2^{\N}).
+ \Phi_{s_d(v)}^p(n)\simeq\Phi_d^p(\langle v,n\rangle)
+ \qquad(v,n\in\N,\ p\in2^{\N}).
 \]
-Put $p_f=s_d\gamma_X:X\to\N$. For $p\in P_a$ the specialized
-program at $u=\gamma_X(x)$ computes the partial function $f(x,-)$.
-If $f(x,n)=m$, every $p\in P_a$ gives this same output; if $f(x,n)$ is
-undefined, every $p\in P_a$ gives an undefined computation. The definition
-of $\tau_a$ gives $f=\tau_a(p_f\times1_{\N})$.
+Put $p_f=s_d\gamma_X:X\to\N$. For $x\in X$, the specialized program
+with index $p_f(x)$ computes the partial function $f(x,-)$ from every
+$p\in P_a$, with the same domain and values. Lemma~\ref{lem:miller-unanimity}
+therefore gives $f=\tau_a(p_f\times1_{\N})$.
 Finally, the chosen recursive codings make the category isotypical.
 \end{proof}
 
@@ -196,10 +195,11 @@ $p$-c.e. domain of definition.
 Ranges are the partial identities on images.
 
 If $c,c':X\rightharpoonup X$ are complementary restriction
-idempotents in $\mathcal E_a$, Propositions~\ref{prop:miller-category}
+idempotents in $\mathcal E_a$, let $i_0,i_1:X\to X+X$ be the
+coproduct injections. Propositions~\ref{prop:miller-category}
 and~\ref{prop:disjoint-joins} give a total morphism
-$\ell_c:X\to X+X$ with $\ell_cc=i_1c$ and $\ell_cc'=i_0c'$,
-where $i_0,i_1:X\to X+X$ are the coproduct injections.
+$\ell_c=(i_1c)\vee(i_0c'):X\to X+X$ with $\ell_cc=i_1c$ and
+$\ell_cc'=i_0c'$.
 Since $(I_pJ_p)(1_{\N})\ne0$, each composite
 $I_pJ_p$ satisfies the hypotheses of Corollary~\ref{cor:source-conditionals}.
 For $X=\N$, define the recursive bijection $\zeta:\N\to\N+\N$ by
@@ -225,23 +225,21 @@ There is a total recursive map $h:\N\to\N$ such that
 \]
 \end{lemma}
 \begin{proof}
-For $e,m,t\in\N$, let $H^t_{e,e,m}\subseteq H_{e,e,m}$ be the finite union of halting
-cylinders enumerated by stage $t$ for the computation
-$\Phi_e^{p'}(e)\mathord\downarrow=m$. Choose these finite unions increasing
-in $t$, and put $K_{e,m,t}=\rho(2^{\N}\setminus H^t_{e,e,m})\subseteq Q$.
-Refine the halting cylinders to a common length. The remaining cylinders
-of that length form their complement in $2^{\N}$. Computing the
-$\rho$-image of each as in Lemma~\ref{lem:miller-unanimity} gives
-$K_{e,m,t}$ as a finite union of closed dyadic boxes, uniformly in
-$e,m,t$. For $z\in Q$, compactness of $P_z$ gives
+Fix $e\in\N$. We shall construct a computable function $r_e$ on $Q$
+and use the Miller property to obtain $r_e(a)$ at a specified coordinate of $a$.
+For $i=0,1$, the finite-stage test in Lemma~\ref{lem:miller-unanimity}
+gives
 \begin{align*}
  U_e^i
  &:=\{z\in Q:\tau_z(e,e)\mathord\downarrow=m
                       \text{ for some }m\equiv i\pmod2\}\\
  &=\bigcup_{\substack{m\equiv i\pmod2\\t\in\N}}
-       (Q\setminus K_{e,m,t}).
+       (Q\setminus K^t_{e,e,m}).
 \end{align*}
-In particular, $U_e^0$ and $U_e^1$ are disjoint effectively open sets.
+The two sets are disjoint because $\tau_z(e,e)$ has at most one value.
+The complement of a finite union of closed dyadic boxes is a computable
+finite union of open rational boxes relative to $Q$, so both sets are
+effectively open.
 
 The product topology on $Q$ is induced by the metric
 \[
@@ -254,14 +252,14 @@ finite sum
 $\sum_n2^{-n-1}\operatorname{dist}(z(n),I_n)$ over those coordinates.
 Distance to a nonempty finite union is the minimum of these distances.
 Define $\delta_{e,m,t}:Q\to[0,1]$ by
-$\delta_{e,m,t}(z)=d_Q(z,K_{e,m,t})$ when $K_{e,m,t}$ is nonempty, and
+$\delta_{e,m,t}(z)=d_Q(z,K^t_{e,e,m})$ when $K^t_{e,e,m}$ is nonempty, and
 $\delta_{e,m,t}(z)=1$ when it is empty. In each box formula, replacing
 $z(n)$ by $b_{n,N}(p)$ changes the distance by at most
 $2^{-N}\sum_{n\geq0}2^{-n-1}=2^{-N}$, since distance to an interval is
 $1$-Lipschitz. Taking a finite minimum preserves this error bound.
 Thus the distances are computable uniformly in $e,m,t$ from each
 $p\in P_z$. They are continuous, and $\delta_{e,m,t}(z)>0$ exactly
-when $z\notin K_{e,m,t}$.
+when $z\notin K^t_{e,e,m}$.
 For each $i\in\{0,1\}$, fix a recursive enumeration
 $(m^i_\ell,t^i_\ell)_{\ell\geq0}$ of the pairs $(m,t)\in\N^2$
 with $m\equiv i\pmod2$, and define
@@ -325,14 +323,13 @@ program for every $p\in P_a$, the complementary partial identities
 $1_C$ and $1_{\N\setminus C}$ would separate $1_{L_a}$ and $1_{R_a}$ in $\mathcal E_a$.
 \end{proof}
 
-If $J_p\tau_a$ were a Turing morphism, Corollary~\ref{cor:source-conditionals},
+Fix $p\in P_a$. If $J_p\tau_a$ were a Turing morphism, Corollary~\ref{cor:source-conditionals},
 applied to $I_p:\mathrm{Rec}^{p}\to\mathcal K_p$ and to the
 $p$-recursive conditionals for complementary restriction idempotents
 in $\mathrm{Rec}^{p}$, would make $1_{A_0},1_{A_1}$ inseparable in
 $\mathrm{Rec}^{p}$. The $p$-decidable set $h^{-1}(C_p)$ separates
 $A_0,A_1$. Hence $J_p\tau_a$ is not a Turing
 morphism, although $\mathrm{Rec}^{p}$ has a Turing morphism.
-
 
 \subsection{A theory of real closed fields}
 \label{subsec:miller-field-theory}
@@ -381,14 +378,17 @@ For $f:C\to D+E$, write $i_D,i_E$ for the coproduct injections and put
 \[
  C_D=f^{-1}(i_D(D)),\qquad C_E=f^{-1}(i_E(E)).
 \]
-To semidecide $C_D$ or $C_E$ on input $x$, compute $f(x)$ and read its summand.
+To semidecide $C_D$ on input $x$, run the program for $f(x)$ and
+halt if it returns a value in the left summand. The right summand gives
+the corresponding test for $C_E$.
 They are disjoint. The inclusions induce an isomorphism
 $C_D+C_E\to C$ whose inverse sends $x$ to the summand determined by
 $f(x)$. Thus pulling back the coproduct injections along $f$ gives a
 coproduct decomposition of $C$.
 
-For $f:C\to D$, dovetail the computations of $f(x)$ over all coded
-inputs $x$. This semidecides $f(C)$ and gives the image factorization
+For $f:C\to D$, semidecide $f(C)$ on input $y$ by dovetailing
+$f(x)$ over all coded inputs $x$ until one computation returns $y$.
+This gives the image factorization
 $C\twoheadrightarrow f(C)\hookrightarrow D$. For a surjection
 $e:C\to D$, the kernel pair has carrier
 \[
@@ -425,14 +425,19 @@ For every carrier $X$ of $\mathcal D_a$, let $\List X$ consist of the
 codes of finite lists of elements of $X$. One oracle program diverges on malformed list codes.
 On a list code it runs the semidecision for $X$ on each entry and
 halts when all entries have been accepted. Its halting domain is
-$\List X$ for every representation of $a$. The recursive operations for nil and cons
-restrict to these carriers. For a list algebra over $P$,
-first semidecide that the parameter belongs to $P$ and that the list
-belongs to $\List X$. Starting with the nil value at that parameter,
-apply the cons operation from the last entry to the first.
-Each operation preserves the fiber and has the same value for every
-representation. Induction on length gives totality on $P\times\List X$
-and uniqueness of the algebra morphism.
+$\List X$ for every representation of $a$. The recursive nil and cons
+operations restrict to these carriers. Let $b:B\to P$ be the carrier of
+a list algebra over $P$, with nil section $\epsilon:P\to B$ and cons
+operation $\kappa:X\times B\to B$ satisfying $b\kappa=b\pi_2$.
+Here $X\times B$ represents $(P\times X)\times_P B$.
+On input $(w,l)$, first semidecide $w\in P$ and $l\in\List X$.
+For the empty list $[]$ and the list $x::l$ with head $x$ and tail $l$, set
+\[
+ v(w,[])=\epsilon(w),\qquad v(w,x::l)=\kappa(x,v(w,l)).
+\]
+Recursion on list length computes $v$ from every representation of $a$.
+Since $b\epsilon=1_P$ and $b\kappa=b\pi_2$, induction gives $b v(w,l)=w$.
+The two equations determine $v:P\times\List X\to B$ uniquely.
 
 Thus $\mathcal D_a$ is a regular locos. The list construction of
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}
@@ -451,8 +456,8 @@ premises. Together these tests semidecide the finite derivation codes
 from every representation of $a$.
 
 To identify these trees with the paths of Appendix~\ref{app:categorical-hypotheses},
-process the children of each node in order. Record the constructor or
-rule instance together with the stack below its premises, as in
+process each node after its children, taking the children in premise order.
+Record its constructor or rule instance together with the stack below its premises, as in
 Proposition~\ref{prop:st-syntax-initiality} and
 Lemma~\ref{lem:syntactic-derivation-initiality}. Conversely, at an
 edge of arity $n$ apply the recorded constructor or rule to the last
@@ -475,12 +480,14 @@ $S$ is the sentence object, and
 $i_A:A\hookrightarrow P\times S$ is an axiom subobject over $P$, the
 corresponding inference endofunctor on
 $\mathcal D_a/(P\times\mathsf{Fm})$ has an initial algebra.
-For every $g:P'\to P$, its pullback along $g\times1_{\mathsf{Fm}}$
-is initial for the rules over $P'$ with axiom subobject
+For every $g:P'\to P$, pullback along $g\times1_{\mathsf{Fm}}$
+takes this algebra to an initial algebra for the rules over $P'$ with axiom subobject
 $(g\times1_S)^*i_A$.
 \end{lemma}
 \begin{proof}
-In the language with atom object $X$, the term and formula functor is
+For the language with atom object $X$, let $Y$ and $Z$ be term and
+formula carriers, respectively. The syntax endofunctor $K$ on $\mathcal D_a^2$
+is given by
 \[
  K(Y,Z)=(\N,\;Y^2+X+Z+Z^2+\N\times Z).
 \]
@@ -500,31 +507,59 @@ Over $P$, their rule objects, including the additional axioms, are
 \]
 For $n=1,2$, let $p_n:R_n\to\mathsf{Fm}^n$ and
 $q_n:R_n\to\mathsf{Fm}$ give the ordered premises and conclusion.
-Over $P$ these morphisms are $1_P\times p_n$ and $1_P\times q_n$.
-The product comparison $P\times\mathsf{Fm}^n\to(P\times\mathsf{Fm})^n$
-repeats the parameter in each component. Hence the premise pullback
+In the slice over $P$, these morphisms are
+$1_P\times p_n:P\times R_n\to P\times\mathsf{Fm}^n$ and
+$1_P\times q_n:P\times R_n\to P\times\mathsf{Fm}$.
+The comparison $P\times\mathsf{Fm}^n\to(P\times\mathsf{Fm})^n$
+repeats the parameter in each premise. Hence the premise pullback
 agrees with the one formed using powers over $P$, as in the proof
 of Proposition~\ref{prop:arithmetic-theory-fibers}. For arity zero both
-constructions give $(P\times L)+A$. Appendix~\ref{app:categorical-hypotheses}
-in $\mathcal D_a/P$ gives the initial derivation algebra and its
-preservation by change of parameter. In the numerical presentation,
-a nonlogical axiom leaf with parameter $w$ and sentence code $s$ is
-recognized by the semidecision for $(w,s)\in\im(i_A)$.
+constructions give $(P\times L)+A$. The list construction of
+Appendix~\ref{app:categorical-hypotheses} in $\mathcal D_a/P$ therefore
+gives an initial derivation algebra with conclusion morphism
+$c_P:D_P\to P\times\mathsf{Fm}$.
+
+Represent $i_A$ by its image inclusion. Using the tree representation of Proposition~\ref{prop:miller-theory-realization},
+a code in $D_P$ is a pair
+$(w,d)$, where $d$ records a tree of rule instances with sentence codes
+at its nonlogical axiom leaves. Check the tree shape, the syntactic side conditions and the ordered premises.
+In parallel semidecide $w\in P$ and $(w,s)\in\im(i_A)$ for each
+nonlogical axiom leaf $s$. In the language with atom object $X$, also
+semidecide membership in $X$ for every atom label in the rule instances. If $d$ has
+root conclusion $f$, then $c_P(w,d)=(w,f)$.
+Over $P'$, a nonlogical axiom with label $s$ is available at $w'\in P'$
+exactly when $(g(w'),s)\in\im(i_A)$. The logical rule objects pull
+back to $P'\times L$, $P'\times R_1$, and $P'\times R_2$.
+Write $D_{P'}$ for the derivation object of these rules.
+The morphism
+\[
+ (P'\times\mathsf{Fm})\times_{P\times\mathsf{Fm}}D_P
+       \longrightarrow D_{P'},\qquad
+ \bigl((w',f),(g(w'),d)\bigr)\longmapsto (w',d)
+\]
+is an isomorphism over $P'\times\mathsf{Fm}$. Its inverse computes
+$g(w')$ and the root conclusion of $d$. Both programs first
+semidecide their source carriers. They preserve each rule application
+because they retain its label and its ordered premise trees. Thus the
+pulled-back algebra is initial.
 \end{proof}
 
 Consider the language of ordered fields with additional constants
 $(c_n)_{n\in\N}$. Its symbol carriers are recursive and its arities
 are at most two, so Proposition~\ref{prop:miller-theory-realization}
-applies. Write $S$ for the object of sentence codes. For an integer $j$,
-write $\underline j$ for its ring term. Let $\Gamma_a\subseteq S$
-consist of the codes of a recursive axiomatization of real closed ordered
-fields and of the following sentences for all $n\in\N$, $u\in\mathbb Z$
-and positive integers $v$:
+applies. Write $S$ for the object of sentence codes. Choose a ring
+numeral $\underline j$ for each integer $j$, recursively in $j$.
+In field formulas we abbreviate $\underline{1}$ and $\underline{2}$ by $1$ and $2$.
+To a recursive axiomatization of real closed ordered fields adjoin
+the following sentences for $n\in\N$, $u\in\mathbb Z$, and positive
+integers $v$:
 \begin{equation}\label{eq:miller-theory}
  \underline{u}<\underline{v}\,c_n\quad\text{if }u/v<a(n),\qquad
  \underline{v}\,c_n<\underline{u}\quad\text{if }a(n)<u/v.
 \end{equation}
-From any $p\in P_a$, enumerate the recursive field axioms and
+Let $\Gamma_a\subseteq S$ be the set of codes of the field axioms and
+the bounds in~\eqref{eq:miller-theory}.
+From any $p\in P_a$, enumerate the codes of the field axioms and
 dovetail the two strict-inequality tests of
 Lemma~\ref{lem:miller-unanimity} over all $n,u,v$ with $v>0$.
 Whenever a test succeeds, enumerate the code of its sentence. For each $p\in P_a$
@@ -534,7 +569,7 @@ generated by $\Gamma_a$. The real field with $c_n$ interpreted as $a(n)$
 is a model of $T_a$.
 
 \begin{theorem}\label{thm:miller-incompleteness}
-Let $a$ be a Miller sequence with property~\eqref{eq:miller-property}.
+Let $a$ be a Miller sequence as in~\eqref{eq:miller-property}.
 In the language of ordered fields with constants $c_n$ for $n\in\N$,
 let $T_a$ be the deductive closure of the axioms for real closed
 ordered fields together with the rational bounds in~\eqref{eq:miller-theory}.
@@ -591,17 +626,22 @@ Corollary~\ref{cor:miller-cuts-inseparable}, since the restriction
 idempotents and their order on $(\N,1_{\N})$ are those of $\mathcal E_a$.
 Consistency gives $t_T\nu^*t_T=0_S$. Corollary~\ref{cor:domain-incompleteness}
 applied to $\theta$ now gives inseparability of $t_T,\nu^*t_T$ and
-$t_T\vee\nu^*t_T\ne1_S$. A sentence code outside this union
-is the code of a sentence $\varphi$ for which
+$t_T\vee\nu^*t_T\ne1_S$. If $T$ decided every sentence $2c_n<1$,
+the disjoint restriction idempotents $\theta^*t_T$ and
+$\theta^*\nu^*t_T$ would cover $\N$. By the two inclusions above
+they would separate $1_{L_a}$ from $1_{R_a}$. Thus some $n$ satisfies
 \[
- T\nvdash\varphi \qquad\text{and}\qquad T\nvdash\neg\varphi .
+ T\nvdash 2c_n<1 \qquad\text{and}\qquad T\nvdash\neg(2c_n<1).
 \]
+The first assertion excludes $n\in L_a$ and the second excludes
+$n\in R_a$. Hence $a(n)=1/2$.
 \end{proof}
 
 \subsection{Turing categories associated with the field theories}
 
 Write $\mathscr C_a=\Split(\mathcal E_a)$, and let
-$t_a:\mathsf T_a\hookrightarrow S$ be the inclusion representing $T_a$. A sentence theory $u:U\hookrightarrow S$ in
+$t_a:\mathsf T_a\hookrightarrow S$ be the inclusion of the theorem
+codes of $T_a$, with partial identity $t_{T_a}$. A sentence theory $u:U\hookrightarrow S$ in
 $\mathcal D_a$ is understood to be closed under the field-language
 deduction rules above.
 
@@ -635,23 +675,22 @@ This functor is not essentially surjective when $i$ is proper.
 Proposition~\ref{prop:miller-theory-realization} supplies regularity,
 disjoint stable finite coproducts, and the partial inverses of
 monomorphisms. Lemma~\ref{lem:miller-parameterized-deduction}
-supplies the syntax and finite derivations with parameters,
-including the first-order languages on propositional atoms used in
-the general construction.
+gives an initial derivation algebra for every family of field-language
+axioms over every parameter object.
 
 Soundness in the real-field model of $T_a$ makes $t_a$ disjoint
 from its refutation subobject. The total morphism
 $\theta:\N\to S$, $\theta(n)=\ulcorner 2c_n<1\urcorner$,
-reduces the inseparable pair
-$1_{L_a},1_{R_a}$ to these subobjects, as in the proof of
+sends $L_a$ into the theorem codes of $T_a$ and $R_a$ into its
+refutation codes, as in the proof of
 Theorem~\ref{thm:miller-incompleteness}.
 Corollary~\ref{cor:domain-incompleteness} therefore applies to
 every consistent internal sentence theory extending $t_a$.
 Thus $u$ and $\nu^*u$ are inseparable. Every consistent internal
 extension of $u$ also extends $t_a$ and is therefore incomplete.
 
-Reflexivity gives a point $\lambda_U:1\to U$ whose composite with
-$u$ is the sentence $0=0$. Theorem~\ref{thm:associated-incompleteness}
+Equality reflexivity gives a point $\lambda_U:1\to U$ for which
+$u\lambda_U:1\to S$ selects the code of $0=0$. Theorem~\ref{thm:associated-incompleteness}
 therefore gives essential incompleteness of $1_U\times u$ and excludes
 a total extension of $1_U\times\delta_u$. The constant Boolean values true and false on the two summands of
 a complementary separator in the slice would define a total extension of

@@ -46,8 +46,8 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "807a7a599acdd0d04e35fcdd1a2de7c4f9e07de9df04316fe5dee09564e7115c",
-      "MANUSCRIPT_CURRENT.json": "9a8d91eb83635568f8c03f5828975ef9754cc1ec046db35a2d3905164a0616e8",
+      "FORMALIZATION_STATUS_V111.md": "3c154d6203e57d26575afc5e2b33cda87f00363c8693e2201e4c85812165375e",
+      "MANUSCRIPT_CURRENT.json": "e7c3dfd69b08264e0b09da416a6728e200d3c89094c8a5248b6f14e468af2213",
       "manuscript/latex/abstract.tex": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "ce8515a5532b3b119571738313bfe97f400d55ca0d1a19ee486fd4d29ff00592",
       "manuscript/latex/appendices/b-three-point-cosheaves.tex": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
@@ -55,7 +55,7 @@
       "manuscript/latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
       "manuscript/latex/appendices/e-reading-lean-proofs.tex": "162a7e4f48d23aa9ca9acec2992aea658051aab7b66a470ce0b7f5954e27edb5",
       "manuscript/latex/bibliography.tex": "e2b73a34fb2c148437f30a2433d8574e607561684aeb2ca4aa08456bf10ffe07",
-      "manuscript/latex/main.pdf": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
+      "manuscript/latex/main.pdf": "766b0f5219e4049b665ab1c9631b716ac08df50d6475567a352e692b02453526",
       "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
       "manuscript/latex/preamble.tex": "d015b34e47dd0f664b075e4cd8605afc1a1d48189818b87bc3f847f60fdbfbdc",
       "manuscript/latex/preface.tex": "3e6c5a4a08d149c200a145a2ae8ed4f9c2a74deb6ccec5739493e9ae8f8d2129",
@@ -64,7 +64,7 @@
       "manuscript/latex/sections/03-sections-and-inseparability.tex": "e491e074b9707c82ad2b6598aba8ae2280d77060dd9bcce617a64757ad6e593d",
       "manuscript/latex/sections/03a-internal-theories.tex": "0e58f79e27cb2d1d85b1027248aafcb796baf0d6f141266d2894d127ba9faa93",
       "manuscript/latex/sections/03b-internal-adjunctions.tex": "64e13ed6345968712a461f3f516cbf3044bd3851ca54e5902f5bd429d947cbbc",
-      "manuscript/latex/sections/04-miller-sequences.tex": "a66477b91e12053b9e5bfaecfde96fc23ce02005ba2cdf46d250aeb2f23fa4b9",
+      "manuscript/latex/sections/04-miller-sequences.tex": "670d18665e1eac9b2925f7e6f26ed49df5371e8e0b183034289298ecae504a2b",
       "manuscript/latex/sections/04-theory-extensions.tex": "2e2cc763e051f89dcd9071626aa50fb884ad8712957b48f97ae03f4f1774f5d8",
       "manuscript/latex/sections/05-syntactic-recursion-category.tex": "3fbd0e1d61fab78feb967628e41a2a40f2c2ea1df5947cd9d35b67c6e9ffbb0e",
       "manuscript/latex/sections/05a-internal-syntax.tex": "b1dc30fa63af93aa45085cc4f664cceffdbcbe499fb7f7f7c754c3e1877f18e9",
@@ -75,8 +75,8 @@
       "manuscript/latex/sections/08c-numerical-realization.tex": "afe5191783c4de6ab3869cfd9a107f0ab08ca17b71a1bc785f21d9f2beb62109",
       "manuscript/latex/sections/08d-numerical-incompleteness.tex": "b1bf80b1ed662f12a8da1f2b7ab2e83f3a56bbb716aa5ebd811607fbbaf57e30",
       "manuscript/latex/sections/09-three-point-space.tex": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe",
-      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
-      "manuscript/logical_consequence_v111_source.zip": "d23bc619d7b78662dc04f18a51787f9329d0043e7ed6dcb3eb31b46100913181"
+      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "766b0f5219e4049b665ab1c9631b716ac08df50d6475567a352e692b02453526",
+      "manuscript/logical_consequence_v111_source.zip": "53f655f6b3c96c5b3b8ef9ea078303998070a0473892ac3ac3cdf51e51db9d70"
     }
   }
 }

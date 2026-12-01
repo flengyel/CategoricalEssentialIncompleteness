@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "372e0230f7ff715a5702aed0c847ff560254c800",
-      "sha256": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
-      "size": 1207082
+      "git_blob": "f2b270dcc84a2b327eb7d6605f0f49f486b26fe3",
+      "sha256": "766b0f5219e4049b665ab1c9631b716ac08df50d6475567a352e692b02453526",
+      "size": 1209245
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -109,9 +109,9 @@
     },
     {
       "path": "manuscript/latex/sections/04-miller-sequences.tex",
-      "git_blob": "c72fea1759f0f8ec745922cfd7a6fcf0c44a7e52",
-      "sha256": "a66477b91e12053b9e5bfaecfde96fc23ce02005ba2cdf46d250aeb2f23fa4b9",
-      "size": 32125
+      "git_blob": "a3eecd8da245b394e689ecc8b2bd530e2291c662",
+      "sha256": "670d18665e1eac9b2925f7e6f26ed49df5371e8e0b183034289298ecae504a2b",
+      "size": 34081
     },
     {
       "path": "manuscript/latex/sections/04-theory-extensions.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "372e0230f7ff715a5702aed0c847ff560254c800",
-      "sha256": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
-      "size": 1207082
+      "git_blob": "f2b270dcc84a2b327eb7d6605f0f49f486b26fe3",
+      "sha256": "766b0f5219e4049b665ab1c9631b716ac08df50d6475567a352e692b02453526",
+      "size": 1209245
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "d27d1479f7196ba9ed0ad1a3933c184c13f46484",
-      "sha256": "d23bc619d7b78662dc04f18a51787f9329d0043e7ed6dcb3eb31b46100913181",
-      "size": 165721
+      "git_blob": "deb00418d33342e6681733b3a5406732857281be",
+      "sha256": "53f655f6b3c96c5b3b8ef9ea078303998070a0473892ac3ac3cdf51e51db9d70",
+      "size": 166369
     }
   ]
 }
