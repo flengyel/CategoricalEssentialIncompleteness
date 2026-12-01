@@ -1,0 +1,17 @@
+{
+  "base": "1ab9d22a00a96e136741843505b9f7a37e49a456",
+  "method": "One uniform draw using secrets.choice after the four initial reports were filed.",
+  "question_list": [
+    "1. Which principal-upset morphisms give the two maps of a cosheaf on the three-point space?",
+    "2. In the displayed numerical inseparable pair, which restriction idempotent is obtained by pulling back each endpoint characteristic morphism?",
+    "3. Does the proof of sentencehood at the outermost quantifier delete every free occurrence of its binder?",
+    "4. Which subobject in Theorem 5.3 receives a point in the application in Corollary 10.9?"
+  ],
+  "selected": "1. Which principal-upset morphisms give the two maps of a cosheaf on the three-point space?",
+  "initial_report_sha256": {
+    "early.md": "dcd135a88cb8047aebc5baf1af1f924d46a79f22f0dd475d8fb7b4dad892c544",
+    "logic.md": "1f833287158041955b2912bcc84876a35bb68bbecb58bf813af1d3e88972ce58",
+    "end.md": "1e6850b4395a1af1fea57af1fb86c5148b0a9949f0ab5d88c6ce15cf8e13d82c",
+    "writing.md": "c754d0af3390d1f031a3de483fe32557ba4db27245287a10d742fdae82a4ee76"
+  }
+}

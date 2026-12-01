@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "bea6b68e6669f5788d3ffaa421d251f9bb45cf12",
-      "sha256": "b72a55fa853477a7d3ccf5079dadeeb706a4d93dbb587855e34fa1ff3fbbc6ce",
-      "size": 1202026
+      "git_blob": "372e0230f7ff715a5702aed0c847ff560254c800",
+      "sha256": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
+      "size": 1207082
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -169,21 +169,21 @@
     },
     {
       "path": "manuscript/latex/sections/09-three-point-space.tex",
-      "git_blob": "6cf5128893572e93bf9688d97d377b267d09c3a4",
-      "sha256": "7deed02692a286b8d8b9e6ed5edb7b572f9fbcdab83ca42c17df6c6ad1afe051",
-      "size": 41372
+      "git_blob": "66ac25fc9a0df719162231b5b80cc705792c92fc",
+      "sha256": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe",
+      "size": 43979
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "bea6b68e6669f5788d3ffaa421d251f9bb45cf12",
-      "sha256": "b72a55fa853477a7d3ccf5079dadeeb706a4d93dbb587855e34fa1ff3fbbc6ce",
-      "size": 1202026
+      "git_blob": "372e0230f7ff715a5702aed0c847ff560254c800",
+      "sha256": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
+      "size": 1207082
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "940533e7fc7258659d7ff14212a89d2305e51091",
-      "sha256": "2789aace443bc8b4f8f119be3ed2bd3fe80bf156f9cc07c0bbc5cb5f4e2dae19",
-      "size": 164770
+      "git_blob": "d27d1479f7196ba9ed0ad1a3933c184c13f46484",
+      "sha256": "d23bc619d7b78662dc04f18a51787f9329d0043e7ed6dcb3eb31b46100913181",
+      "size": 165721
     }
   ]
 }

@@ -46,8 +46,8 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "65d98bef8132712e86d8247ef47e6627aa4773ff4406d8ededa93547fef01462",
-      "MANUSCRIPT_CURRENT.json": "e3ca3be38235973c56ed1a701bc7438412797cf665cf07ab9ca88f20197b4398",
+      "FORMALIZATION_STATUS_V111.md": "807a7a599acdd0d04e35fcdd1a2de7c4f9e07de9df04316fe5dee09564e7115c",
+      "MANUSCRIPT_CURRENT.json": "9a8d91eb83635568f8c03f5828975ef9754cc1ec046db35a2d3905164a0616e8",
       "manuscript/latex/abstract.tex": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "ce8515a5532b3b119571738313bfe97f400d55ca0d1a19ee486fd4d29ff00592",
       "manuscript/latex/appendices/b-three-point-cosheaves.tex": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
@@ -55,7 +55,7 @@
       "manuscript/latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
       "manuscript/latex/appendices/e-reading-lean-proofs.tex": "162a7e4f48d23aa9ca9acec2992aea658051aab7b66a470ce0b7f5954e27edb5",
       "manuscript/latex/bibliography.tex": "e2b73a34fb2c148437f30a2433d8574e607561684aeb2ca4aa08456bf10ffe07",
-      "manuscript/latex/main.pdf": "b72a55fa853477a7d3ccf5079dadeeb706a4d93dbb587855e34fa1ff3fbbc6ce",
+      "manuscript/latex/main.pdf": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
       "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
       "manuscript/latex/preamble.tex": "d015b34e47dd0f664b075e4cd8605afc1a1d48189818b87bc3f847f60fdbfbdc",
       "manuscript/latex/preface.tex": "3e6c5a4a08d149c200a145a2ae8ed4f9c2a74deb6ccec5739493e9ae8f8d2129",
@@ -74,9 +74,9 @@
       "manuscript/latex/sections/08b-uniform-independent-sentences.tex": "877bd155b8efc9ff8b133b41c42e995d5f36cb454700f15de4f70412d23aff0a",
       "manuscript/latex/sections/08c-numerical-realization.tex": "afe5191783c4de6ab3869cfd9a107f0ab08ca17b71a1bc785f21d9f2beb62109",
       "manuscript/latex/sections/08d-numerical-incompleteness.tex": "b1bf80b1ed662f12a8da1f2b7ab2e83f3a56bbb716aa5ebd811607fbbaf57e30",
-      "manuscript/latex/sections/09-three-point-space.tex": "7deed02692a286b8d8b9e6ed5edb7b572f9fbcdab83ca42c17df6c6ad1afe051",
-      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "b72a55fa853477a7d3ccf5079dadeeb706a4d93dbb587855e34fa1ff3fbbc6ce",
-      "manuscript/logical_consequence_v111_source.zip": "2789aace443bc8b4f8f119be3ed2bd3fe80bf156f9cc07c0bbc5cb5f4e2dae19"
+      "manuscript/latex/sections/09-three-point-space.tex": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe",
+      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "90314b6c33438488155d2926f1f506130c107b3e7dec0afe7d84a41d0ef0f2d9",
+      "manuscript/logical_consequence_v111_source.zip": "d23bc619d7b78662dc04f18a51787f9329d0043e7ed6dcb3eb31b46100913181"
     }
   }
 }
