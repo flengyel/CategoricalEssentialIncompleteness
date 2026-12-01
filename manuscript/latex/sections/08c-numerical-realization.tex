@@ -286,12 +286,17 @@ quasi-inverse restriction functors.
 For any $X$ in $\mathcal C_{\mathrm{rec}}$, take the dimension-one
 object of finite sequence codes with entries in $\widehat X$.
 Running the membership semidecision for $\widehat X$ on each of the
-finitely many entries semidecides the list carrier. The empty list and prepending an encoded entry
-are computable. In a parameter slice, start the fold at the specified
-nil value over the parameter and apply the cons operation from the
-last decoded entry to the first. Induction on list length shows that
-this computation halts in the same fiber on every input in the carrier
-and that the two constructor equations determine it uniquely.
+finitely many entries semidecides the carrier of $\List X$. The empty
+list $[]$ and the operation $x::w$ of prepending the code of $x$ to
+$w$ are computable. In the slice over $P$, let $q:Y\to P$ carry a
+list algebra with base $b:P\to Y$ and step $c:X\times Y\to Y$,
+where $qb=1_P$ and $qc=q\pi_2$. Define $h:P\times\List X\to Y$ by
+\[
+ h(p,[])=b(p),\qquad h(p,x::w)=c(x,h(p,w)).
+\]
+Reading the entries from last to first computes $h$. Induction on list
+length gives $qh=\pi_1$ and shows that the equations determine $h$
+uniquely.
 
 \begin{proposition}\label{prop:arithmetic-theory-realization}
 Fix $d\ge0$, let $V=(1,\N)$, and let
@@ -325,8 +330,9 @@ Their primitive-recursive traversals therefore give morphisms
  b_F:\Fm\times(V\times\Tm)\to1+\Fm
 \]
 in $\mathcal C_{\mathrm{rec}}$.
-The free-variable traversal collects variable labels from the ordered
-constructors. Substitution rebuilds those constructors with their
+The free-variable traversal concatenates the argument lists in order
+and deletes every occurrence of the bound variable at a quantifier.
+Substitution rebuilds the constructors with their
 function and relation labels unchanged, and each term inserted at a
 variable already belongs to $\Tm$. Thus on valid inputs the traversals
 preserve the chosen carriers and satisfy the constructor equations of

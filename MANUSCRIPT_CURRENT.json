@@ -1,11 +1,11 @@
 {
   "repository": "flengyel/CategoricalEssentialIncompleteness",
-  "version": 191,
+  "version": 192,
   "date": "2026-12-01",
   "entry_point": "manuscript/latex/main.tex",
-  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v191.pdf",
-  "source_archive": "manuscript/logical_consequence_v191_source.zip",
-  "correspondence": "FORMALIZATION_STATUS_V191.md",
+  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v192.pdf",
+  "source_archive": "manuscript/logical_consequence_v192_source.zip",
+  "correspondence": "FORMALIZATION_STATUS_V192.md",
   "statement_audit": "CategoricalEssentialIncompleteness.CurrentStatementAudit",
   "axiom_audit": "CategoricalEssentialIncompleteness.CurrentAxiomAudit",
   "production_prefix": "CategoricalEssentialIncompleteness.V46",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "cf930e236b4719bdfbeb90eb1e192968305dbe4c",
-      "sha256": "78c38ee9488a9e95526fc08c141f97555209566fcce33476e7f8b39e53df39d2",
-      "size": 1241954
+      "git_blob": "b58ce0efd8b741575fa2aafe9cba4c322048f8a2",
+      "sha256": "9d33c74983064d8ccbb074faf01b6d206fc49e6202b245a1273dbb24c18e5ef6",
+      "size": 1243660
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -67,8 +67,8 @@
     },
     {
       "path": "manuscript/latex/preamble.tex",
-      "git_blob": "633dae7213548155097e6f007580be41dd980f48",
-      "sha256": "7989a41cb977ba001bb00567e6c826e70d97969777ff5a33da6fbf5859b0bd44",
+      "git_blob": "8ce2723295433b3c689dafb7429949da2feca95e",
+      "sha256": "34e9302b4ef3a090a563b6b71187744a87edaa5d247771da4a9b39c556183157",
       "size": 1741
     },
     {
@@ -139,9 +139,9 @@
     },
     {
       "path": "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex",
-      "git_blob": "b96f8b94cbb3365693eea1dfcf6d4987449fff08",
-      "sha256": "fbf02b78198ffbbba3bc2419a0a46ea2fe9f951d1f7f10388d98fbc50b86550d",
-      "size": 22651
+      "git_blob": "4b95a8eecfa5dc454efdfc038c02618c22129795",
+      "sha256": "91e6a55318eb7594264afec8a06e7cbfb1ab1277df120b4c3cf933a7d3250a32",
+      "size": 22768
     },
     {
       "path": "manuscript/latex/sections/08a-uniform-theories.tex",
@@ -157,15 +157,15 @@
     },
     {
       "path": "manuscript/latex/sections/08c-numerical-realization.tex",
-      "git_blob": "7fd4647e7fffb1f87812286e012b10edda120257",
-      "sha256": "fc7b1b1d0cdc1786035f9d7179d54c6cf6baf6eee053394f8604b53a23627b70",
-      "size": 24566
+      "git_blob": "3f75ff381cb443f71dd155556b4dcc0f08eed799",
+      "sha256": "e450dbc5921385ed20046e95c3bebc63fb935b896edd6d890385f54413716070",
+      "size": 24710
     },
     {
       "path": "manuscript/latex/sections/08d-numerical-incompleteness.tex",
-      "git_blob": "23ab92eb232da66ac1c92fd1a57bf2e61f9cae4b",
-      "sha256": "ae36d3ac8ea9fe430b4a7ff86e5031cff2aa6e92553cf41fb681e755a2bb1465",
-      "size": 3956
+      "git_blob": "30b9a419e33268aaa000f5d574336134069bd86b",
+      "sha256": "36cdba2f1569a9bea8574ee74057e32e649ae3a65a425188f3bf079a9ac0ecab",
+      "size": 3996
     },
     {
       "path": "manuscript/latex/sections/09-three-point-space.tex",
@@ -174,16 +174,16 @@
       "size": 43979
     },
     {
-      "path": "manuscript/logical_consequence_and_essential_incompleteness_v191.pdf",
-      "git_blob": "cf930e236b4719bdfbeb90eb1e192968305dbe4c",
-      "sha256": "78c38ee9488a9e95526fc08c141f97555209566fcce33476e7f8b39e53df39d2",
-      "size": 1241954
+      "path": "manuscript/logical_consequence_and_essential_incompleteness_v192.pdf",
+      "git_blob": "b58ce0efd8b741575fa2aafe9cba4c322048f8a2",
+      "sha256": "9d33c74983064d8ccbb074faf01b6d206fc49e6202b245a1273dbb24c18e5ef6",
+      "size": 1243660
     },
     {
-      "path": "manuscript/logical_consequence_v191_source.zip",
-      "git_blob": "0746eb6939e9a59b8d14629e4333334b063a1ec1",
-      "sha256": "6b89e633ac004d91e05a0155112ef65a05eebc8e54531e9ef2c85c57752683b7",
-      "size": 172152
+      "path": "manuscript/logical_consequence_v192_source.zip",
+      "git_blob": "b97846c8ef514ccf0d809ef493defb31ecd7e293",
+      "sha256": "09eb917b77187dc39e0a3217ca6c4d2cbfb6bcc4dda85be48e9062fe913e2692",
+      "size": 172326
     }
   ]
 }
