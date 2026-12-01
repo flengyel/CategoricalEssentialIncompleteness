@@ -6,6 +6,11 @@ Lean verification targets the current manuscript in `manuscript/latex/`.
 `MANUSCRIPT_CURRENT.json` selects its version, PDF, source archive,
 correspondence table, and audit entry points.
 
+Starting with v188, increment the manuscript version by one in every commit
+that revises the manuscript. A review that leaves the manuscript unchanged
+keeps the current version. Report whether the manuscript changed and give
+the version and commit on remote `main`.
+
 When revising the manuscript, update that manifest and the correspondence
 table in the same change. Update any affected Lean statements and proofs,
 rebuild the manuscript, regenerate its source archive, and run verification.
