@@ -1,0 +1,18 @@
+{
+  "base": "19563c89bb875b4f11f354296bc129912ea47717",
+  "method": "Uniform draw with secrets.choice after the four independent filings",
+  "questions": [
+    "In the proof of Lemma 6.3, what makes the transposed graph of a monomorphism functional?",
+    "Which inputs does the evaluation graph of Proposition 6.6 admit in a slice?",
+    "Why does the empty input tuple in Lemma 6.8 still require the rule-label test?",
+    "How does the proof of Proposition 6.5 recover the ordered argument words at the last record?",
+    "When does Lemma 6.2 identify the whole input relation with the selected program graph?"
+  ],
+  "selected": "Why does the empty input tuple in Lemma 6.8 still require the rule-label test?",
+  "initial_report_sha256": {
+    "adversary.md": "22fa27427d1881de60a90fd6a53903b19da03020bc6caad00b735aed1ccd5977",
+    "model.md": "b27f46758279fb6bf5f7495138c0c6d5b9d94862939910811e13412b83477fc7",
+    "syntax.md": "14614a52e1eac89e00e14d20b608b2d1d2a5bdc7061adefcb5f176dae24f01ac",
+    "language.md": "6542d55b651b513bc61410999985d308f4ab1c9d84ac344c8771e4e33ad7e312"
+  }
+}
