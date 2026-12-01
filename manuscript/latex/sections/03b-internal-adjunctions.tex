@@ -231,9 +231,9 @@ Then $L:\operatorname{Sub}_{\mathcal D_1}(S_1)\to
 \operatorname{Sub}_{\mathcal D_2}(S_2)$ is monotone. The functor
 $K:\mathcal D_1/S_1\to\mathcal D_2/S_2$ sends a morphism $k$ over $S_1$
 to $Gk$ over $S_2$.
-For each $A$, let $c_{A,S_1}:D_{A,S_1}\to S_1$ be the pullback
-of its conclusion morphism $c_A:D_A\to\Phi_1$ along the sentence
-inclusion $j_1:S_1\hookrightarrow\Phi_1$.
+For $i=1,2$ and an axiom subobject $B\hookrightarrow S_i$, write
+$c_{B,S_i}:D_{B,S_i}\to S_i$ for the pullback along $j_i$ of the
+conclusion morphism $c_B:D_B\to\Phi_i$ for derivations from $B$.
 
 \begin{proposition}[Comparison of deduction]\label{prop:deduction-comparison}
 With $F,G,\sigma,L$ and $K$ as in
@@ -402,9 +402,8 @@ gives $r_0:X\to\Phi_X$. Its values are the propositional atoms of $P_X$.
 Their free-variable lists are empty, so $r_0$ factors through the
 sentence inclusion $j_X:S_X\hookrightarrow\Phi_X$ as
 $j_X\theta_X$, with $\theta_X:X\to S_X$.
-A generalized element $x:W\to X$ gives the sentence
-$\theta_Xx:W\to S_X$. For $h:W'\to W$, the sentence at $xh$ is
-$(\theta_Xx)h$.
+For a generalized element $x:W\to X$, the corresponding atom is
+$\theta_Xx:W\to S_X$.
 For disjoint subobjects $a,b\hookrightarrow X$, with inclusions
 $i_a,i_b$, put
 \[
@@ -609,28 +608,30 @@ implication by their Boolean truth functions, and universal quantification
 by the projection
 $\pi_2:V\times\Two\to\Two$.
 Free syntax gives a total valuation $v:\Phi_X\to\Two$.
-In the substitution fold of Appendix~\ref{app:substitution}, consider
-the pairs of an original formula and a substitution result. In
-$\Phi_X\times(1+\Phi_X)$ take the coproduct of the failure summand
-$\Phi_X\times1$ and the equalizer of $v\pi_1,v\pi_2:\Phi_X^2\to\Two$
-in the success summand.
-The atomic results lie in this subobject because substitution fixes every
-propositional atom and every equality has value $\mathbf t$. Negation and implication
-preserve equality of values whenever their substituted arguments succeed.
-At $\forall y\,\varphi$, substitution for $x$ returns the original
-formula when $y=x$. When $y\ne x$, a successful result has the value
-of the substituted body, hence of $\varphi$. Every failure belongs to
-the first summand. Thus the subobject, with the full term carrier, is
-closed under the substitution algebra in the parameter slice.
-By initiality the substitution fold factors through the inclusion of this
-subalgebra. The inverse image of the success summand $\Phi_X^2$ under
-the fold is the admissibility subobject
-$i_X:\Adm_X\hookrightarrow\Phi_X\times V\times\Tm_X$. On this
-subobject the substitution result $a_{F,X}:\Adm_X\to\Phi_X$ satisfies
+
+We show that admissible substitution preserves the value of a formula.
+Put $E_X=V\times\Tm_X$. In the substitution algebra over $E_X$
+(Appendix~\ref{app:substitution}), keep the term carrier $E_X\times\Tm_X^2\to E_X$ and restrict
+the formula carrier to $E_X\times B\to E_X$, where
+\[
+ B=(\Phi_X\times1)+(\Phi_X\times_{\Two}\Phi_X)
+ \hookrightarrow \Phi_X\times(1+\Phi_X).
+\]
+The first summand admits every failure. The second is the kernel pair
+of $v$, so a successful result must have the value of the original formula.
+Substitution fixes each propositional atom, and every equality has value
+$\mathbf t$. Negation and implication preserve equality of values on
+successful results. At $\forall y\,\varphi$, substitution for $x$
+returns the original formula when $y=x$. When $y\ne x$, a successful
+result has the value of the substituted body, hence of $\varphi$.
+These constructor equations give a subalgebra. By initiality the
+substitution fold factors through it. On the admissibility subobject
+$i_X:\Adm_X\hookrightarrow\Phi_X\times E_X$, the result
+$a_{F,X}:\Adm_X\to\Phi_X$ therefore satisfies
 $v a_{F,X}=v\pi_{\Phi_X}i_X$.
-Thus instantiation and
-substitutivity of equality have value
-$\mathbf{t}$. Reflexivity has that value by the interpretation of
+
+It follows that instantiation and substitutivity of equality have value
+$\mathbf t$. Reflexivity has that value by the interpretation of
 equality, and quantifier distribution has it because quantification leaves
 each truth value unchanged. The propositional schemes have value
 $\mathbf{t}$, and modus ponens and generalization preserve truth.

@@ -1,0 +1,23 @@
+{
+  "source_commit": "663e981abb227b7921b2a3ad6a657d92e652fce5",
+  "snapshot_manifest_sha256": "b45ca79d509a13c1ea589ae368f8c690494fa116daba4e1a280476e530f8e5aa",
+  "initial_reports_sha256": {
+    "C": "29c80b67f8ab4a070db4ffec1a194eb50862bd7711ea28d588495cb822780607",
+    "L": "ff7dff511384351184302ad399edb639857e47058a43d37121e12aecacf27784",
+    "E": "aa1622d03db7d7a41f0aab3280b8269f1e0e36e6bbb9567c52391fb7636ee1ba"
+  },
+  "question_pool": [
+    "1. In what way does the splitting of the range of the interpreted conclusion represent its regular image, and where is regularity used?",
+    "2. How do the hypotheses on the total witness and the two reversed branch fibers force properness in both categories?",
+    "3. Which order operations on pairs are preserved under total inverse image, and which need a separate assumption?",
+    "4. Which adjunction identifies the hom-set from an arbitrary object in the sentence slice to a theory representative?",
+    "5. How do the logical and nonlogical closure conditions enter inverse translation in different ways?",
+    "6. Why does the algebra comparison have the direction required for initiality, and where does a right adjoint enter?",
+    "7. What part of the data of a logical translation is determined by an assignment of sentences to nullary predicates?",
+    "8. How is the object condition on the extracted pair proved without assuming the free adjunction?",
+    "9. Why is the separating Boolean model on a singleton compatible with successful substitutions and all rule schemes?",
+    "10. Which equalities descend from the common cover of a hypothetical contradiction, and where are both kinds of axiom used?"
+  ],
+  "method": "One uniform draw after all three initial reports were received.",
+  "selected": "1. In what way does the splitting of the range of the interpreted conclusion represent its regular image, and where is regularity used?"
+}

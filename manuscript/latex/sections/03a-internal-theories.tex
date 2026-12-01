@@ -41,10 +41,18 @@ to a total morphism $\nu:S\to S$ in $\mathcal D$.
 Write $T=T_{A,S}$ for the theorem subobject of $S$. The refutation
 subobject of this theory is $\nu^*T$, represented by $\nu^*t_A$.
 The theory is \emph{consistent} when $T\wedge\nu^*T=\bot$,
-equivalently $t_A\nu^*t_A=0_S$. It is \emph{complete} when
-$T\vee\nu^*T=\top$ in the subobject order of $\mathcal D$.
-The subobject represented by $t_A\vee\nu^*t_A$ contains both
-$T$ and $\nu^*T$, so completeness implies $t_A\vee\nu^*t_A=1_S$.
+equivalently $t_A\nu^*t_A=0_S$. To see the equivalence, let $e,d$ be
+restriction idempotents on $S$. A total $u:W\to S$ factors through the
+subobject represented by $e$ precisely when $eu=u$. Since $e,d$ commute,
+$edu=u$ holds precisely when $eu=du=u$. Thus $ed$ represents the meet
+in the full subobject order. If $0_S=mr$ splits through $Z$ with
+$rm=1_Z$, then $1_Z=r0_Sm=0_Z$. Every morphism out of $Z$ is therefore
+zero and total, so $Z$ is initial in $\mathcal D$ and $0_S$ represents $\bot$.
+
+The theory is \emph{complete} when $T\vee\nu^*T=\top$ in
+the subobject order of $S$ in $\mathcal D$. The subobject represented by
+$t_A\vee\nu^*t_A$ contains both $T$ and $\nu^*T$, so completeness
+implies $t_A\vee\nu^*t_A=1_S$.
 The converse holds if every monomorphism into $S$ in $\mathcal D$
 has a partial inverse in $\mathscr C$ (Section~\ref{subsec:restriction-idempotents}).
 For the definition of essential incompleteness, suppose that $H_U$ has

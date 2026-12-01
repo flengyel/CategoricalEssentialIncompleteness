@@ -1,0 +1,162 @@
+{
+  "baseline": "663e981abb227b7921b2a3ad6a657d92e652fce5",
+  "version": 111,
+  "pages": 116,
+  "section_4_start": 16,
+  "section_4_end": 26,
+  "section_5_start": 27,
+  "section_4_results": {
+    "4.1": 17,
+    "4.2": 18,
+    "4.3": 18,
+    "4.4": 19,
+    "4.5": 21,
+    "4.6": 22,
+    "4.7": 24,
+    "4.8": 25,
+    "4.9": 26
+  },
+  "section_4_sources_sha256": {
+    "03a-internal-theories.tex": "709a5cbcc033952d0cd13109af16377b65e002dbe8db5ad9d29b23fd76412e43",
+    "03b-internal-adjunctions.tex": "3aa2e36632d39cffaf2ad786c94067820d7ab034ea27dd142ef4dcf036ace757"
+  },
+  "retained_labels": 174,
+  "retained_numbered_destinations": 200,
+  "cited_bibliography_entries": 47,
+  "internal_links": 852,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ],
+  "pdf": "48412926ef13523cc415b3a217edd94ecdb62407e7f27f2c4762da890235b8a0",
+  "archive": "4eb82039b3b665d7536716b6b7b9eec37e4e8438cc55ddca35350171af60218a",
+  "clean_pdf_rebuilt_from_archive": true,
+  "pdf_size_bytes": 1236024,
+  "archive_size_bytes": 171098,
+  "printed_page_numbers_verified": 116,
+  "archive_entries_verified": 27,
+  "section_4_subsections": [
+    {
+      "number": "4.1",
+      "title": "Theories and their interpretation",
+      "page": 16
+    },
+    {
+      "number": "4.2",
+      "title": "Semantic consistency and a lifted conditional",
+      "page": 18
+    },
+    {
+      "number": "4.3",
+      "title": "Inseparability in the source",
+      "page": 18
+    },
+    {
+      "number": "4.4",
+      "title": "Generation and logical translations",
+      "page": 19
+    },
+    {
+      "number": "4.5",
+      "title": "Change of the ambient category",
+      "page": 21
+    },
+    {
+      "number": "4.6",
+      "title": "Free first-order theories and inseparability",
+      "page": 23
+    }
+  ],
+  "section_4_source_links_verified_in_order": 55,
+  "section_4_toc_links_verified": 12,
+  "archive_member_sha256": {
+    "latex/README.md": "138c8c3c5ed6556e8d2ef2008e12ad4508ebd5f995865fdaa7a0b78b96013a88",
+    "latex/abstract.tex": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
+    "latex/appendices/a-syntax-and-theories.tex": "ce8515a5532b3b119571738313bfe97f400d55ca0d1a19ee486fd4d29ff00592",
+    "latex/appendices/b-three-point-cosheaves.tex": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
+    "latex/appendices/c-section-lifting.tex": "a6196e17a3f3b3505c9fea7725ff2786e06a3fb4ec5219694d7d88533ed1607a",
+    "latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
+    "latex/appendices/e-reading-lean-proofs.tex": "162a7e4f48d23aa9ca9acec2992aea658051aab7b66a470ce0b7f5954e27edb5",
+    "latex/bibliography.tex": "e2b73a34fb2c148437f30a2433d8574e607561684aeb2ca4aa08456bf10ffe07",
+    "latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
+    "latex/preamble.tex": "d015b34e47dd0f664b075e4cd8605afc1a1d48189818b87bc3f847f60fdbfbdc",
+    "latex/preface.tex": "3e6c5a4a08d149c200a145a2ae8ed4f9c2a74deb6ccec5739493e9ae8f8d2129",
+    "latex/sections/01-introduction.tex": "a85b18f54f5b46e47da9c6c0f65c65055609bda6cc0bdfa68e4f366a3354f695",
+    "latex/sections/02-categorical-preliminaries.tex": "301a3e03bd886899700909f1a67b7c6f6ea0c870b757950cd09d6cb2e100b725",
+    "latex/sections/03-sections-and-inseparability.tex": "e491e074b9707c82ad2b6598aba8ae2280d77060dd9bcce617a64757ad6e593d",
+    "latex/sections/03a-internal-theories.tex": "709a5cbcc033952d0cd13109af16377b65e002dbe8db5ad9d29b23fd76412e43",
+    "latex/sections/03b-internal-adjunctions.tex": "3aa2e36632d39cffaf2ad786c94067820d7ab034ea27dd142ef4dcf036ace757",
+    "latex/sections/04-miller-sequences.tex": "670d18665e1eac9b2925f7e6f26ed49df5371e8e0b183034289298ecae504a2b",
+    "latex/sections/04-theory-extensions.tex": "2228431e0ca8671f1eff6644c2e808fd97489cacfd60ef616247f21cb7455dab",
+    "latex/sections/05-syntactic-recursion-category.tex": "8011f084ab0f19669b24bd82fa0e3269855c5cd2051a373997cefc410b8350e9",
+    "latex/sections/05a-internal-syntax.tex": "03777142ceadada0fd82789de5b516b17abae19271ed6bd8a41c344ffccef1a0",
+    "latex/sections/06-interpretation-in-models.tex": "ab67b9d7814fa0eb4b5099822532fc60148fbbe11e3e02f79cba09e9e2bffaaa",
+    "latex/sections/08-essential-incompleteness-of-arithmetic.tex": "fbf02b78198ffbbba3bc2419a0a46ea2fe9f951d1f7f10388d98fbc50b86550d",
+    "latex/sections/08a-uniform-theories.tex": "06d33e08575a6b90bd99bb8c454c45d5ed8eb2859c9b10530706437b4d5f8f4e",
+    "latex/sections/08b-uniform-independent-sentences.tex": "6ac4e2862e6b8b91585bfeca792d53f61788caad31e019b77c0c338ec957d7bb",
+    "latex/sections/08c-numerical-realization.tex": "fc7b1b1d0cdc1786035f9d7179d54c6cf6baf6eee053394f8604b53a23627b70",
+    "latex/sections/08d-numerical-incompleteness.tex": "ae36d3ac8ea9fe430b4a7ff86e5031cff2aa6e92553cf41fb681e755a2bb1465",
+    "latex/sections/09-three-point-space.tex": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe"
+  },
+  "independent_aux_byte_identical": true,
+  "clean_pdf_rebuilt_from_checkout": true,
+  "labels_with_changed_printed_pages": {},
+  "visual_inspection": {
+    "section_4_pages_reviewed": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "findings": "On p. 16 the meet and bottom arguments precede the separate paragraph defining completeness. The functor display at the foot of p. 16 continues on p. 17, and Subsection 4.2 starts with Theorem 4.2 on p. 18. The sentence-pullback notation precedes Proposition 4.6 on p. 22. On p. 26 the display defining B and the paragraph on its two summands appear together, above Proposition 4.9. The displays, diagrams, proof endings and page numbers are legible throughout Section 4.",
+    "changed_pages_reviewed": [
+      16,
+      17,
+      22,
+      24,
+      26
+    ]
+  },
+  "theorem_4_7_locators": {
+    "statement_and_initiality_clause": 24,
+    "proof_start": 24,
+    "proof_end": 25,
+    "universal_morphism_and_counit_proof": 25
+  },
+  "corollary_4_8_locators": {
+    "statement": 25,
+    "proof_start": 26,
+    "boolean_assignment_construction": 26,
+    "proof_end": 26,
+    "statement_end_and_subobject_formulation": 26
+  },
+  "underfull_box_location": "bibliography.tex lines 198\u2013201, Pour-El entry, p. 116",
+  "section_4_toc_and_bookmark_agreement": true,
+  "whole_document_raster_comparison": {
+    "page_count": 116,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 116,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      16,
+      17,
+      22,
+      24,
+      26
+    ],
+    "outside_page_text_boxes": []
+  },
+  "archive_members_changed_from_baseline": [
+    "latex/sections/03a-internal-theories.tex",
+    "latex/sections/03b-internal-adjunctions.tex"
+  ]
+}
