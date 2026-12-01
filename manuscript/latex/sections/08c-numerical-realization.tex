@@ -1,6 +1,11 @@
 \subsection{The numerical realization}
 \label{subsec:numerical-realization}
 
+For each c.e.\ axiom presentation containing the chosen PA axioms,
+we construct a computable bijection preserving conclusions between
+numerical codes for derivations ending in sentences and codes in the
+standard interpretation of the corresponding syntactic derivation object.
+
 For $X,Y\in\mathsf O$ and $e\in\mathcal I(X,Y)$, define
 $\varphi_e:|X|\rightharpoonup|Y|$ by
 \[
@@ -46,7 +51,7 @@ The category $\mathcal C_{\mathrm{rec}}$ is regular, with finite
 coproducts that are disjoint and stable under pullback. Under the
 displayed equivalence, every monomorphism of $\mathcal C_{\mathrm{rec}}$
 corresponds to a restriction monomorphism in
-$\operatorname{Split}(\mathrm{Rec})$, and
+$\operatorname{Split}(\mathrm{Rec})$. There is a restriction equivalence
 \[
  \operatorname{Par}(\mathcal C_{\mathrm{rec}},\operatorname{Mono})
        \simeq\operatorname{Split}(\mathrm{Rec}).
@@ -320,9 +325,13 @@ Their primitive-recursive traversals therefore give morphisms
  b_F:\Fm\times(V\times\Tm)\to1+\Fm
 \]
 in $\mathcal C_{\mathrm{rec}}$.
-Proposition~\ref{prop:st-substitution-realization}
-proves the carrier and constructor equations in $\PA$.
-They therefore hold in $\N$. Uniqueness of the algebra morphisms in the parameter slices
+The free-variable traversal collects variable labels from the ordered
+constructors. Substitution rebuilds those constructors with their
+function and relation labels unchanged, and each term inserted at a
+variable already belongs to $\Tm$. Thus on valid inputs the traversals
+preserve the chosen carriers and satisfy the constructor equations of
+Proposition~\ref{prop:st-substitution-realization}.
+Uniqueness of the algebra morphisms in the parameter slices
 identifies these numerical morphisms with the categorical ones.
 In particular,
 $\Adm=b_F^{-1}(\Fm\hookrightarrow1+\Fm)$ is the admissibility
@@ -373,6 +382,7 @@ Hence the displayed algebra is isomorphic to the initial rule
 algebra of \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}.
 \end{proof}
 
+\paragraph{Numerical and interpreted syntactic derivation codes.}
 For arithmetic, choose the signature labels and numerical
 syntax codes used in Section~\ref{sec:st-parameterized-syntax}.
 For a c.e.\ axiom presentation $T$ containing the chosen PA sentence
@@ -443,7 +453,9 @@ distribution in \eqref{eq:hilbert-distribution} requires that $x$ not
 occur free in $\varphi$. The free-variable and substitution computations
 preserve these conditions in both directions. Reversing the product
 encodings therefore gives the inverse on each summand. These
-procedures are computable on the carriers. Let
+procedures are computable on the carriers.
+Tuple coordinates identify $|\Fm^n|$ with $|\Fm|^n$, using the
+empty tuple for $n=0$. Let
 $\chi_n:\mathcal G_{\N}((\Fm^{\mathrm{syn}})^n)\xrightarrow{\cong}|\Fm|^n$
 be the finite-product comparison, using the fixed equality
 $\mathcal G_{\N}\Fm^{\mathrm{syn}}=|\Fm|$. The definitions give

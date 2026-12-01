@@ -29,8 +29,9 @@ It preserves restrictions, ranges, zero morphisms, and the chosen
 products and coproducts by their numerical descriptions.
 For complementary restriction idempotents $c,c':W\rightharpoonup W$
 in $\mathrm{Rec}$, let $C,C'\subseteq|W|$ be their domains. For
-$x\in|W|$, parallel enumeration of $C$ and $C'$ in the coding
-$\gamma_W:|W|\to\N$ decides which contains $x$. The morphism
+$x\in|W|$, enumerate $\gamma_W(C)$ and $\gamma_W(C')$ in parallel.
+Exactly one enumeration contains $\gamma_W(x)$. Let
+$i_0,i_1:W\to W+W$ be the coproduct injections. The morphism
 $s:W\to W+W$ in $\mathrm{Rec}$
 given by
 \[
@@ -40,9 +41,8 @@ given by
   i_0(x),&x\in C'
  \end{cases}
 \]
-is total recursive; here $i_0,i_1:W\to W+W$ are the coproduct
-injections. Its restrictions to the two domains give
-$sc=i_1c$ and $sc'=i_0c'$. Since $J_{\mathrm{rec}}(1_\omega)\ne0$,
+is total recursive and satisfies $sc=i_1c$ and $sc'=i_0c'$.
+Since $J_{\mathrm{rec}}(1_\omega)\ne0$,
 Corollary~\ref{cor:source-conditionals} gives inseparability
 of $e_{D_0},e_{D_1}$ in $\mathrm{Rec}$. A recursive separator of $D_0,D_1$ would
 give complementary restriction idempotents separating $e_{D_0},e_{D_1}$, so
@@ -57,8 +57,10 @@ axioms, use $S_Q,\nu_Q,\theta_Q,t_T$ from
 Section~\ref{subsec:numerical-realization}. The code comparison there
 identifies their underlying numerical functions and domains with
 the standard interpretations in
-Lemma~\ref{lem:arithmetic-diagonal-representation}. For $n\in D_0$, PA proves $\alpha(\underline n)$, and for $n\in D_1$, it
-proves $\neg\alpha(\underline n)$. Since $T$ contains the PA axioms, we obtain
+Lemma~\ref{lem:arithmetic-diagonal-representation}. For $n\in D_0$,
+PA proves $\alpha(\underline n)$, and for $n\in D_1$, PA proves
+$\neg\alpha(\underline n)$. Every PA derivation is also a derivation
+from the axioms of $T$. Thus
 \begin{equation}\label{eq:arithmetic-domain-inclusions}
  \iota_{\mathrm{rec}}(e_{D_0})\le\theta_Q^*t_{\PA},\qquad
  \iota_{\mathrm{rec}}(e_{D_1})\le\theta_Q^*\nu_Q^*t_{\PA},\qquad t_{\PA}\le t_T.

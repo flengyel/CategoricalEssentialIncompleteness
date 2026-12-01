@@ -110,14 +110,9 @@ of $c$. Theorem~\ref{thm:least-theorem-subobject} identifies
 the image of $c^{\mathrm{all}}$ as the least subobject closed
 under these rules. Stability of regular images identifies
 $m$ with the pullback of that image along $1_E\times j$.
-By Lemma~\ref{lem:syntactic-total-category}, $m$ has a partial
-inverse $r:E\times S\rightharpoonup\mathcal T$ in
-$\Split(S_{\PA})$. Thus $rm=1_{\mathcal T}$ and $mr=\bar r$;
-Lemma~\ref{lem:range-regular-image} gives
-\[
- t=mr=\ran(c):E\times S\rightharpoonup E\times S
- \quad\text{in }\Split(S_{\PA}).
-\]
+By Lemmas~\ref{lem:syntactic-total-category} and~\ref{lem:range-regular-image},
+$m$ has a partial inverse $r:E\times S\rightharpoonup\mathcal T$
+with $\ran(c)=mr$ in $\Split(S_{\PA})$.
 
 For $e\in\N$, let $\epsilon_e:1\to E$ be the numeral
 morphism. For $X\in\mathcal B$, let $!_X:X\to1$ be the
@@ -201,14 +196,17 @@ Define $\operatorname{Prov}(e,z)
 \equiv\exists d\,G_{a_c}(d,\langle e,z\rangle)$.
 The product isomorphism $v$ makes this a $\Sigma_1$
 predicate for $m:\mathcal T\hookrightarrow E\times S$.
-For each $e\in\N$, Proposition~\ref{prop:arithmetic-theory-fibers}
-identifies $(k_e^S)^*m$ with the image of $c_e$. Hence PA proves the
-equivalence of $\operatorname{Prov}(\underline e,z)$ and
-$\operatorname{Prov}_e(z)$ for all $z$ satisfying $\operatorname{Sent}(z)$.
+Fix $e\in\N$. By Proposition~\ref{prop:arithmetic-theory-fibers},
+$\operatorname{Prov}(\underline e,z)$ and $\operatorname{Prov}_e(z)$
+present the same subobject of $S$. In $\mathcal P_{\PA}$ each predicate
+inclusion therefore factors through the other over $\operatorname{Sent}$.
+Each factor is total on its source, and commutation with the inclusions
+forces its output to equal its input. Thus PA proves both implications
+between the predicates on sentence codes.
 Since $G_{a_c}(d,w)$ implies $D(w)$ in PA and
 $D(\langle u,z\rangle)$ is PA-provably equivalent to $\operatorname{Sent}(z)$, we have
 $\PA\vdash\forall u\,\forall z\,(\operatorname{Prov}(u,z)\to\operatorname{Sent}(z))$.
-For this fixed $e$, the target $S$ of $c_e$ likewise gives
+The target $S$ of $c_e$ likewise gives
 $\PA\vdash\forall z\,(\operatorname{Prov}_e(z)\to\operatorname{Sent}(z))$. Hence
 \[
  \PA\vdash\forall z\,

@@ -1,0 +1,19 @@
+{
+  "base": "c0f9b5e7d0a2b9acfe0a35624e0c52b084248247",
+  "method": "One uniform draw using secrets.choice after the five independent reports were filed.",
+  "questions": [
+    "1. In Lemma 8.2 which output value is selected by a proof of the positive sentence, and which summand does it occupy?",
+    "2. In Proposition 8.5, what is the nullary rule object after specializing the parameter to a standard index e?",
+    "3. In Theorem 8.6, in what order are the uniform morphism and the consistent standard extension index quantified?",
+    "4. In Proposition 8.7, how is the zero-dimensional numerical carrier encoded in the comparison with restriction splittings?",
+    "5. In Corollary 8.10, which closed sentence supplies a point of the extended theorem object?"
+  ],
+  "selected": "3. In Theorem 8.6, in what order are the uniform morphism and the consistent standard extension index quantified?",
+  "initial_report_sha256": {
+    "critical.md": "e248f793fcd6e3f4e0d9608ef243595fed8fae1cba5896dcccb4a1786f31303e",
+    "fixed.md": "a5ee4b89d4592181daace3c1c1ed2c5d0079b965ade89cd4e05a256fb14d4564",
+    "indexed.md": "857f72369aa33fe3f9f1301f4c12230f4c099bd6a9a00c69b24216b910423fef",
+    "numerical.md": "85f71ee66b6dc88e06e52194399ceee600a2dbc51a130fe50e5c85ddc340f17d",
+    "writing.md": "7cade6a75349bf14832a8cda832060dc852afce5efbc8b26ecc56df0d94e54d9"
+  }
+}

@@ -74,9 +74,9 @@ $\tau_{\PA}\Delta_\omega$ and define
 By the PA-provable coproduct coding equations, the inverse images
 of the two summands under $h$ have predicates $\alpha$ and $\beta$.
 Thus $a_0=[\alpha]_{\PA}$ and $a_1=[\beta]_{\PA}$ in $S_{\PA}$.
-The partial identities $F_{\N}(a_0),F_{\N}(a_1)$ have domains
-$D_0=\{n:\N\models\alpha(n)\}$ and
-$D_1=\{n:\N\models\beta(n)\}$.
+In $\Pfn$, $F_{\N}(a_0)$ and $F_{\N}(a_1)$ are the partial
+identities on $D_0=\{n\in\N:\N\models\alpha(n)\}$ and
+$D_1=\{n\in\N:\N\models\beta(n)\}$, respectively.
 Let $\Theta:\N\to\N$ be the primitive-recursive function
 $\Theta(n)=\ulcorner\alpha(\underline n)\urcorner$, and choose a
 primitive-recursive extension $\operatorname{Neg}:\N\to\N$
@@ -166,7 +166,11 @@ The formula
  R(x,z)\equiv
    (C(x)\land z=2x+1)\lor(C'(x)\land z=2x)
 \]
-is $\Sigma_1$. Lemma~\ref{lem:syntactic-functional-search}
+is $\Sigma_1$. The proof predicate $C$ is paired with the odd
+output and the refutation predicate $C'$ with the even output,
+reversing the assignment of signs in
+Lemma~\ref{lem:arithmetic-diagonal-representation}.
+Lemma~\ref{lem:syntactic-functional-search}
 gives an index $a_R$ for which PA proves
 \[
  G_{a_R}(x,z)\longrightarrow R(x,z),\qquad
@@ -184,29 +188,32 @@ two inverse-image equations.
 \begin{theorem}[Incompleteness of an internal arithmetic theory]
 \label{thm:arithmetic-internal-comparison}
 Let $\Gamma$ be a consistent c.e.\ set of arithmetic sentences
-from which every PA-axiom is derivable. Its sentence theory
-$t_\Gamma$ in $\Split(S_{\PA})$ is incomplete.
-The interpretations of $t_\Gamma$ under $\widehat F_{\N}$ and every
-$\widehat F_M$, where $M=\N^I/\mathcal U$ for a proper ultrafilter
-$\mathcal U$ on a nonempty set $I$, are incomplete.
+from which every PA-axiom is derivable. For the chosen presentation
+of $\Gamma$, the sentence theory $t_\Gamma$ in $\Split(S_{\PA})$
+is incomplete, that is, $t_\Gamma\vee\nu^*t_\Gamma\ne1_S$.
+Let $M=\N$ or $M=\N^I/\mathcal U$ for a proper ultrafilter
+$\mathcal U$ on a nonempty set $I$. On the interpreted sentence
+object, the theorem and refutation sets of $\widehat F_M(t_\Gamma)$
+are disjoint and their union is proper.
 For the standard interpretation, there is a total morphism
 $g:\omega\to\omega$ in $S_{\PA}$ such that, writing
 $k=F_{\N}(g):\N\to\N$, the sentence $\alpha(\underline{k(n)})$ is undecidable from $\Gamma$ for every $n\in\N$.
 \end{theorem}
 \begin{proof}
-By first-order completeness there is a model $K\models\Gamma$.
-The sentences of $\Gamma$ are interpreted in $K$. Their codes and
-the codes of their derivations are interpreted in $\N$ or in an ultrapower
-of $\N$.
-Proposition~\ref{prop:standard-code-soundness} supplies the
-soundness factorization for $c_\Gamma$ under $\mathcal G_{\N}$.
-The truth-set inclusion $\iota_K:\operatorname{Th}(K)\hookrightarrow \mathcal G_{\N}S$ is disjoint from $(\mathcal G_{\N}\nu)^*\iota_K$, so Proposition~\ref{prop:interpreted-theory} gives
+By first-order completeness, choose $K\models\Gamma$. Let
+$\iota_K:\operatorname{Th}(K)\hookrightarrow\mathcal G_{\N}S$
+include the codes of the arithmetic sentences true in $K$.
+By Proposition~\ref{prop:standard-code-soundness}, the conclusion
+function $\mathcal G_{\N}c_\Gamma$ on standard derivation codes
+factors through $\iota_K$. No sentence and its negation are both
+true in $K$, so $\iota_K$ and $(\mathcal G_{\N}\nu)^*\iota_K$ are
+disjoint. Proposition~\ref{prop:interpreted-theory} gives
 \[
  \widehat F_{\N}(t_\Gamma)
     (\widehat F_{\N}\nu)^*\widehat F_{\N}(t_\Gamma)=0.
 \]
-For an ultrapower $M=\N^I/\mathcal U$, the same conclusion
-follows from Theorem~\ref{thm:ultrapower-soundness}.
+For $M=\N^I/\mathcal U$, Theorem~\ref{thm:ultrapower-soundness}
+transports the factorization and disjointness to the ultrapower.
 
 Take $M=\N$ or one of these ultrapowers. In either case $M\equiv\N$,
 so Lemma~\ref{lem:arithmetic-diagonal-representation} gives the two
@@ -214,9 +221,12 @@ inequalities for $t_M=\widehat F_M(t_\Gamma)$. Since
 $t_M$ and $(\widehat F_M\nu)^*t_M$ are disjoint, so are their inverse
 images $P=(\widehat F_M\theta)^*t_M$ and
 $N=(\widehat F_M\theta)^*(\widehat F_M\nu)^*t_M$.
-Lemma~\ref{lem:arithmetic-proof-search} gives a conditional $s_\Gamma$
-for $N,P$ with $F_M(\ell_\Gamma)=\chi_{\omega,\omega}s_\Gamma$.
-Since $\Pfn$ is split and $F_M(1_\omega)\ne0$,
+In the notation of Lemma~\ref{lem:arithmetic-proof-search},
+$P=[C(M)]$ and $N=[C'(M)]$. The lemma therefore gives a conditional
+$s_\Gamma$ for $N,P$ with $F_M(\ell_\Gamma)=\chi_{\omega,\omega}s_\Gamma$.
+By Proposition~\ref{prop:model}, $F_M$ preserves restrictions, ranges,
+zeros, restriction products, coproducts and finite joins of restriction
+idempotents. Since $\Pfn$ is split and $F_M(1_\omega)=1_{|M|}\ne0$,
 Theorem~\ref{thm:logical-comparison} applied to $F_M:S_{\PA}\to\Pfn$ gives
 \[
  t_M\vee(\widehat F_M\nu)^*t_M\ne1_{\widehat F_M S},
@@ -261,10 +271,11 @@ for $n\in D_0$ and refutable for $n\in D_1$
 \begin{corollary}[Essential incompleteness of arithmetic]
 \label{cor:arithmetic}
 \label{thm:arithmetic-comparison-inseparability}
-Let $T$ be a consistent c.e.\ extension of PA. The sets of codes of
+Let $T$ be a consistent c.e.\ extension of PA in the arithmetic
+language. The sets of codes of
 sentences provable in $T$ and of sentences refutable in $T$ are
 recursively inseparable. Consequently every consistent c.e.\ extension
-of $T$ is incomplete.
+of $T$ in that language is incomplete.
 \end{corollary}
 \begin{proof}
 Choose a c.e.\ sentence presentation $\Gamma$ of $T$.
@@ -290,7 +301,8 @@ were complete, the disjoint c.e.\ sets $\mathrm{Thm}_{\Gamma'}$ and $\mathrm{Ref
 sentence codes. Parallel enumeration would decide which set contains
 each sentence code. Assigning false to nonsentence codes would make
 $\mathrm{Thm}_{\Gamma'}$ a recursive separator of
-$\mathrm{Thm}_\Gamma$ and $\mathrm{Ref}_\Gamma$.
+$\mathrm{Thm}_\Gamma$ and $\mathrm{Ref}_\Gamma$, contradicting
+the first assertion.
 \end{proof}
 
 \input{sections/08a-uniform-theories.tex}
@@ -302,13 +314,19 @@ $\mathrm{Thm}_\Gamma$ and $\mathrm{Ref}_\Gamma$.
 \subsection{Numeral instances and theory extension}
 
 Use the numerical objects of Section~\ref{subsec:numerical-incompleteness}.
-For a consistent c.e.\ extension $T$ of $\PA$, define
+For a consistent c.e.\ theory $T$ extending $\PA$ in the arithmetic
+language, define
 \[
  \mathrm{Thm}_T^\alpha=\{n:T\vdash\alpha(\underline n)\},\qquad
  \mathrm{Ref}_T^\alpha=\{n:T\vdash\neg\alpha(\underline n)\}.
 \]
-These are the domains of $\theta_Q^*t_T$ and $\theta_Q^*\nu_Q^*t_T$.
-They are disjoint c.e.\ sets and increase under theory extension.
+Choose a c.e.\ axiomatization of $T$ containing the PA axioms.
+By the comparison of sentence conclusions in
+Section~\ref{subsec:numerical-realization}, $\theta_Q^*t_T$ and
+$\theta_Q^*\nu_Q^*t_T$ are the partial identities on these two
+sets for every such axiomatization. Consistency makes the
+sets disjoint. Both are c.e.\ by proof search, and both increase
+under inclusion of theories.
 Let $\operatorname{Pair}(\mathrm{Rec})$ have objects $(X,A,B)$,
 where $X\in\mathsf O$ and $A,B\subseteq J_{\mathrm{rec}}(X)$
 are disjoint computably enumerable subsets.
@@ -341,7 +359,7 @@ Bernardi gives PA-provable equality of partial recursive functions as
 an example of precompleteness \cite[p.~125]{Bernardi}. On numerical
 program indices, \eqref{eq:uniform} expresses this equality as
 PA-provable equivalence of the two program graphs.
-The argument above obtains the inseparability of $D_0,D_1$ from
+Section~\ref{subsec:numerical-incompleteness} obtains the inseparability of $D_0,D_1$ from
 Corollary~\ref{cor:source-conditionals} and uses finite PA-proofs to
 establish $D_0\subseteq \mathrm{Thm}_T^\alpha$ and $D_1\subseteq \mathrm{Ref}_T^\alpha$.
 
@@ -350,8 +368,8 @@ establish $D_0\subseteq \mathrm{Thm}_T^\alpha$ and $D_1\subseteq \mathrm{Ref}_T^
 
 Put $\mathscr C_{\PA}=\Split(S_{\PA})$, with total category
 $\mathcal B_{\PA}$. In $\mathcal B_{\PA}$ take the first-order language
-whose variable object is $\omega$ and whose only nonlogical symbols
-are the propositional atoms specified by $\omega$.
+with equality whose only nonlogical symbols are nullary predicates
+indexed by $\omega$. Its variable object is also $\omega$.
 Let $\Fm^{\pm}$ and $S^{\pm}$ be its formula and sentence objects, and
 let $\nu^{\pm}:S^{\pm}\to S^{\pm}$ be negation. The atomic sentence
 constructor $\theta^{\pm}:\omega\to S^{\pm}$ sends a generalized element
@@ -401,7 +419,8 @@ positive and negative atomic axioms, Proposition~\ref{prop:finite-support-consis
 gives $t_{\pm}\wedge(\nu^{\pm})^*t_{\pm}=0$.
 Corollary~\ref{cor:signed-first-order-incompleteness} now gives essential
 incompleteness. Appendix~\ref{app:reading-lean-proofs} gives the
-arithmetic proof of consistency on derivation codes.
+arithmetic consistency proof for derivations encoded as words in which
+each rule application follows its premises.
 \end{proof}
 
 \begin{corollary}[Arithmetic instance of the extension theorem]
@@ -454,10 +473,11 @@ Appendix~\ref{app:first-order-derivations}. The nullary rule object
 is $(P\times L)+A$, with $L$ the object of logical axiom instances.
 This gives the required initial derivation algebra over $P\times\Fm^{\pm}$.
 
-Let $v_0$ be the variable
-with code $0$. The sentence
-$\forall v_0\,(v_0=v_0)$ is a logical theorem, so its morphism
-$1\to S^{\pm}$ factors through every $u$ under consideration.
+Let $v_0$ be the variable with code $0$. The equality axiom
+\eqref{eq:hilbert-reflexivity} gives $v_0=v_0$. Generalization gives
+the closed sentence $\forall v_0\,(v_0=v_0)$. Its morphism
+$\lambda:1\to S^{\pm}$ therefore factors as $u\lambda_U$ for a point
+$\lambda_U:1\to U$.
 Lemma~\ref{lem:arithmetic-signed-theory} and
 Corollary~\ref{cor:domain-incompleteness} give inseparability of
 $u$ and $(\nu^{\pm})^*u$.
@@ -466,7 +486,7 @@ Theorem~\ref{thm:associated-incompleteness} gives essential incompleteness
 of $1_U\times u$ and rules out a total extension of $\widetilde\delta_u$.
 Lemma~\ref{lem:partial-slice-turing} gives the Turing morphism and the
 equivalence with the restriction idempotent completion. Pullback along
-the point of $U$ recovers each $f$ from $1_U\times f$ up to the
+$\lambda_U$ recovers each $f$ from $1_U\times f$ up to the
 canonical isomorphisms, so the functor from $S_{\PA}$ is faithful.
 \end{proof}
 
