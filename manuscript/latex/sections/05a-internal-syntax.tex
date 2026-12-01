@@ -53,8 +53,7 @@ Write $\Gamma(x,y)$ in the PA-provably equivalent form
 $\exists w\,R(x,y,w)$, with $R$ primitive recursive. Search the
 codes $n=0,1,\ldots$ in increasing order for
 $R(x,\pi_0n,\pi_1n)$, and return $\pi_0n$ at the first $n$ satisfying
-this predicate, where $\pi_0,\pi_1$ are the projections of the fixed
-numerical pairing. Let $a_\Gamma$ be an index of this search.
+this predicate. Let $a_\Gamma$ be an index of this search.
 
 PA proves by induction on the number of tests that a halting run of $a_\Gamma$ returns $\pi_0n$ for the least $n$ satisfying $R(x,\pi_0n,\pi_1n)$. Conversely,
 the least such $n$, if one exists, supplies a finite
@@ -199,9 +198,11 @@ For $\Gamma:A\to C+D$, put
  A_C(a)\equiv\exists x\,\Gamma(a,2x),\qquad
  A_D(a)\equiv\exists y\,\Gamma(a,2y+1).
 \]
-These predicates represent the pullbacks of the two injections along
-$\Gamma$. In each case projection to $a$ is an isomorphism, since
-$\Gamma$ determines the output coordinate uniquely.
+In the two pullbacks of the coproduct injections along $\Gamma$,
+projection to the first coordinate identifies the pullback carriers
+with $A_C$ and $A_D$, respectively, because functionality of $\Gamma$
+and injectivity of the tags determine the second coordinate. The maps
+to $A$ are the inclusions $A_C\hookrightarrow A$ and $A_D\hookrightarrow A$.
 Totality and functionality of $\Gamma$ prove in $T$ that
 \[
  A(a)\longleftrightarrow A_C(a)\lor A_D(a),\qquad
@@ -251,9 +252,10 @@ In particular, there is a restriction equivalence
 \]
 A span $C\xleftarrow{m}E\xrightarrow{g}D$ is sent
 to $gm^{-1}$, where $m^{-1}$ is the partial inverse.
-Conversely, for a partial morphism represented by $e$ let
-$D_e(x)\equiv\exists y\,G_e(x,y)$. The inclusion of $D_e$ into the
-source and the restriction of $e$ to $D_e$ give the two legs of its span.
+Conversely, present the source and target of a partial morphism by
+predicates $C$ and $D$, and let $e$ represent the morphism in these
+coordinates. The span $C\hookleftarrow D_e\to D$ has the inclusion
+as its first leg and the morphism with graph $G_e$ as its second.
 By the pullback calculation in Section~\ref{sec:theory-extensions},
 composition of spans agrees with composition in $\Split(S_T)$.
 
@@ -314,10 +316,12 @@ For a sequence code $a$, use a coded sequence of witnesses:
    \land\forall i<\operatorname{len}(a)\,
                   C_0(a_i,b_i)\bigr).
 \]
-Reading the entries of $b$ shows that the displayed formula implies
-$C(a_i)$ for every $i<\operatorname{len}(a)$. Conversely, if all entries
-satisfy $C$, induction in $\PA$ on the length constructs a sequence of witnesses by
-appending one witness at a time.
+Reading the entries of $b$ gives $C(a_i)$ for every
+$i<\operatorname{len}(a)$. Conversely, suppose all entries of $a$
+satisfy $C$. Induction in $\PA$ on $k\leq\operatorname{len}(a)$ gives
+witnesses for the first $k$ entries. The initial witness list is
+empty, and the successor step appends a witness for $C(a_k)$.
+This induction also covers coded lists of nonstandard length in models of $\PA$.
 The finite disjunction defining $C_L$ is $\Sigma_1$, so the first
 assertion applies to $C_L$. When $m=0$, the disjunction is false, so
 the condition that all entries satisfy $C_L$ is equivalent to
@@ -330,7 +334,9 @@ $\mathsf{Fun}_k$ and $\mathsf{Rel}_k$ to index the $k$-ary function
 and relation symbols, respectively.
 For each of these objects $B$, choose a predicate presentation
 $J_T(C_B)\cong B$ as in Lemma~\ref{lem:syntactic-total-category}.
-In numerical expressions write $B(x)$ for $C_B(x)$.
+In numerical expressions write $B(x)$ for $C_B(x)$. Claims of
+primitive recursiveness refer to these codes. The chosen isomorphisms
+transport the resulting morphisms to the given objects.
 The numerical equality test gives $\epsilon:V\times V\to 1+1$,
 with value $\mathbf t$ on equal codes and $\mathbf f$ on unequal
 codes. The diagonal of $V$
@@ -421,6 +427,8 @@ to the constructors of $K$, with sorts for terms and formulas.
 A word for a term or formula encodes a path from the empty stack
 to the one-entry stack containing its sort. At each entry record the
 constructor and the stack of sorts left after its premises are removed.
+For example, an equality edge requires two term sorts at the top of
+the stack and replaces them by one formula sort.
 Reading the constructor records from the edges recovers the word,
 including every variable and symbol code.
 Both operations are primitive recursive. Induction in $\PA$ on the word
@@ -456,16 +464,20 @@ Prepending any such entry to any such tail gives a list satisfying
 $\operatorname{List}_B$.
 
 Let $\xi:X\to P$ be the carrier of an algebra in $\mathcal B_T/P$.
-Its nil operation is a morphism $P\to X$ over $P$, and its cons operation has source
-$(P\times B)\times_P X$. For an input $(p,w)$ satisfying $P(p)$ and $\operatorname{List}_B(w)$,
-evaluate $w$ from its last entry to its first, starting with the nil
-value in the fiber over $p$. A finite sequence records these values and the
-codes of halting computations of the two algebra operations. Lemma~\ref{lem:st-finite-sigma1} combines the finitely many carrier and
-computation conditions into a $\Sigma_1$ condition on the evaluation sequence.
-Existential quantification over its code gives a $\Sigma_1$ evaluation
-relation. Induction in $T$ on length proves
-its totality, functionality, and preservation of the projection to
-$P$. Lemma~\ref{lem:syntactic-functional-search} makes it a morphism.
+Its nil operation is a morphism $P\to X$ over $P$, and its cons
+operation has source $(P\times B)\times_P X$. In predicate presentations
+of $P$ and $X$, fix $p,w$ satisfying $P(p)$ and $\operatorname{List}_B(w)$,
+and put $n=\operatorname{len}(w)$. An evaluation records values
+$u_0,\ldots,u_n$. The nil operation sends $p$ to $u_0$, and for
+$i<n$ the cons operation sends $((p,w_{n-1-i}),u_i)$ to $u_{i+1}$.
+Lemma~\ref{lem:st-finite-sigma1} combines the carrier and computation
+witnesses for these steps into a single code. Existential quantification
+over the evaluation and this code gives a $\Sigma_1$ graph with output
+$u_n$. Since the operations are total on their sources and lie over $P$,
+induction in $T$ on $i\leq n$ constructs the evaluation through $u_i$
+and proves that $u_i$ is unique and satisfies $\xi(u_i)=p$.
+Thus the graph defines a morphism over $P$
+by Lemma~\ref{lem:syntactic-functional-search}.
 The nil and cons equations follow by splitting the evaluation sequence,
 and induction in $T$ on length proves uniqueness of any morphism
 satisfying these equations.
@@ -499,7 +511,7 @@ Membership returns true if some entry equals the variable and false if
 every entry differs from it. Deletion removes every occurrence.
 Induction in $\mathrm{PA}$ on sequence length proves their nil and
 cons equations and the two membership identities displayed in
-Appendix~\ref{app:syntax-theories}.
+Appendix~\ref{app:first-order-syntax}.
 By Proposition~\ref{prop:st-list-initiality}, these equations determine
 the three list operations.
 
@@ -557,9 +569,10 @@ computed value in $1+\Fm$ for its body. The algorithm returns
 \]
 Here $x\notin\FV(\varphi)$ means that the numerical list
 contains no entry equal to $x$, and the other occurrence assertions have the
-same meaning. The first branch uses the original body, even if
-the value computed for that body lies in the first summand. These branches give
-the quantified-constructor equation in Appendix~\ref{app:syntax-theories}.
+same meaning. When $y=x$, the quantifier binds every free occurrence
+of $x$ in its body. The first branch therefore succeeds with the original
+quantified formula even if substitution in its body failed.
+These branches give equation~\eqref{eq:quantifier-fold}.
 
 The traversal is primitive recursive: it runs through the finite
 node sequence, retaining finite lists of original subtrees and
@@ -570,7 +583,7 @@ output in the second summand has the form $\ok_{\Fm}(\psi)$ with
 $\operatorname{Fm}(\psi)$.
 The same induction proves that the first component is the original
 subtree and verifies all the constructor equations of the
-$K_E$-algebra used in Appendix~\ref{app:syntax-theories}.
+$K_E$-algebra of Appendix~\ref{app:substitution}.
 Uniqueness in Proposition~\ref{prop:st-syntax-initiality} identifies
 the morphisms computed by the traversal with $a_T$ and $b_F$.
 
@@ -598,9 +611,6 @@ For $(\forall y\,\varphi,x,t)$ satisfying $D$, the free-for condition is
         \text{ or }y\notin\operatorname{FV}(t))\ \land\
    \operatorname{Adm}(\varphi,x,t)\bigr).
 \]
-The resulting formula is $\forall y\,\varphi$ on the first branch and
-$\forall y\,(\varphi[x:=t])$ on the second.
-
 Restricting $a_T$ and $b_F$ as in Appendix~\ref{app:substitution}
 gives the identity- and absent-variable substitution equations.
 \end{proof}
@@ -640,26 +650,34 @@ $j_n:R'_n\xrightarrow{\cong}R_n$ with carriers $F'(z)$ and $C_n(r)$
 gives the inference endofunctor $H'$ over $F'$.
 Write $\operatorname{tuple}_n$ for right-associated pairing, with
 empty tuple $0$ and $\operatorname{tuple}_1(z)=z$.
-The recoding $\rho_n$ projects the entries of the left-associated
-power $(F')^n$ and pairs them to the right in order. Its inverse
-pairs them to the left. For fixed $n$ both are primitive recursive
-and $\PA$ proves their inverse equations by the pairing identities. For $n=0,1$ both are
-identities. Take indices $u_n,v_n$ for $\rho_n(i^{-1})^np_nj_n$
+Let $Q_n$ be the predicate object of codes
+$\operatorname{tuple}_n(z_1,\ldots,z_n)$ with $F'(z_j)$ for every $j$.
+Thus $Q_0$ is the terminal predicate $z=0$, and $Q_1=F'$.
+The isomorphism $\rho_n:(F')^n\to Q_n$ projects the entries of the
+left-associated power and pairs them to the right in order. Its
+inverse pairs them to the left. For fixed $n$ the numerical recodings
+are primitive recursive, and $\PA$ proves their inverse equations
+on the indicated carriers. For $n=0,1$ both are identities.
+Take indices $u_n,v_n$ for $\rho_n(i^{-1})^np_nj_n$
 and $i^{-1}q_nj_n$, respectively.
 
-Let $r$ be a code satisfying $C_n(r)$ for an instance of a rule
-with $n$ premises. Let $d_1,\ldots,d_n$ code derivations of those
-premises in order. The code
-for the derivation obtained by applying this rule is
-$\operatorname{node}_n(r,d_1,\ldots,d_n)=
-1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)\rangle\rangle$.
-The pairing projections recover $r$ and the codes $d_j$ of the premise
-derivations. Each
-$d_j$ is smaller than the displayed code. Primitive recursion therefore
-lists the rule applications by processing the premise derivations in
-order and then recording the final rule application.
-Let $P(d)$ assert that $d$ is a tree code and that there exists a
-sequence assigning one conclusion code to each node in this traversal.
+For $0\leq n\leq N$, define the code of a node with rule label $r$
+and ordered children $d_1,\ldots,d_n$ by
+\[
+ \operatorname{node}_n(r,d_1,\ldots,d_n)=
+ 1+\langle n,\langle r,\operatorname{tuple}_n(d_1,\ldots,d_n)\rangle\rangle .
+\]
+The code $0$ is invalid. For $d>0$, decode
+$d-1=\langle n,\langle r,t\rangle\rangle$ and require $n\leq N$.
+At arity zero require $t=0$. At positive arity decode
+$t=\operatorname{tuple}_n(d_1,\ldots,d_n)$ and require each $d_j$
+to be a tree code. Since $\langle a,b\rangle\geq\max(a,b)$, each
+$d_j$ is smaller than $d$. Recursion on $d$ therefore gives a
+primitive-recursive shape test and a traversal that visits the children
+in order before recording their parent.
+
+Let $P(d)$ assert that $d$ passes this test and that a sequence assigns
+one conclusion code to each node in the traversal.
 At a node for the rule instance $(n,r)$, let $z$ be its assigned code and
 let $z_1,\ldots,z_n$ be the codes assigned to its premise derivations
 in order. Require
@@ -685,7 +703,7 @@ Since $v_n$ represents $i^{-1}q_nj_n:R'_n\to F'$, $T$ proves
 that this conclusion satisfies $F'(z)$. Thus $e_c$ represents
 a total conclusion morphism $c:(\omega,[P]_T)\to F'$.
 
-The constructor equations for the node list give, in $T$,
+For each $0\leq n\leq N$, $T$ proves
 \begin{align}
  &P\bigl(\operatorname{node}_n(r,d_1,\ldots,d_n)\bigr)
                                                         \label{eq:syntactic-derivation-domain}\\
@@ -696,6 +714,13 @@ The constructor equations for the node list give, in $T$,
        \land\bigwedge_{j=1}^{n}C(d_j,z_j)\right).
  \notag
 \end{align}
+For the forward implication, restrict the witnesses to each child's
+traversal and read its conclusion. Conversely, choose witness sequences
+for the children. Functionality of the conclusion graph identifies their
+root conclusions with $z_1,\ldots,z_n$. Since $T$ proves $v_n$ total
+on $C_n$, there is a conclusion for the parent. Concatenate the child
+sequences in order and append that conclusion and the witnesses for the
+three conditions at the parent. For $n=0$ this gives a one-node tree.
 Since $u_n$ returns the right-associated code of the ordered premises,
 the right-hand side presents the $n$th summand of $H'(P,c)$.
 Thus $\operatorname{node}_n$ gives its constructor.
@@ -703,33 +728,41 @@ Thus $\operatorname{node}_n$ gives its constructor.
 Apply the \hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
 using Proposition~\ref{prop:st-list-initiality}. Given $d$ satisfying
 $P(d)$, process each node after its premise derivations, in premise order.
-At a node for $(n,r)$, compute the premise tuple and the conclusion
-using $u_n$ and $v_n$ on $r$. By~\eqref{eq:syntactic-derivation-domain},
-the last $n$ entries on the stack of conclusions are the entries of
-the premise tuple in order. Remove them, record the edge in the $n$th
-summand with rule code $r$ and the remaining stack, and append the
-conclusion. In the reverse direction, read the edges of
-a path from the empty stack to a singleton, and at each edge of arity
-$n$ replace the last $n$ tree codes by $\operatorname{node}_n$ on
-those codes and the rule code $r$ of that edge. The edge source supplies the required
-premise equalities, and the final stack contains one tree.
+At a node for $(n,r)$, let $f_1,\ldots,f_n$ be the ordered premises
+computed by $u_n$ and let $z$ be the conclusion computed by $v_n$.
+If $s$ is the stack before the children are processed, induction on
+the tree and~\eqref{eq:syntactic-derivation-domain} give the stack
+$s[f_1,\ldots,f_n]$ after all the children. Record the edge
+$(r,s):s[f_1,\ldots,f_n]\to s[z]$ and continue with stack $s[z]$.
+Thus the traversal starting at the empty stack ends at the singleton
+containing the root conclusion.
+
+Conversely, read a path from the empty stack to a singleton, keeping a
+stack of tree codes. At each edge $(r,s)$ of arity $n$, replace the
+last $n$ trees by the node with label $r$ and those children in order.
+Induction on the path prefix shows that the conclusions of the trees
+on the stack form the target of the prefix. Indeed, the source of the
+next edge prescribes the ordered child conclusions, and
+\eqref{eq:syntactic-derivation-domain} gives a tree with the required
+parent conclusion. The final stack therefore contains one tree.
 
 By Lemma~\ref{lem:st-finite-sigma1}, existential quantification over
 the finite sequence of computation witnesses gives a $\Sigma_1$ graph
-for each procedure. For each $n$, $T$ proves that $u_n$ and $v_n$
-are total on $C_n$. Induction
-in $T$ on the number of entries processed proves totality on trees
-satisfying $P$ and on paths from the empty stack to a singleton,
-respectively. After each step the conclusions of the trees on the
-stack, in order, form the target list of the corresponding path prefix.
-The arity $n$, the rule code $r$, and the ordered subtrees
-determine the tree. Starting with the empty stack, the sequence of
-pairs $(n,r)$ determines every edge of the path. Thus the same
-induction proves both inverse equations. The conclusion of the single tree on the final tree stack is
-the sole entry on the final stack of conclusions. Applying a rule to $n$ premise derivations composes their paths in
-premise order, each prefixed by the preceding conclusions, and appends
-the rule edge. Thus the two procedures give an algebra
-isomorphism over $F'$. In particular, for any algebra $\alpha$ of $H'$,
+for each procedure. Since $T$ proves $u_n$ and $v_n$ total on $C_n$,
+the two inductions prove totality in $T$.
+Let $w$ be any stack of trees with list of conclusions $s$. Read the
+path produced by $d$ from $s$, with initial tree stack $w$. Induction
+on $d$ reconstructs its children in order and then their parent,
+leaving the tree stack $w[d]$.
+In the other direction, after each edge the traversals of the trees
+on the stack, concatenated in order, record precisely the pairs $(n,r)$
+read so far. Each step joins the traversals of the last $n$ trees
+and appends $(n,r)$. Starting at the empty stack, these pairs determine
+each successive edge, including its preceding stack $s$. Thus the final
+tree reproduces the original path. Applying a rule composes the child
+paths in premise order, each prefixed by the preceding conclusions,
+and appends the rule edge. The two procedures therefore give an
+algebra isomorphism over $F'$. In particular, for any algebra $\alpha$ of $H'$,
 with components $\alpha_n$, the unique algebra morphism $h$ from the initial
 algebra to $\alpha$ satisfies
 \begin{equation}
@@ -744,9 +777,9 @@ conclusion morphism $ic$.
 
 \begin{theorem}\label{thm:syntactic-generated-theory}
 Let $T$ be a consistent extension of $\PA$ and put
-$\mathcal B_T=\Tot(\Split(S_T))$. Fix a nonnegative integer $d$
-and variable and signature objects $V,\mathsf{Fun}_k,\mathsf{Rel}_k$ of
-$\mathcal B_T$ for $0\leq k\leq d$.
+$\mathcal B_T=\Tot(\Split(S_T))$. Fix a nonnegative integer $d$, a
+variable object $V$ of $\mathcal B_T$, and, for each $0\leq k\leq d$,
+signature objects $\mathsf{Fun}_k,\mathsf{Rel}_k$ of $\mathcal B_T$.
 The syntax, lists, and substitution of
 Sections~\ref{sec:st-parameterized-syntax} and~\ref{sec:st-substitution-realization} realize
 the first-order structure of Appendix~\ref{app:syntax-theories}
@@ -755,8 +788,8 @@ of its sentence object, the inference endofunctor $H_A$ has an
 initial algebra with conclusion morphism $c_A:D_A\to\Fm$.
 Its image is the least subobject of $\Fm$ containing the logical
 and nonlogical axioms and closed under generalization and modus
-ponens. Its pullback along the sentence inclusion $j:S\hookrightarrow\Fm$
-is the least sentence theory containing $A$.
+ponens. The inverse image of this subobject along the sentence inclusion
+$j:S\hookrightarrow\Fm$ is the least sentence theory containing $A$.
 
 Let $\operatorname{Sent}(z)$ assert that $z$ is a formula code with
 empty free-variable list. In Lemma~\ref{lem:syntactic-derivation-initiality}, take $F' = F = \Fm$
@@ -792,9 +825,12 @@ $p_n:R_n\to F^n$ and $q_n:R_n\to F$ are
  \text{modus ponens} & 2 & F^2 & \langle\pi_1,{\Rightarrow}\rangle & \pi_2
 \end{array}
 \]
-Lemma~\ref{lem:syntactic-derivation-initiality} applies with $N=2$.
-Theorem~\ref{thm:first-order-theory} and the sentence-theory
-construction following it give the two leastness assertions.
+Lemma~\ref{lem:syntactic-derivation-initiality} applies with $N=2$
+for every axiom subobject of $S$. Theorem~\ref{thm:first-order-theory}
+identifies the least closed formula subobject as $\im(c_A)$ and gives
+$\im(c_{A,S})=j^*\im(c_A)$, where $c_{A,S}$ is the pullback of $c_A$
+along $j$. By Theorem~\ref{thm:first-order-reflection}, this image
+in $S$ is the least sentence theory containing $A$.
 
 The morphism $[e_A]_T:\omega\rightharpoonup\omega$
 has restriction $[\mathrm{Prf}_A]_T$ and range $[\operatorname{Der}_A]_T$.

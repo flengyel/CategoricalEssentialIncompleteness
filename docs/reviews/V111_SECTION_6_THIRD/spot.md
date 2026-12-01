@@ -1,0 +1,3 @@
+The single existential witness is a sequence code $b$ of the same length as $a$. Writing $C(x)\equiv\exists v\,C_0(x,v)$ with $C_0$ primitive recursive, its entry $b_i$ witnesses $C_0(a_i,b_i)$ for each $i<\operatorname{len}(a)$. For empty $a$, take $b=0$. PA proves existence by induction on the prefix length, appending one witness at each step. The proof therefore applies inside every model of PA, including at nonstandard lengths. In the special case $m=0$, only the empty input satisfies the condition.
+
+Source: `manuscript/latex/sections/05a-internal-syntax.tex`, lines 285–294 and 296–325 (Lemma 6.4, `lem:st-finite-sigma1`), revision `d1546b81f5bcd2da40c27c71ae3f765e3481933c`.

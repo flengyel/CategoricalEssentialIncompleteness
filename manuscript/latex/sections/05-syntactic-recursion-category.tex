@@ -5,9 +5,11 @@ Its nonlogical symbols are the constants $0,1$, the binary operations
 $+,\cdot$, and the binary relation $<$. Equality is logical. The numeral for $n\in\N$ is the closed term
 given by $\underline 0=0$ and $\underline{n+1}=(\underline n+1)$.
 
-In the syntactic recursion category $S_T$ of Montagna and
-Di Paola--Montagna~\cite{Montagna,DPM}, we use formal product and
-coproduct objects. Let $\mathsf O$ be the set of terms generated
+Montagna defines the syntactic recursion category for $\PA$~\cite[p.~105]{Montagna}.
+For each consistent extension $T$ of $\PA$, Di Paola and Montagna
+define $S_T$ by uniform provable equality in $T$~\cite[p.~646]{DPM}.
+We present its objects by formal product and coproduct expressions.
+Let $\mathsf O$ be the set of terms generated
 by the constant $\omega$ and the binary operations $\times$ and $+$,
 with syntactic equality. In the category of sets, assign a set $|X|$
 to each expression $X\in\mathsf O$ by
@@ -17,9 +19,10 @@ to each expression $X\in\mathsf O$ by
  |X+Y|=|X|\amalg|Y|,
 \]
 where $A\amalg B=(A\times\{0\})\cup(B\times\{1\})$.
-Use the primitive-recursive pairing
-$\langle a,b\rangle=2^a(2b+1)-1$ for products and the even and
-odd codings for coproducts. Define the bijections
+For products use the primitive-recursive pairing
+$\langle a,b\rangle=2^a(2b+1)-1$ with inverse
+$n\mapsto(\pi_0 n,\pi_1 n)$. For coproducts use even and odd codes.
+Define the bijections
 $\gamma_X:|X|\to\N$ by recursion on $X$:
 \[
  \begin{aligned}
@@ -35,18 +38,17 @@ The numerical pairing, its two projections, and division with
 remainder by $2$ are primitive recursive. PA proves their defining
 and inverse equations.
 
-Montagna uses Kleene's computation predicate and its output
-function~\cite[p.~115, Note~1]{Montagna}. For the coding used here,
-let $E(e,x,h)$ be the primitive-recursive function that is $0$ if
-program $e$ on input $x$ has not halted by stage $h$, and $y+1$ if
-it has halted with output $y$ by that stage.
-Write $\operatorname{pair}(a,x)$ for the numerical pairing used by
-the computation predicate, with
-primitive-recursive projections whose inverse equations are provable
-in $\PA$. For a computation that halts, let $h$ be the least stage with
-$E(e,x,h)\ne0$ and $y$ its output. Encode this pair by
-$t=\operatorname{pair}(h,y)$. The projections are
-$\mathsf{st}(t)=h$ and $\mathsf{out}(t)=y$. Thus
+Use Kleene's computation predicate $K(e,x,q)$ and output function
+$U(q)$ as in Montagna~\cite[p.~115, Note~1]{Montagna}. The predicate
+says that $q$ codes a halting computation of program $e$ on input
+$x$, and $U(q)$ reads its output.
+At stage $h$ test the codes $q\le h$. Define $E(e,x,h)$ to be $0$
+if no code passes the test and $U(q)+1$ for the least passing code
+otherwise. This bounded search is primitive recursive.
+Write $\operatorname{pair}$ for the pairing of the program numbering.
+Its primitive-recursive projections $\mathsf{st},\mathsf{out}$ satisfy
+the inverse equations in $\PA$. The trace predicate records the first
+successful stage and its output by the formula
 \[
  \mathsf{Tr}(e,x,t)\quad\Longleftrightarrow\quad
  E(e,x,\mathsf{st}(t))=\mathsf{out}(t)+1
@@ -58,8 +60,15 @@ The graph of evaluation is
  \exists t\,\bigl(\mathsf{Tr}(e,x,t)\land\mathsf{out}(t)=y\bigr),
  \qquad G_e(x,y)=G(\underline e,x,y).
 \]
-Primitive-recursive symbols abbreviate their defining formulas in
-PA as in \cite[p.~644]{DPM}. The graph $G$ is PA-provably equivalent to a $\Sigma_1$ formula.
+Here and below primitive-recursive symbols abbreviate their defining
+formulas in $\PA$~\cite[p.~644]{DPM}. In $\PA$ the first successful
+stage is the least $q$ satisfying $K(e,x,q)$. Determinism gives the
+same output for all halting computations on the given program and input,
+by induction on the computation steps in $\PA$. Thus $\PA$ proves
+\[
+ G(e,x,y)\longleftrightarrow\exists q\,\bigl(K(e,x,q)\land U(q)=y\bigr).
+\]
+In particular, $G$ has a $\Sigma_1$ definition.
 For $X,Y\in\mathsf O$, let $\mathcal I(X,Y)=\N$.
 An index $e\in\mathcal I(X,Y)$ is interpreted using
 $\gamma_X$ for inputs and $\gamma_Y$ for outputs.
@@ -93,14 +102,14 @@ $k_e\in\N$ for which PA proves
 In particular, PA proves $\forall a\exists!p\,G_{k_e}(a,p)$.
 \end{lemma}
 \begin{proof}
-Use the universal interpreter and formalized parameterization
-\cite[p.~108; p.~115, Note~1]{Montagna}. For the program pairing,
-the parameter function $s_0$ satisfies
+The universal interpreter and the formalized parameter theorem for
+Kleene's numbering~\cite[p.~108]{Montagna} now apply to $G$.
+For the program pairing the primitive-recursive parameter function $s_0$ satisfies
 $G(s_0(d,a),x,y)\leftrightarrow G(d,\operatorname{pair}(a,x),y)$ in $\PA$.
 On input $\langle e,x\rangle$, let $u$ decode $e,x$ and apply the
 interpreter to $\operatorname{pair}(e,x)$. Choose a program $v$ that, on input
 $\operatorname{pair}(e,\operatorname{pair}(a,x))$, computes $\langle a,x\rangle$ and runs $e$ on that input.
-The inverse equations for the two pairings give in $\PA$
+The interpreter equation and the inverse equations for the two pairings give in $\PA$
 \[
  G_v(\operatorname{pair}(e,\operatorname{pair}(a,x)),y)\longleftrightarrow G(e,\langle a,x\rangle,y).
 \]
@@ -115,14 +124,11 @@ of pairs $(t,t')$ for which
 \]
 At the first such pair it returns $\mathsf{out}(t')$. Put
 $\operatorname{comp}(f,e)=\operatorname{s}(c,\langle f,e\rangle)$,
-which is primitive recursive. PA proves that the code of any
-witnessing pair bounds the search, and that a successful search
+which is primitive recursive. In $\PA$, the code of any witnessing
+pair bounds the least successful code. Conversely, a successful test
 supplies witnesses to both graphs, with intermediate value
-$\mathsf{out}(t)$. If $\mathsf{Tr}(e,x,t)$ and
-$\mathsf{Tr}(e,x,t')$, then $\mathsf{st}(t)$ and $\mathsf{st}(t')$
-are both the least $h$ with $E(e,x,h)\ne0$. The two outputs are
-therefore equal. Thus $\PA$ proves functionality of
-$G$, and all witnessing pairs give the same output, proving~\eqref{eq:composition}.
+$\mathsf{out}(t)$. By determinism $G$ is provably functional, so all
+successful tests give the same final output. This proves~\eqref{eq:composition}.
 For $k_e$, use an index for the primitive-recursive function
 $a\mapsto\operatorname{s}(e,a)$, whose defining equation and
 totality are provable in PA.
@@ -152,10 +158,10 @@ in~\eqref{eq:composition}.
 
 Montagna's objects are the sets generated from $\N$ by
 Cartesian products and the displayed disjoint unions
-\cite[p.~105]{Montagna}. Let $S_T^{\mathrm{set}}$ denote that
-presentation of $S_T$, using the computation
-formulas and the induced numerical codings fixed above
-\cite[p.~646]{DPM}. In this presentation use von Neumann natural numbers and Kuratowski ordered pairs. Each $|X|$ is infinite, by
+\cite[p.~105]{Montagna}. Write $S_T^{\mathrm{set}}$ for the
+corresponding set presentation~\cite[p.~646]{DPM}, with the program
+numbering and object codings fixed above. Use von Neumann natural
+numbers and Kuratowski ordered pairs. Each $|X|$ is infinite, by
 the bijection $\gamma_X$. The element $0=\varnothing$ belongs to
 $\N$ and is no ordered pair, so $\N$ is neither a product nor a
 tagged union of these sets. The set of second coordinates is $B$ for $A\times B$ and
@@ -172,9 +178,9 @@ given by the displayed recursion. There is a functor
 \]
 Every object of $S_T^{\mathrm{set}}$ is $|X|$ for a term
 $X\in\mathsf O$, and the map on each hom-set is a bijection
-because both presentations use \eqref{eq:uniform} with the same
-numerical codings. Thus $\Pi_T$ is an equivalence. For $T=\PA$,
-the target is the set presentation of $S_{\PA}$, which Montagna denotes by $S$, with these choices of computation formulas and codings.
+because both presentations use \eqref{eq:uniform} for the same indices.
+Thus $\Pi_T$ is an isomorphism of categories. Montagna denotes the set
+presentation for $T=\PA$ by $S$~\cite[p.~105]{Montagna}.
 
 In Montagna's $S'$ and Di Paola and Montagna's $S'_T$, the pointwise relation identifies
 $e,f\in\mathcal I(X,Y)$ when, for every standard input code $n$,
@@ -200,23 +206,37 @@ A program with index $j_C$ searches for a witness to $C(x)$
 and returns $x$ upon finding one
 \cite[p.~109, equation~$(*)$]{Montagna}. Write
 $[C]_T=[j_C]_T:X\rightharpoonup X$.
-For two such formulas,
+For $f=[e]_T:X\rightharpoonup Y$, put
+\[
+ D_e(x)\equiv\exists y\,G_e(x,y),\qquad
+ R_e(y)\equiv\exists x\,G_e(x,y),\qquad \bar f=[D_e]_T.
+\]
+Uniformly equivalent graphs have provably equivalent predicates $D_e$
+and $R_e$. By \eqref{eq:composition}, $f\bar f=f$, and partial
+identities on the same object satisfy $[C]_T[D]_T=[C\land D]_T$.
+Hence $\bar f\bar g=\bar g\bar f$ for $g=[p]_T:X\rightharpoonup Z$.
+The graph of $g\bar f$ is $D_e(x)\land G_p(x,z)$, so
+$\overline{g\bar f}=[D_e\land D_p]_T=\bar g\bar f$.
+For $h=[q]_T:Y\rightharpoonup Z$, functionality of $G_e$ gives in $T$
+\[
+ G_e(x,y)\ \longrightarrow\
+ \bigl(D_{\operatorname{comp}(q,e)}(x)\longleftrightarrow D_q(y)\bigr).
+\]
+Thus $\bar h f$ and $f\overline{hf}$ both have graph
+$G_e(x,y)\land D_q(y)$. This verifies the four restriction identities.
+Every restriction idempotent is a partial identity of the form $[C]_T$,
+and each such partial identity is its own restriction. Consequently
 \begin{equation}\label{eq:domain-order}
  [C]_T\le[D]_T
  \quad\Longleftrightarrow\quad
  T\vdash\forall x\,(C(x)\longrightarrow D(x)).
 \end{equation}
-Conjunction and disjunction give meets and joins of restriction
-idempotents. For $[e]_T:X\rightharpoonup Y$, its restriction
-$\overline{[e]_T}$ and range $\ran([e]_T)$ are represented respectively by
-\[
- \exists y\,G_e(x,y),\qquad
- R_e(y):=\exists x\,G_e(x,y).
-\]
+Conjunction and disjunction therefore give their meets and joins.
 For a restriction idempotent $[C]_T:Y\rightharpoonup Y$, the
 equation $[C]_T[e]_T=[e]_T$ holds if and only if
 $T$ proves $G_e(x,y)\to C(y)$ universally, equivalently when
-$T$ proves $R_e(y)\to C(y)$ universally.
+$T$ proves $R_e(y)\to C(y)$ universally. By \eqref{eq:domain-order},
+$[R_e]_T$ is the least such idempotent.
 Write $g_1=[p]_T,g_2=[q]_T:Y\rightharpoonup Z$. If $g_1[e]_T=g_2[e]_T$, the
 composition equation and PA-provable functionality of $G_e$ give
 \[
@@ -226,8 +246,8 @@ composition equation and PA-provable functionality of $G_e$ give
 \]
 A witness $x$ to $R_e(y)$ can be used in the equality of
 the composite graphs, and functionality of $G_e$ identifies the intermediate output with $y$. Hence $g_1[R_e]_T=g_2[R_e]_T$ in $S_T$.
-The search program $j_{R_e}$ depends only on $e$, so its class
-represents the range over every extension of $T$.
+The same search program $j_{R_e}$ represents the range over every
+extension of $T$.
 
 For $[e]_T:W\rightharpoonup X$ and $[f]_T:W\rightharpoonup Y$,
 a program $h$ runs both computations and pairs their outputs.
@@ -241,9 +261,13 @@ Their graphs satisfy the following equivalences in $\PA$:
  G_k(2y+1,z)&\longleftrightarrow G_q(y,z).
  \end{aligned}
 \]
-Together with the numerical projections and tagged injections,
-these give the restriction pairing $[h]_T:W\rightharpoonup X\times Y$
-and the copairing $[k]_T:X+Y\rightharpoonup Z$.
+The two numerical projections are total. Composing $[h]_T$ with them
+gives $[e]_T[D_f]_T$ and $[f]_T[D_e]_T$, respectively.
+Either projection detects the domain of definition $D_e\land D_f$,
+and the two outputs determine the pair. Thus the equations characterize
+$[h]_T$ as the restriction pairing. Every input is uniquely
+even or odd in $\PA$, so the equations on the two tagged injections
+determine the copairing $[k]_T$ uniquely.
 Put $\tau_T=[u]_T:\omega\times\omega\rightharpoonup\omega$.
 For $f=[e]_T:X\times\omega\rightharpoonup\omega$, put
 $r=[k_e]_T:X\to\omega$. Lemma~\ref{lem:arithmetized-evaluation}

@@ -1,0 +1,29 @@
+{
+  "baseline": "d1546b81f5bcd2da40c27c71ae3f765e3481933c",
+  "pages": 114,
+  "section_6_tex_sha256": {
+    "05-syntactic-recursion-category.tex": "5515458435fefb85e034ac1d96a4dd2fda2dd1626cb3f06a105a68b4f6de6738",
+    "05a-internal-syntax.tex": "959a2451df6abc15d832e42d41f117b47245cf8f3a9c5bc2f6d9593836a91c5f"
+  },
+  "section_6_start": 31,
+  "section_7_start": 44,
+  "section_6_results": {
+    "6.1": 32,
+    "6.2": 35,
+    "6.3": 35,
+    "6.4": 38,
+    "6.5": 39,
+    "6.6": 40,
+    "6.7": 40,
+    "6.8": 42,
+    "6.9": 43
+  },
+  "retained_labels": 174,
+  "retained_numbered_destinations": 200,
+  "cited_bibliography_entries": 47,
+  "internal_links": 848,
+  "pdf": "af5cfc381b1cf4d48f5cc5434e1785c92dfb8c341444bbf86fc7ba93d881005e",
+  "archive": "7b48a370daec139cddea5d012ee079754c4936174ce914cac1412291c74391e3",
+  "clean_pdf_rebuilt_from_archive": true,
+  "archive_entries_verified": 27
+}

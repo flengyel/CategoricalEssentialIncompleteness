@@ -1,0 +1,20 @@
+{
+  "base": "d1546b81f5bcd2da40c27c71ae3f765e3481933c",
+  "method": "Uniform draw with secrets.choice after the six independent initial reports had been filed",
+  "questions": [
+    "1. Which two pairings does Lemma 6.1 compare, and how does its specialization equation encode the input pair?",
+    "2. For a monomorphism in Lemma 6.3, how does monicity give injectivity over the image predicate?",
+    "3. Which witness allows a bounded family of positive membership assertions to have a single existential code in Lemma 6.4?",
+    "4. What does substitution return at a quantifier binding the variable being replaced, even if substitution in its body fails?",
+    "5. In Lemma 6.8, how are the premise tuples of a nullary rule and a unary rule encoded?"
+  ],
+  "selected": "3. Which witness allows a bounded family of positive membership assertions to have a single existential code in Lemma 6.4?",
+  "initial_report_sha256": {
+    "arithmetic.md": "2adf2043aab2eb87eca321456228e2d69cc13d54635c72df729cdbab10a54a4c",
+    "predicates.md": "9eb942f52437d8cf0eebbb07af176dee4ec819b79648c8e9bcd86aa8655ae154",
+    "syntax.md": "e16a3bcb4ec90671b41687024ade3cb74ded9622d6133bca7ea81d9ced580299",
+    "trees.md": "5da36a307cb73ec35eed94eee4a9cdc74fca9cf2fd0863a0cf46f28fdc82ad43",
+    "critical.md": "4e93c6c6112efcd4abb6d441a261cc34ec5a3952452ad591cdd1245c95ba6128",
+    "writing.md": "0d07bfa618eea4e35831a56714519b252fe164a5984970c9f21eebdd0d76bfe1"
+  }
+}

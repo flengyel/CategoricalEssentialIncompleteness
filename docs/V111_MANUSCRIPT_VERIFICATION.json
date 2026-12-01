@@ -46,8 +46,8 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "c29536ee1af550af920fe2c271f8e601ca4f21024a4363b5531ebbd685417614",
-      "MANUSCRIPT_CURRENT.json": "326e52f6eceef6753ecaaa62021fa8d1282900abaef9508331092b3884228ab4",
+      "FORMALIZATION_STATUS_V111.md": "618386b49940ab9b9829a9b08b29eab234077e91116b2e531f5a9fa6f1cf673e",
+      "MANUSCRIPT_CURRENT.json": "4ad8d26ae23853a09937f6b367d5fcddbc134b7eb91bf214f060b6e8bb66f74d",
       "manuscript/latex/abstract.tex": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "ce8515a5532b3b119571738313bfe97f400d55ca0d1a19ee486fd4d29ff00592",
       "manuscript/latex/appendices/b-three-point-cosheaves.tex": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
@@ -55,7 +55,7 @@
       "manuscript/latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
       "manuscript/latex/appendices/e-reading-lean-proofs.tex": "162a7e4f48d23aa9ca9acec2992aea658051aab7b66a470ce0b7f5954e27edb5",
       "manuscript/latex/bibliography.tex": "e2b73a34fb2c148437f30a2433d8574e607561684aeb2ca4aa08456bf10ffe07",
-      "manuscript/latex/main.pdf": "7adbb289352d1b5727e4c065b0090fc514dea22aa25051f3c4e5872a1b39cc50",
+      "manuscript/latex/main.pdf": "af5cfc381b1cf4d48f5cc5434e1785c92dfb8c341444bbf86fc7ba93d881005e",
       "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
       "manuscript/latex/preamble.tex": "d015b34e47dd0f664b075e4cd8605afc1a1d48189818b87bc3f847f60fdbfbdc",
       "manuscript/latex/preface.tex": "3e6c5a4a08d149c200a145a2ae8ed4f9c2a74deb6ccec5739493e9ae8f8d2129",
@@ -66,8 +66,8 @@
       "manuscript/latex/sections/03b-internal-adjunctions.tex": "64e13ed6345968712a461f3f516cbf3044bd3851ca54e5902f5bd429d947cbbc",
       "manuscript/latex/sections/04-miller-sequences.tex": "670d18665e1eac9b2925f7e6f26ed49df5371e8e0b183034289298ecae504a2b",
       "manuscript/latex/sections/04-theory-extensions.tex": "2e2cc763e051f89dcd9071626aa50fb884ad8712957b48f97ae03f4f1774f5d8",
-      "manuscript/latex/sections/05-syntactic-recursion-category.tex": "3fbd0e1d61fab78feb967628e41a2a40f2c2ea1df5947cd9d35b67c6e9ffbb0e",
-      "manuscript/latex/sections/05a-internal-syntax.tex": "b1dc30fa63af93aa45085cc4f664cceffdbcbe499fb7f7f7c754c3e1877f18e9",
+      "manuscript/latex/sections/05-syntactic-recursion-category.tex": "5515458435fefb85e034ac1d96a4dd2fda2dd1626cb3f06a105a68b4f6de6738",
+      "manuscript/latex/sections/05a-internal-syntax.tex": "959a2451df6abc15d832e42d41f117b47245cf8f3a9c5bc2f6d9593836a91c5f",
       "manuscript/latex/sections/06-interpretation-in-models.tex": "ab67b9d7814fa0eb4b5099822532fc60148fbbe11e3e02f79cba09e9e2bffaaa",
       "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex": "fbf02b78198ffbbba3bc2419a0a46ea2fe9f951d1f7f10388d98fbc50b86550d",
       "manuscript/latex/sections/08a-uniform-theories.tex": "06d33e08575a6b90bd99bb8c454c45d5ed8eb2859c9b10530706437b4d5f8f4e",
@@ -75,8 +75,8 @@
       "manuscript/latex/sections/08c-numerical-realization.tex": "fc7b1b1d0cdc1786035f9d7179d54c6cf6baf6eee053394f8604b53a23627b70",
       "manuscript/latex/sections/08d-numerical-incompleteness.tex": "ae36d3ac8ea9fe430b4a7ff86e5031cff2aa6e92553cf41fb681e755a2bb1465",
       "manuscript/latex/sections/09-three-point-space.tex": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe",
-      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "7adbb289352d1b5727e4c065b0090fc514dea22aa25051f3c4e5872a1b39cc50",
-      "manuscript/logical_consequence_v111_source.zip": "7657393ff1945a729148b241ae6857cb8945013a98c4bb29746a34cc9fb6b13c"
+      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "af5cfc381b1cf4d48f5cc5434e1785c92dfb8c341444bbf86fc7ba93d881005e",
+      "manuscript/logical_consequence_v111_source.zip": "7b48a370daec139cddea5d012ee079754c4936174ce914cac1412291c74391e3"
     }
   }
 }
