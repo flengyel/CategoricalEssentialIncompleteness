@@ -1,0 +1,23 @@
+{
+  "source_commit": "e753ac9c3e49f603211b6379640349b1bd588c0a",
+  "snapshot_manifest_sha256": "f24a2abacf16e3477db54eebfd62d749215c18ca1c05f724f4d409ffcc7eb3d9",
+  "initial_reports_sha256": {
+    "C": "3d3b03423c612450f889db71c397a6159f8080164ec998aad55c464be5730d4b",
+    "L": "fc032865fd6f03f698407539e109234a61cdedce1141e3c1e777706e98aff62a",
+    "E": "1d720fc6996f8c131cc78f1fcb19459ad19aab95e3eb323931f4c8205166516c"
+  },
+  "method": "One uniform draw after the three independent readings.",
+  "question_pool": [
+    "1. In the chosen splitting of a morphism, why is the transported candidate for its range a restriction idempotent and least among all fixers?",
+    "2. How does image factorization give the ordinary morphism expressing validity, and which equations require regularity?",
+    "3. Is the separator exclusion in 4.3 equivalent to the existence of a global undecided sentence in a general total category?",
+    "4. Which image and universal property give the slice reflection for an arbitrary axiom morphism?",
+    "5. How are the zero-premise logical rules and the nonlogical axioms treated separately in proving inverse translation of a closed theory?",
+    "6. What extra hypothesis yields the restricted theory adjunction in 4.6? Which comparison need only be a natural transformation?",
+    "7. Could two translations with identical components be distinguished by witnesses to preservation of rule instances, and why do both quantifier-substitution branches commute?",
+    "8. Which codomain condition for the theorem/refutation functor must be proved before invoking a universal morphism?",
+    "9. What makes the true sentence fiber of a separating valuation closed, complete and consistent in 4.8?",
+    "10. Can 4.9 be proved from a valuation over a cover without descending that valuation?"
+  ],
+  "selected": "6. What extra hypothesis yields the restricted theory adjunction in 4.6? Which comparison need only be a natural transformation?"
+}

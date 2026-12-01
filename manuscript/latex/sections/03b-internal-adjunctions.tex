@@ -212,9 +212,10 @@ $\sigma_!\operatorname{Gen}_P(A)\leq T$.
 Let $\mathscr C_i$ be split restriction categories and put
 $\mathcal D_i=\Tot(\mathscr C_i)$ for $i=1,2$. Assume the
 hypotheses of Theorem~\ref{thm:first-order-reflection} for a presentation
-in each $\mathcal D_i$. Write $S_i$ for its sentence object,
-$\operatorname{Gen}_i$ for generation, and
-$\operatorname{Th}_i$ for its poset of sentence theories.
+in each $\mathcal D_i$. Write $j_i:S_i\hookrightarrow\Phi_i$ for the
+inclusion of sentences into formulas in the $i$th presentation,
+$\operatorname{Gen}_i$ for generation, and $\operatorname{Th}_i$ for
+the poset of sentence theories.
 Let $\Gamma_i\dashv J_i$ be the functors of
 Theorem~\ref{thm:first-order-reflection}. Let
 $F:\mathscr C_1\to\mathscr C_2$ preserve restrictions and induce
@@ -288,8 +289,10 @@ For a closed $B$, adjunction gives $LRB\leq B$, and hence
  \leq\operatorname{Gen}_2(LRB)\leq B.
 \]
 Thus $\operatorname{Gen}_1(RB)\leq RB$. Axiom introduction gives
-the reverse inequality, so $RB$ is closed. The restricted adjunction
-follows from Theorem~\ref{thm:first-order-reflection}.
+the reverse inequality, so $RB$ is closed. For each source theory $T$,
+Theorem~\ref{thm:first-order-reflection} now gives
+$L^{\mathrm{th}}(T)\le B\iff L(T)\le B\iff T\le R(B)$,
+where the last equivalence is $L\dashv R$.
 \end{proof}
 
 Suppose $G$ has a right adjoint $G^{\mathrm R}:\mathcal D_2\to\mathcal D_1$
@@ -312,30 +315,28 @@ $\sigma G i_A$ factors through $i_B$. The bijection identifies such a
 factorization with $A\le R(B)$, giving $L\dashv R$.
 
 To construct the derivation comparison, suppose $\sigma_\Phi:G\Phi_1\to\Phi_2$
-satisfies $\sigma_\Phi G j_1=j_2\sigma$, where $j_i:S_i\hookrightarrow\Phi_i$.
-Taking $u=\sigma_\Phi$ gives the formula-slice adjunction
-$K_\Phi=K_{\sigma_\Phi}\dashv R_{\sigma_\Phi}=R_\Phi$.
-For each $A$, suppose the comparison of rule instances supplies a
-natural transformation
-\[
- \lambda:K_{\Phi}H_A\to H_{L(A)}K_{\Phi}.
-\]
+satisfies $\sigma_\Phi G j_1=j_2\sigma$. Taking $u=\sigma_\Phi$ gives
+an adjunction $K_\Phi\dashv R_\Phi$ between the slices over
+$\Phi_1$ and $\Phi_2$. For each $A\hookrightarrow S_1$, suppose given
+a natural transformation $\lambda:K_\Phi H_A\to H_{L(A)}K_\Phi$.
 For $q:B\to\Phi_1$, a label for a premise $\varphi:W\to\Phi_1$ is a
-morphism $b:W\to B$ with $qb=\varphi$. Premises in the target of
-$\lambda_q$ are labeled in the same way using
-$\sigma_\Phi Gq:GB\to\Phi_2$. The component $\lambda_q$ preserves the
-translated conclusion because it is a morphism over $\Phi_2$. Let
-$\delta_{L(A)}:H_{L(A)}D_{L(A)}\to D_{L(A)}$ be the target initial algebra and
-$\epsilon:K_{\Phi}R_{\Phi}\to1$ the counit. Transpose
+morphism $b:W\to B$ with $qb=\varphi$. The component $\lambda_q$
+compares rule instances whose premises are labeled through $q$ and
+$K_\Phi(q)$, respectively. As a morphism over $\Phi_2$, it preserves the
+translated conclusion.
+
+Regard $c=c_{L(A)}:D_{L(A)}\to\Phi_2$ as an object of the target slice,
+with initial algebra $\delta:H_{L(A)}c\to c$. Let $\epsilon$ be the
+counit of $K_\Phi\dashv R_\Phi$. The composite
 \[
- K_{\Phi}H_AR_{\Phi}D_{L(A)}
- \xrightarrow{\lambda}H_{L(A)}K_{\Phi}R_{\Phi}D_{L(A)}
- \xrightarrow{H_{L(A)}\epsilon}H_{L(A)}D_{L(A)}
- \xrightarrow{\delta_{L(A)}}D_{L(A)}
+ K_\Phi H_A R_\Phi c
+ \xrightarrow{\lambda_{R_\Phi c}} H_{L(A)}K_\Phi R_\Phi c
+ \xrightarrow{H_{L(A)}(\epsilon_c)} H_{L(A)}c
+ \xrightarrow{\delta}c
 \]
-to give $R_{\Phi}D_{L(A)}$ a source algebra structure. Source initiality
-gives a morphism from $D_A$ to this algebra. Its transpose has
-underlying morphism $h:GD_A\to D_{L(A)}$ with
+transposes to an $H_A$-algebra on $R_\Phi c$. Initiality gives an
+algebra morphism from $c_A$ to $R_\Phi c$. Transposing its underlying
+slice morphism gives $h:GD_A\to D_{L(A)}$ with
 $c_{L(A)}h=\sigma_\Phi Gc_A$. Write $k_A:D_{A,S_1}\to D_A$ for the
 pullback projection. Then
 \[
@@ -362,12 +363,14 @@ $r$ gives $u=v$. Thus $m$ is a partial monomorphism and weak choice gives
 a section $s:X\rightharpoonup A$. The section equations give $ms=\bar s$
 and $msm=m$. Cancelling $m$ gives $sm=1_A$, so $s$ is a partial inverse.
 
-The correspondence of
-Section~\ref{subsec:restriction-idempotents} then takes restriction
-idempotents on $X$ in $\mathscr C$ to all subobjects of $X$ in
-$\mathcal D$. Under this correspondence, inverse image along a total
-morphism preserves binary joins. Indeed, a join is the regular image of a copairing,
-and both regular images and finite coproducts are stable under pullback.
+Under these hypotheses the span representation of
+Section~\ref{sec:theory-extensions}.1 gives
+$\mathscr C\simeq\Par(\mathcal D,\Mono)$. The empty spans
+$X\leftarrow0\to Y$ are restriction zeros since the initial object is
+stable under pullback. Restriction idempotents correspond to subobjects,
+and inverse image along a total morphism is pullback in $\mathcal D$.
+It preserves binary joins because a join is the regular image of a
+copairing and both regular images and finite coproducts are stable under pullback.
 Fix a first-order presentation in $\mathcal D$ as in
 Section~\ref{sec:internal-adjunctions}, with sentence object $S$ and
 negation $\nu:S\to S$. Let $T\hookrightarrow S$ be a consistent
@@ -385,14 +388,15 @@ the initial syntax and derivation algebras for this signature exist and
 are stable under change of parameter. Write $P_X$ for the resulting
 presentation. For its syntax, abbreviate the subscript $P_X$ to $X$,
 as in $\Tm_X,\Phi_X,S_X,j_X$ and $\nu_X$.
-Conversely, initial term and formula algebras stable under
-parameters for all these signatures give a parameterized list object $\List A$ for every $A$.
+Conversely, a parameter-stable initial algebra for the two-sorted syntax
+of each such signature gives a parameterized list object $\List A$ for every $A$.
 The construction realizes $\List A$ as a subobject of the formula
 object $\Phi_{1+A}$
 (\hyperref[par:lists-from-syntax]{Appendix~\ref*{app:categorical-hypotheses}}).
 
-The terms of $P_X$ are
-variables. Since $\Tm_X^0=1$, the relation
+The term component of the syntax endofunctor is canonically isomorphic to the constant functor at $V$,
+so the variable constructor $\eta_X:V\to\Tm_X$ is an isomorphism by Lambek's lemma.
+Since $\Tm_X^0=1$, the relation
 constructor at arity $0$ in Appendix~\ref{app:first-order-syntax}
 gives $r_0:X\to\Phi_X$. Its values are the propositional atoms of $P_X$.
 Their free-variable lists are empty, so $r_0$ factors through the
@@ -510,9 +514,11 @@ $i_Ps=(\widehat f_\Phi\times e)i_X$ and $a_{F,P}s=\widehat f_\Phi a_{F,X}$.
 These equations translate the
 instantiation and equality-substitution instances, and preservation
 of the free-variable test translates quantifier distribution.
-Instances of the other four schemes are built from formula
-constructors preserved by $\widehat f_\Phi$.
-Thus $\widehat f:P_X\to P$ is a logical translation.
+The three propositional schemes use only negation and implication.
+Reflexivity is preserved because $\widehat f_\Phi$ preserves equality.
+Thus $\widehat f:P_X\to P$ is a logical translation. Any translation
+extending $f$ agrees with $\widehat f$ on terms and formulas by
+initiality, and then on sentences because $j_P$ is monic.
 
 For disjoint $a,b\hookrightarrow X$, the inverse image
 $\widehat f_S^*T$ is a sentence theory by

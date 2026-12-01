@@ -1,0 +1,28 @@
+# Eighth reading of Section 4
+
+Both files of *Logical consequence and essential incompleteness in recursion categories*, v111, changed. The nine numbered results retain their hypotheses and conclusions. The main proof repair supplies the restriction zeros needed to apply Corollary 4.3 after the change of ambient category in §4.6. The other changes concern the extension of the interpretation functor, the types of the two transposes after Proposition 4.6, and uniqueness in Theorem 4.7. The independent readings used commit `e753ac9c3e49f603211b6379640349b1bd588c0a`. [§§4.1–4.3](../../../manuscript/latex/sections/03a-internal-theories.tex) · [§§4.4–4.6](../../../manuscript/latex/sections/03b-internal-adjunctions.tex)
+
+| Subsection | Results and review |
+|---|---|
+| 4.1. Theories and their interpretation | The restriction equation for the interpretation through chosen splittings is now derived by composing with the total splitting monomorphism. For a morphism into $(Y,d)$, its range in the original category lies below $d$, so it is also the range in the completion. Its image under the extended restriction functor is a restriction idempotent, as required by the subsequent minimality argument. Proposition 4.1 then identifies the interpreted theorem subobject as the regular image of the interpreted sentence conclusion. |
+| 4.2. Semantic consistency and a lifted conditional | Theorem 4.2 applies range agreement first to the interpreted assignment, then to the copairing of theorem and refutation idempotents. Totality and the nonzero source identity exclude zero range. This verifies both properness conclusions. |
+| 4.3. Inseparability in the source | Corollary 4.3 pulls a proposed complementary separator back along a total assignment. The final paragraph now gives the type of the assignment from $(X,1_X)$ and specifies exactly which hypothesis the inclusion into the completion supplies. The example of a proper subobject through which every global element factors remains valid. |
+| 4.4. Generation and logical translations | Theorem 4.4 takes the regular image before generating a theory from an arbitrary morphism over the sentence object. In Theorem 4.5, pulling the nullary logical rule inequality back accounts for the logical schemes. The sentence square accounts for the nonlogical axioms. Testing against closed target theories then gives the translation adjunction and generation identity. |
+| 4.5. Change of the ambient category | The final step in Proposition 4.6 now displays the equivalences giving the restricted right adjoint. In the construction following the proposition the target algebra has carrier $c:D_{L(A)}\to\Phi_2$ in the formula slice. The first transpose gives an algebra on $R_\Phi c$. After initiality gives an algebra morphism into it, the underlying slice morphism is transposed to obtain the comparison on derivations. Each component in the displayed composite is indexed at its argument. |
+| 4.6. Free first-order theories and inseparability | The span representation proved in §5.1 applies under the hypotheses stated here. The spans $X\leftarrow0\to Y$ are restriction zeros, and inverse image of a restriction idempotent along a total morphism corresponds to pullback of subobjects. Together with stability of regular images and finite coproducts, this supplies the hypotheses of 4.3. In Theorem 4.7 the variable constructor is an isomorphism by Lambek’s lemma. Initiality determines the term and formula components of the translation, and monicity of the target sentence inclusion determines its sentence component. In Corollary 4.8 the true sentence fiber of a separating valuation is a complete consistent extension. In Proposition 4.9 both derivations use one valuation over their common cover. Only the equality of the two constant truth morphisms is needed over the base. |
+
+## Why the witnesses in Theorem 4.7 matter
+
+A translation is the triple of morphisms on terms, formulas, and sentences. Maps on logical rule instances witness a property of that triple. Their uniqueness would be a stronger, false assertion. For example, take ordinary syntax in sets with distinct variables $x,y$ and a nullary predicate $p$. In the instantiation scheme, using $x$ or $y$ as the substituting term for $x$ in $p$ gives the same conclusion $(\forall x\,p)\Rightarrow p$. The parameter triples are distinct. For the identity translation, one map on nullary rule instances fixes every instance. Another sends the first of these two instances to the second and fixes the others. Both preserve the premise and conclusion morphisms. The revised proof establishes uniqueness of all three components from the values on the propositional atoms. [Definition and proof](../../../manuscript/latex/sections/03b-internal-adjunctions.tex)
+
+## Independent checks
+
+| Reading | Frozen manuscript | Check of the revision |
+|---|---|---|
+| Category theory | [C](C.md) | [C’s reply](C-replies.md) |
+| Logic | [L](L.md) | [L’s reply and correction to the baseline page interval](L-replies.md) |
+| Mathematical writing | [E](E.md) | [E’s reply](E-replies.md) |
+
+A fourth reader independently checked Proposition 4.6. The downward square commutes. In the opposite direction the comparison is a natural transformation and may fail to be invertible. Inclusion into a language with a new nullary predicate gives a specific example. [Spot check](spot.md) · [Questions and draw](draw.json) · [Frozen manuscript hashes](baseline-SHA256SUMS)
+
+Two clean builds, one from the distributed source archive, produced identical 116-page PDFs. Section 4 occupies pp. 16–26. Theorem 4.2 now begins on p. 18. All 174 labels retain their numbers, and all 852 internal links resolve. [Build and galley receipt](galley-applied.json)

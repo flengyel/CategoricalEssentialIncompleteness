@@ -73,17 +73,21 @@ These choices define a restriction functor
  \widehat F(X,e)=E_e,\qquad
  \widehat F(f)=r_d F(f)m_e
 \]
-for $f:(X,e)\rightharpoonup(Y,d)$. Its restriction to
-$\mathscr R$, identified with the objects $(X,1_X)$, is $F$.
-Indeed, the equations $f=dfe$ and $r_e m_e=1_{E_e}$ verify
-identities and composition, while the restriction axioms give
-$\overline{r_d F(f)m_e}=r_e F(\bar f)m_e$.
+for $f:(X,e)\rightharpoonup(Y,d)$. On the full subcategory of objects
+$(X,1_X)$ this functor agrees with $F$. The splitting equations and
+$f=dfe$ give the identity and composition laws. Since $m_d$ is total and
+$m_d\widehat F(f)=F(f)m_e$, the restriction axiom gives
+\[
+ m_e\overline{\widehat F(f)}
+ =m_e\overline{F(f)m_e}=F(\bar f)m_e.
+\]
+Composing on the left with $r_e$ proves preservation of restriction.
 
-This extension preserves ranges. To see this, write
-$a=\ran(f)\le d$, where the same restriction idempotent represents
-the range in $\mathscr R$ and in $\mathscr C$.
-Since $af=f$ and $a\le d$,
-$(r_d F(a)m_d)\widehat F(f)=\widehat F(f)$.
+Put $a=\ran(f)$ in $\mathscr R$. Since $df=f$, we have $a\le d$.
+Thus $a$ also represents the range of $f$ in $\mathscr C$, where
+the restriction idempotents on $(Y,d)$ are precisely those below $d$.
+The restriction idempotent $\widehat F(a)=r_dF(a)m_d$ fixes
+$\widehat F(f)$ because $af=f$.
 If a restriction idempotent $q$ on $E_d$ satisfies
 $q\widehat F(f)=\widehat F(f)$, the restriction axiom
 $q r_d=r_d\overline{q r_d}$ gives
@@ -286,10 +290,9 @@ The endomorphisms of $(X,1_X)$ in $\Split(\mathscr R)$ are those of
 $X$ in $\mathscr R$, with the same restrictions and composition.
 The two objects therefore have the same complementary pairs of
 restriction idempotents. An inseparable pair on $X$ remains
-inseparable on $(X,1_X)$, so
-Corollary~\ref{cor:domain-incompleteness} applies to sentence
-objects in $\Split(\mathscr R)$ even when the inseparable pair was
-constructed in $\mathscr R$.
+inseparable on $(X,1_X)$. It therefore supplies the inseparable pair
+in Corollary~\ref{cor:domain-incompleteness} for a total sentence
+assignment $\theta:(X,1_X)\to S$ in $\Split(\mathscr R)$.
 
 Section~\ref{sec:arithmetic} applies
 Theorem~\ref{thm:logical-comparison} to a soundness factorization
