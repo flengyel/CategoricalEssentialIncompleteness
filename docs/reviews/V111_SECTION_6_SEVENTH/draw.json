@@ -1,0 +1,25 @@
+{
+  "base": "81ace06d363bd84128665ccf00f392d67d7ac1c9",
+  "method": "Uniform draw with secrets.choice after four independent reports",
+  "questions": [
+    "Why does provable surjectivity suffice to split the existential image quotient?",
+    "How do both projection equations determine the partial pairing?",
+    "Which of the two ordered premises at a modus ponens node contains its conclusion as a subformula?",
+    "Why can the parser isolate the arguments of a nullary constructor?",
+    "When can two presentations of an axiom predicate have different internal extensions despite agreeing on standard codes?"
+  ],
+  "selected": "How do both projection equations determine the partial pairing?",
+  "initial_report_sha256": {
+    "first.md": "322032ab6034f073050d5e9dd4ba9e4c7d014d864fa281f77660f86fe99c7d62",
+    "last.md": "07ef648420bb3be460c6633a5af0d7ca94c18e8286a0b0fe456c45722000cc94",
+    "logic.md": "a2e3c7d2ca7239624c69a8f3791bf4590b895990f56d36677f55df0b2533e0eb",
+    "prose.md": "71256a710316b57209afc718e814265312dc781bcbb16f16e435d1ddf6d28acd"
+  },
+  "published_report_sha256": {
+    "first.md": "c44bca155770273ff405c72875d7119b247b2e8fb9803e6b0da5558c76128ceb",
+    "last.md": "07ef648420bb3be460c6633a5af0d7ca94c18e8286a0b0fe456c45722000cc94",
+    "logic.md": "a2e3c7d2ca7239624c69a8f3791bf4590b895990f56d36677f55df0b2533e0eb",
+    "prose.md": "71256a710316b57209afc718e814265312dc781bcbb16f16e435d1ddf6d28acd"
+  },
+  "publication_note": "The published first report omits the private file identifier for a journal scan. Its DOI and printed page references are retained."
+}
