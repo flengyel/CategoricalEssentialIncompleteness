@@ -1,0 +1,126 @@
+diff --git a/manuscript/latex/bibliography.tex b/manuscript/latex/bibliography.tex
+index 078a19b..98a6e86 100644
+--- a/manuscript/latex/bibliography.tex
++++ b/manuscript/latex/bibliography.tex
+@@ -181,0 +182,5 @@ in Informatics \textbf{252}, Schloss Dagstuhl, 2023, pp.~30:1--30:18.
++\bibitem{Kleene1950}
++S.~C. Kleene, \emph{A symmetric form of G\"odel's theorem},
++Proc. Koninkl. Nederl. Akad. Wetensch. \textbf{53} (1950), 800--802.
++\href{https://dwc.knaw.nl/DL/publications/PU00018825.pdf}{Text}.
++
+diff --git a/manuscript/latex/sections/01-introduction.tex b/manuscript/latex/sections/01-introduction.tex
+index 6425844..28d238f 100644
+--- a/manuscript/latex/sections/01-introduction.tex
++++ b/manuscript/latex/sections/01-introduction.tex
+@@ -58 +58,3 @@ $Q$, where $S_Q$ is the object of formulas with no free variables and
+-$\nu_Q:S_Q\to S_Q$ is negation. Thus $T_Q$ and $\nu_Q^*T_Q$, the subobjects of provable and
++$\nu_Q:S_Q\to S_Q$ is negation. For a total morphism $h:Y\to Z$ and a
++subobject $B\hookrightarrow Z$, write $h^*B$ for its inverse image on $Y$.
++Thus $T_Q$ and $\nu_Q^*T_Q$, the subobjects of provable and
+@@ -90,3 +92,4 @@ Where do inseparable pairs come from? Suppose the recursion category
+-$\mathscr R$ has ranges and binary restriction coproducts. A Turing morphism
+-$\tau:U\times U\rightharpoonup U$ evaluates programs on arguments.
+-Choose an isomorphism $U\cong U+U$. Evaluating a program on itself
++$\mathscr R$ has ranges and binary restriction coproducts. Choose an
++object $U$ of $\mathscr R$, a Turing morphism
++$\tau:U\times U\rightharpoonup U$, and an isomorphism $U\cong U+U$.
++The morphism $\tau$ evaluates programs on arguments. Evaluating a program on itself
+@@ -147,2 +150,5 @@ Extensions of the constant family may vary with the
+-parameter in $T$. The converse holds if $T$ has a point, since the
+-fiber there of a complete consistent extension would give one of $t$.
++parameter in $T$. For the converse, suppose $\lambda:1\to T$ is a point,
++where $1$ is terminal in $\mathcal D$. If $W\hookrightarrow T\times S$
++is a complete consistent extension of the constant family, then
++$(\lambda\times1_S)^*W\hookrightarrow S$ is a complete consistent
++extension of $t$.
+@@ -157,3 +163,5 @@ arithmetic relates to the category of partial recursive functions
+-\cite[pp.~114--115]{Montagna}. For a c.e.\ axiom presentation extending
+-$\PA$, Section~\ref{sec:arithmetic} identifies the standard interpretations of syntactic derivations with numerical
+-derivations by a computable bijection preserving conclusions.
++\cite[pp.~114--115]{Montagna}. For a c.e.\ axiom set containing the
++chosen $\PA$ axioms, Section~\ref{subsec:numerical-realization} gives a
++computable bijection between numerical codes for derivations ending in
++sentences and the corresponding syntactic codes under standard
++interpretation. This bijection preserves conclusions.
+@@ -162,3 +170,11 @@ gives a range functor from $S_{\PA}$ to the category of sets and partial functio
+-For a consistent c.e.\ extension $T$ of $\PA$ with c.e.\ axiom set
+-$\Gamma$, Lemma~\ref{lem:arithmetic-proof-search} constructs the
+-required lift by proof search. Applying Theorem~\ref{thm:logical-comparison}
++Let $T$ be the theory of a consistent c.e.\ set $\Gamma$ of arithmetic
++axioms from which every $\PA$ axiom is derivable. Let $\alpha(x)$ assert
++that program $x$ halts on input $x$ with even output, and let $\underline n$
++denote the numeral for $n$. Searching for a $\Gamma$-proof of
++$\alpha(\underline n)$ or its negation defines a partial morphism
++$\omega\rightharpoonup\omega+\omega$ on the numerical object $\omega$
++of $S_{\PA}$. Its interpretation sends $n$ to the first or second summand
++according as $M$ satisfies the $\Gamma$-refutability or $\Gamma$-provability
++predicate for the instance at $n$. It is undefined otherwise
++(Lemma~\ref{lem:arithmetic-proof-search}).
++Applying Theorem~\ref{thm:logical-comparison}
+@@ -169,2 +185 @@ and of its interpretation in each such $M$
+-Let $\alpha(x)$ assert that program $x$ halts on input $x$ with even
+-output. Writing $\underline n$ for the numeral for $n$, the primitive-recursive
++The primitive-recursive
+@@ -177,6 +192,12 @@ Corollary~\ref{cor:arithmetic}).
+-Montagna asked whether an effectively inseparable pair can fail to be
+-effectively inseparable under standard interpretation
+-\cite[Remark~3.1]{Montagna}. If $\PA$ is consistent, there are two
+-restriction idempotents on the numerical object $\omega$ of $S_{\PA}$ with no complementary
+-separator even though both representing predicates have empty truth sets in $\N$
+-(Proposition~\ref{prop:standard-separability-counterexample}).
++
++Kleene constructed an \emph{effectively inseparable} pair of disjoint
++c.e.\ sets $C_0,C_1$. From indices of disjoint c.e.\ supersets
++$D_0\supseteq C_0$ and $D_1\supseteq C_1$, one can compute a number
++outside $D_0\cup D_1$ \cite[pp.~800--802]{Kleene1950}.
++Montagna formulated effective inseparability using a total morphism on
++indices and asked whether an effectively inseparable pair can lose this
++property under standard interpretation
++\cite[Remark~3.1]{Montagna}. Proposition~\ref{prop:standard-separability-counterexample}
++treats ordinary inseparability. If $\PA$ is consistent, there are two
++restriction idempotents on $\omega$ in $S_{\PA}$ with no complementary
++separator even though both representing predicates have empty truth sets in $\N$.
+@@ -203 +224,3 @@ are nullary predicates indexed by $\omega$
+-Fix a Miller sequence $a:\N\to[0,1]$. Its defining property is that
++Fix a Miller sequence $a:\N\to[0,1]$. A binary representation of $a$
++encodes one binary expansion of each $a(n)$, allowing either expansion
++when two exist. The defining property of $a$ is that
+@@ -208,4 +231,4 @@ Hanson give this binary formulation of Miller's construction
+-In its recursion category $\mathcal E_a$, a morphism is a partial
+-function computed by one oracle program with the same values and
+-halting domain for every binary representation of $a$
+-(Section~\ref{sec:miller-category}). Each
++Section~\ref{sec:miller-category} constructs a recursion category
++$\mathcal E_a$ for $a$. A morphism is a partial function computed by one
++oracle program with the same values and
++halting domain for every binary representation of $a$. Each
+@@ -306,2 +329,4 @@ syntactic categories \cite[p.~644]{DPM}. A version of Heller's theorem
+-applies when the ambient iteration category admits a faithful iteration
+-functor into a separated iteration category \cite{Lengyel2004,Corrections}.
++places the local connectedness hypothesis on the target of a faithful
++iteration functor from the ambient category. The target is called
++\emph{separated} because its connected restriction idempotents are
++jointly epimorphic \cite{Lengyel2004,Corrections}.
+@@ -362 +387,2 @@ recursively inseparable c.e.\ sets $B,C$, each of the Turing degree of $A$
+-that some equivalence class has exactly $n+1$ elements. He adds $A_n$ for
++that some equivalence class has exactly $n+1$ elements. Shoenfield
++requires at most one class of each positive finite size and adds $A_n$ for
+@@ -396 +422,5 @@ The inverse image of a recursive separator of the sentence codes would
+-recursively separate the given pair. In Corollary~\ref{cor:domain-incompleteness},
++recursively separate the given pair. In synthetic computability, Kirst
++and Peters construct an independent sentence in each consistent extension
++with semidecidable provability when the original system strongly separates
++their diagonal pair \cite[Fact~19 and Theorem~20]{KirstPeters}.
++In Corollary~\ref{cor:domain-incompleteness},
+@@ -493,3 +523,8 @@ $\Box 1$ identified with $1$ \cite[Theorem~4.19, p.~82]{Ramesh2023}.
+-His examples include the syntactic category of $\PA$, the initial arithmetic
+-universe, and full subcategories of presheaves for guarded recursion and for
+-$\mathrm{GL}$ \cite[Sections~2.4 and 6.4]{Ramesh2023}.
++Ramesh's arithmetic example uses finite set theory in a formulation
++bi-interpretable with $\PA$. He takes the exact completion of its regular
++category of $\Sigma_1$-definable classes and maps whose $\Sigma_1$
++graphs are provably total and single-valued
++\cite[\S2.4.1, Construction~2.9]{Ramesh2023}.
++His other examples include the initial arithmetic universe and full
++subcategories of presheaves for guarded recursion and for $\mathrm{GL}$
++\cite[Sections~2.4.2 and 6.4]{Ramesh2023}.

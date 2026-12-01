@@ -1,0 +1,15 @@
+# Section 1 changes in v195
+
+[Exact changes to Section 1 and the bibliography](section-1.diff)
+
+| Passage | Change |
+| --- | --- |
+| §§1.1–1.3 | The inverse image of a subobject is defined at first use, and the object of the Turing morphism is named. Given a point $\lambda:1\to T$ and a complete consistent extension $W$ of the constant family, the extension of the original theory is $(\lambda\times1_S)^*W$. |
+| §1.4, arithmetic | The computable bijection in §8.4 concerns codes for derivations ending in sentences and assumes that the chosen PA axioms belong to the axiom set. Theorem 8.3 assumes that those axioms are derivable. The text identifies the two searches defining the lifted conditional and specifies how they are interpreted in a model. |
+| §1.4, inseparability | Kleene computes a number outside any two disjoint c.e. supersets of his pair from indices of the supersets. Montagna’s Remark 3.1 asks whether effective inseparability can fail under standard interpretation. Proposition D.3 establishes failure for ordinary inseparability. [Kleene, pp. 800–802](https://dwc.knaw.nl/DL/publications/PU00018825.pdf) · [Montagna, p. 114](https://doi.org/10.1305/ndjfl/1093634998) |
+| §1.4, uniform computation | A binary representation chooses an expansion of each coordinate of the sequence. When a coordinate has two expansions, either is allowed. The recursion category constructed from these representations is attributed to §9.1. [Bauer–Hanson, §2](https://arxiv.org/html/2404.01256v3#S2) |
+| §1.5.1 | The generalization of Heller’s existence theorem places the local connectedness condition on the target of a faithful iteration functor. In the terminology of the cited paper, the target is separated when its connected restriction idempotents are jointly epimorphic. [Lengyel, abstract](https://doi.org/10.1016/S0168-0072(03)00060-5) |
+| §1.5.3 | Shoenfield’s axioms include at most one equivalence class of each positive finite size. The signed class-size sentences alone allow two classes of the same permitted size. The discussion of strong separation now identifies the independent sentence obtained by Kirst and Peters in each consistent extension with semidecidable provability. [Shoenfield, Theorem 2](https://doi.org/10.2307/2964013) · [Cheng, proof of Theorem 4.2, p. 283](https://philpapers.org/archive/CHEFTL.pdf#page=16) · [Kirst–Peters, Fact 19 and Theorem 20](https://doi.org/10.4230/LIPIcs.CSL.2023.30) |
+| §1.5.4 | Ramesh uses a finite set theory bi-interpretable with PA. His arithmetic example requires the exact completion of the regular syntactic category whose morphisms have provably total, single-valued $\Sigma_1$ graphs. [Ramesh, §2.4.1, Construction 2.9, pp. 49–51](https://escholarship.org/content/qt3mn0c475/qt3mn0c475.pdf#page=59) |
+
+The new attributions appear where the introduction uses the corresponding mathematics. Knuth, Larrabee and Roberts discuss opening paragraphs in §1, item 24, references to related work in §15, and Wilf’s advice on stating the problem early in §27. [Mathematical Writing](https://www-cs-faculty.stanford.edu/~knuth/papers/cs1193.pdf)

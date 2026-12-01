@@ -1,0 +1,352 @@
+{
+  "baseline": "52cbd89aa7b79c8870070f016550b07a5ca3aa6a",
+  "version": 195,
+  "pages": 119,
+  "section_1_start": 5,
+  "section_2_start": 11,
+  "section_1_end": 11,
+  "related_work_pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "references_start": 116,
+  "numbered_results_and_definitions_checked": 82,
+  "auxiliary_page_exceptions": {},
+  "uses_of_pageref_in_manuscript": 0,
+  "retained_bibliography_keys": 53,
+  "new_bibliography_entries": {
+    "Kleene1950": {
+      "number": 32,
+      "page": 118,
+      "citations": 1,
+      "external_urls_in_entry": [
+        "https://dwc.knaw.nl/DL/publications/PU00018825.pdf"
+      ]
+    }
+  },
+  "renumbered_bibliography_entries": {
+    "Lengyel2004": [
+      32,
+      33
+    ],
+    "Lengyel2006": [
+      33,
+      34
+    ],
+    "Corrections": [
+      34,
+      35
+    ],
+    "Composition": [
+      35,
+      36
+    ],
+    "MaiettiLists": [
+      36,
+      37
+    ],
+    "MartinPourEl": [
+      37,
+      38
+    ],
+    "Miller2004": [
+      38,
+      39
+    ],
+    "Montagna": [
+      39,
+      40
+    ],
+    "MPV": [
+      40,
+      41
+    ],
+    "PourEl": [
+      41,
+      42
+    ],
+    "PourEl1970": [
+      42,
+      43
+    ],
+    "Ramesh2023": [
+      43,
+      44
+    ],
+    "RobinsonRosolini": [
+      44,
+      45
+    ],
+    "RosoliniThesis": [
+      45,
+      46
+    ],
+    "Rosolini": [
+      46,
+      47
+    ],
+    "Shoenfield": [
+      47,
+      48
+    ],
+    "Smullyan": [
+      48,
+      49
+    ],
+    "vanDijkGO": [
+      49,
+      50
+    ],
+    "VisserEHU": [
+      50,
+      51
+    ],
+    "Voutsadakis": [
+      51,
+      52
+    ],
+    "Wissmann": [
+      52,
+      53
+    ],
+    "WittocxMarienDenecker": [
+      53,
+      54
+    ]
+  },
+  "bibliography_label_and_destination_checks": 140,
+  "table_of_contents_page_changes": {
+    "subsection.1.4": {
+      "old_page": 6,
+      "new_page": 7
+    },
+    "section*.4": {
+      "old_page": 6,
+      "new_page": 7
+    },
+    "section*.6": {
+      "old_page": 7,
+      "new_page": 8
+    },
+    "subsubsection.1.5.2": {
+      "old_page": 8,
+      "new_page": 9
+    },
+    "subsection.2.2": {
+      "old_page": 12,
+      "new_page": 13
+    },
+    "section.3": {
+      "old_page": 13,
+      "new_page": 14
+    },
+    "section.4": {
+      "old_page": 16,
+      "new_page": 17
+    },
+    "subsection.4.1": {
+      "old_page": 16,
+      "new_page": 17
+    },
+    "subsection.4.2": {
+      "old_page": 18,
+      "new_page": 19
+    },
+    "section.5": {
+      "old_page": 27,
+      "new_page": 28
+    },
+    "subsection.5.2": {
+      "old_page": 29,
+      "new_page": 30
+    },
+    "subsection.5.3": {
+      "old_page": 31,
+      "new_page": 32
+    },
+    "subsection.6.1": {
+      "old_page": 36,
+      "new_page": 37
+    },
+    "subsection.6.3": {
+      "old_page": 42,
+      "new_page": 43
+    },
+    "subsection.7.2": {
+      "old_page": 48,
+      "new_page": 49
+    }
+  },
+  "retained_labels": 174,
+  "added_labels": [],
+  "labels_with_changed_printed_pages": {
+    "subsec:products-coproducts-local-connectedness": [
+      12,
+      13
+    ],
+    "sec:lifting": [
+      13,
+      14
+    ],
+    "prop:disjoint-joins": [
+      15,
+      16
+    ],
+    "sec:internal-theories": [
+      16,
+      17
+    ],
+    "subsec:theories-and-interpretation": [
+      16,
+      17
+    ],
+    "thm:logical-comparison": [
+      18,
+      19
+    ],
+    "thm:translation-galois": [
+      21,
+      22
+    ],
+    "prop:deduction-comparison": [
+      22,
+      23
+    ],
+    "cor:signed-first-order-incompleteness": [
+      26,
+      27
+    ],
+    "sec:theory-extensions": [
+      27,
+      28
+    ],
+    "thm:theory-extension": [
+      29,
+      30
+    ],
+    "subsec:essential-incompleteness-slice": [
+      31,
+      32
+    ],
+    "eq:uniform": [
+      34,
+      35
+    ],
+    "eq:domain-order": [
+      35,
+      36
+    ],
+    "subsec:syntactic-total-splitting": [
+      36,
+      37
+    ],
+    "prop:st-syntax-initiality": [
+      41,
+      42
+    ],
+    "sec:st-substitution-realization": [
+      42,
+      43
+    ],
+    "prop:st-substitution-realization": [
+      42,
+      43
+    ],
+    "lem:ultrapower-regular": [
+      51,
+      52
+    ]
+  },
+  "cited_bibliography_entries": 54,
+  "internal_links": 863,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 234--237"
+  ],
+  "underfull_box_location": "bibliography.tex, PourEl",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/README.md",
+    "latex/bibliography.tex",
+    "latex/preamble.tex",
+    "latex/sections/01-introduction.tex"
+  ],
+  "pdf": "ada0153039d7d361fd2e3692abd7208221c764f0591e30e3883e4f17f06de017",
+  "archive": "9eb716d03ef07ffb23a24e8f4773ff3a8f8c8c1ad5c1122fb8a90034f88640ea",
+  "section_1_tex_sha256": "8b14adc8bb82f80b351ded407461dac16f55d121e3cf37b8d60db654431127b6",
+  "bibliography_tex_sha256": "d0bbcfc74ec068620afc04fe0328aa00d84cb21912ab8e49d071a6b3f8333d55",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 119,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 119,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      56,
+      59,
+      69,
+      89,
+      95,
+      107,
+      109,
+      118,
+      119
+    ],
+    "outside_page_text_boxes": []
+  }
+}
