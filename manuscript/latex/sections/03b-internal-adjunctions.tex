@@ -170,20 +170,23 @@ $j_P^*E=\sigma_S^* j_Q^*D=\sigma^*T$, also $j_{P,!}\sigma^*T\leq E$. Thus
 $C_P(\sigma^*T)\leq\sigma_{\Phi}^*C_Q(T)$.
 Pullback along $j_P$ gives
 $\operatorname{Gen}_P(\sigma^*T)\leq\sigma^*T$;
-axiom introduction gives the reverse inclusion. Now image and inverse image satisfy
-$\sigma_!A\leq B$ exactly when $A\leq\sigma^*B$.
-Combining this with Theorem~\ref{thm:first-order-reflection}
-proves the adjunction.
+axiom introduction gives the reverse inclusion.
 
-Put $T=\operatorname{Gen}_Q(\sigma_!A)$. Since $\sigma^*T$ is a
-theory containing $A$, we have $\sigma_!\operatorname{Gen}_P(A)\leq T$.
-Applying $\operatorname{Gen}_Q$ and using idempotence gives
-$\sigma_\#\operatorname{Gen}_P(A)\leq\operatorname{Gen}_Q(\sigma_!A)$. Since $A\leq\operatorname{Gen}_P(A)$, monotonicity of
-$\operatorname{Gen}_Q\sigma_!$ gives the reverse inequality.
-For a $P$-theory $U$, the generation identity for $\rho$ gives
-$\rho_\#\sigma_\#(U)=\operatorname{Gen}_R(\rho_!\sigma_!U)$,
-which is $(\rho\sigma)_\#(U)$ by composition of direct images.
-The inverse-image identity is functoriality of pullback.
+For every $A\hookrightarrow S_P$ and every $Q$-theory $T$,
+Theorem~\ref{thm:first-order-reflection} and the image--inverse-image
+adjunction give
+\[
+ \operatorname{Gen}_Q(\sigma_!A)\le T
+ \quad\Longleftrightarrow\quad A\le\sigma^*T
+ \quad\Longleftrightarrow\quad \operatorname{Gen}_P(A)\le\sigma^*T,
+\]
+where the last equivalence uses closure of $\sigma^*T$.
+Taking $A$ to be a theory gives $\sigma_\#\dashv\sigma^*$.
+For arbitrary $A$, the display and this adjunction show that
+$\operatorname{Gen}_Q(\sigma_!A)$ and $\sigma_\#\operatorname{Gen}_P(A)$
+have the same upper bounds in $\operatorname{Th}_Q$, so they are equal.
+Finally, $(\rho\sigma)^*=\sigma^*\rho^*$ by functoriality of pullback.
+Both $(\rho\sigma)_\#$ and $\rho_\#\sigma_\#$ are left adjoint to this inverse image, so they coincide by uniqueness of left adjoints between posets.
 \end{proof}
 
 Let $\mathsf{Ax}_V(\mathcal D)$ have pairs $(P,A)$ as objects,
@@ -208,21 +211,22 @@ $\sigma_!\operatorname{Gen}_P(A)\leq T$.
 
 Let $\mathscr C_i$ be split restriction categories and put
 $\mathcal D_i=\Tot(\mathscr C_i)$ for $i=1,2$. Assume the
-hypotheses of Theorem~\ref{thm:first-order-reflection} for a presentation in each
-$\mathcal D_i$, with sentence object $S_i$. Write
-$\operatorname{Th}_i=\operatorname{Th}_{\mathcal D_i}(S_i)$ and
-let $\Gamma_i\dashv J_i$ be the functors of
+hypotheses of Theorem~\ref{thm:first-order-reflection} for a presentation
+in each $\mathcal D_i$. Write $S_i$ for its sentence object,
+$\operatorname{Gen}_i$ for generation, and
+$\operatorname{Th}_i$ for its poset of sentence theories.
+Let $\Gamma_i\dashv J_i$ be the functors of
 Theorem~\ref{thm:first-order-reflection}. Let
 $F:\mathscr C_1\to\mathscr C_2$ preserve restrictions and induce
 a regular functor $G:\mathcal D_1\to\mathcal D_2$. A regular
 functor preserves finite limits and regular epimorphisms. Fix a
-total morphism $\sigma:GS_1\to S_2$ and define
+total morphism $\sigma:GS_1\to S_2$. For a subobject represented by
+$i_A:A\hookrightarrow S_1$ and a morphism $a:B\to S_1$, put
 \[
  L(A)=\im(\sigma G i_A),\qquad
- K(a:A\to S_1)=\sigma Ga:GA\to S_2.
+ K(a)=\sigma Ga:GB\to S_2.
 \]
-Here $i_A:A\hookrightarrow S_1$ represents the subobject $A$.
-Thus $L:\operatorname{Sub}_{\mathcal D_1}(S_1)\to
+Then $L:\operatorname{Sub}_{\mathcal D_1}(S_1)\to
 \operatorname{Sub}_{\mathcal D_2}(S_2)$ is monotone. The functor
 $K:\mathcal D_1/S_1\to\mathcal D_2/S_2$ sends a morphism $k$ over $S_1$
 to $Gk$ over $S_2$.
@@ -289,30 +293,28 @@ follows from Theorem~\ref{thm:first-order-reflection}.
 \end{proof}
 
 Suppose $G$ has a right adjoint $G^{\mathrm R}:\mathcal D_2\to\mathcal D_1$
-with unit $\eta:1_{\mathcal D_1}\to G^{\mathrm R}G$. Put
-$\sigma^\flat=G^{\mathrm R}\sigma\,\eta_{S_1}:S_1\to G^{\mathrm R}S_2$.
-For $i_B:B\hookrightarrow S_2$, let $R(B)=(\sigma^\flat)^*(G^{\mathrm R} i_B)$.
-The right adjoint $G^{\mathrm R}$ preserves monomorphisms.
-For $i_A:A\hookrightarrow S_1$, a factorization
-$k:GA\to B$ with $i_Bk=\sigma G i_A$ transposes to
-$k^\flat=G^{\mathrm R}k\,\eta_A:A\to G^{\mathrm R}B$ satisfying
+with unit $\eta:1_{\mathcal D_1}\to G^{\mathrm R}G$. For $X\in\mathcal D_1$,
+$Y\in\mathcal D_2$ and $u:GX\to Y$, write $u^\flat=G^{\mathrm R}u\,\eta_X$.
+Define $K_u:\mathcal D_1/X\to\mathcal D_2/Y$ by $K_u(a)=uGa$ and
+$K_u(k)=Gk$. For $a:A\to X$, $b:B\to Y$ and $k:GA\to B$, transposition gives
 \[
- G^{\mathrm R} i_B\,k^\flat=\sigma^\flat i_A .
+ bk=uGa\quad\Longleftrightarrow\quad G^{\mathrm R}b\,k^\flat=u^\flat a .
 \]
-Conversely this equation transposes back to the factorization through
-$i_B$. By the pullback defining $R(B)$, it follows that
-$L(A)\leq B$ exactly when $A\leq R(B)$.
+By the pullback property, solutions on the right correspond to morphisms
+from $a$ to $R_u(b)=(u^\flat)^*(G^{\mathrm R}b)$ over $X$. This bijection
+is natural in $a,b$ and gives $K_u\dashv R_u$. On a morphism $h$ over $Y$,
+$R_u(h)$ is induced on the pullbacks by $1_X$ and $G^{\mathrm R}h$.
 
-To construct the derivation comparison, suppose
-$\sigma_{\Phi}:G\Phi_1\to\Phi_2$ satisfies
-$\sigma_\Phi G j_1=j_2\sigma$, where $j_i:S_i\hookrightarrow\Phi_i$.
-Define $K_\Phi:\mathcal D_1/\Phi_1\to\mathcal D_2/\Phi_2$ by
-$K_{\Phi}(q)=\sigma_{\Phi}Gq$ on objects and $K_\Phi(k)=Gk$ on
-slice morphisms. Its right adjoint $R_\Phi$ sends $b:B\to\Phi_2$
-to the pullback of $G^{\mathrm R}b$ along
-$G^{\mathrm R}\sigma_{\Phi}\,\eta_{\Phi_1}:\Phi_1\to G^{\mathrm R}\Phi_2$.
-On a morphism $k:(B,b)\to(B',b')$ over $\Phi_2$, $R_\Phi(k)$
-is induced by $1_{\Phi_1}$ and $G^{\mathrm R}k:G^{\mathrm R}B\to G^{\mathrm R}B'$ on these pullbacks.
+For $u=\sigma$ and $i_B:B\hookrightarrow S_2$, the morphism $R_\sigma(i_B)$
+represents a subobject $R(B)$ since $G^{\mathrm R}$ preserves monomorphisms.
+For $i_A:A\hookrightarrow S_1$, the image $L(A)$ lies in $B$ precisely when
+$\sigma G i_A$ factors through $i_B$. The bijection identifies such a
+factorization with $A\le R(B)$, giving $L\dashv R$.
+
+To construct the derivation comparison, suppose $\sigma_\Phi:G\Phi_1\to\Phi_2$
+satisfies $\sigma_\Phi G j_1=j_2\sigma$, where $j_i:S_i\hookrightarrow\Phi_i$.
+Taking $u=\sigma_\Phi$ gives the formula-slice adjunction
+$K_\Phi=K_{\sigma_\Phi}\dashv R_{\sigma_\Phi}=R_\Phi$.
 For each $A$, suppose the comparison of rule instances supplies a
 natural transformation
 \[
@@ -363,7 +365,10 @@ and $msm=m$. Cancelling $m$ gives $sm=1_A$, so $s$ is a partial inverse.
 The correspondence of
 Section~\ref{subsec:restriction-idempotents} then takes restriction
 idempotents on $X$ in $\mathscr C$ to all subobjects of $X$ in
-$\mathcal D$. Fix a first-order presentation in $\mathcal D$ as in
+$\mathcal D$. Under this correspondence, inverse image along a total
+morphism preserves binary joins. Indeed, a join is the regular image of a copairing,
+and both regular images and finite coproducts are stable under pullback.
+Fix a first-order presentation in $\mathcal D$ as in
 Section~\ref{sec:internal-adjunctions}, with sentence object $S$ and
 negation $\nu:S\to S$. Let $T\hookrightarrow S$ be a consistent
 sentence theory. By
@@ -378,14 +383,15 @@ other signature objects initial. By
 \hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}},
 the initial syntax and derivation algebras for this signature exist and
 are stable under change of parameter. Write $P_X$ for the resulting
-presentation. Conversely, initial term and formula algebras stable under
+presentation. For its syntax, abbreviate the subscript $P_X$ to $X$,
+as in $\Tm_X,\Phi_X,S_X,j_X$ and $\nu_X$.
+Conversely, initial term and formula algebras stable under
 parameters for all these signatures give a parameterized list object $\List A$ for every $A$.
 The construction realizes $\List A$ as a subobject of the formula
 object $\Phi_{1+A}$
 (\hyperref[par:lists-from-syntax]{Appendix~\ref*{app:categorical-hypotheses}}).
 
-For the syntax of $P_X$ we abbreviate the subscript $P_X$ to $X$,
-as in $\Tm_X,\Phi_X,S_X,j_X$ and $\nu_X$. The terms of $P_X$ are
+The terms of $P_X$ are
 variables. Since $\Tm_X^0=1$, the relation
 constructor at arity $0$ in Appendix~\ref{app:first-order-syntax}
 gives $r_0:X\to\Phi_X$. Its values are the propositional atoms of $P_X$.
@@ -453,8 +459,8 @@ assignment $f:X\to S_Q$ extends uniquely to a logical translation
 $\widehat f:P_X\to Q$ with $\widehat f_S\theta_X=f$. This translation
 is a theory morphism $(P_X,T_{a,b})\to(Q,U)$ exactly when
 $a\leq f^*U$ and $b\leq f^*(\nu_Q^*U)$.
-The counit $\Sigma_{\mathrm{FO}}J_{\mathrm{FO}}(P,T)\to(P,T)$
-is the translation extending $1_{S_P}:S_P\to S_P$.
+The counit at $(Q,U)$ is the translation
+$\Sigma_{\mathrm{FO}}J_{\mathrm{FO}}(Q,U)\to(Q,U)$ extending $1_{S_Q}$.
 \end{theorem}
 \begin{proof}
 Let $X$ be any object of $\mathcal D$, let $(P,T)$ be a theory in
@@ -463,10 +469,11 @@ Interpret variables by the constructor
 $\eta_P:V\to\Tm_P$ and the nullary relation symbols by
 $j_Pf:X\to\Phi_P$. Initiality of the free syntax
 gives a unique term and formula interpretation $\widehat f$.
-Let $\ell:W_X\xrightarrow{\sim}W_P$ be the unique isomorphism
-of the two initial variable-list algebras. Write
-$\FV_X:\Phi_X\to W_X$ and $\FV_P:\Phi_P\to W_P$ for the
-free-variable occurrence morphisms. Since $f$ takes values in
+Let $W_X,W_P$ be the chosen list objects for $V$ in $P_X,P$, respectively,
+and let $\ell:W_X\xrightarrow{\sim}W_P$ be the unique isomorphism of their list algebras. Write
+$\FV_X:\Phi_X\to W_X$ and $\FV_{\Tm_X}:\Tm_X\to W_X$ for the
+free-variable occurrence morphisms on formulas and terms, and use
+the corresponding notation for $P$. Since $f$ takes values in
 sentences, the interpretation of each propositional atom has an empty
 occurrence list.
 At a quantifier, $\ell$ commutes with deletion of the bound variable;
@@ -476,27 +483,25 @@ $\FV_P\widehat f_\Phi=\ell\FV_X$ on formulas and
 $\FV_{\Tm_P}\widehat f_{\Tm}=\ell\FV_{\Tm_X}$ on terms.
 Pullback along the empty-list inclusion gives the sentence morphism $\widehat f_S:S_X\to S_P$.
 
-Let $t,x,y,\varphi$ be generalized elements of $\Tm_X,V,V,\Phi_X$
-over a common parameter object. In the substitution of $t$ for $x$
-in $\forall y\,\varphi$, the branch
-$y=x$ retains the quantified formula. On the branch $y\ne x$,
-membership in the occurrence lists is preserved by $\ell$.
-Hence the two interpretations give the same values for the tests
-$x\in\FV_X(\varphi)$ and $y\in\FV_{\Tm_X}(t)$ that determine
-capture in~\eqref{eq:quantifier-fold}. At a propositional atom,
-substitution fixes its interpreting sentence by the absent-variable
-identity of Appendix~\ref{app:substitution}. At an equality $u=v$,
-substitution acts on the two terms. Put $E_X=V\times\Tm_X$,
-$E_P=V\times\Tm_P$ and $e=1_V\times\widehat f_{\Tm}:E_X\to E_P$.
-Every term of $P_X$ is a variable. For substitution of $t$ for $x$
-in a variable $v$, the morphisms $\widehat f_{\Tm}a_{T,X}$ and
-$a_{T,P}(\widehat f_{\Tm}\times e)$ both return $\widehat f_{\Tm}(t)$
-on the fiber $v=x$ and $\eta_P(v)$ on the complementary fiber.
-Thus they agree on $\Tm_X\times E_X$.
+Put $E_X=V\times\Tm_X$, $E_P=V\times\Tm_P$, and
+$e=1_V\times\widehat f_{\Tm}:E_X\to E_P$. Every term of $P_X$ is a
+variable. For a term $t$ and variables $v,x$ over a common parameter
+object, substituting $t$ for $x$ in $v$ gives $t$ on the fiber $v=x$
+and $v$ on the complementary fiber. These two cases give
+$\widehat f_{\Tm}a_{T,X}=a_{T,P}(\widehat f_{\Tm}\times e)$.
+
 Write $\beta_X:\Phi_X\times E_X\to 1+\Phi_X$ and
 $\beta_P:\Phi_P\times E_P\to 1+\Phi_P$ for formula substitution with
-failure in the first summand. The constructor equations and initiality
-over $E_X$ give
+failure in the first summand. At a propositional atom, substitution fixes its
+interpreting sentence by the absent-variable identity of
+Appendix~\ref{app:substitution}. At equality, the term substitution
+equation applies to both terms. Negation and implication propagate
+failure and otherwise act on the substituted arguments.
+At $\forall y\,\varphi$, substitution for $x$ fixes the quantified
+formula in each presentation when $y=x$. When $y\ne x$, the list
+isomorphism $\ell$ preserves the tests $x\in\FV_X(\varphi)$ and
+$y\in\FV_{\Tm_X}(t)$ in~\eqref{eq:quantifier-fold}. Thus the
+constructor equations agree, and initiality over $E_X$ gives
 \[
  (1_1+\widehat f_\Phi)\beta_X=\beta_P(\widehat f_\Phi\times e).
 \]
@@ -509,51 +514,49 @@ Instances of the other four schemes are built from formula
 constructors preserved by $\widehat f_\Phi$.
 Thus $\widehat f:P_X\to P$ is a logical translation.
 
-Take $X=S_P$ and $f=1_{S_P}$, and denote the resulting translation
-by $\epsilon:P_{S_P}\to P$. The theory $\epsilon_S^*T$ is closed by
-Theorem~\ref{thm:translation-galois}. It is consistent because
-$\epsilon_S$ commutes with negation and its inverse-image map preserves
-meets and bottom. As $\epsilon_S\theta_{S_P}=1_{S_P}$, it contains
-the positive axioms specified by $T$ and the negative axioms specified
-by $\nu_P^*T$. Their generated theory is therefore consistent.
-This proves that $J_{\mathrm{FO}}(P,T)$ is an object of
-$\mathsf{Pair}_c(\mathcal D)$. For a theory morphism
-$\sigma:(P,T)\to(Q,U)$, the bound $T\leq\sigma_S^*U$ and
-$\sigma_S\nu_P=\nu_Q\sigma_S$ give
-$\nu_P^*T\leq\sigma_S^*\nu_Q^*U$. Thus $\sigma_S$ is a morphism of pairs.
-
-For each assignment $f:X\to S_P$, the inverse image $\widehat f_S^*T$
-is a sentence theory by Theorem~\ref{thm:translation-galois}.
-By Theorem~\ref{thm:first-order-reflection},
-it contains $T_{a,b}$ exactly when it contains $A_{a,b}$.
-Since $\widehat f_S\theta_X=f$ and $\widehat f_S$ preserves negation,
-the latter holds exactly when $a\leq f^*T$ and $b\leq f^*(\nu_P^*T)$.
-These are therefore the conditions for $\widehat f_!T_{a,b}\leq T$.
-
-A theory morphism $\sigma:(P_X,T_{a,b})\to(P,T)$ restricts to
-$f=\sigma_S\theta_X$. The extension satisfies $\widehat f_S\theta_X=f$,
-and uniqueness gives
-$\widehat{\sigma_S\theta_X}=\sigma$. These equations make $\sigma\mapsto\sigma_S\theta_X$
-and $f\mapsto\widehat f$ mutually inverse. For a morphism of pairs
-$k:(X',a',b')\to(X,a,b)$, the signed axioms give
+For disjoint $a,b\hookrightarrow X$, the inverse image
+$\widehat f_S^*T$ is a sentence theory by
+Theorem~\ref{thm:translation-galois}. By
+Theorem~\ref{thm:first-order-reflection}, it contains $T_{a,b}$ exactly
+when it contains $A_{a,b}$. The definition of $A_{a,b}$ and the
+image--inverse-image adjunction therefore give
 \[
- a'\leq k^*a\leq(\theta_X k)^*T_{a,b},\qquad
- b'\leq k^*b\leq(\theta_X k)^*(\nu_X^*T_{a,b}).
+ T_{a,b}\le\widehat f_S^*T
+ \quad\Longleftrightarrow\quad
+ a\le f^*T\quad\text{and}\quad b\le f^*(\nu_P^*T),
 \]
-Thus the extension of $\theta_X k$ is a theory morphism.
-For a theory translation $\rho:(P,T)\to(Q,U)$, the sentence component
-of $\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k)$ composed with
-$\theta_{X'}$ is $\rho_S f k$. Uniqueness of extension gives
-\[
- \widehat{\rho_S f k}=\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k),
-\]
-proving naturality in both variables. The same uniqueness gives the functor laws for
-$\Sigma_{\mathrm{FO}}$. For $J_{\mathrm{FO}}$ they follow from
-composition of sentence morphisms.
-The unit at $(X,a,b)$ gives the object $((P_X,T_{a,b}),\theta_X)$ of
-$(X,a,b)\downarrow J_{\mathrm{FO}}$. For each object $((P,T),f)$, the
-hom-set bijection gives the unique theory morphism $\sigma$ with
-$\sigma_S\theta_X=f$, proving initiality.
+since $\widehat f_S\theta_X=f$ and $\widehat f_S$ preserves negation.
+
+Take $X=S_P$ and $f=1_{S_P}$, and put $\epsilon=\widehat f$.
+For $a=T$ and $b=\nu_P^*T$, both bounds are equalities.
+Thus $T_{a,b}\le\epsilon_S^*T$. The theory $\epsilon_S^*T$ is
+consistent because $\epsilon_S$ preserves negation and inverse image preserves
+meets and bottom. Hence $T_{a,b}$ is consistent, so
+$J_{\mathrm{FO}}(P,T)$ belongs to $\mathsf{Pair}_c(\mathcal D)$.
+For a theory morphism $\sigma:(P,T)\to(Q,U)$,
+$T\le\sigma_S^*U$ and $\sigma_S\nu_P=\nu_Q\sigma_S$ give
+$\nu_P^*T\le\sigma_S^*\nu_Q^*U$. Thus $J_{\mathrm{FO}}$ acts on
+morphisms by $\sigma\mapsto\sigma_S$, which preserves identities and
+composition.
+
+Now let $(X,a,b)$ belong to $\mathsf{Pair}_c(\mathcal D)$.
+The signed axioms give
+$a\le\theta_X^*T_{a,b}$ and $b\le\theta_X^*\nu_X^*T_{a,b}$,
+so $\theta_X$ is a morphism of pairs into
+$J_{\mathrm{FO}}(P_X,T_{a,b})$. By the displayed equivalence, each
+morphism of pairs $f:(X,a,b)\to J_{\mathrm{FO}}(P,T)$ factors uniquely
+as $f=\widehat f_S\theta_X$ with $\widehat f$ a theory morphism.
+Thus $((P_X,T_{a,b}),\theta_X)$ is initial in
+$(X,a,b)\downarrow J_{\mathrm{FO}}$.
+
+These universal morphisms give the adjunction. On a morphism of pairs
+$k:(X',a',b')\to(X,a,b)$ the left adjoint extends $\theta_X k$.
+Identities and composites are preserved by uniqueness of extension.
+For a theory morphism $\rho:(P,T)\to(Q,U)$, the two translations
+$\widehat{\rho_S f k}$ and $\rho\,\widehat f\,\Sigma_{\mathrm{FO}}(k)$
+agree on the atoms, proving naturality in both variables.
+The unit is $\theta_X$, and the counit is the extension $\epsilon$ of
+$1_{S_P}$.
 \end{proof}
 
 For any regular locos $\mathcal D$ and variable object $V$ with
@@ -573,25 +576,18 @@ $\operatorname{Sub}_{\mathcal D}(S_X)$.
 
 \begin{corollary}\label{cor:signed-first-order-incompleteness}
 Under the hypotheses of
-Theorem~\ref{thm:free-first-order-adjunction}, let $a,b$ be
-disjoint subobjects of $X$ and suppose $T_{a,b}$ is consistent.
+Theorem~\ref{thm:free-first-order-adjunction}, let $X$ be an object of $\mathcal D$
+and let $a,b$ be disjoint subobjects of $X$. Suppose $T_{a,b}$ is consistent.
 Then $T_{a,b}$ is essentially incomplete if and only if $(a,b)$
 is inseparable in $\mathscr C$, that is, if and only if no complementary
 subobjects $C,D$ of $X$ satisfy $a\leq C$ and $b\leq D$.
 \end{corollary}
 \begin{proof}
-Let $U\geq T_{a,b}$ be any consistent closed theory of $P_X$.
-Axiom introduction and monotonicity of inverse image give
-\[
- a\leq\theta_X^*T_{a,b}\leq\theta_X^*U,\qquad
- b\leq\theta_X^*\nu_X^*T_{a,b}\leq\theta_X^*\nu_X^*U .
-\]
-If $U$ were complete, $U$ and $\nu_X^*U$ would be complementary.
-Binary joins of subobjects are images of copairings, and both regular images
-and finite coproducts in $\mathcal D$ are stable under pullback. Hence
-$\theta_X^*U$ and $\theta_X^*\nu_X^*U$ would be complementary and
-would separate $a,b$, as in Corollary~\ref{cor:domain-incompleteness}. Thus inseparability
-implies essential incompleteness.
+Axiom introduction gives $a\le\theta_X^*T_{a,b}$ and
+$b\le\theta_X^*\nu_X^*T_{a,b}$. If $(a,b)$ is inseparable,
+Corollary~\ref{cor:domain-incompleteness} applied along $\theta_X$
+therefore gives $U\vee\nu_X^*U\ne\top$ for every consistent closed
+theory $U\ge T_{a,b}$. Thus $T_{a,b}$ is essentially incomplete.
 
 Conversely, let $m:C\hookrightarrow X$ and $n:D\hookrightarrow X$
 be complementary subobjects containing $a$ and $b$, respectively.
@@ -651,29 +647,26 @@ Then $T_{a,b}$ is consistent. It is essentially incomplete exactly
 when $(a,b)$ is inseparable in $\mathscr C$.
 \end{proposition}
 \begin{proof}
-For two derivations over an object $Z$, let $K:Z\to\List X$ be the
-concatenation of the lists of indices in $X$ of their positive nonlogical
-axioms. Decidable equality on $X$ gives the membership morphism
-$\mem:X\times\List X\to\Two$. Interpret the atoms over $Z$ by
-$\mem\langle\pi_X,K\pi_Z\rangle:Z\times X\to\Two$. Since $a$ and $b$
-are disjoint, every negative nonlogical axiom of either derivation is
-also true under this assignment.
-Appendix~\ref{app:finite-support-consistency} proves that whenever
-such a valuation makes the signed axioms used in a derivation true,
-it makes the conclusion true. The valuation determined by $K$ thus
-makes both conclusions true.
-
 Let $m:M\hookrightarrow S_X$ represent $T_{a,b}\wedge\nu_X^*T_{a,b}$.
-Both $m$ and $\nu_Xm$ factor through $T_{a,b}$. Pulling the regular
-epimorphism from sentence derivations onto $T_{a,b}$ back along these
-factorizations gives two regular epimorphisms onto $M$. Let $p:W\to M$
-be the induced morphism from their fiber product. It is a regular epimorphism
-by pullback stability and composition. Over $W$ the two derivations
-have sentence conclusions $mp$ and $\nu_Xmp$. The same list $K$ makes
-both true, so preservation of negation gives $\mathbf t!_W=\mathbf f!_W$.
-Thus $W$ maps to the pullback of the disjoint injections
-$\mathbf t,\mathbf f:1\to\Two$. This pullback is initial, so strictness
-gives $W\cong0$. The regular epimorphism $p$ is therefore also monic,
-and $M\cong0$.
+Both $m$ and $\nu_Xm$ factor through $T_{a,b}$. Pull the regular
+epimorphism from sentence derivations onto $T_{a,b}$ back along each
+factorization. The fiber product of the two resulting covers of $M$
+gives a regular epimorphism $p:W\to M$ by pullback stability and
+composition. Over $W$ there are derivations with conclusions $mp$ and
+$\nu_Xmp$.
+
+Let $K:W\to\List X$ concatenate the lists of indices in $X$ of the
+positive nonlogical axioms used in the two derivations. Decidable
+equality on $X$ gives the membership morphism
+$\mem:X\times\List X\to\Two$. Interpret the atoms by
+$\mem\langle\pi_X,K\pi_W\rangle:W\times X\to\Two$.
+Every positive axiom used is true by construction, and every negative
+axiom used is true because $a\wedge b=0$. By
+Appendix~\ref{app:finite-support-consistency}, both conclusions are
+true under this valuation. Since one is the negation of the other,
+$\mathbf t!_W=\mathbf f!_W$. As $p$ is epic, $\mathbf t!_M=\mathbf f!_M$.
+Thus $M$ maps to the pullback of the disjoint injections
+$\mathbf t,\mathbf f:1\to\Two$, which is initial.
+Strictness of the initial object gives $M\cong0$, proving consistency.
 Corollary~\ref{cor:signed-first-order-incompleteness} gives the equivalence.
 \end{proof}

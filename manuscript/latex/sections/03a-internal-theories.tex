@@ -154,8 +154,9 @@ then gives
 \]
 \end{proof}
 
-For an interpretation with validity subobject
-$v:W\hookrightarrow\widehat F S$, soundness means that there is a morphism
+For an interpretation in $\Par(\mathcal E,\Mono)$, where $\mathcal E$ is regular,
+let the validity subobject be
+$v:W\hookrightarrow\widehat F S$. Soundness means that there is a morphism
 $k:\widehat F(D_{A,S})\to W$ in $\mathcal E$ such that
 $v k=\widehat F(c_{A,S})$. If validity and its inverse image under
 negation are disjoint, the proposition then gives consistency of the
@@ -281,10 +282,11 @@ multiplication. The inclusion $1\hookrightarrow 1+G$ of $G$-sets is
 proper, but every morphism $1\to 1+G$ factors through it because the
 second summand has no fixed point.
 
-An inseparable pair on an object of $\mathscr R$ remains inseparable
-in $\Split(\mathscr R)$: the fully faithful inclusion
-$X\mapsto(X,1_X)$ changes neither its endomorphisms nor its
-restriction idempotents. Thus
+The endomorphisms of $(X,1_X)$ in $\Split(\mathscr R)$ are those of
+$X$ in $\mathscr R$, with the same restrictions and composition.
+The two objects therefore have the same complementary pairs of
+restriction idempotents. An inseparable pair on $X$ remains
+inseparable on $(X,1_X)$, so
 Corollary~\ref{cor:domain-incompleteness} applies to sentence
 objects in $\Split(\mathscr R)$ even when the inseparable pair was
 constructed in $\mathscr R$.

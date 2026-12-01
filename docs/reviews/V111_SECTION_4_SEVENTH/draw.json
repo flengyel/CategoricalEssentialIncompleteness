@@ -1,0 +1,23 @@
+{
+  "source_commit": "afab7c762247167d096534d021c5b26dfeef0ff7",
+  "snapshot_manifest_sha256": "c3d90ca03d3f407a96b4e4445f6ae36ad788bc29627336bc14b87cc32c3cc214",
+  "initial_reports_sha256": {
+    "C": "11e28bdd7c34e1ee0ae7d838c4b4d4adbbf49c773e655760b997c817a207c79a",
+    "L": "cb4eeb714b92016244e8617db7bb71a106d1767d34c6f2e0763886b8ce7aeac3",
+    "E": "6ebe0e52c85e607c67816fdf6981fdce727f7f96b0b4af6b87ef1d97948e873f"
+  },
+  "question_pool": [
+    "1. How do the chosen splittings transport ranges and yield the unique factor through the validity mono?",
+    "2. Which two uses of range agreement prove properness in Theorem 4.2, and where is nonvanishing of the interpreted identity needed?",
+    "3. What preserves complementarity under pullback in Corollary 4.3 and what would be needed to detect properness with global elements?",
+    "4. Why does reflecting an arbitrary morphism over the sentence object require its regular image?",
+    "5. How do the two generation adjunctions determine the composition law for translated theories and the closure identity on arbitrary axioms?",
+    "6. For which assumptions do the two comparison functors commute with generation and when does an order right adjoint restrict?",
+    "7. Why do the list, admissibility and substitution maps commute with a freely extended assignment of closed formulas?",
+    "8. How does evaluation at the identity assignment prove that extracting a pair from a theory lands in the declared category?",
+    "9. Which closure property gives a complete consistent extension from complementary separators, without assuming Boolean subobject lattices?",
+    "10. Why is one list-valued parameter sufficient for two contradictory local derivations, even without a globally separating valuation?"
+  ],
+  "method": "One uniform draw from the ten prefiled questions after all three independent reports were received.",
+  "selected": "5. How do the two generation adjunctions determine the composition law for translated theories and the closure identity on arbitrary axioms?"
+}
