@@ -1,6 +1,6 @@
 # Development of the manuscript
 
-The current manuscript is v188. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v189. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
@@ -14,6 +14,7 @@ The current manuscript is v188. The table records changes to the comparison theo
 | v110 | Smullyan’s effectiveness hypothesis in §1.5.3 gives one total recursive function of an expression code and a number. The diagonal in Theorem 22 varies both arguments. For Theorem 23(b), the section at the code of one strongly separating predicate pulls a recursive separator back to the given pair. | [Smullyan, Chapter III, §§8, 16–17](https://www.jstor.org/stable/j.ctt1b7x7ww.6) · [v110 edition](CODEX_MANUSCRIPT_V110_HANDOFF.md) |
 | v111 | Lemma 6.4 allows any binary $\Sigma_1$ formula $L(x,w)$. Each sequence entry must admit a tag $j$ in the fixed finite family for which both $L(x,\bar j)$ and the corresponding unary condition hold. The parser applies the lemma with the graph of its primitive-recursive constructor-tag reader. | [Lemma 6.4](../manuscript/latex/sections/05a-internal-syntax.tex#L291) · [v111 edition](CODEX_MANUSCRIPT_V111_HANDOFF.md) |
 | v188 | The 77 manuscript revisions after the first v111 commit bring the edition number to v188. This edition incorporates the Appendix B revision at `e117879`. A fresh reading of all ten numbered results required no further change to the text. | [Manuscript history through the Appendix B revision](https://github.com/flengyel/CategoricalEssentialIncompleteness/commits/e1178794fd49db2a7dc6a3800b63358cb0b31b90/manuscript/latex) · [v188 edition](CODEX_MANUSCRIPT_V188_HANDOFF.md) |
+| v189 | Proposition C.1 exhibits the failure of the conclusion of Theorem 3.1 when section lifting is omitted. The separator satisfies $P\vee N=1_{\mathbb N}$, and the interpreted identity is nonzero. The proof gives the domain of the Turing morphism and an idempotent index for each source endomorphism in the comparison with the 2006 theorem. | [Appendix C](../manuscript/latex/appendices/c-section-lifting.tex) · [v189 edition](CODEX_MANUSCRIPT_V189_HANDOFF.md) |
 
 ## Verification and registration
 

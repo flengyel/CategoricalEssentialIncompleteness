@@ -18,7 +18,7 @@ partial recursive functions $\N\rightharpoonup\N$. For a partial
 numerical function $f$, write $f(x)\mathord\downarrow$ when $f$ is
 defined at $x$. Put $K=\{e:\varphi_e(e)\mathord\downarrow\}$.
 The set $K$ is not recursive.
-Fix the standard enumeration of finite oracle-machine programs. For an
+Fix an effective Gödel numbering of finite oracle-machine programs. For an
 oracle $B\subseteq\N$, let $W_m^B$ be the domain of program $m$ run with oracle $B$.
 Fix a recursive bijective pairing function
 $\langle-,-\rangle:\N^2\to\N$, with projections $\pi_0,\pi_1$.
@@ -27,17 +27,21 @@ The objects of $\mathcal C_K$ are generated from $\N$ by binary
 products and disjoint unions. For each such object $X$, let
 $\gamma_X:X\to\N$ be the coding bijection obtained from the identity
 on $\N$, the pairing function for products, and the even and odd
-tags for disjoint unions. A morphism $f:X\rightharpoonup Y$ with domain
-$D_f$ is a partial function such that $\gamma_X(D_f)$ is c.e.\ relative
-to $K$ and $f$ has an extension $f_0:X\rightharpoonup Y$ for which
-$\gamma_Y f_0\gamma_X^{-1}$ is ordinary partial recursive.
+tags for disjoint unions. For a partial function $f:X\rightharpoonup Y$,
+write $D_f\subseteq X$ for its domain of definition. Such an $f$ is a
+morphism if and only if $\gamma_X(D_f)$ is c.e.\ relative to $K$ and
+$f$ has an ordinary partial recursive extension in the chosen codings.
+For each such $f$, write $f_0:X\rightharpoonup Y$ for one such extension,
+so $\gamma_Y f_0\gamma_X^{-1}$ is ordinary partial recursive.
 Two morphisms are equal if their graphs are equal. The total morphisms of $\mathcal C_K$ are exactly
 the total functions $f:X\to Y$ for which
 $\gamma_Y f\gamma_X^{-1}:\N\to\N$ is recursive.
 
 Let $F:\mathcal C_K\to\Pfn$ be the inclusion.
 
-On $\N$, the morphisms are precisely the functions
+Write $\simeq$ for equality of partial values, including simultaneous
+undefinedness. The endomorphisms of $\N$ in $\mathcal C_K$ are precisely
+the functions $f_{e,m}:\N\rightharpoonup\N$, for $e,m\in\N$, given by
 \[
  f_{e,m}(x)\simeq
  \begin{cases}
@@ -45,10 +49,9 @@ On $\N$, the morphisms are precisely the functions
   \text{undefined},&x\notin W_m^K.
  \end{cases}
 \]
-Here $\simeq$ includes simultaneous undefinedness: the domain
-is $W_m^K\cap\operatorname{dom}(\varphi_e)$. Every morphism has this
-form by taking an index of its extension and an oracle index of its
-domain.
+The domain of $f_{e,m}$ is $W_m^K\cap\operatorname{dom}(\varphi_e)$.
+Conversely, each endomorphism has this form by taking an index of its
+extension and an oracle index of its domain.
 
 \Needspace{18\baselineskip}
 \begin{proposition}\label{prop:missing-lift}
@@ -79,9 +82,9 @@ exist.
 \end{proposition}
 
 \begin{proof}
-Let $f:X\rightharpoonup Y$ and $g:Y\rightharpoonup Z$ have
-ordinary partial recursive extensions $f_0,g_0$. Their composite has
-extension $g_0f_0$ and domain $D_{gf}=D_f\cap f_0^{-1}(D_g)$.
+For morphisms $f:X\rightharpoonup Y$ and $g:Y\rightharpoonup Z$,
+the composite has extension $g_0f_0$ and domain
+$D_{gf}=D_f\cap f_0^{-1}(D_g)$.
 This domain is c.e.\ relative to $K$: enumerate $D_f$, compute the
 corresponding $f_0$-values, and test for their appearance in the
 enumeration of $D_g$, using dovetailing. Identities and associativity
@@ -113,9 +116,11 @@ partial identities on unions.
 
 Define $\tau_K:\N\times\N\rightharpoonup\N$ by
 $\tau_K(\langle e,m\rangle,x)\simeq f_{e,m}(x)$.
-Its domain is c.e.\ relative to $K$, uniformly in all three
-variables, and it has the ordinary partial recursive extension
-$(\langle e,m\rangle,x)\mapsto\varphi_e(x)$.
+Its domain consists of the pairs $(\langle e,m\rangle,x)$ such that
+$x\in W_m^K$ and $\varphi_e(x)\mathord\downarrow$. Running the two
+computations in parallel semidecides this set relative to $K$.
+The function $(\langle e,m\rangle,x)\mapsto\varphi_e(x)$ is an
+ordinary partial recursive extension.
 To prove its Turing property, let
 $v:\N\times\N\rightharpoonup\N$ be a morphism, with ordinary
 partial recursive extension $v_0:\N\times\N\rightharpoonup\N$ and
@@ -184,6 +189,7 @@ simulation halts. For every $n,m\in\N$,
  n\in K\quad\Longleftrightarrow\quad
  \langle h(n),m\rangle\in A.
 \]
+Thus any fixed $m$ gives a many-one reduction of $K$ to $A$.
 For a subset $B$ of a set $Y$, write $1_B:Y\rightharpoonup Y$ for
 the partial identity on $B$. The source morphism
 $p_A=\nabla_{\N}(1_{A^c}+1_A):\N+\N\rightharpoonup\N$
@@ -195,9 +201,10 @@ is a partial injection. Its unique section $s_A:\N\to\N+\N$ in $\Pfn$ is
   i_0(n),&n\notin A.
  \end{cases}
 \]
-To rule out a lift of $s_A$ or of any map with the same summand
-inverse images, take $P=F(1_A)$ and $N=F(1_{A^c})$ in
-Theorem~\ref{thm:comparison}. For any
+Take $P=F(1_A)$ and $N=F(1_{A^c})$ in Theorem~\ref{thm:comparison}.
+Since $A\cup A^c=\N$, we have $P\vee N=1_{\N}=F(1_{\N})\ne0$.
+Thus the conclusion $P\vee N\ne1_{\N}$ fails if the lifting
+hypothesis is omitted. For any
 $s:\N\rightharpoonup\N+\N$ with
 $s^{-1}(i_0(\N))=A^c$ and $s^{-1}(i_1(\N))=A$,
 these inverse images cover $\N$, so $s$ is total. Here the coproduct
@@ -223,11 +230,12 @@ monomorphism $p:X\rightharpoonup Y$, testing on maps $1\to X$
 shows that $p$ is injective on $D_p$. Define $s:Y\rightharpoonup X$
 on $p(D_p)$ by $s(p(x))=x$ for $x\in D_p$. Then
 $ps=1_{p(D_p)}=\bar s$ and $psp=p$, as weak choice requires.
-For every $u:\N\rightharpoonup\N$ in $\mathcal C_K$, the Turing
-property applied to $u\,\mathrm{pr}_2$, where $\mathrm{pr}_2:\N^2\to\N$ is the second projection, gives a total parameter
-$r_u:\N\to\N$ with $\tau_K(r_u\times1_{\N})=u\,\mathrm{pr}_2$.
-This is the weak Turing hypothesis,
-and $F(1_{\N})\ne0$. Nevertheless $1_A$ and $1_{A^c}$ separate
+For every endomorphism $u$ of $\N$ in $\mathcal C_K$, choose $e,m$
+with $u=f_{e,m}$. The constant morphism $r_u:\N\to\N$ of value
+$\langle e,m\rangle$ satisfies $r_u^2=r_u$ and
+$\tau_K(r_u\times1_{\N})=u\,\mathrm{pr}_2$, where
+$\mathrm{pr}_2:\N^2\to\N$ is the second projection.
+Thus $\tau_K$ satisfies the weak Turing hypothesis. Nevertheless $1_A$ and $1_{A^c}$ separate
 the diagonal pair in $\mathcal C_K$. The earlier proof
 \cite[p.~11]{Lengyel2006} chooses a Turing index for $\zeta^{-1}f$, where
 $f$ is the section of the restricted codiagonal. Here the corresponding

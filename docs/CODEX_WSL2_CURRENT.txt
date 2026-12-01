@@ -1,8 +1,8 @@
-CEI v188 (1 December 2026)
+CEI v189 (1 December 2026)
 Lean verification has been suspended since 29 November 2026.
 
 Keep Lean proof development, all builds and replays, and Comparator and Palomar checks stopped. Preserve the interrupted run, its worktree, logs and caches. No further action in WSL2 is requested.
 
 Only an explicit instruction from Florian Lengyel to resume lifts this hold. A corrected manuscript, a new commit on main, or an earlier verification checklist does not authorize a restart.
 
-Current manuscript and proof status: docs/CODEX_MANUSCRIPT_V188_HANDOFF.md and FORMALIZATION_STATUS_V188.md.
+Current manuscript and proof status: docs/CODEX_MANUSCRIPT_V189_HANDOFF.md and FORMALIZATION_STATUS_V189.md.
