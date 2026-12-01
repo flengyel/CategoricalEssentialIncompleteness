@@ -1,0 +1,23 @@
+{
+  "source_commit": "7bac3acb581f94ad80756fd722261336fd1f60c5",
+  "snapshot_manifest_sha256": "4c2aa7b9d179b065a64b2f26b1387725f6cc1e342804fdc7414e5fec1467717f",
+  "initial_reports_sha256": {
+    "C": "a91d1eb925cfa06ed6fdaee043a7e878b06e82848f8ab1ff6330827d2373fc00",
+    "L": "329ae2644f682982f099694035039904bd36a7603da17be7d7a3aa67d021f50b",
+    "E": "9e526c70edb663e30932894f5054e9eaf5be15d7069723198dec67119f77c860"
+  },
+  "question_pool": [
+    "1. What order comparison proves that the interpreted range idempotent on a chosen splitting is the least one fixing the interpreted conclusion?",
+    "2. Why is the range of the total interpreted witness disjoint from the full binary join in Theorem 4.2 without an assumption on arbitrary inverse images?",
+    "3. At which step is totality needed for the separating pair in Corollary 4.3, and can a proper join contain all global elements?",
+    "4. On what objects and morphisms do the two reflections of Theorem 4.4 act, including axioms supplied by an arbitrary morphism?",
+    "5. Does the closure of an inverse translation handle the zero-premise logical rule and a chosen subobject of nonlogical axioms independently?",
+    "6. Which derivation comparison is transposed in Proposition 4.6, and what hypotheses suffice for each of the two stated adjunctions?",
+    "7. Why does a sentence assignment extend uniquely as a translation at both binders and admissible substitutions?",
+    "8. Why is the free theory on the theorem and refutation subobjects of a consistent theory consistent, and which morphism is the counit?",
+    "9. Does a complementary separator force a complete consistent extension under the manuscript's internal definition of completeness?",
+    "10. How do two local derivations share one Boolean valuation in Proposition 4.9, including when there is no global separator?"
+  ],
+  "method": "One uniform draw with secrets.randbelow after all three initial reports were filed.",
+  "selected": "8. Why is the free theory on the theorem and refutation subobjects of a consistent theory consistent, and which morphism is the counit?"
+}

@@ -318,9 +318,11 @@ natural transformation
 \[
  \lambda:K_{\Phi}H_A\to H_{L(A)}K_{\Phi}.
 \]
-Its component at $q$ sends a rule instance with premise derivations
-over $q$ to a target rule instance with premises over $K_\Phi(q)$
-and the translated conclusion. Let
+For $q:B\to\Phi_1$, a label for a premise $\varphi:W\to\Phi_1$ is a
+morphism $b:W\to B$ with $qb=\varphi$. Premises in the target of
+$\lambda_q$ are labeled in the same way using
+$\sigma_\Phi Gq:GB\to\Phi_2$. The component $\lambda_q$ preserves the
+translated conclusion because it is a morphism over $\Phi_2$. Let
 $\delta_{L(A)}:H_{L(A)}D_{L(A)}\to D_{L(A)}$ be the target initial algebra and
 $\epsilon:K_{\Phi}R_{\Phi}\to1$ the counit. Transpose
 \[
@@ -361,8 +363,10 @@ and $msm=m$. Cancelling $m$ gives $sm=1_A$, so $s$ is a partial inverse.
 The correspondence of
 Section~\ref{subsec:restriction-idempotents} then takes restriction
 idempotents on $X$ in $\mathscr C$ to all subobjects of $X$ in
-$\mathcal D$. Let $T\hookrightarrow S$ be a consistent sentence theory
-with sentence negation $\nu:S\to S$. By
+$\mathcal D$. Fix a first-order presentation in $\mathcal D$ as in
+Section~\ref{sec:internal-adjunctions}, with sentence object $S$ and
+negation $\nu:S\to S$. Let $T\hookrightarrow S$ be a consistent
+sentence theory. By
 Corollary~\ref{cor:domain-incompleteness}, $T$ is essentially incomplete
 if there are inseparable subobjects $a,b$ of an object $X$ and a total
 morphism $f:X\to S$ such that $a\le f^*T$ and $b\le f^*(\nu^*T)$.
@@ -375,7 +379,7 @@ other signature objects initial. By
 the initial syntax and derivation algebras for this signature exist and
 are stable under change of parameter. Write $P_X$ for the resulting
 presentation. Conversely, initial term and formula algebras stable under
-parameters for all these signatures give a parameterized list object for every $A$.
+parameters for all these signatures give a parameterized list object $\List A$ for every $A$.
 The construction realizes $\List A$ as a subobject of the formula
 object $\Phi_{1+A}$
 (\hyperref[par:lists-from-syntax]{Appendix~\ref*{app:categorical-hypotheses}}).
@@ -417,7 +421,7 @@ $\sigma_S$.
 
 In Voutsadakis's adjunction between hierarchies of sets and relational
 signatures, an assignment of formulas to relation symbols that respects
-the finite variable contexts extends by substitution to all formulas
+the finite variable contexts extends by recursion on formulas
 \cite[Definition~3 and Theorem~7]{Voutsadakis}.
 Here an assignment of sentences to the nullary predicates extends to a
 translation of theories when it respects the positive and negative axioms.
@@ -647,10 +651,11 @@ Then $T_{a,b}$ is consistent. It is essentially incomplete exactly
 when $(a,b)$ is inseparable in $\mathscr C$.
 \end{proposition}
 \begin{proof}
-Given two derivations over the same parameter object, form a list $K$
-of the indices in $X$ of their positive nonlogical axioms. Assign
-$\theta_X(x)$ the value true exactly when $x$ occurs in $K$.
-Decidable equality on $X$ gives this membership test. Since $a$ and $b$
+For two derivations over an object $Z$, let $K:Z\to\List X$ be the
+concatenation of the lists of indices in $X$ of their positive nonlogical
+axioms. Decidable equality on $X$ gives the membership morphism
+$\mem:X\times\List X\to\Two$. Interpret the atoms over $Z$ by
+$\mem\langle\pi_X,K\pi_Z\rangle:Z\times X\to\Two$. Since $a$ and $b$
 are disjoint, every negative nonlogical axiom of either derivation is
 also true under this assignment.
 Appendix~\ref{app:finite-support-consistency} proves that whenever
