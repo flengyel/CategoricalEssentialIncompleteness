@@ -1,8 +1,9 @@
 CEI v197 (1 December 2026)
-Lean verification has been suspended since 29 November 2026.
 
-Keep Lean proof development, all builds and replays, and Comparator and Palomar checks stopped. Preserve the interrupted run, its worktree, logs and caches. No further action in WSL2 is requested.
+On 1 December Florian Lengyel issued docs/CEI_V197_WSL2_FORMALIZATION_PROMPT.md in WSL2 and resumed local Lean proof development, focused builds, kernel replays and independent whole-paper correspondence audits. The manuscript is fixed at 65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d on cei-manuscript-v197. At resumption origin/main was 61e824f91df2148bc27baeaaff42e000a54143e3. Its manifest and LaTeX tree match the edition branch. Comparator preflight, release tags, Palomar intake and registration remain on hold.
 
-Only an explicit instruction from Florian Lengyel to resume lifts this hold. A corrected manuscript, a new commit on main, or an earlier verification checklist does not authorize a restart.
+Develop in the separate proof/v197-wsl2 worktree. Preserve the original v197 receipt in docs/V197_MANUSCRIPT_VERIFICATION.json. Bind new evidence to the tested proof commit. Follow the focused checks, full serial replay and two independent audits in the formalization prompt.
 
-Current manuscript and proof status: docs/CODEX_MANUSCRIPT_V197_HANDOFF.md and FORMALIZATION_STATUS_V197.md.
+The published v107 full replay tested 569f67d655e9c7024a0b6637ca707d43ac745bd4. A subsequent local full replay of v111 at 88e0884c175919aa835874243530f4eed2ec6ad5 ran LEAN_NUM_THREADS=1 python3 scripts/verify.py in CEI-verify-88e0884c1759-5kF78I/.codex-work/verify-20261129T043604Z-dPm1K0. Its clean start, exit status 0 and native receipt record 2,137 successful commands. The SHA-256 of build-logs/verification.json is daafc81c144707be2c613a039f66837c73db084dec19205d609ddf8f7be21be5.
+
+The later v111 run at 193398d3908fc7a1831af3d599a48f1a9e42d827 was interrupted during lake build CategoricalEssentialIncompleteness. CEI-verify-193398d3908f-BUACyU/.codex-work/verify-20261129T175310Z-G2Zq3m retains its start commit and build logs. There is no exit-status file. Preserve that worktree, both v111 proof worktrees and their caches. The current correspondence is FORMALIZATION_STATUS_V197.md.
