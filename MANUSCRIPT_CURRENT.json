@@ -25,9 +25,9 @@
     },
     {
       "path": "manuscript/latex/appendices/b-three-point-cosheaves.tex",
-      "git_blob": "9fa89318f0570091b91443e578d7780c2be7159e",
-      "sha256": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
-      "size": 27897
+      "git_blob": "a5965e9731f67a82139aabb9b663be4f65be5471",
+      "sha256": "3d1fee250ec00cf6a33be70dd3d7db412028c7b59e3854765fcb23d464bfbd4b",
+      "size": 28689
     },
     {
       "path": "manuscript/latex/appendices/c-section-lifting.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "dca4674fced5d49be4f628af5b71a58aea1d85c4",
-      "sha256": "ed58a892c15a59d93941ff67908c7c9c6c25202c40b185cb3a6d18bd309d9a10",
-      "size": 1235864
+      "git_blob": "ec964b41dd0b41fe6fa92d725ca964034e5faf39",
+      "sha256": "7ee087cbb7828b95cfa8a3cac8ace65b2d7eb5869737a0f3e918dd2806a8978c",
+      "size": 1238209
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "dca4674fced5d49be4f628af5b71a58aea1d85c4",
-      "sha256": "ed58a892c15a59d93941ff67908c7c9c6c25202c40b185cb3a6d18bd309d9a10",
-      "size": 1235864
+      "git_blob": "ec964b41dd0b41fe6fa92d725ca964034e5faf39",
+      "sha256": "7ee087cbb7828b95cfa8a3cac8ace65b2d7eb5869737a0f3e918dd2806a8978c",
+      "size": 1238209
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "f0e85e6b50255ab92d104fc6b6bac534c9d95532",
-      "sha256": "bd7ccf56e9ee99bc25e71aa69061b0c05d6f2c1f3fe5176d7f8ed8ce5a2f8597",
-      "size": 171088
+      "git_blob": "c250dbcc68367dbbe1b0ce24a3a76cd8307a593d",
+      "sha256": "6c833e2d8d030d935b308bc94ac3acf2b1f2dc07c1dcaa089549fa5f80683676",
+      "size": 171358
     }
   ]
 }

@@ -1,0 +1,137 @@
+{
+  "baseline": "21664158f68e0fb616225d1f82f7824271ff4b29",
+  "version": 111,
+  "pages": 117,
+  "appendix_b_start": 98,
+  "appendix_c_start": 105,
+  "appendix_b_results": {
+    "prop:fork-cosheaves": [
+      "B.1",
+      98
+    ],
+    "prop:fork-total": [
+      "B.2",
+      99
+    ],
+    "prop:fork-structure": [
+      "B.3",
+      100
+    ],
+    "prop:fork-local": [
+      "B.4",
+      101
+    ],
+    "lem:fork-dominance": [
+      "B.5",
+      101
+    ],
+    "lem:fork-frames": [
+      "B.6",
+      102
+    ],
+    "thm:fork-turing": [
+      "B.7",
+      103
+    ],
+    "prop:fork-recursion": [
+      "B.8",
+      104
+    ],
+    "cor:fork-karoubi": [
+      "B.9",
+      104
+    ],
+    "prop:fork-distinction": [
+      "B.10",
+      105
+    ]
+  },
+  "retained_labels": 174,
+  "labels_with_changed_printed_pages": {
+    "thm:fork-turing": [
+      102,
+      103
+    ],
+    "eq:fork-turing-endpoint": [
+      102,
+      103
+    ],
+    "prop:standard-separability-counterexample": [
+      109,
+      110
+    ]
+  },
+  "cited_bibliography_entries": 47,
+  "internal_links": 852,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ],
+  "underfull_box_location": "bibliography.tex, lines 198\u2013201",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/appendices/b-three-point-cosheaves.tex"
+  ],
+  "pdf": "7ee087cbb7828b95cfa8a3cac8ace65b2d7eb5869737a0f3e918dd2806a8978c",
+  "archive": "6c833e2d8d030d935b308bc94ac3acf2b1f2dc07c1dcaa089549fa5f80683676",
+  "appendix_b_source": "3d1fee250ec00cf6a33be70dd3d7db412028c7b59e3854765fcb23d464bfbd4b",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 117,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 116,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      3,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "outside_page_text_boxes": []
+  },
+  "visual_inspection": {
+    "inspected_changed_pages": [
+      3,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "notes": "Inspected the table of contents, Appendix B displays and theorem headings, and the page flow through the final two bibliography entries on p. 117. Text and equation numbers remain inside the page boxes."
+  }
+}

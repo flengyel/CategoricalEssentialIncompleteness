@@ -17,10 +17,12 @@ with value $Y_j$ at $O_j$ and $Y_1\amalg_{Y_0}Y_2$ at $X$.
 \begin{proof}
 Let $F:\mathcal O(X)\to\mathbf{Set}$ satisfy $F(\varnothing)=\varnothing$.
 Every cover of $O_j$ contains $O_j$. A cover of $X$ that omits $X$
-contains both $O_1$ and $O_2$. Each of its members lies in $O_1$
-or $O_2$, so a cocone on the cover is determined
-by its maps on $O_1$ and $O_2$ agreeing on $O_0=O_1\cap O_2$.
-Thus the remaining cosheaf condition is that the canonical map
+contains both $O_1$ and $O_2$. Each member lies in $O_1$ or $O_2$.
+A family of maps from the values of $F$ on the cover to a set $S$,
+compatible on pairwise intersections, amounts to a pair
+$u_i:F(O_i)\to S$ $(i=1,2)$ with
+$u_1F(O_0\hookrightarrow O_1)=u_2F(O_0\hookrightarrow O_2)$.
+The remaining cosheaf condition is therefore that the canonical map
 \[
  F(O_1)\amalg_{F(O_0)}F(O_2)\longrightarrow F(X)
 \]
@@ -99,7 +101,7 @@ universal properties. For a natural transformation $f:Y\to Z$,
 the equations $r_i^Zf_0=f_i r_i^Y$ show that its component images
 form a subfunctor of $Z$.
 For a componentwise surjection $q:Y\to Z$, a natural transformation
-$u:Y\to W$ coequalizing its kernel pair descends componentwise.
+$u:Y\to W$ coequalizing the kernel pair of $q$ descends componentwise.
 For each $j$, let $v_j:Z_j\to W_j$ be the unique morphism satisfying
 $v_jq_j=u_j$. Then
 \[
@@ -127,11 +129,14 @@ Conversely, componentwise injections are monic.
 An injective morphism of $\mathcal C_{\mathrm{rec}}$ has a partial recursive inverse
 on its c.e.\ image, obtained by preimage search.
 
-Finally, for a morphism $Y\to A+B$, the inverse images of the two
-coproduct summands form c.e.\ subfunctors $Y^A,Y^B$ and give an
-isomorphism $Y^A+Y^B\cong Y$. Morphisms over $A+B$ restrict uniquely to morphisms
-over $A$ and $B$, and two such morphisms combine uniquely by
-copairing. This proves the slice equivalence expressing extensivity.
+For a finite family $(A_k)_{k\in K}$ and a morphism $f:Y\to\coprod_k A_k$,
+let $Y^k$ be the inverse image of the $k$th summand. Each $Y^k$ is a
+c.e.\ subfunctor. The copairing $\coprod_kY^k\to Y$ has a computable
+inverse sending $y\in Y_j$ to the copy of $y$ indexed by the summand
+of $f_j(y)$. Morphisms over $\coprod_k A_k$ restrict to morphisms over
+each $A_k$, and copairing inverts this assignment. For $K=\varnothing$,
+a morphism $Y\to0$ forces all $Y_j$ to be empty, so $\mathcal E/0$
+is equivalent to the terminal category.
 \end{proof}
 
 \subsection{Partial maps, ranges, and connected restriction idempotents}
@@ -200,7 +205,7 @@ $u_j^{-1}(f_j((D_f)_j))$. Thus its range is $u^*\ran(f)$,
 which is the asserted pullback law. The image of a product
 of two representing morphisms is the product of their images, giving
 $\ran(f\times g)=\ran(f)\times\ran(g)$.
-Intersections and finite unions of domain subfunctors are again
+Binary intersections and finite unions of domain subfunctors are again
 c.e.\ subfunctors; their partial identities give the meets and joins
 of the corresponding restriction idempotents. For a restriction idempotent
 $e$ on $Z$ with domain subfunctor $D_e$, the inverse image $f^*e$
@@ -294,9 +299,17 @@ $\mu_Y:Y^\#\times Y^\#\to Y^\#$ and $\eta_Y:Y\to Y^\#$
 in $\mathcal E$.
 For an internal semigroup $(M,\mu)$ in $\mathcal E$, with
 associative multiplication $\mu:M\times M\to M$, and a morphism
-$f:Y\to M$, multiplication of the $f$-images of the entries gives
-the unique semigroup morphism $\widehat f:Y^\#\to M$ satisfying
-$\widehat f\eta_Y=f$.
+$f:Y\to M$, define $\widehat f:Y^\#\to M$ componentwise. Write $[y]$
+for the singleton word with entry $y\in Y_j$. For $w\in(Y^\#)_j$,
+write $w[y]$ for $w$ followed by $y$. Put
+$\widehat f_j([y])=f_j(y)$ and
+$\widehat f_j(w[y])=\mu_j(\widehat f_j(w),f_j(y))$.
+Recursion on word length computes
+these components, and naturality of $f$ and $\mu$ gives naturality
+of $\widehat f$ by induction. Associativity gives preservation of
+concatenation by induction on the length of the second word.
+Every semigroup morphism extending $f$ along $\eta_Y$ satisfies
+the same recursion, so $\widehat f$ is unique.
 
 Fix a recursive pairing bijection
 $\pi:\N^2\to\N$. For $n\ge1$ choose tuple bijections
@@ -349,16 +362,15 @@ and a natural transformation $D_\tau\to V$.
 We use an acceptable numbering
 $\varphi:\N\times\N\rightharpoonup\N$ of the partial recursive
 functions and write $\varphi_p(t)=\varphi(p,t)$.
-The specialization property of this numbering is the following:
+Write $\simeq$ for equality of partial values, including simultaneous
+undefinedness. By the $s$-$m$-$n$ theorem,
 if $m\geq0$, $n\geq1$, and
 $G:\N^m\times\N^n\rightharpoonup\N$ is partial recursive,
 there is a total recursive map $s:\N^m\to\N$ such that
 \[
  \varphi_{s(y)}(\operatorname{encode}_n x)\simeq G(y,x).
 \]
-Here $\simeq$ means equality of partial values,
-including simultaneous undefinedness. The case $m=0$ is a
-constant program index. This is the $s$-$m$-$n$ theorem.
+For $m=0$, the parameter map selects a single program index.
 
 \begin{theorem}\label{thm:fork-turing}
 The object $V$ of
@@ -405,8 +417,8 @@ for which all three computations halt and
 \end{equation}
 Define $\tau_0:V_0\times V_0\rightharpoonup V_0$ with domain
 $D_{\tau,0}$ by $\tau_0(P,x)=\psi_0(P,x)$.
-Dovetailing the three computations and checking the two equalities
-in \eqref{eq:fork-turing-check} enumerates $D_{\tau,0}$ and computes $\tau_0$ on it.
+Dovetailing the three computations and testing \eqref{eq:fork-turing-check}
+semidecides membership in $D_{\tau,0}$ and computes $\tau_0$ there.
 
 If $(P,x)\in D_{\tau,0}$, then
 $(r_i^V P,r_i^V x)=((k,p_i),(\ell,x_i))\in D_{\tau,i}$.
@@ -489,10 +501,10 @@ at each component.
 \begin{proposition}\label{prop:fork-recursion}
 Let $\mathscr R_X$ be the full subcategory of $\mathcal A$
 whose objects are obtained from $V$ by finitely many applications
-of the chosen binary products, binary coproducts, and nonempty-word formation.
-Then $\mathscr R_X$ is a recursion category. Its inclusion
-into $\mathcal A$ is a range functor, and its restriction
-splitting is equivalent to $\mathcal A$.
+of the chosen binary restriction products, binary coproducts, and nonempty-word formation.
+Then $\mathscr R_X$ is a recursion category. Its inclusion into $\mathcal A$
+is a range functor and induces a restriction equivalence
+$\Split(\mathscr R_X)\simeq\mathcal A$.
 \end{proposition}
 \begin{proof}
 The isomorphisms of Lemma~\ref{lem:fork-frames}, applied inductively,
@@ -509,7 +521,7 @@ recursion category.
 By fullness, the restriction idempotents on each object of $\mathscr R_X$
 are the same as in $\mathcal A$. For each morphism $f$ of $\mathscr R_X$, its range is the least
 restriction idempotent $e$ satisfying $ef=f$ in either category. The inclusion preserves restrictions,
-ranges and the chosen coproducts, so it is a range functor.
+ranges, zeros, and the chosen coproducts, so it is a range functor.
 
 For a restriction idempotent $e$ on an object $Y$ of $\mathscr R_X$,
 write $\iota_e:D_e\to Y$ and $r_e:Y\rightharpoonup D_e$ for its
@@ -596,10 +608,10 @@ The terminal object of $\mathcal E$ is the constant functor at a singleton.
 A subobject with empty component $0$ has independently empty or
 singleton components $1$ and $2$, giving four subobjects. A
 subobject with singleton component $0$ must also have singleton
-components $1$ and $2$, giving one more. Thus its subobject order has five elements, whereas
+components $1$ and $2$, giving one more. Thus the terminal object of $\mathcal E$ has five subobjects up to isomorphism, whereas
 the terminal singleton of $\mathcal C_{\mathrm{rec}}$ has two.
-An equivalence of the asserted restriction categories would induce
-an equivalence of their restriction splittings, hence of their
+A restriction equivalence $\mathscr R_X\simeq\mathrm{Rec}$ would induce
+an equivalence of their restriction idempotent completions, hence of their
 total categories $\mathcal E$ and $\mathcal C_{\mathrm{rec}}$.
 Equivalences preserve terminal objects and their subobject orders,
 so this is impossible.
