@@ -1,6 +1,6 @@
 # WSL2 Codex prompt for a synchronized Palomar release
 
-The author selected manuscript v195 for source and metadata synchronization. Its edition branch is `cei-manuscript-v195`. The author has suspended Lean development, builds, replays, Comparator and submission. The release instructions below apply when the author explicitly resumes that work. [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
+The author selected manuscript v196 for source and metadata synchronization. Its edition branch is `cei-manuscript-v196`. The author has suspended Lean development, builds, replays, Comparator and submission. The release instructions below apply when the author explicitly resumes that work. [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
 
 ## Reusable prompt
 
@@ -35,7 +35,7 @@ Preserve the names in `Lean/comparator.json`.
 | `exists_inseparable_example` | The existence consequence of Lemma 8.9. The proof uses the PA diagonal pair as witness. |
 | `IsNullaryCalculus` | Auxiliary definition identifying the first-order calculus with propositional atoms specified by an object and the stipulated deduction data. |
 
-Use the correspondence selected by `MANUSCRIPT_CURRENT.json` for the candidate edition. In v195 it covers 79 numbered results and three numbered definitions. Theorem 4.7 supplies the adjunction used in Corollary 4.8. Submit the three configured theorems together in one entry. Preserve the account of automation and authorship. Check how the candidate manuscript states Corollary 4.8. The Comparator theorem uses subobjects, and `ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains` transports it to restriction idempotents.
+Use the correspondence selected by `MANUSCRIPT_CURRENT.json` for the candidate edition. In v196 it covers 79 numbered results and three numbered definitions. Theorem 4.7 supplies the adjunction used in Corollary 4.8. Submit the three configured theorems together in one entry. Preserve the account of automation and authorship. Check how the candidate manuscript states Corollary 4.8. The Comparator theorem uses subobjects, and `ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains` transports it to restriction idempotents.
 
 ### 2. Fix the public repository, tag and commit
 

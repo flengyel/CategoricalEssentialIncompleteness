@@ -1,0 +1,28 @@
+diff --git a/manuscript/latex/sections/01-introduction.tex b/manuscript/latex/sections/01-introduction.tex
+index 28d238f..dbf0ff8 100644
+--- a/manuscript/latex/sections/01-introduction.tex
++++ b/manuscript/latex/sections/01-introduction.tex
+@@ -173,6 +173,4 @@ that program $x$ halts on input $x$ with even output, and let $\underline n$
+-denote the numeral for $n$. Searching for a $\Gamma$-proof of
+-$\alpha(\underline n)$ or its negation defines a partial morphism
+-$\omega\rightharpoonup\omega+\omega$ on the numerical object $\omega$
+-of $S_{\PA}$. Its interpretation sends $n$ to the first or second summand
+-according as $M$ satisfies the $\Gamma$-refutability or $\Gamma$-provability
+-predicate for the instance at $n$. It is undefined otherwise
++denote the numeral for $n$. On the numerical object $\omega$ of $S_{\PA}$,
++searching for a $\Gamma$-proof of $\alpha(\underline n)$ or its negation
++gives a lift $\omega\rightharpoonup\omega+\omega$ of the conditional
++for refutation and provability in $M$
+@@ -447,4 +445 @@ extension by adjoining $A_n$ for $n\in D$ and $\neg A_n$ otherwise.
+-This extension is c.e.\ exactly when $D$ is recursive. A decision
+-procedure for $D$ determines which axiom to list for each $n$. Conversely, for each
+-$n$, an enumeration of the theorems of the extension eventually lists
+-exactly one of $A_n,\neg A_n$, deciding membership in $D$.
++This extension is c.e.\ exactly when $D$ is recursive.
+@@ -538,5 +533 @@ subobject is the image of the conclusion morphism from derivations ending
+-in sentences. For disjoint restriction idempotents $a,b$ on $X$, suppose
+-the generated theory $T_{a,b}$ is consistent. Each total assignment of
+-sentences on $X$ sending $a$ into the theorems and $b$ into the refutations
+-of a consistent theory $U$ extends uniquely to a theory morphism
+-$T_{a,b}\to U$ (Theorem~\ref{thm:free-first-order-adjunction}).
++in sentences.

@@ -1,6 +1,6 @@
 # Development of the manuscript
 
-The current manuscript is v195. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v196. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
@@ -21,6 +21,7 @@ The current manuscript is v195. The table records changes to the comparison theo
 | v193 | Section 1 traces the opening example to Martin and Pour-El, compares Cheng’s first-order construction, and distinguishes Montagna’s question about effective inseparability from the assertion of Proposition D.3. It identifies the two universes in Joyal’s consistency argument and gives Di Paola’s fixed-point obstruction. | [Section 1 changes](reviews/V193_SECTION_1/README.md) · [v193 edition](CODEX_MANUSCRIPT_V193_HANDOFF.md) |
 | v194 | Section 1 states the source hypotheses of the comparison theorem and the equations for a separator in the three-point diagram. It identifies the arithmetic witness for Pour-El’s effective extensibility, credits Ershov’s numerical fixed-point theorem and Bernardi’s categorical extension, and gives Ehrenfeucht’s counterexample for theorem and refutation sets. | [Section 1 changes](reviews/V194_SECTION_1/README.md) · [v194 edition](CODEX_MANUSCRIPT_V194_HANDOFF.md) |
 | v195 | Section 1 distinguishes the hypotheses on the PA axioms for derivation codes and for incompleteness. It gives Kleene’s effective inseparability condition, Shoenfield’s finite-class uniqueness axiom, and the exact completion used in Ramesh’s arithmetic example. | [Section 1 changes](reviews/V195_SECTION_1/README.md) · [v195 edition](CODEX_MANUSCRIPT_V195_HANDOFF.md) |
+| v196 | Three passages in the introduction are shorter. Lemma 8.2 gives the summand assignments for proof search, the opening paragraph gives the enumeration argument used in the Janiczak comparison, and §1.1 states the universal property invoked in the Cockett comparison. | [Section 1 changes](reviews/V196_SECTION_1/README.md) · [v196 edition](CODEX_MANUSCRIPT_V196_HANDOFF.md) |
 
 ## Verification and registration
 
