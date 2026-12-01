@@ -1,0 +1,11 @@
+# Final mathematical-writing judgment · Section 5
+
+**Accept the revised exposition.** The six original findings are addressed in source SHA-256 `cbe230aee88c8bf202384c3cb2b0959f8b178a59eab3a2029f385157c27315b4`. The proof of Theorem 5.3 now states the closure inequality, pulls it back along the indicated section, and handles nullary rules through the finite-product convention. The direction without a point and the directions that require one are distinguishable in the statement. The Boolean span has both legs and the numerical example follows the functor it illustrates.
+
+I checked the new naturality identities in Theorem 5.2. The maps on the two hom-sets use the total inclusion of the fiber in one direction and its partial inverse in the other. All the new symbols for the rules, Boolean span and evaluation are introduced by their first substantive use. The moved and shortened passages retain the hypotheses and mathematical distinctions in the original report.
+
+Two small local edits would improve precision. In Lemma 5.1, line 92, call \(p\pi_1\) the “structure map to \(T\)”; the product projection is \(\pi_1:X\times Q\to X\). In Theorem 5.2, lines 198–199, use “Cancelling \(i\) gives \(pm=qf\). Their common composite is the unique map \(A\to T\) making both legs lie over \(T\).” Here \(pm\) need not be a product projection either. The word “projection” can denote a map to a base, so neither occurrence invalidates the argument.
+
+Theorem 5.3 uses \(u\) for a mono in \(\mathcal D\) and its corresponding restriction idempotent in \(\mathscr C\). The identification follows from §2.1 and the hypotheses of §5.1. An optional local reminder after the Boolean span would make the typing of the inseparability statement immediate. No further structural or proof revision is warranted from this writing review. This final check compared the two LaTeX texts.
+
+**Final-file acceptance, 1 December 2026.** I checked the revised passages against source SHA-256 `39983502259a56b678f6ae5a86c9793c223a77161ac94496fcff35022e602101`. Line 92 names the morphism to the base. Lines 198–200 identify the unique morphism of the span apex. Line 332 declares the convention for the theorem and refutation restriction idempotents. All three residual comments are closed. I accept this final Section 5 for mathematical exposition.

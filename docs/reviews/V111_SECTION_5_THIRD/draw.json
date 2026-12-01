@@ -1,0 +1,17 @@
+{
+  "base": "a1f77b04c3b9c91e2cc137ad3a72157832b7f6ef",
+  "questions": [
+    "How does monicity of the theory inclusion recover a morphism over the smaller base?",
+    "Why does evaluation at a point give a left inverse to the constant-family construction?",
+    "How does the proof extend the chosen Turing morphism to a split object?",
+    "Under what hypothesis is the identity family over the larger theorem object missing from the essential image?"
+  ],
+  "method": "Uniform draw with secrets.choice after the four independent manuscript reports were filed.",
+  "selected": "How does the proof extend the chosen Turing morphism to a split object?",
+  "initial_report_sha256": {
+    "adversary.md": "430a7fe8ce36a7c700109359659b4f037a9c738fb1e75c3db2f2f20108f82aae",
+    "theories.md": "c570ef44028f11d4d499af47fa9badc9c1f2473c800822f4f0bd59d7012ffdc4",
+    "writing.md": "b5174d9d8e3aef608c34d5129c128e9eb726ff515087df1f62f9eaf811ef0ab0",
+    "categories.md": "edcb0fc9033779e888fd4b1f1d891423bf4603e1eb0ef9e91cf48c55778f308c"
+  }
+}

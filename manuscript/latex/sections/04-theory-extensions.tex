@@ -9,19 +9,19 @@ An inclusion of theories induces a fully
 faithful functor between their associated categories. By
 Theorem~\ref{thm:associated-incompleteness}, essential incompleteness of
 the constant family $1_T\times t:T\times T\hookrightarrow T\times S$
-over $T$ implies essential incompleteness of $t$. For the converse,
-we evaluate each extension of the family at a point of the theorem
-object $T$, that is, a total morphism $1\to T$ in $\mathscr C$. Under
-the hypotheses of Lemma~\ref{lem:partial-slice-turing}, $1$ is terminal
-in $\mathcal D$ and restriction terminal in $\mathscr C$.
+over $T$ implies essential incompleteness of $t$. The converse holds
+when the theorem object $T$ has a point. Here $1$ denotes the terminal
+object of $\mathcal D$, and a point of $T$ is a total morphism $1\to T$
+in $\mathscr C$. We prove the converse by evaluating an extension at
+such a point.
 
 \subsection{Categories associated with internal theories}
 
 Assume that $\mathcal D$ is regular with disjoint stable finite coproducts. Assume also that every monomorphism $m:A\hookrightarrow X$
 of $\mathcal D$ has a partial inverse $m^\dagger:X\rightharpoonup A$
 with $m^\dagger m=1_A$ and $mm^\dagger=\overline{m^\dagger}$.
-A monic span $X\xleftarrow{m}A\xrightarrow{f}Y$ in $\mathcal D$
-represents $fm^\dagger$ in $\mathscr C$. Conversely, if
+A span $X\xleftarrow{m}A\xrightarrow{f}Y$ in $\mathcal D$ with
+$m$ monic represents $fm^\dagger$ in $\mathscr C$. Conversely, if
 $h:X\rightharpoonup Y$ and $\bar h=mm^\dagger$, then $hm$ is total
 and $h=(hm)m^\dagger$. Any two splittings of $\bar h$ give isomorphic
 spans. For a second span $Y\xleftarrow{n}B\xrightarrow{g}Z$,
@@ -86,14 +86,15 @@ Thus $\mathscr C$ is Turing.
 
 For $p:X\to T$, a total embedding $m_X:X\to Q$ gives a monomorphism
 $m=\langle p,m_X\rangle:X\hookrightarrow T\times Q$. Its partial inverse
-$m^\dagger:T\times Q\rightharpoonup X$ is a retraction over $T$.
+$m^\dagger:T\times Q\rightharpoonup X$ is a retraction over $T$ since
+$m^\dagger m=1_X$ and $p m^\dagger=\pi_1mm^\dagger=\pi_1\overline{m^\dagger}$.
 The slice product of $p$ and $T\times Q\to T$ is
-$X\times_T(T\times Q)\cong X\times Q$, with structure map $p\pi_1$.
+$X\times_T(T\times Q)\cong X\times Q$, with morphism $p\pi_1$ to $T$.
 Let $\varphi:(X\times Q\xrightarrow{p\pi_1}T)\rightharpoonup(T\times Q\xrightarrow{\pi_1}T)$
 be a partial morphism over $T$. Its second component is
 $f=\pi_2\varphi:X\times Q\rightharpoonup Q$ in $\mathscr C$.
-Commutation over $T$ on the domain of definition gives
-$\pi_1\varphi=p\pi_1\overline\varphi$.
+Since $\pi_2$ is total, $\bar f=\bar\varphi$. The equation over $T$ is
+$\pi_1\varphi=p\pi_1\bar\varphi$.
 Choose a total $a:X\to Q$ with $f=\tau(a\times1_Q)$. The total
 parameter $\langle p,a\rangle:(X\xrightarrow{p}T)\to(T\times Q\xrightarrow{\pi_1}T)$ induces,
 under the two slice product identifications, the morphism
@@ -101,8 +102,10 @@ under the two slice product identifications, the morphism
  \langle p\pi_1,\langle a\pi_1,\pi_2\rangle\rangle:
  X\times Q\longrightarrow T\times(Q\times Q).
 \]
-Its composite with $1_T\times\tau$ has second component $f$ and first
-component $p\pi_1\bar\varphi$, so it equals $\varphi$.
+Write $g$ for its composite with $1_T\times\tau$. Then $\pi_2g=f$, so
+$\bar g=\bar f=\bar\varphi$. Since $g$ lies over $T$,
+$\pi_1g=p\pi_1\bar g=\pi_1\varphi$. The two components determine the
+partial morphism, so $g=\varphi$.
 
 An isomorphism $X\cong Y$ in $\mathscr R$ induces
 $T\times X\cong T\times Y$ over $T$. The restriction product of two
@@ -132,9 +135,9 @@ Fix a propositional or first-order deductive system in $\mathcal D$
 as in Section~\ref{sec:internal-theories}, with sentence object $S$
 and negation $\nu:S\to S$. In each slice $\mathcal D/P$, take the syntax
 and logical rules obtained by pullback along $!_P:P\to 1$. The sentence
-object is $P\times S\to P$. If $p_n:R_n\to\Phi^n$ and $q_n:R_n\to\Phi$
-give the premises and conclusion of an $n$-premise logical rule on
-the formula object $\Phi$, the corresponding morphisms in the slice are
+object is $P\times S\to P$. Write $\Phi$ for the formula object. If $R_n$ is the object of instances
+of the logical rules of arity $n$, with premise and conclusion morphisms
+$p_n:R_n\to\Phi^n$ and $q_n:R_n\to\Phi$, the corresponding morphisms in the slice are
 $1_P\times p_n$ and $1_P\times q_n$. Assume an initial derivation algebra
 for every axiom subobject of $P\times S\to P$, including those that vary
 with the parameter.
@@ -170,7 +173,7 @@ underlying categories have adjunctions
 \[
  \Sigma_i\dashv i^*\dashv\Sigma_i.
 \]
-If $i$ is proper, $\Sigma_i$ is not essentially surjective.
+If $i$ is not an isomorphism, $\Sigma_i$ is not essentially surjective.
 For composable theory inclusions $i,j$,
 $\Sigma_j\Sigma_i=\Sigma_{ji}$.
 
@@ -188,12 +191,15 @@ Equivalently, $\widetilde S_T\cong i^*\widetilde S_U$ and
 $\widetilde t\leq i^*\widetilde u$.
 \end{theorem}
 \begin{proof}
-The adjunctions hold for every monomorphism $i:T\hookrightarrow U$ in
-a category with pullbacks.
+For the adjunctions between the categories of partial maps, it suffices
+that $\mathcal D$ have pullbacks and that $i:T\hookrightarrow U$ be monic.
 Postcomposition sends $p:X\to T$ to $ip:X\to U$ and retains each
-span. Monicity of $i$ makes commutation over $U$ equivalent to
-commutation over $T$ for spans between such objects. This proves full
-faithfulness, restriction preservation, and the composition law.
+span. Given $q:Y\to T$, a span $X\xleftarrow{m}A\xrightarrow{f}Y$
+over $U$ satisfies $ipm=iqf$. Cancelling $i$ gives $pm=qf$, the
+unique morphism $A\to T$ making both legs lie over $T$.
+Isomorphisms of spans preserve this morphism, so $\Sigma_i$ is fully
+faithful. Retaining the span preserves its restriction and gives
+$\Sigma_j\Sigma_i=\Sigma_{ji}$.
 The functor $i^*$ sends $q:Y\to U$ to the projection $T\times_U Y\to T$.
 It sends $Y\xleftarrow{m}A\xrightarrow{f}Z$ over $U$ to
 $T\times_UY\xleftarrow{i^*m}T\times_UA\xrightarrow{i^*f}T\times_UZ$
@@ -217,16 +223,23 @@ These inverse assignments give
 \[
  \mathscr C[T](i^*q,p)\cong\mathscr C[U](q,\Sigma_i p).
 \]
-Both assignments commute with pullback composition, so the bijections are
-natural and give the two adjunctions on the underlying categories.
-Put $Y_T=T\times_U Y$, and write
-$i_Y:Y_T\hookrightarrow Y$ for the pullback of $i$. The unit of
-$i^*\dashv\Sigma_i$ at $q$ is represented by the span
+For each object $Y$ over $U$, write $Y_T=T\times_UY$ and
+$i_Y:Y_T\hookrightarrow Y$ for the projection. For objects $q:Y\to U$
+and $q':Z\to U$, let $h:q\rightharpoonup q'$ have span
+$Y\xleftarrow{m}A\xrightarrow{f}Z$. Then
+$Y_T\times_Y A\cong A_T\cong A\times_Z Z_T$, since both legs lie over $U$.
+Using these pullbacks to compose spans gives
 \[
- Y\xleftarrow{i_Y}Y_T\xrightarrow{1_{Y_T}}Y_T
+ h\,i_Y=i_Z\,\Sigma_i(i^*h),\qquad
+ \Sigma_i(i^*h)\,i_Y^\dagger=i_Z^\dagger h.
 \]
-over $U$. Thus the unit is $i_Y^\dagger:q\rightharpoonup\Sigma_i i^*q$;
-its restriction is $i_Yi_Y^\dagger$.
+The bijections from the hom-sets over $T$ to those over $U$ send
+$a:p\rightharpoonup i^*q$ to $i_Y\Sigma_i(a)$ and
+$b:i^*q\rightharpoonup p$ to $\Sigma_i(b)i_Y^\dagger$.
+The two equations give naturality in $q$. Naturality in $p$ follows
+from functoriality of $\Sigma_i$ and associativity of composition.
+The unit of $i^*\dashv\Sigma_i$ at $q$ is
+$i_Y^\dagger:q\rightharpoonup\Sigma_i i^*q$, with restriction $i_Yi_Y^\dagger$.
 
 Suppose $1_U:U\to U$ is isomorphic in $\mathscr C[U]$ to
 $\Sigma_i(p:X\to T)$. The isomorphism from $1_U$ to $ip$ has a
@@ -258,132 +271,9 @@ which is restriction terminal precisely when $i$ is an isomorphism.
 For $q:Y\to U$, the unit $i_Y^\dagger:q\rightharpoonup\Sigma_i i^*q$ is total precisely when
 $i_Y:T\times_UY\to Y$ is an isomorphism, that is, when $q$ factors through $i$.
 
-\subsection{Essential incompleteness in the associated category}\label{subsec:essential-incompleteness-slice}
-
-For a theory $u:U\hookrightarrow S$, define the constant-family functor
-\[
- B_U:\mathscr C\to\mathscr C[U],\qquad
- B_U(X)=(U\times X\to U),\qquad B_U(f)=1_U\times f.
-\]
-Given a point $\lambda_U:1\to U$, pullback along $\lambda_U$ sends $p:X\to U$ to
-$E_U(p)=1\times_U X$ and pulls back both legs of a partial-map span.
-Identifying $\mathcal D/1$ with $\mathcal D$ gives
-$E_U:\mathscr C[U]\to\mathscr C$. The projections
-$1\times_U(U\times X)\cong X$ give a natural isomorphism
-$E_UB_U\cong1_{\mathscr C}$.
-The isomorphism makes $B_U$ faithful. By construction $B_U$ preserves
-restrictions, totality, and finite restriction products. It sends $\tau$ to $1_U\times\tau$, the Turing morphism
-of Lemma~\ref{lem:partial-slice-turing}. It restricts to
-$B_U:\mathscr R\to\mathscr R[U]$ on the original recursion category.
-
-For a consistent theory $u$, let $\delta_u:S\rightharpoonup\Two$
-have value $\mathbf t$ on the theorem subobject and $\mathbf f$ on
-the refutation subobject $\nu^*u$. Their disjoint coproduct defines
-this partial morphism, with restriction $u\vee\nu^*u$.
-Subobjects are here identified with their restriction idempotents.
-Put
-\[
- \widetilde\delta_u=B_U(\delta_u):
- U\times S\rightharpoonup U\times\Two.
-\]
-
-\begin{theorem}[Incompleteness in an associated category]
-\label{thm:associated-incompleteness}
-Assume the categorical and syntax hypotheses of Theorem~\ref{thm:theory-extension},
-including an initial derivation algebra in each slice $\mathcal D/P$ for
-every axiom subobject $A\hookrightarrow P\times S$ over $P$.
-Let $u:U\hookrightarrow S$ be a consistent internal sentence theory.
-If $\widetilde u=B_U(u)$ is essentially incomplete in $\mathscr C[U]$,
-then $u$ is essentially incomplete in $\mathscr C$. The converse holds
-if there is a total morphism $1\to U$.
-
-Suppose a logical theorem $\lambda:1\to S$ factors through every
-consistent internal sentence theory. Then for each such $u$,
-\[
-\begin{aligned}
- u\text{ is incomplete}
- &\quad\Longleftrightarrow\quad
- \widetilde\delta_u\text{ is not total},\\
- (u,\nu^*u)\text{ is inseparable in }\mathscr C
- &\quad\Longleftrightarrow\quad
- \widetilde\delta_u\text{ has no total extension in }\mathscr C[U].
-\end{aligned}
-\]
-Under this hypothesis on $\lambda$, let $t:T\hookrightarrow S$ be
-a consistent theory. Suppose $a,b$ are inseparable restriction
-idempotents on $X$ and a total morphism $\theta:X\to S$ satisfies
-$a\leq\theta^*t$ and $b\leq\theta^*(\nu^*t)$. For every consistent
-extension $u\geq t$, the theory $\widetilde u$ is essentially incomplete
-in $\mathscr C[U]$ and $\widetilde\delta_u$ has no total extension there.
-\end{theorem}
-A point of $U$ suffices for both displayed equivalences.
-For the last assertion, each inclusion $i:T\hookrightarrow U$ carries
-a point $\lambda_T:1\to T$ to the point $i\lambda_T:1\to U$.
-\begin{proof}
-On total morphisms $B_U$ is the change of base
-$B:\mathcal D\to\mathcal D/U$ along $!_U:U\to1$, with
-$\mathcal D/1\cong\mathcal D$. Change of base preserves finite limits.
-Regularity makes images stable under pullback, and extensivity makes
-finite coproducts stable under pullback. Thus change of base preserves
-consistency and completeness.
-
-Let $j:S\hookrightarrow\Phi$ include sentences among formulas.
-For a closed sentence theory $v\hookrightarrow S$, let
-$C(v)\hookrightarrow\Phi$ be the formula subobject generated by $v$,
-so $j^*C(v)=v$. Applying $B$ to its rule operations equips $B(C(v))$
-with the operations in the slice and includes the axioms $Bv$.
-By initiality, the conclusion morphism for derivations from $Bv$
-factors through $B(C(v))\hookrightarrow B\Phi$.
-Restriction along $Bj$ and axiom introduction give
-$\operatorname{Gen}(Bv)=Bv$.
-
-A complete consistent closed extension of $u$ therefore gives one of
-$\widetilde u$. This proves the first implication.
-
-For the converse, choose a point $\lambda_U:1\to U$. Let
-$E:\mathcal D/U\to\mathcal D$ be change of base along $\lambda_U$ and
-let $W\hookrightarrow BS$ be a closed sentence theory in $\mathcal D/U$.
-Write $e:EB\cong1_{\mathcal D}$ for the projection isomorphism. On the original sentence and formula objects put
-\[
- W_0=(e_S^{-1})^*E(W),\qquad C_0=(e_\Phi^{-1})^*E(C(W)).
-\]
-Naturality gives $(EBj)e_S^{-1}=e_\Phi^{-1}j:S\to EB\Phi$.
-Since $(Bj)^*C(W)=W$ and $E$ preserves pullbacks, $j^*C_0=W_0$.
-The logical rules of the slice retain the parameter. Applying $E$ to
-their operations on $C(W)$ and transporting along $e$ gives their
-operations on $C_0$. This transport preserves premises and conclusions
-by naturality of $e$ at the rule morphisms and the finite-product
-comparisons. Thus $C_0$ is closed under the original rules and contains
-the axioms $W_0$ as sentences. Initiality for $W_0$ and restriction along
-$j$ give $\operatorname{Gen}(W_0)\leq W_0$. The reverse inclusion is
-axiom introduction.
-
-If $W$ is a consistent complete closed extension of $\widetilde u$,
-its fiber under the identification $EB(S)\cong S$ is
-\[
- W_0=\langle\lambda_U !_S,1_S\rangle^*W\hookrightarrow S ,
-\]
-where the pullback is taken in $\mathcal D$ along the displayed morphism
-$S\to U\times S$. The theory $W_0$ is closed by the calculation of $\operatorname{Gen}(W_0)$.
-Pullback along $\lambda_U$ preserves the meets and joins expressing
-consistency and completeness. The inclusion $B(u)\leq W$ gives $u\leq W_0$.
-This proves the essential-incompleteness equivalence.
-
-A logical theorem factoring through $u$ supplies the point $\lambda_U$.
-The isomorphism $E_UB_U\cong1_{\mathscr C}$ shows that $\delta_u$ is total exactly when
-$B_U(\delta_u)$ is total. By definition, $\delta_u$ is total exactly
-when $u$ is complete. The true and false fibers of a total extension of $\delta_u$ separate $u$ and
-$\nu^*u$. Conversely, a complementary separator of these subobjects defines a
-total extension of $\delta_u$. Both $B_U$ and $E_U$ carry total extensions to total extensions. The isomorphism $E_UB_U\cong1_{\mathscr C}$ therefore gives the second equivalence.
-Finally, Corollary~\ref{cor:domain-incompleteness} makes the theorem and
-refutation subobjects of every consistent extension of $t$ inseparable.
-Every consistent extension of $u$ also extends $t$, so $u$ is essentially
-incomplete. The equivalence for constant families gives essential
-incompleteness of $\widetilde u$, and inseparability of $u,\nu^*u$ excludes a
-total extension of $\widetilde\delta_u$.
-\end{proof}
-
-In the numerical recursion category $\mathrm{Rec}$ of partial recursive
+Two isomorphic bases can admit a proper inclusion for which
+postcomposition misses the identity family. In the numerical recursion
+category $\mathrm{Rec}$ of partial recursive
 functions (Section~\ref{subsec:numerical-realization}), let $\omega$ be
 the numerical object with carrier $\N$. For an infinite computably enumerable
 subset $A$ of $\N$, let $e_A:\omega\rightharpoonup\omega$ be the partial
@@ -406,10 +296,136 @@ As partial functions on $\N$ these maps satisfy
      r e=1_{\N},\qquad e r=\bar r .
 \]
 These equations make $e:X\to X_A$ and $r:X_A\to X$ inverse total
-morphisms. Postcomposition with $r$ identifies the slices over $X_A$
-and $X$ and hence their categories of partial maps. The partial identity
+morphisms. Postcomposition with $r$ identifies the slices of
+$\Tot(\Split(\mathrm{Rec}))$ over $X_A$ and $X$ and hence their
+categories of partial maps. The partial identity
 $e_A$ represents the inclusion $j:X_A\hookrightarrow X$. If $A$ is
 proper, the argument of Theorem~\ref{thm:theory-extension} shows that
 the identity family over $X$ lies outside the essential image of
 postcomposition with $j$.
 
+\subsection{Essential incompleteness in the associated category}\label{subsec:essential-incompleteness-slice}
+
+For a theory $u:U\hookrightarrow S$, define the constant-family functor
+\[
+ B_U:\mathscr C\to\mathscr C[U],\qquad
+ B_U(X)=(U\times X\to U),\qquad B_U(f)=1_U\times f.
+\]
+The functor $B_U$ preserves restrictions, totality, and finite restriction
+products. It sends $\tau$ to the Turing morphism $1_U\times\tau$ of
+Lemma~\ref{lem:partial-slice-turing} and restricts to a functor
+$\mathscr R\to\mathscr R[U]$. Given a point $\lambda_U:1\to U$, pullback along $\lambda_U$ sends $p:X\to U$ to
+$E_U(p)=1\times_U X$ and pulls back both legs of a partial-map span.
+Identifying $\mathcal D/1$ with $\mathcal D$ gives
+$E_U:\mathscr C[U]\to\mathscr C$. The projections
+$1\times_U(U\times X)\cong X$ give a natural isomorphism
+$E_UB_U\cong1_{\mathscr C}$.
+Thus $B_U$ is faithful when $U$ has a point.
+
+For a consistent theory $u:U\hookrightarrow S$, let $v:V\hookrightarrow S$
+represent the refutation subobject $\nu^*u$. Consistency gives
+$U\times_S V\cong 0$, so extensivity makes $[u,v]:U+V\to S$ monic.
+Define $\delta_u:S\rightharpoonup\Two$ by the span
+\[
+ S\xleftarrow{[u,v]}U+V\xrightarrow{[\mathbf t !_U,\mathbf f !_V]}\Two.
+\]
+Its restriction represents the join $u\vee\nu^*u$. We also write $u$ and $\nu^*u$ for the restriction idempotents representing these subobjects.
+Put
+\[
+ \widetilde\delta_u=B_U(\delta_u):
+ U\times S\rightharpoonup U\times\Two.
+\]
+
+\begin{theorem}[Incompleteness in an associated category]
+\label{thm:associated-incompleteness}
+Assume the categorical and syntax hypotheses of Theorem~\ref{thm:theory-extension},
+including an initial derivation algebra in each slice $\mathcal D/P$ for
+every axiom subobject $A\hookrightarrow P\times S$ over $P$.
+Let $u:U\hookrightarrow S$ be a consistent internal sentence theory.
+If $\widetilde u=B_U(u)$ is essentially incomplete in $\mathscr C[U]$,
+then $u$ is essentially incomplete in $\mathscr C$. The converse holds
+if there is a total morphism $1\to U$.
+
+If $U$ has a point, then
+\[
+\begin{aligned}
+ u\text{ is incomplete}
+ &\quad\Longleftrightarrow\quad
+ \widetilde\delta_u\text{ is not total},\\
+ (u,\nu^*u)\text{ is inseparable in }\mathscr C
+ &\quad\Longleftrightarrow\quad
+ \widetilde\delta_u\text{ has no total extension in }\mathscr C[U].
+\end{aligned}
+\]
+Let $t:T\hookrightarrow S$ be a consistent theory whose theorem object
+$T$ has a point. Suppose $a,b$ are inseparable restriction
+idempotents on $X$ and a total morphism $\theta:X\to S$ satisfies
+$a\leq\theta^*t$ and $b\leq\theta^*(\nu^*t)$. For every consistent
+extension $u\geq t$, the theory $\widetilde u$ is essentially incomplete
+in $\mathscr C[U]$ and $\widetilde\delta_u$ has no total extension there.
+\end{theorem}
+A logical theorem $\lambda:1\to S$ that factors through every consistent
+theory supplies a point of each such theorem object.
+\begin{proof}
+On total morphisms $B_U$ is the change of base
+$B:\mathcal D\to\mathcal D/U$ along $!_U:U\to1$, with
+$\mathcal D/1\cong\mathcal D$. Change of base preserves finite limits.
+Regularity makes images stable under pullback, and extensivity makes
+finite coproducts stable under pullback. Thus change of base preserves
+consistency and completeness.
+
+Let $j:S\hookrightarrow\Phi$ include sentences among formulas.
+For a closed sentence theory $v\hookrightarrow S$, let
+$C(v)\hookrightarrow\Phi$ be the formula subobject generated by $v$,
+so $j^*C(v)=v$. A subobject $K\hookrightarrow\Phi$ is closed under the
+logical rules precisely when $p_n^*(K^n)\le q_n^*K$ in $\operatorname{Sub}_{\mathcal D}(R_n)$
+for each rule arity $n$. Since $B$ preserves pullbacks and finite products,
+these inequalities for $C(v)$ give the corresponding inequalities for
+$B(C(v))$ under the rules in the slice. This subobject contains the
+axioms $Bv$ as sentences. By initiality and restriction to sentences,
+\[
+ \operatorname{Gen}(Bv)\le (Bj)^*B(C(v))=B(j^*C(v))=Bv.
+\]
+Axiom introduction gives the reverse inclusion.
+
+A complete consistent closed extension of $u$ therefore gives one of
+$\widetilde u$. This proves the first implication.
+
+For the converse, choose a point $\lambda_U:1\to U$. For each object
+$Z$ of $\mathcal D$, put $s_Z=\langle\lambda_U !_Z,1_Z\rangle:Z\to U\times Z$.
+For $f:Z\to Z'$ we have $(Bf)s_Z=s_{Z'}f$ in $\mathcal D$.
+Let $W\hookrightarrow BS$ be a closed sentence theory in the slice and
+$K=C(W)\hookrightarrow B\Phi$ its generated formula subobject.
+Put $W_0=s_S^*W$ and $C_0=s_\Phi^*K$. Then
+$j^*C_0=s_S^*(Bj)^*K=W_0$.
+For each $n$, closure of $K$ under the slice rules gives
+\[
+ (Bp_n)^*(K^{\times_U n})\le (Bq_n)^*K,
+\]
+where the power is taken over $U$. Pullback along $s_{R_n}$ gives
+$p_n^*(C_0^n)\le q_n^*C_0$ since $(Bf)s_Z=s_{Z'}f$ for
+$f=p_n,q_n$ and evaluation at $\lambda_U$ preserves finite products.
+Thus $C_0$ is closed under the original rules and $j^*C_0=W_0$.
+Initiality gives $\operatorname{Gen}(W_0)\le W_0$, and axiom
+introduction gives the reverse inclusion.
+
+If $W$ is a consistent complete closed extension of $\widetilde u$,
+then $u=s_S^*(Bu)\le W_0$. Evaluation at $\lambda_U$ preserves
+the meets, joins, bottom and top expressing consistency and completeness,
+so $W_0$ is a consistent complete closed extension of $u$.
+This proves the converse.
+
+Given a point of $U$, the isomorphism $E_UB_U\cong1_{\mathscr C}$ shows that $\delta_u$ is total exactly when
+$B_U(\delta_u)$ is total. By definition, $\delta_u$ is total exactly
+when $u$ is complete. The true and false fibers of a total extension of $\delta_u$ separate $u$ and
+$\nu^*u$. Conversely, a complementary separator of these subobjects defines a
+total extension of $\delta_u$. Both $B_U$ and $E_U$ carry total extensions to total extensions. The isomorphism $E_UB_U\cong1_{\mathscr C}$ therefore gives the second equivalence.
+Finally, for each inclusion $i:T\hookrightarrow U$ the composite
+$i\lambda_T:1\to U$ of a point $\lambda_T:1\to T$ with $i$ is a point of $U$.
+Corollary~\ref{cor:domain-incompleteness} makes the theorem and
+refutation subobjects of every consistent extension of $t$ inseparable.
+Every consistent extension of $u$ also extends $t$, so $u$ is essentially
+incomplete. The equivalence for constant families gives essential
+incompleteness of $\widetilde u$, and inseparability of $u,\nu^*u$ excludes a
+total extension of $\widetilde\delta_u$.
+\end{proof}
