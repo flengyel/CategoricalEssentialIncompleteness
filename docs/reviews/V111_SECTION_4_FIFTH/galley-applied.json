@@ -1,0 +1,37 @@
+{
+  "baseline": "9bf475f7da89868b92da75e46ad7860fcb2e6831",
+  "version": 111,
+  "pages": 116,
+  "section_4_start": 16,
+  "section_4_end": 26,
+  "section_5_start": 27,
+  "section_4_results": {
+    "4.1": 17,
+    "4.2": 17,
+    "4.3": 18,
+    "4.4": 19,
+    "4.5": 21,
+    "4.6": 22,
+    "4.7": 24,
+    "4.8": 25,
+    "4.9": 26
+  },
+  "section_4_sources_sha256": {
+    "03a-internal-theories.tex": "84177c93d9889c05e3fc3a19f591c0d0bdeb96221242d312ca213a5d06f881d8",
+    "03b-internal-adjunctions.tex": "69bbf004dd4b94c867a1d401cd180b6853781b9f4f6d9c7583d6431cbfca2b14"
+  },
+  "retained_labels": 174,
+  "retained_numbered_destinations": 200,
+  "cited_bibliography_entries": 47,
+  "internal_links": 853,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ],
+  "pdf": "514c66cfd25ab1be262306f607b15d6cc27b98b3118234d03b31ec1e335eaa13",
+  "archive": "629966296fa22ef8f0005040ba9d7b78135be14871edf70e15e0c91e6484ce73",
+  "clean_pdf_rebuilt_from_archive": true,
+  "archive_entries_verified": 27
+}

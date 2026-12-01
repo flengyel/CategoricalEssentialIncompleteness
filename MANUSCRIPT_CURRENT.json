@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "871d407defc2ea0a87808c4876359c34f8b520f9",
-      "sha256": "8d6d6281b541ae61caf154666ecc2d5a753850d6354c6bc14e67101356b4fa56",
-      "size": 1233659
+      "git_blob": "b2240d02672bde70fd546dc08fbe2f256ea2f3b6",
+      "sha256": "514c66cfd25ab1be262306f607b15d6cc27b98b3118234d03b31ec1e335eaa13",
+      "size": 1233586
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -97,15 +97,15 @@
     },
     {
       "path": "manuscript/latex/sections/03a-internal-theories.tex",
-      "git_blob": "fe76fb9c549b67677917aa14f776c8060e4f27f7",
-      "sha256": "d8a9cd47ac4d87f99c4c64391d5f8b104c5ce11281b306902d2250be5fe1e4a7",
-      "size": 13514
+      "git_blob": "97938a47b42b8beb27eee7b5cea6b3d3da2737a1",
+      "sha256": "84177c93d9889c05e3fc3a19f591c0d0bdeb96221242d312ca213a5d06f881d8",
+      "size": 13631
     },
     {
       "path": "manuscript/latex/sections/03b-internal-adjunctions.tex",
-      "git_blob": "63410ee59dc3161348b96ca560ec481d380a36f8",
-      "sha256": "b51cb80c67c18a002e72c06744aa2732a2d65184d0a639b82039aac7325ef5ae",
-      "size": 32995
+      "git_blob": "bf5cc4bc219171c50316936fb14a3eb563b45de1",
+      "sha256": "69bbf004dd4b94c867a1d401cd180b6853781b9f4f6d9c7583d6431cbfca2b14",
+      "size": 33173
     },
     {
       "path": "manuscript/latex/sections/04-miller-sequences.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "871d407defc2ea0a87808c4876359c34f8b520f9",
-      "sha256": "8d6d6281b541ae61caf154666ecc2d5a753850d6354c6bc14e67101356b4fa56",
-      "size": 1233659
+      "git_blob": "b2240d02672bde70fd546dc08fbe2f256ea2f3b6",
+      "sha256": "514c66cfd25ab1be262306f607b15d6cc27b98b3118234d03b31ec1e335eaa13",
+      "size": 1233586
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "8e372b8b1105b0cdbf3c73eb10e0b276caeb8e21",
-      "sha256": "8d99295b1639a0c97569a5c1059689070b0c34837958bf44592b78b2c7a7fc2d",
-      "size": 170586
+      "git_blob": "7793c9df5b7f0e7193961bf474ebaea105fd4109",
+      "sha256": "629966296fa22ef8f0005040ba9d7b78135be14871edf70e15e0c91e6484ce73",
+      "size": 170665
     }
   ]
 }

@@ -361,10 +361,11 @@ and $msm=m$. Cancelling $m$ gives $sm=1_A$, so $s$ is a partial inverse.
 The correspondence of
 Section~\ref{subsec:restriction-idempotents} then takes restriction
 idempotents on $X$ in $\mathscr C$ to all subobjects of $X$ in
-$\mathcal D$. A consistent sentence theory is essentially incomplete if a total morphism
-reduces an inseparable pair to the theorem and refutation subobjects
-of the theory
-(Corollary~\ref{cor:domain-incompleteness}).
+$\mathcal D$. Let $T\hookrightarrow S$ be a consistent sentence theory
+with sentence negation $\nu:S\to S$. By
+Corollary~\ref{cor:domain-incompleteness}, $T$ is essentially incomplete
+if there are inseparable subobjects $a,b$ of an object $X$ and a total
+morphism $f:X\to S$ such that $a\le f^*T$ and $b\le f^*(\nu^*T)$.
 
 Assume now that $\mathcal D$ is a regular locos, and fix a variable
 object $V$ with decidable equality. For each
@@ -616,9 +617,11 @@ of the substituted body, hence of $\varphi$. Every failure belongs to
 the first summand. Thus the subobject, with the full term carrier, is
 closed under the substitution algebra in the parameter slice.
 By initiality the substitution fold factors through the inclusion of this
-subalgebra. On the success summand
-$i_X:\Adm_X\hookrightarrow\Phi_X\times V\times\Tm_X$, with result
-$a_{F,X}:\Adm_X\to\Phi_X$, this gives $v a_{F,X}=v\pi_{\Phi_X}i_X$.
+subalgebra. The inverse image of the success summand $\Phi_X^2$ under
+the fold is the admissibility subobject
+$i_X:\Adm_X\hookrightarrow\Phi_X\times V\times\Tm_X$. On this
+subobject the substitution result $a_{F,X}:\Adm_X\to\Phi_X$ satisfies
+$v a_{F,X}=v\pi_{\Phi_X}i_X$.
 Thus instantiation and
 substitutivity of equality have value
 $\mathbf{t}$. Reflexivity has that value by the interpretation of
@@ -630,10 +633,9 @@ logical rules. Put $U=j_X^*K=(vj_X)^*\mathbf t$. Since $j_{X,!}U\le K$,
 leastness gives $C_{P_X}(U)\le K$. Pullback along $j_X$ gives
 $\operatorname{Gen}_{P_X}(U)\le U$, and axiom introduction gives equality. Negation
 interchanges true and false, so $\nu_X^*U=(v j_X)^*\mathbf{f}$.
-The two fibers are complementary, proving consistency and completeness.
-Since $v j_X\theta_X=d$, the signed axioms lie in $U$, whence
-$T_{a,b}\leq U$.
-This contradicts essential incompleteness.
+Since $v j_X\theta_X=d$, the signed axioms lie in $U$, so $T_{a,b}\leq U$.
+The two fibers are complementary, so $U$ is a complete consistent
+extension of $T_{a,b}$.
 \end{proof}
 
 \begin{proposition}[Consistency from finite supports]

@@ -1,0 +1,23 @@
+{
+  "source_commit": "9bf475f7da89868b92da75e46ad7860fcb2e6831",
+  "snapshot_manifest_sha256": "252426367cb5ddabc173cc737a72f750993938981b14b78d65221fec07972840",
+  "method": "One uniform draw with secrets.randbelow after the three independent filings.",
+  "question_pool": [
+    "1. Does the least range argument on a split object give the required idempotent in the target, and how is the unique validity factor obtained?",
+    "2. Exactly which assumptions on the range functor and the nonzero identity are used for the proper join in 4.2?",
+    "3. Why do global elements fail to detect the proper join of Corollary 4.3, and why does splitting preserve the original inseparability?",
+    "4. How does generation from an arbitrary morphism give the reflection at the correct domain and codomain?",
+    "5. Does the proof of inverse translation of a closed theory treat both nullary logical rules and chosen nonlogical axioms at the right types?",
+    "6. Is a derivation comparison constructible by the stated mate without assuming the left adjoint preserves initial algebras, and what is obtained without a right adjoint on subobjects?",
+    "7. What gives the unique extension of a nullary assignment through admissible substitution and the logical rules, even for sentences with bound variables?",
+    "8. Which facts show that the theorem/refutation functor lands among pairs with consistent free theories, and how do the hom-set maps give the counit?",
+    "9. How do separators yield completeness and inseparability imply essential incompleteness under the manuscript's subobject definitions?",
+    "10. Does a common valuation exist after reindexing the two derivations on a common cover, including when a variable or atom object is empty?"
+  ],
+  "initial_reports_sha256": {
+    "C": "1f0561c0ddf59c019543f567238cb54405e455329cdd3d71c811a1f1f959d6ee",
+    "L": "f7bff86d6eab4714be9a0594f4e04b0ca12da91ec187c9d8c40f63d752d67559",
+    "E": "389f5d7701d02bafd11c6f69540e38d5a2d12f85d02aabaf9f7ff801cafbae2d"
+  },
+  "selected": "1. Does the least range argument on a split object give the required idempotent in the target, and how is the unique validity factor obtained?"
+}
