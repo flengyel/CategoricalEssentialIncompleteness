@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "a3cfc3ed189ed553429d83b0879ae5c59446d47e",
-      "sha256": "d4c70cb8fb6330bab8c10b9efaa76258eceb5cd861dcd0b449328725c337ba84",
-      "size": 1224986
+      "git_blob": "3bed84f6ab39e14c6fa7a207febbd10a1f75847e",
+      "sha256": "e326b653d7edffb9debef6a5b76b8d1128bfef08c7c7ba6e7006967a563d3fd9",
+      "size": 1226776
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -127,9 +127,9 @@
     },
     {
       "path": "manuscript/latex/sections/05a-internal-syntax.tex",
-      "git_blob": "bed92d247e49a1cb00ee51af7ea4fab2b86014c6",
-      "sha256": "6e5339579a4a00dff535e8c237b32dad6bf6de4ee8ff70a7b2c2f7f16b6a4819",
-      "size": 44113
+      "git_blob": "569628260ef55fc4a606343b55dc28459f7f795c",
+      "sha256": "03777142ceadada0fd82789de5b516b17abae19271ed6bd8a41c344ffccef1a0",
+      "size": 44980
     },
     {
       "path": "manuscript/latex/sections/06-interpretation-in-models.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "a3cfc3ed189ed553429d83b0879ae5c59446d47e",
-      "sha256": "d4c70cb8fb6330bab8c10b9efaa76258eceb5cd861dcd0b449328725c337ba84",
-      "size": 1224986
+      "git_blob": "3bed84f6ab39e14c6fa7a207febbd10a1f75847e",
+      "sha256": "e326b653d7edffb9debef6a5b76b8d1128bfef08c7c7ba6e7006967a563d3fd9",
+      "size": 1226776
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "83095b3185260817df118c8c0e03a6ff909c1e7e",
-      "sha256": "ae084269aee5d4f872d3c4f84458a76aaaea08b17fca3dda9f2d4b5e1cdd418e",
-      "size": 169465
+      "git_blob": "b946cd90273ccaf7475c87ee23f339a825b27838",
+      "sha256": "0b11d4c95c41704da844f455f4623fe65555a5dd310d9242d738d648397d419f",
+      "size": 169738
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "base": "3608abf4a7a1813f587ba11b6f0624df4b0a2336",
+  "method": "Uniform draw with secrets.choice after the four independent filings",
+  "questions": [
+    "Which universal property identifies the partial-map span representing an index?",
+    "What does the arity-zero stage of the list fold compute over an empty parameter predicate?",
+    "How do the formula carrier and the support of the conclusion morphism enter the sentence image?",
+    "Which part of the computation-stage comparison needs determinism?"
+  ],
+  "selected": "Which part of the computation-stage comparison needs determinism?",
+  "initial_report_sha256": {
+    "arithmetic.md": "af7e2daf6c46120364a0f65030fdbaee13e7406eb9fe4c492bc4f2975bb6da23",
+    "syntax.md": "bbd03e49438b88b39a0dfb578aa0847daefc0d5f36bdb4a99948003ae1aef534",
+    "counter.md": "5b24ad59398cc2ee797df575d33781dc623d20b4ccea5558604033256f557b96",
+    "writing.md": "9fcfff5927c3dfeb59cb59862fab8221999721b061b2acae643cb8f9e0acdeec"
+  }
+}

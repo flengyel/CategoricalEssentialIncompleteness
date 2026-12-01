@@ -177,7 +177,7 @@ $\lambda=\lambda\varepsilon\sigma=\beta\sigma$, proving
 uniqueness.
 
 Every $\Gamma:C\to D$ factors through $R_\Gamma$ by the same
-graph, followed by the identity inclusion of $R_\Gamma$ into $D$.
+graph, followed by the inclusion into $D$ with graph $R_\Gamma(y)\land z=y$.
 The morphism $C\to R_\Gamma$ is provably surjective, hence a split
 epimorphism and the coequalizer of its kernel pair. The inclusion
 $R_\Gamma\hookrightarrow D$ is monic.
@@ -264,8 +264,12 @@ A span $C\xleftarrow{m}E\xrightarrow{g}D$ is sent
 to $gm^\dagger$, where $m^\dagger:C\rightharpoonup E$ is the partial inverse of $m$.
 Conversely, present the source and target of a partial morphism by
 predicates $C$ and $D$, and let $e$ represent the morphism in these
-coordinates. The span $C\hookleftarrow D_e\to D$ has the inclusion
-as its first leg and the morphism with graph $G_e$ as its second.
+coordinates. Let $i:D_e\hookrightarrow C$ be the inclusion.
+Then $ii^\dagger=\overline{[e]_T}$, and $[e]_Ti:D_e\to D$ is total.
+The span with legs $i$ and $[e]_Ti$ represents
+$([e]_Ti)i^\dagger=[e]_T$. If $gm^\dagger=[e]_T$ for another such
+span, then $mm^\dagger=ii^\dagger$ and $g=[e]_Tm$. Uniqueness of
+splittings up to isomorphism therefore identifies the two spans.
 By the pullback calculation in Section~\ref{sec:theory-extensions},
 composition of spans agrees with composition in $\Split(S_T)$.
 
@@ -298,10 +302,11 @@ We use primitive-recursive codes for finite sequences with length,
 entry, and concatenation operations whose defining equations are
 provable in $\PA$. Each finite sequence has a unique code. The empty
 sequence has code $0$, and prepending $a$ to a sequence with code $w$
-gives code $1+\langle a,w\rangle$. The tail of a nonempty sequence has smaller code, so at most $w$
-iterations of the tail operation take the code $w$ to $0$.
-This bound gives primitive-recursive sequence operations, and induction
-in $\PA$ proves their equations.
+gives code $1+\langle a,w\rangle$. For every $w>0$, decoding
+$w-1=\langle a,t\rangle$ gives a unique head $a$ and tail $t<w$.
+Iteration reaches $0$ within $w$ steps. Thus every number is a
+sequence code, and this bound gives primitive-recursive sequence
+operations whose equations follow by induction in $\PA$.
 All arithmetical implications and equivalences in this subsection
 are understood to be universally quantified.
 
@@ -469,9 +474,7 @@ parameters.
 \begin{proof}
 Choose a predicate presenting $B$, again written $B(x)$. Put
 \[
- \operatorname{List}_B(w)\equiv
- w\text{ is a sequence code}\ \land\
-       \forall i<\operatorname{len}(w)\,B(w_i).
+ \operatorname{List}_B(w)\equiv\forall i<\operatorname{len}(w)\,B(w_i).
 \]
 Lemma~\ref{lem:st-finite-sigma1} gives a $\Sigma_1$ presentation.
 The empty sequence and the operation of prepending an entry are
@@ -670,8 +673,8 @@ $F,R_0,\ldots,R_N$ be objects of $\mathcal B_T$. Fix morphisms
 \]
 The inference endofunctor $H$ of
 Appendix~\ref{app:closed-subobjects} has an initial algebra in
-$\mathcal B_T/F$.  Its underlying object and conclusion morphism
-are represented by $\Sigma_1$ formulas.
+$\mathcal B_T/F$. In predicate presentations, its carrier and the
+graph of its conclusion morphism have $\Sigma_1$ definitions.
 \end{lemma}
 \begin{proof}
 The proofs of Lemma~\ref{lem:syntactic-total-category} and
@@ -732,8 +735,8 @@ $e_c$ with $\PA\vdash\forall d\,\forall z\,
 contains the conclusion at the root, so PA proves
 $P(d)\leftrightarrow\exists z\,G_{e_c}(d,z)$ universally.
 Since $v_n$ represents $i^{-1}q_nj_n:R'_n\to F'$, $T$ proves
-that this conclusion satisfies $F'(z)$. Thus $e_c$ represents
-a total conclusion morphism $c:(\omega,[P]_T)\to F'$.
+that this conclusion satisfies $F'(z)$. Put $D'=(\omega,[P]_T)$.
+Then $e_c$ represents a total conclusion morphism $c:D'\to F'$.
 
 For each $0\leq n\leq N$, $T$ proves
 \begin{align}
@@ -750,12 +753,19 @@ For the forward implication, restrict the witnesses to each child's
 traversal and read its conclusion. Conversely, choose witness sequences
 for the children. Functionality of the conclusion graph identifies their
 root conclusions with $z_1,\ldots,z_n$. Since $T$ proves $v_n$ total
-on $C_n$, there is a conclusion for the parent. Concatenate the child
-sequences in order and append that conclusion and the witnesses for the
-three conditions at the parent. For $n=0$ this gives a one-node tree.
+on $C_n$, there is a conclusion for the parent. Concatenate the children's
+lists of conclusions in order and append the parent's conclusion.
+Keep the witnesses at the child nodes. At the parent use the witnesses
+for $C_n(r)$, the prescribed premise computation, and the computation
+of the parent's conclusion.
+For $n=0$ this gives a one-node tree.
 Since $u_n$ returns the right-associated code of the ordered premises,
-the right-hand side presents the $n$th summand of $H'(P,c)$.
-Thus $\operatorname{node}_n$ gives its constructor.
+the right-hand side presents the carrier of the $n$th summand of $H'(D',c)$.
+On this carrier the definition of $C(d,z)$ gives
+\[
+ c(\operatorname{node}_n(r,d_1,\ldots,d_n))=(i^{-1}q_nj_n)(r).
+\]
+Thus the constructor on this summand is a morphism over $F'$.
 
 Apply the \hyperref[par:initial-lists]{list construction of Appendix~\ref*{app:categorical-hypotheses}}
 using Proposition~\ref{prop:st-list-initiality}. Given $d$ satisfying
@@ -765,7 +775,8 @@ computed by $u_n$ and let $z$ be the conclusion computed by $v_n$.
 If $s$ is the stack before the children are processed, induction on
 the tree and~\eqref{eq:syntactic-derivation-domain} give the stack
 $s[f_1,\ldots,f_n]$ after all the children. Record the edge
-$(r,s):s[f_1,\ldots,f_n]\to s[z]$ and continue with stack $s[z]$.
+$(r,s):s[f_1,\ldots,f_n]\to s[z]$ in the $n$th coproduct summand
+and continue with stack $s[z]$.
 Thus the traversal starting at the empty stack ends at the singleton
 containing the root conclusion.
 
@@ -824,8 +835,9 @@ ponens. The inverse image of this subobject along the sentence inclusion
 $j:S\hookrightarrow\Fm$ is the least sentence theory containing $A$.
 
 Let $\operatorname{Sent}(z)$ assert that $z$ is a formula code with
-empty free-variable list. In Lemma~\ref{lem:syntactic-derivation-initiality}, take $F' = F = \Fm$
-and $i=1_{\Fm}$ for the rules of $H_A$. Write $\mathrm{Prf}_A(p)$ and $e_A$
+empty free-variable list. Apply the construction in the proof of
+Lemma~\ref{lem:syntactic-derivation-initiality} to the rules of $H_A$ with
+$F' = F = \Fm$ and $i=1_{\Fm}$. Write $\mathrm{Prf}_A(p)$ and $e_A$
 for the resulting derivation predicate $P(p)$ and conclusion index $e_c$. Put $\operatorname{Der}_A(z)\equiv\exists p\,G_{e_A}(p,z)$.
 Then the restriction idempotent
 \[
@@ -875,8 +887,12 @@ Lemma~\ref{lem:syntactic-functional-search} it has a program
 index $e_{A,S}$ with PA-provably equivalent graph.
 Put $\mathrm{Prf}_{A,S}(p)\equiv\exists z\,
 (G_{e_A}(p,z)\land\operatorname{Sent}(z))$.
-The sentence-derivation object is $D_{A,S}=(\omega,[\mathrm{Prf}_{A,S}]_T)$,
-and $e_{A,S}$ represents its total conclusion morphism $c_{A,S}:D_{A,S}\to S$.
+In the predicate presentation, the pullback of $c_A$ and $j$ consists
+of pairs $(p,z)$ satisfying $G_{e_A}(p,z)\land\operatorname{Sent}(z)$.
+Projection to $p$ identifies this pullback with
+$D_{A,S}=(\omega,[\mathrm{Prf}_{A,S}]_T)$, since $G_{e_A}$ determines
+$z$ uniquely for each such $p$. Under this identification the second
+projection $c_{A,S}:D_{A,S}\to S$ is represented by $e_{A,S}$.
 The range of $[e_{A,S}]_T:\omega\rightharpoonup\omega$ in $S_T$ is $t_A$.
 Since $t_A\leq[\operatorname{Sent}]_T$, $t_A$ defines the range
 idempotent of $c_{A,S}$ on the split object $S$.
