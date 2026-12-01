@@ -1,0 +1,19 @@
+{
+  "base": "b1a9ad1c0bd036f74f617503a8c3df4dcf99a361",
+  "method": "One uniform draw with secrets.choice after five independent filings.",
+  "questions": [
+    "1. In Lemma 7.2, which summand receives inputs satisfying the predicate for the first of the two complementary restriction idempotents?",
+    "2. In Lemma 7.5, why can the assignment at a bound variable be changed when the substituted term contains that variable?",
+    "3. In Proposition 7.6, where are the proof codes interpreted and where are their conclusions evaluated?",
+    "4. In Lemma 7.7, how does the equalizer comparison work when the equalizer is empty?",
+    "5. In Theorem 7.9, which map carries the ultrapower of the standard truth set into the interpreted sentence object?"
+  ],
+  "selected": "1. In Lemma 7.2, which summand receives inputs satisfying the predicate for the first of the two complementary restriction idempotents?",
+  "initial_report_sha256": {
+    "models.md": "5a00ac3db4fd23ec86fabeeeacb3b7eb149953e9fa5d23a38c741df2276ece3c",
+    "soundness.md": "da74656a0bdd99bca54dbe3feaadf8aa3afc274222943a1c774f83c997366584",
+    "ultrapowers.md": "6b5d47a8920b3798aac0152c5fd368104c2be0e81548803d7c47bd53079001d3",
+    "critical.md": "58beeaf58a62a990345ddae92c973b3928f8603c4e1d1a07d7bd70ff6e5bb094",
+    "writing.md": "e2e67833afd54ec105ca431d411efc8d2fa4ac850705f17b2881b3a7d0d06a59"
+  }
+}

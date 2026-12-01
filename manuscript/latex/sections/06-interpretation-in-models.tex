@@ -47,10 +47,11 @@ $y=(\gamma_Y^M)^{-1}(b)\in Y_M$. Conversely, an intermediate
 element $y$ gives the code $b=\gamma_Y^M(y)$. This proves preservation of composition. The identity
 graph gives the identity function on $X_M$.
 
-For $f=[e]_T:X\rightharpoonup Y$, the restriction $\bar f$ is
-represented by the predicate $\exists b\,G_e(x,b)$. Thus $F_M(\bar f)$
-is the partial identity on the set of $x\in X_M$ at which $F_M(f)$
-is defined.
+For $f=[e]_T:X\rightharpoonup Y$, the numerical predicate
+$\exists b\,G_e(a,b)$ represents $\bar f$. Thus $F_M(\bar f)$ is
+the partial identity on
+$\{x\in X_M:M\models\exists b\,G_e(\gamma_X^M(x),b)\}$,
+the set on which $F_M(f)$ is defined by \eqref{eq:model-functor}.
 Put $R_e(b)\equiv\exists a\,G_e(a,b)$ as in Section~\ref{sec:syntactic}.
 A witness $a\in|M|$ to $R_e(\gamma_Y^M(y))$ codes the element
 $(\gamma_X^M)^{-1}(a)$ that $F_M([e]_T)$ sends to $y$. Thus
@@ -71,7 +72,8 @@ pairing on the common set of definition and copairing on the disjoint union.
 \subsection{Lifting complementary conditionals}
 
 \begin{lemma}\label{lem:switch}
-Let $c,c'$ be complementary restriction idempotents on $X$ in $S_T$.
+Let $c,c'$ be complementary restriction idempotents on $X$ in $S_T$,
+and let $i_0,i_1:X\to X+X$ be the coproduct injections.
 There is a total morphism $s:X\to X+X$ with
 \[
  sc=i_1c,\qquad sc'=i_0c'.
@@ -86,8 +88,7 @@ $c$ and $c'$.
 By complementarity, $T$ proves
 $\forall x\,\neg(C(x)\land C'(x))$ and $\forall x\,(C(x)\lor C'(x))$.
 For $j=0,1$, put $\iota_j(x)=2x+j$. The graph
-$z=\iota_j(x)$ represents the coproduct injection
-$i_j:X\to X+X$ on numerical codes.
+$z=\iota_j(x)$ represents $i_j$ on numerical codes.
 The $\Sigma_1$ relation
 \[
  R(x,z)\equiv
@@ -103,10 +104,11 @@ Under the coproduct isomorphism $\chi_{X,X}^{-1}$, $F_M(s)$ sends
 $x$ to its image under the second coproduct injection when
 $M\models C(\gamma_X^M(x))$ and under the first when
 $M\models C'(\gamma_X^M(x))$.
-These conditions partition $X_M$, so
-$\chi_{X,X}^{-1}F_M(s)$ is the partial inverse of
-$\nabla_{X_M}(F_M(c')+F_M(c))$. The restricted codiagonal is injective on its domain of definition
-and has range $X_M$, so its partial inverse is its unique section.
+At each $x\in X_M$ exactly one of the two conditions holds.
+The restricted codiagonal $\nabla_{X_M}(F_M(c')+F_M(c))$ therefore
+has exactly one preimage of $x$, the tagged copy selected by
+$\chi_{X,X}^{-1}F_M(s)$. A section must select a preimage at every
+point of the image, so this section is unique.
 \end{proof}
 
 \begin{corollary}\label{cor:model-pair}
@@ -135,11 +137,13 @@ therefore applies.
 
 \subsection{The total interpretation functor}
 
-For a model $M\models T$ and a split object $(X,e)$, put
-$D_e=\operatorname{dom}F_M(e)\subseteq X_M$.
-The inclusion $D_e\hookrightarrow X_M$ splits $F_M(e)$ in $\Pfn$.
-Restricting the resulting
-functor $\widehat F_M:\Split(S_T)\to\Pfn$ to total morphisms gives
+For a model $M\models T$ and a split object $(X,e)$, let
+$D_e=\{x\in X_M:F_M(e)(x)=x\}$. The inclusion
+$m_e:D_e\hookrightarrow X_M$ has partial inverse
+$r_e:X_M\rightharpoonup D_e$ given by $r_e(x)=x$ exactly on $D_e$.
+Then $r_em_e=1_{D_e}$ and $m_er_e=F_M(e)$. These splittings
+give the functor $\widehat F_M:\Split(S_T)\to\Pfn$.
+Its restriction to total morphisms is
 \[
  \mathcal G_M:\mathcal B_T\longrightarrow\mathbf{Set},
  \qquad \mathcal B_T=\Tot(\Split(S_T)).
@@ -236,7 +240,8 @@ Let $K$ be a nonempty structure for the arithmetic signature and
 $\sigma:\N\to |K|$ an assignment of values to variables.
 For $x\in\N$ and $a\in|K|$, write
 $\sigma[x\mapsto a]:\N\to|K|$ for the assignment obtained
-by changing the value of $x$ to $a$. For finite terms $r,t$,
+by changing the value of $x$ to $a$. Write $\llbracket r\rrbracket^K_\sigma$
+for the value of the term $r$ in $K$ under $\sigma$. For finite terms $r,t$,
 \[
  \llbracket r[x:=t]\rrbracket^K_\sigma
  =\llbracket r\rrbracket^K_{
@@ -251,12 +256,15 @@ the image of $m_{\Adm}$, then
  K,\sigma[x\mapsto\llbracket t\rrbracket^K_\sigma]
              \models\varphi.
 \end{equation}
-Under $\mathcal G_{\N}$, the term-substitution morphism $a_T$ of
-Proposition~\ref{prop:st-substitution-realization} gives the code of
-$r[x:=t]$. For an admissible triple, let $u$ be its unique preimage
-under $m_{\Adm}$. Then $\mathcal G_{\N}(a_F)(u)$ is the code of
-$\varphi[x:=t]$, where $a_F:\Adm\to\Fm$ is the admissible
-formula-substitution morphism.
+Let $v\in\mathcal G_{\N}(\Tm\times(V\times\Tm))$ correspond to
+$(\ulcorner r\urcorner,(x,\ulcorner t\urcorner))$ under the product
+comparison. For the term-substitution morphism $a_T$ of
+Proposition~\ref{prop:st-substitution-realization},
+$\mathcal G_{\N}(a_T)(v)=\ulcorner r[x:=t]\urcorner$.
+For an admissible triple $(\ulcorner\varphi\urcorner,x,\ulcorner t\urcorner)$,
+let $u$ be its unique preimage under $m_{\Adm}$. The admissible
+formula-substitution morphism $a_F:\Adm\to\Fm$ satisfies
+$\mathcal G_{\N}(a_F)(u)=\ulcorner\varphi[x:=t]\urcorner$.
 \end{lemma}
 \begin{proof}
 First, term values and formula truth depend only on the values
@@ -272,7 +280,7 @@ Proposition~\ref{prop:st-substitution-realization} record the free occurrences
 used in this induction.
 
 Induction on $r$ proves the term identity. At a variable it is the
-two-case definition of substitution; at a function application it
+two-case definition of substitution. At a function application it
 follows by applying the interpretation of the function symbol to
 the induction hypotheses for its arguments. The atomic cases of
 \eqref{eq:semantic-substitution} follow from this term identity.
@@ -285,7 +293,8 @@ $b\in|K|$, the assignments $\sigma[x\mapsto b]$ and
 $\sigma[x\mapsto a][x\mapsto b]$ are equal, so the quantified formula
 has the same truth value at $\sigma$ and $\sigma[x\mapsto a]$. Suppose $y\ne x$. If $x$ is not free
 in $\psi$, substitution leaves $\psi$ unchanged, by
-Proposition~\ref{prop:st-substitution-realization}; dependence on free variables gives the equivalence. Otherwise admissibility
+Proposition~\ref{prop:st-substitution-realization}. Changing $x$ then
+preserves the truth of $\forall y\,\psi$. Otherwise admissibility
 requires that $y$ is not free in $t$ and that substitution into
 $\psi$ is admissible. For every $b\in|K|$, independence of the value of $t$ from $y$ gives
 $\llbracket t\rrbracket^K_{\sigma[y\mapsto b]}=a$. Since $x\ne y$,
@@ -295,6 +304,15 @@ $\llbracket t\rrbracket^K_{\sigma[y\mapsto b]}=a$. Since $x\ne y$,
 \]
 Apply the induction hypothesis to $\psi$ at
 $\sigma[y\mapsto b]$ and then quantify over $b$.
+
+On the standard input $v$, the term algorithm of
+Proposition~\ref{prop:st-substitution-realization} computes
+$\ulcorner r[x:=t]\urcorner$ by its constructor equations.
+On $m_{\Adm}(u)$ the formula algorithm returns the image of
+$\ulcorner\varphi[x:=t]\urcorner$ under the second coproduct injection.
+The pullback defining
+$a_F$ along that injection therefore gives
+$\mathcal G_{\N}(a_F)(u)=\ulcorner\varphi[x:=t]\urcorner$.
 \end{proof}
 
 \begin{proposition}[Soundness on standard codes]
@@ -358,9 +376,8 @@ $\varphi_s$, so $K\models\varphi_s$. Thus $\mathcal G_{\N}c_{A,S}$
 takes values in $\operatorname{Th}(K)$, and its corestriction is $e_K$. The inclusion $\iota_K$ is monic, proving
 uniqueness.
 
-By Proposition~\ref{prop:st-substitution-realization} and the
-interpretation of the constructors, $\mathcal G_{\N}\nu$ sends a sentence code to
-the code of its negation. A sentence and its negation cannot
+The interpreted negation constructor $\mathcal G_{\N}\nu$ sends each
+sentence code to the code of its negation. A sentence and its negation cannot
 both hold in $K$. This proves the empty-intersection assertion.
 \end{proof}
 
@@ -382,7 +399,8 @@ $\operatorname{Ult}_{\mathcal U}(f)[x_i]=[f(x_i)]$.
 For $A\subseteq X$, a class $[x_i]$ has a representative in $A^I$
 precisely when $I_A=\{i\in I:x_i\in A\}$ belongs to $\mathcal U$.
 Such a representative agrees with $(x_i)$ on a member of $\mathcal U$
-contained in $I_A$. Conversely, if $I_A\in\mathcal U$, take
+contained in $I_A$, so $I_A\in\mathcal U$ by upward closure.
+Conversely, if $I_A\in\mathcal U$, take
 $j\in I_A$ and replace each entry outside $I_A$ by $x_j$.
 
 \begin{lemma}\label{lem:ultrapower-regular}
@@ -475,15 +493,20 @@ This gives
  \mathcal G_M(f)\eta_B=\eta_{B'}\operatorname{Ult}_{\mathcal U}(\mathcal G_{\N}(f)):
        \operatorname{Ult}_{\mathcal U}(\mathcal G_{\N}B)\longrightarrow \mathcal G_MB'.
 \]
-Taking $f=1_B$ and using two presentations of $B$ in this calculation
-gives equality of the two formulas for $\eta_B$.
+For two presentations $u:J_{\PA}(C)\xrightarrow{\cong}B$ and
+$v:J_{\PA}(D)\xrightarrow{\cong}B$, take $f=1_B$ and the morphism
+$g:C\to D$ with $J_{\PA}(g)=v^{-1}u$. The naturality equation
+identifies the component computed using $u$ with the one computed
+using $v$.
 \end{proof}
 
 \begin{theorem}[Ultrapower of the soundness factorization]
 \label{thm:ultrapower-soundness}
-Let $\Gamma$ be a computably enumerable set of arithmetic
-sentences, $i_A:A\hookrightarrow S$ its axiom subobject in
-$\mathcal B_{\PA}$, and $K\models\Gamma$. Let
+Let $\Gamma$ be a computably enumerable set of arithmetic sentences.
+Choose an axiom subobject $i_A:A\hookrightarrow S$ in $\mathcal B_{\PA}$
+presented by $\operatorname{Sent}(z)\land\operatorname{Ax}_\Gamma(z)$
+as in Proposition~\ref{prop:standard-code-soundness}, and let
+$K\models\Gamma$. Let
 $\nu:S\to S$ be syntactic negation in $\mathcal B_{\PA}$.
 Let $\mathcal U$ be a proper ultrafilter on a nonempty set $I$ and put
 $M=\N^I/\mathcal U$. Define
@@ -502,8 +525,10 @@ Then
 \end{equation}
 and $\iota_{K,\mathcal U}$ has empty intersection with its inverse
 image along $\mathcal G_M\nu$. Consequently the regular image of $\mathcal G_Mc_{A,S}$ and its
-inverse image along $\mathcal G_M\nu$ have empty intersection. Equivalently, for the restriction idempotent
-$t_A=\ran(c_{A,S})$ in $\Split(S_{\PA})$,
+inverse image along $\mathcal G_M\nu$ have empty intersection.
+For the restriction idempotent $t_A=\ran(c_{A,S})$ in
+$\Split(S_{\PA})$, this disjointness of the theorem image and its
+negation inverse image is the equation
 \[
  \widehat F_M(t_A)\,
        (\widehat F_M\nu)^*\widehat F_M(t_A)=0.
@@ -524,19 +549,26 @@ $\eta$ for $c_{A,S}$ gives
    =\mathcal G_Mc_{A,S}.
  \end{aligned}
 \]
-The intersection of $\iota_K$ with $(\mathcal G_{\N}\nu)^*\iota_K$ is a
-finite limit with empty carrier. Its image under $\operatorname{Ult}_{\mathcal U}$
-again has empty carrier. Naturality for $\nu$, together with
-the isomorphism $\eta_S$, identifies this limit with the
-intersection of $\iota_{K,\mathcal U}$ with $(\mathcal G_M\nu)^*\iota_{K,\mathcal U}$.
+By Lemma~\ref{lem:ultrapower-regular}, $\operatorname{Ult}_{\mathcal U}$
+preserves the pullbacks defining the intersection of $\iota_K$ and
+$(\mathcal G_{\N}\nu)^*\iota_K$, and preserves the empty set.
+The naturality equation
+$(\mathcal G_M\nu)\eta_S=
+\eta_S\operatorname{Ult}_{\mathcal U}(\mathcal G_{\N}\nu)$
+identifies the transported inverse image with
+$(\mathcal G_M\nu)^*\iota_{K,\mathcal U}$.
+Its intersection with $\iota_{K,\mathcal U}$ is therefore empty.
 
-The factorization gives
-$\im(\mathcal G_Mc_{A,S})\subseteq\im(\iota_{K,\mathcal U})$.
-By Proposition~\ref{prop:model-total-regular} the left-hand side is the
+Put $H=\im(\mathcal G_Mc_{A,S})$ and $B=\im(\iota_{K,\mathcal U})$.
+The factorization gives $H\subseteq B$, whence
+\[
+ H\cap(\mathcal G_M\nu)^{-1}(H)
+ \;\subseteq\;B\cap(\mathcal G_M\nu)^{-1}(B)=\varnothing.
+\]
+By Proposition~\ref{prop:model-total-regular}, $H$ is the
 interpreted theorem subobject. Its partial identity is $\widehat F_M(t_A)$
-by Proposition~\ref{prop:interpreted-theory}. Taking inverse images along
-$\mathcal G_M\nu$ and using the preceding disjointness proves both
-conclusions.
+by Proposition~\ref{prop:interpreted-theory}, so the partial identity
+on the intersection on the left is the asserted zero product.
 \end{proof}
 
 For $s\in \mathcal G_MS$, choose a family $(s_i)_{i\in I}$ in
