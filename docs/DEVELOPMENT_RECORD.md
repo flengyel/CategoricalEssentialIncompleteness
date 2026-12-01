@@ -1,6 +1,6 @@
 # Development of the manuscript
 
-The current manuscript is v192. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v193. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
@@ -18,6 +18,7 @@ The current manuscript is v192. The table records changes to the comparison theo
 | v190 | Appendix D identifies the images of the Turing morphism and the coproduct isomorphism under theory extension. In Proposition D.3 the quotient would send a source separator to a separator of the diagonal pair in the extension. The recursive set $\varnothing$ separates the two empty standard domains. | [Appendix D review](reviews/V190_APPENDIX_D/README.md) · [v190 edition](CODEX_MANUSCRIPT_V190_HANDOFF.md) |
 | v191 | Appendix E gives the arithmetic predicate used for induction on the length of a signed derivation, including nonstandard lengths. It states why restriction of a translation respects both signed axioms, and where evaluation of a slice theory requires a point. | [Appendix E review](reviews/V191_APPENDIX_E/README.md) · [v191 edition](CODEX_MANUSCRIPT_V191_HANDOFF.md) |
 | v192 | Corollary 8.10 factors the closed equality theorem through the original signed theory and then through each consistent extension. Section 8 also specifies the theorem and refutation sets in the interpreted models, the recursion equations for numerical lists, and the theorem idempotent of PA. | [Section 8 review](reviews/V192_SECTION_8/README.md) · [v192 edition](CODEX_MANUSCRIPT_V192_HANDOFF.md) |
+| v193 | Section 1 traces the opening example to Martin and Pour-El, compares Cheng’s first-order construction, and distinguishes Montagna’s question about effective inseparability from the assertion of Proposition D.3. It identifies the two universes in Joyal’s consistency argument and gives Di Paola’s fixed-point obstruction. | [Section 1 changes](reviews/V193_SECTION_1/README.md) · [v193 edition](CODEX_MANUSCRIPT_V193_HANDOFF.md) |
 
 ## Verification and registration
 

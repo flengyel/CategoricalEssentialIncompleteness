@@ -17,7 +17,7 @@ the restriction idempotent completion of a recursion category. For
 partial functions, a subset $A$ of $X$ determines both a subobject
 $A\hookrightarrow X$ and a restriction idempotent, the partial identity
 on $A$. A partition into two sets gives complementary partial identities.
-In a recursion category a disjoint pair of restriction idempotents
+In a restriction category with restriction zeros, a disjoint pair of restriction idempotents
 $a,b$ on $X$ is \emph{inseparable} if no complementary pair $c,c'$ on
 $X$ satisfies $a\le c$ and $b\le c'$. Under the hypotheses below, $a,b$ generate a first-order theory by
 specifying which atoms to assert and which to refute. If the theory is
@@ -40,8 +40,9 @@ Assume that $\mathcal D$ is a regular locos and that every monomorphism
 in $\mathcal D$ has a partial inverse in $\mathscr C$.
 Splitting then identifies the restriction idempotents on $X$ with the
 subobjects of $X$ in $\mathcal D$
-(Section~\ref{subsec:restriction-idempotents}). Fix a common variable
-object with decidable equality. The parameterized lists in $\mathcal D$ suffice to
+(Section~\ref{subsec:restriction-idempotents}). Fix a variable object
+with decidable equality for the presentations in $\mathcal D$.
+The parameterized lists in $\mathcal D$ suffice to
 construct syntax for first-order signatures of bounded finite arity and
 derivations in every parameter slice
 (\hyperref[par:initial-lists]{Appendix~\ref*{app:categorical-hypotheses}}).
@@ -91,9 +92,12 @@ Choose an isomorphism $U\cong U+U$. Evaluating a program on itself
 and taking the inverse images of the two output summands gives disjoint
 restriction idempotents $a_0,a_1$ on $U$.
 
-Section~\ref{sec:lifting} compares this pair with its image under a
-functor $F:\mathscr R\to\mathcal A$ preserving restrictions, ranges,
-restriction zeros and binary restriction coproducts (a \emph{range functor}). Assume $F(1_U)\ne0$.
+Let $\mathcal A$ be a restriction category with ranges, restriction zeros
+and binary restriction coproducts. A \emph{range functor} preserves
+restrictions and ranges \cite[p.~424]{CGHRangeI}. Section~\ref{sec:lifting}
+compares the diagonal pair with its image under a range functor
+$F:\mathscr R\to\mathcal A$ that also preserves restriction zeros and
+binary restriction coproducts. Assume $F(1_U)\ne0$.
 Let $P,N$ be disjoint restriction idempotents on $FU$ containing
 $F(a_0),F(a_1)$, respectively. A \emph{conditional} for $N,P$ is a partial
 morphism $s:FU\rightharpoonup FU+FU$ whose inverse images of the first
@@ -169,8 +173,11 @@ of $T$ and the odd diagonal halting set into its refutation codes.
 Since the two halting sets are recursively inseparable, so are the
 two sets of standard sentence codes (Lemma~\ref{lem:arithmetic-diagonal-representation} and
 Corollary~\ref{cor:arithmetic}).
-If $\PA$ is consistent, there is an inseparable pair on the numerical
-object $\omega$ of $S_{\PA}$ whose two standard domains are empty
+Montagna asked whether an effectively inseparable pair can fail to be
+effectively inseparable under standard interpretation
+\cite[Remark~3.1]{Montagna}. If $\PA$ is consistent, there are two
+restriction idempotents on $\omega$ in $S_{\PA}$ with no complementary
+separator even though both representing predicates have empty truth sets in $\N$
 (Proposition~\ref{prop:standard-separability-counterexample}).
 For which pairs of $\PA$-provably disjoint $\Sigma_1$ predicates does
 recursive separability of their standard domains imply separability of
@@ -188,7 +195,11 @@ are nullary predicates indexed by $\omega$
 (Lemma~\ref{lem:arithmetic-signed-theory}).
 
 \paragraph{Uniform computation.}
-Fix a Miller sequence $a:\N\to[0,1]$ \cite{Miller2004,BauerHanson}.
+Fix a Miller sequence $a:\N\to[0,1]$. Its defining property is that
+if the oracle program with index $d$ computes the same real $r\in[0,1]$
+from every binary representation of $a$, then $a(d)=r$. Bauer and
+Hanson give this binary formulation of Miller's construction
+\cite[Theorem~6.3]{Miller2004}\cite[Definition~2.1 and Theorem~2.2]{BauerHanson}.
 In its recursion category $\mathcal E_a$, a morphism is a partial
 function computed by one oracle program with the same values and
 halting domain for every binary representation of $a$
@@ -205,11 +216,14 @@ oracle program semidecides from every binary representation of $a$
 (Theorem~\ref{thm:miller-incompleteness}).
 
 \paragraph{Cosheaves on a three-point space.}
-Diagrams of shape $1\leftarrow0\to2$ of c.e.\ sets and computable maps
-form the total category $\mathcal E$ used in Section~\ref{sec:cosheaves}.
-From a diagram $V$ in $\mathcal E$ that section constructs a full
-subcategory $\mathscr R_X$ of the category of partial maps in $\mathcal E$
-with monic domain inclusions.
+Let $X$ be the three-point space obtained by gluing two Sierpi\'nski
+spaces along their open singletons. A set-valued cosheaf on $X$ is
+determined up to isomorphism by its values on the two copies and the
+maps from its value on their intersection. These form a diagram of
+shape $1\leftarrow0\to2$. Let $\mathcal E$ be the category of diagrams
+of this shape in the category of c.e.\ sets and computable maps.
+Section~\ref{sec:cosheaves} constructs $\mathscr R_X$ as a full subcategory
+of the category of partial maps in $\mathcal E$ with monic domain inclusions.
 This recursion category is not restriction equivalent to the category of
 partial recursive functions (Proposition~\ref{prop:fork-distinction}).
 A separator of two disjoint c.e.\ subfunctors partitions each vertex
@@ -273,14 +287,18 @@ categories \cite{CockettLack} (Section~\ref{sec:preliminaries}).
 Rosolini generalized dominical categories to $P$-categories
 \cite{RosoliniThesis,Rosolini}, which Heller used to define prodominical
 categories \cite[Section~5]{Heller}.
-Cockett and Hofstra relate Turing categories to partial combinatory
-algebras through idempotent splitting \cite[Theorem~4.9]{CockettHofstra}.
+Cockett and Hofstra show that a Turing object carries a partial
+combinatory algebra. The Turing category is equivalent to the category
+obtained by splitting a class of idempotents in the category of
+computable morphisms between finite powers of that algebra
+\cite[Theorem~4.9]{CockettHofstra}.
 
-Heller gave an existence theorem for recursion categories
-\cite[Sections~8--9]{Heller}. Faithful iteration functors give
-further existence theorems \cite{Lengyel2004,Corrections}.
-Di Paola and Montagna's syntactic examples raised the question of
-extending Heller's theorem beyond locally connected categories \cite{DPM}.
+Heller's existence theorem for recursion categories assumes local
+connectedness of the ambient category \cite[Sections~8--9]{Heller}.
+Di Paola and Montagna asked for a generalization covering their
+syntactic categories \cite[p.~644]{DPM}. A version of Heller's theorem
+applies when the ambient iteration category admits a faithful iteration
+functor into a separated iteration category \cite{Lengyel2004,Corrections}.
 
 \subsubsection{Diagonal inseparability in recursion categories}
 
@@ -313,6 +331,17 @@ idempotents \cite[Sections~5.3 and 7.1, Theorem~7.8]{CockettComputability}.
 
 \subsubsection{Inseparable sets and theories}
 
+For the propositional theory in the opening paragraph, Martin and
+Pour-El chose a recursively inseparable c.e.\ pair $A,B$ for which
+every c.e.\ extension in the same language is axiomatizable over the
+theory by a single formula \cite[proof of Theorem~I]{MartinPourEl}.
+For any recursively inseparable c.e.\ pair $A,B$, Cheng uses a first-order
+language with zero, successor and a unary predicate $P$. His axioms
+distinguish the numerals $\underline n$ and assert $P(\underline n)$ for
+$n\in A$ and $\neg P(\underline n)$ for $n\in B$. Every consistent
+c.e.\ extension in this language leaves some $P(\underline n)$ undecided
+\cite[Definition~3.4 and Lemma~3.5]{Cheng}.
+
 Shoenfield uses an inseparable pair to construct an essentially
 undecidable theory of an equivalence relation. Every consistent
 c.e.\ extension in its language is undecidable. Given a nonrecursive
@@ -322,7 +351,8 @@ recursively inseparable c.e.\ sets $B,C$, each of the Turing degree of $A$
 that some equivalence class has exactly $n+1$ elements. He adds $A_n$ for
 $n\in B$ and $\neg A_n$ for $n\in C$. In a consistent decidable extension,
 the set of $n$ for which $A_n$ is provable would recursively separate
-$B$ from $C$
+$B$ from $C$. The set of theorems of Shoenfield's theory has the same
+Turing degree as $A$
 \cite[Theorem~2, pp.~390--391]{Shoenfield}.
 
 Smullyan considers systems in which some sentences are designated
@@ -357,9 +387,12 @@ a separator of the theorem and refutation restriction idempotents would
 pull back along the total morphism $\theta:X\to S$ to a separator of
 the given inseparable pair on $X$.
 
-For disjoint c.e.\ sets $B,C$, Murwanashyaka, Pakhomov, and Visser
-add the same sentences $A_n$ for $n\in B$ and $\neg A_n$ for $n\in C$ to $\mathsf{Jan}$, their extension of Janiczak's theory of an
-equivalence relation. The resulting theory is essentially
+Janiczak proved that the first-order theory of one equivalence relation
+is decidable \cite[\S3, Theorem~4]{Janiczak}. Murwanashyaka, Pakhomov,
+and Visser's theory $\mathsf{Jan}$ further requires, for each $n\ge1$,
+at most one class of size $n$ and at least $n$ classes of size at
+least $n$ \cite[\S4.1]{MPV}. For disjoint c.e.\ sets $B,C$, they adjoin
+$A_n$ for $n\in B$ and $\neg A_n$ for $n\in C$. The resulting theory is essentially
 undecidable exactly when $B,C$ are recursively inseparable
 \cite[Section~4.4, p.~1169]{MPV}.
 Over $\mathsf{Jan}$, every first-order sentence is provably equivalent to
@@ -405,20 +438,32 @@ when the propositional theory proves $\varphi$
 
 \subsubsection{Internal arithmetic and categorical provability}
 
-Van Dijk and Gietelink Oldenziel give Joyal's arithmetic-universe
-proofs of incompleteness and of the unprovability of consistency
-\cite[Theorems~5.19--5.20]{vanDijkGO}. Their proof uses an internal
-arithmetic universe in the initial arithmetic universe, which Maietti
-characterizes as the initial pretopos with parameterized list objects
-\cite[Definition~2.6 and Theorem~6.3]{MaiettiLists}.
+Maietti characterizes the initial arithmetic universe $U_0$ as the initial
+pretopos with parameterized list objects
+\cite[Definition~2.6 and Theorem~6.3]{MaiettiLists}. Van Dijk and
+Gietelink Oldenziel construct an initial arithmetic universe $U'_0$
+inside $U_0$. In their account of Joyal's argument, syntactic
+completeness of $U'_0$ implies that $U'_0$ is trivial. If $U_0$ is
+consistent, it cannot prove the consistency of $U'_0$
+\cite[Theorems~5.8, 5.19 and 5.20]{vanDijkGO}.
 
 Di Paola and Heller point out that diagonalizable algebras and the
 provability logic $\mathrm{GL}$ take the formalized L\"ob theorem as an
 axiom. In modal notation it is
 $\Box(\Box\varphi\to\varphi)\to\Box\varphi$, where $\Box$ expresses
-provability. They also describe obstructions to extending the
+provability. They discuss the difficulty of extending the
 de Jongh--Sambin fixed-point theorem to numerals and quantification
-\cite[pp.~595--596]{DPH}. Ramesh derives a categorical form of
+\cite[pp.~595--596]{DPH}. Di Paola exhibited an arithmetical formula
+$F(x)$ for which provable equivalence need not preserve the fixed-point
+property \cite{DiPaolaFixedPoints}. In every c.e.\ $\Sigma_1$-sound
+extension $T$ of $\PA$ there are $T$-provably equivalent sentences
+$\varphi,\psi$ such that
+\[
+ T\vdash\varphi\leftrightarrow F(\underline{\ulcorner\varphi\urcorner}),
+ \qquad
+ T\nvdash\psi\leftrightarrow F(\underline{\ulcorner\psi\urcorner}).
+\]
+Ramesh derives a categorical form of
 L\"ob's theorem for \emph{introspective theories}, corresponding to
 the inference from $\Box\varphi\vdash\varphi$ to $\vdash\varphi$.
 
@@ -440,6 +485,8 @@ restriction terminal object he constructs a restriction idempotent distinct
 from both zero and the identity
 \cite[Section~7.5, Theorem~7.14]{CockettComputability}. In our construction, the theorem
 subobject is the image of the conclusion morphism from derivations ending
-in sentences. For disjoint restriction idempotents whose signed axioms
-generate a consistent theory, we know of no earlier construction with
-the universal property of Theorem~\ref{thm:free-first-order-adjunction}.
+in sentences. For disjoint restriction idempotents $a,b$ on $X$, suppose
+the generated theory $T_{a,b}$ is consistent. Each total assignment of
+sentences on $X$ sending $a$ into the theorems and $b$ into the refutations
+of a consistent theory $U$ extends uniquely to a theory morphism
+$T_{a,b}\to U$ (Theorem~\ref{thm:free-first-order-adjunction}).

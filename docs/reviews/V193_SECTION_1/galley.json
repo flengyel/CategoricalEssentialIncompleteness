@@ -1,0 +1,716 @@
+{
+  "baseline": "28585184e0725ca7435b1628347f4a0bd5e8c1dc",
+  "version": 193,
+  "pages": 117,
+  "section_1_start": 5,
+  "section_2_start": 11,
+  "references_start": 115,
+  "numbered_results_and_definitions_checked": 82,
+  "auxiliary_page_exceptions": {
+    "lem:arithmetized-evaluation": {
+      "number": "6.1",
+      "auxiliary_page": 33,
+      "pdf_destination_page": 34
+    }
+  },
+  "uses_of_pageref_in_manuscript": 0,
+  "retained_bibliography_keys": 47,
+  "new_bibliography_entries": {
+    "Cheng": {
+      "number": 5,
+      "page": 115,
+      "citations": 1
+    },
+    "DiPaolaFixedPoints": {
+      "number": 14,
+      "page": 116,
+      "citations": 1
+    },
+    "Janiczak": {
+      "number": 25,
+      "page": 116,
+      "citations": 1
+    },
+    "MartinPourEl": {
+      "number": 35,
+      "page": 117,
+      "citations": 1
+    }
+  },
+  "renumbered_bibliography_entries": {
+    "CockettLists": [
+      5,
+      6
+    ],
+    "CockettComputability": [
+      6,
+      7
+    ],
+    "CGHRangeI": [
+      7,
+      8
+    ],
+    "CGHRangeII": [
+      8,
+      9
+    ],
+    "CockettHofstra": [
+      9,
+      10
+    ],
+    "CockettLack": [
+      10,
+      11
+    ],
+    "CockettLackIII": [
+      11,
+      12
+    ],
+    "CurryCosheaves": [
+      12,
+      13
+    ],
+    "DPH": [
+      13,
+      15
+    ],
+    "DPM": [
+      14,
+      16
+    ],
+    "FPT": [
+      15,
+      17
+    ],
+    "GabbayPitts": [
+      16,
+      18
+    ],
+    "Goedel1931": [
+      17,
+      19
+    ],
+    "GoguenBurstall": [
+      18,
+      20
+    ],
+    "GTWW": [
+      19,
+      21
+    ],
+    "HP": [
+      20,
+      22
+    ],
+    "Heller": [
+      21,
+      23
+    ],
+    "HH": [
+      22,
+      24
+    ],
+    "Jerabek": [
+      23,
+      26
+    ],
+    "Katsumata": [
+      24,
+      27
+    ],
+    "Keisler": [
+      25,
+      28
+    ],
+    "KirstPeters": [
+      26,
+      29
+    ],
+    "Lengyel2004": [
+      27,
+      30
+    ],
+    "Lengyel2006": [
+      28,
+      31
+    ],
+    "Corrections": [
+      29,
+      32
+    ],
+    "Composition": [
+      30,
+      33
+    ],
+    "MaiettiLists": [
+      31,
+      34
+    ],
+    "Miller2004": [
+      32,
+      36
+    ],
+    "Montagna": [
+      33,
+      37
+    ],
+    "MPV": [
+      34,
+      38
+    ],
+    "PourEl": [
+      35,
+      39
+    ],
+    "PourEl1970": [
+      36,
+      40
+    ],
+    "Ramesh2023": [
+      37,
+      41
+    ],
+    "RobinsonRosolini": [
+      38,
+      42
+    ],
+    "RosoliniThesis": [
+      39,
+      43
+    ],
+    "Rosolini": [
+      40,
+      44
+    ],
+    "Shoenfield": [
+      41,
+      45
+    ],
+    "Smullyan": [
+      42,
+      46
+    ],
+    "vanDijkGO": [
+      43,
+      47
+    ],
+    "VisserEHU": [
+      44,
+      48
+    ],
+    "Voutsadakis": [
+      45,
+      49
+    ],
+    "Wissmann": [
+      46,
+      50
+    ],
+    "WittocxMarienDenecker": [
+      47,
+      51
+    ]
+  },
+  "bibliography_label_and_destination_checks": 133,
+  "table_of_contents_page_changes": {
+    "subsubsection.1.5.3": {
+      "old_page": 8,
+      "new_page": 9
+    },
+    "section.2": {
+      "old_page": 10,
+      "new_page": 11
+    },
+    "subsection.2.1": {
+      "old_page": 10,
+      "new_page": 11
+    },
+    "subsection.2.2": {
+      "old_page": 11,
+      "new_page": 12
+    },
+    "subsection.2.3": {
+      "old_page": 12,
+      "new_page": 13
+    },
+    "subsection.3.1": {
+      "old_page": 13,
+      "new_page": 14
+    },
+    "subsection.3.2": {
+      "old_page": 14,
+      "new_page": 15
+    },
+    "subsection.3.3": {
+      "old_page": 15,
+      "new_page": 16
+    },
+    "subsection.4.3": {
+      "old_page": 18,
+      "new_page": 19
+    },
+    "subsection.4.4": {
+      "old_page": 19,
+      "new_page": 20
+    },
+    "subsection.4.5": {
+      "old_page": 21,
+      "new_page": 22
+    },
+    "subsection.4.6": {
+      "old_page": 23,
+      "new_page": 24
+    },
+    "subsection.5.2": {
+      "old_page": 28,
+      "new_page": 29
+    },
+    "subsection.5.3": {
+      "old_page": 30,
+      "new_page": 31
+    },
+    "section.6": {
+      "old_page": 32,
+      "new_page": 33
+    },
+    "subsection.6.1": {
+      "old_page": 35,
+      "new_page": 36
+    },
+    "subsection.6.2": {
+      "old_page": 39,
+      "new_page": 40
+    },
+    "subsection.6.3": {
+      "old_page": 41,
+      "new_page": 42
+    },
+    "subsection.6.4": {
+      "old_page": 43,
+      "new_page": 44
+    },
+    "section.7": {
+      "old_page": 46,
+      "new_page": 47
+    },
+    "subsection.7.2": {
+      "old_page": 47,
+      "new_page": 48
+    },
+    "subsection.7.3": {
+      "old_page": 48,
+      "new_page": 49
+    },
+    "subsection.7.4": {
+      "old_page": 50,
+      "new_page": 51
+    }
+  },
+  "retained_labels": 174,
+  "added_labels": [],
+  "labels_with_changed_printed_pages": {
+    "sec:preliminaries": [
+      10,
+      11
+    ],
+    "subsec:restriction-idempotents": [
+      10,
+      11
+    ],
+    "subsec:products-coproducts-local-connectedness": [
+      11,
+      12
+    ],
+    "thm:comparison": [
+      13,
+      14
+    ],
+    "cor:separator": [
+      14,
+      15
+    ],
+    "cor:source-conditionals": [
+      14,
+      15
+    ],
+    "subsec:di-paola-heller-diagonal": [
+      15,
+      16
+    ],
+    "cor:domain-incompleteness": [
+      18,
+      19
+    ],
+    "sec:internal-adjunctions": [
+      19,
+      20
+    ],
+    "thm:first-order-reflection": [
+      19,
+      20
+    ],
+    "sec:deduction-change-of-base": [
+      21,
+      22
+    ],
+    "sec:free-first-order-theories": [
+      23,
+      24
+    ],
+    "thm:free-first-order-adjunction": [
+      24,
+      25
+    ],
+    "cor:signed-first-order-incompleteness": [
+      25,
+      26
+    ],
+    "prop:finite-support-consistency": [
+      26,
+      27
+    ],
+    "lem:partial-slice-turing": [
+      27,
+      28
+    ],
+    "thm:theory-extension": [
+      28,
+      29
+    ],
+    "subsec:essential-incompleteness-slice": [
+      30,
+      31
+    ],
+    "sec:syntactic": [
+      32,
+      33
+    ],
+    "lem:arithmetized-evaluation": [
+      33,
+      34
+    ],
+    "eq:arithmetized-universal": [
+      33,
+      34
+    ],
+    "eq:arithmetized-specialization": [
+      33,
+      34
+    ],
+    "eq:composition": [
+      33,
+      34
+    ],
+    "eq:uniform": [
+      33,
+      34
+    ],
+    "eq:domain-order": [
+      34,
+      35
+    ],
+    "subsec:syntactic-total-splitting": [
+      35,
+      36
+    ],
+    "lem:syntactic-functional-search": [
+      36,
+      37
+    ],
+    "lem:syntactic-total-category": [
+      36,
+      37
+    ],
+    "sec:st-parameterized-syntax": [
+      39,
+      40
+    ],
+    "lem:st-finite-sigma1": [
+      39,
+      40
+    ],
+    "prop:st-syntax-initiality": [
+      40,
+      41
+    ],
+    "prop:st-list-initiality": [
+      41,
+      42
+    ],
+    "sec:st-substitution-realization": [
+      41,
+      42
+    ],
+    "prop:st-substitution-realization": [
+      41,
+      42
+    ],
+    "subsec:syntactic-theories": [
+      43,
+      44
+    ],
+    "lem:syntactic-derivation-initiality": [
+      43,
+      44
+    ],
+    "eq:syntactic-derivation-domain": [
+      44,
+      45
+    ],
+    "thm:syntactic-generated-theory": [
+      45,
+      46
+    ],
+    "sec:models": [
+      46,
+      47
+    ],
+    "eq:model-functor": [
+      46,
+      47
+    ],
+    "prop:model": [
+      46,
+      47
+    ],
+    "cor:model-pair": [
+      47,
+      48
+    ],
+    "lem:ultrapower-regular": [
+      50,
+      51
+    ],
+    "cor:arithmetic": [
+      55,
+      56
+    ],
+    "thm:arithmetic-comparison-inseparability": [
+      55,
+      56
+    ],
+    "eq:miller-property": [
+      68,
+      69
+    ]
+  },
+  "cited_bibliography_entries": 51,
+  "internal_links": 856,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 219--222"
+  ],
+  "underfull_box_location": "bibliography.tex, PourEl",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/README.md",
+    "latex/bibliography.tex",
+    "latex/preamble.tex",
+    "latex/sections/01-introduction.tex"
+  ],
+  "pdf": "2f59f0d6958711e75d547bc5c677fffeb91623ece6f6c35fd6ad13b0100d1162",
+  "archive": "dd55a146e13d3b83ec5682bb48ed8a7fb384536a061b17e4e8b785355f0b76ea",
+  "section_1_tex_sha256": "899fea8c72b175758d6beb982eb389cff96a68eb13fd29f083cb548eaf7b4e75",
+  "bibliography_tex_sha256": "2f021543ee7fe7a6d809920033c70602a28e69c8882e255691e6188a68caff46",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 117,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 117,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      77,
+      78,
+      88,
+      90,
+      92,
+      94,
+      95,
+      96,
+      106,
+      108,
+      109,
+      110,
+      115,
+      116,
+      117
+    ],
+    "outside_page_text_boxes": []
+  },
+  "section_1_end": 10,
+  "related_work_pages": [
+    8,
+    9,
+    10
+  ],
+  "visual_inspection": {
+    "whole_document_changed_pages_reviewed": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      77,
+      78,
+      88,
+      90,
+      92,
+      94,
+      95,
+      96,
+      106,
+      108,
+      109,
+      110,
+      115,
+      116,
+      117
+    ],
+    "pages_reviewed_at_larger_scale": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      115,
+      116,
+      117
+    ],
+    "new_clipping_or_overlap": false
+  }
+}
