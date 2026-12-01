@@ -26,8 +26,12 @@ $C(x)\land y=x$, and composition is represented by
 $(\Delta\Gamma)(x,z)\equiv
 \exists y\,(\Gamma(x,y)\land\Delta(y,z))$.
 These formulas are $\Sigma_1$ and satisfy
-\eqref{eq:syntactic-support}--\eqref{eq:syntactic-totality}. First-order
-logic proves the identity and associativity equations. We write
+\eqref{eq:syntactic-support}--\eqref{eq:syntactic-totality}.
+For a graph $\Gamma(x,y)$ from $C$ to $D$, the composites with the two identities have
+graphs $C(x)\land\Gamma(x,y)$ and $\Gamma(x,y)\land D(y)$.
+By \eqref{eq:syntactic-support} each is equivalent in $T$ to
+$\Gamma(x,y)$. Reassociating the existential quantifiers gives
+associativity. We write
 $\Gamma:C\to D$ for the morphism represented by $\Gamma(x,y)$.
 Identity relations give isomorphisms between provably equivalent
 carrier predicates.
@@ -344,41 +348,49 @@ and the complement of its diagonal are represented by
 $V(x)\land V(y)\land x=y$ and
 $V(x)\land V(y)\land x\ne y$, respectively.
 
-Assign distinct natural numbers to the constructors for variables,
-$k$-ary function and relation symbols ($0\leq k\leq d$), equality,
-negation, implication, and universal quantification.
-The record for a constructor numbered $j$ is the one-entry sequence
-$(j)$, or the two-entry sequence $(j,\ell)$ if it has a variable or
-symbol with code $\ell$. A word is a sequence of codes of these records. To form the word for
-a term or formula, concatenate the words for its immediate arguments
-in order, then append one entry, the code of its outermost constructor record.
+Give the variable, function, relation, equality, negation, implication,
+and universal-quantifier constructors distinct numerical tags, one for
+each constructor summand. Let $J$ be the finite set of tags.
+Variable and quantifier records have the form $(j,\ell)$ with variable
+label $\ell$. Function and relation records have the same form with
+a symbol label. The other records have the form $(j)$. A word is a sequence of record
+codes. Write $[a]$ for the one-entry word with record code $a$, and
+write concatenation of words by juxtaposition.
 
-Recover the tree by primitive recursion through this sequence,
-maintaining a finite sequence of completed subtrees. At a constructor
-of arity $k$, replace the last $k$ subtrees by the tree obtained by
-applying the constructor to those subtrees in order. The operation is defined
-only when these subtrees have the required term or formula sorts.
-A nullary constructor appends a one-node tree. A sequence represents
-a tree exactly when this recursion is defined and ends with one tree.
-A variable has arity zero, a $k$-ary function or relation has arity $k$,
-equality and implication have arity two, and negation and universal
-quantification have arity one. A universal quantifier also has a
-variable label.
+Read a word from left to right. The stack is initially empty. Each
+entry on the stack is a pair $(s,w)$ consisting of a sort (term or
+formula) and a word of that sort. At a record $a$ with input sorts
+$s_1,\ldots,s_k$ and output sort $s$, replace the suffix
+$(s_1,w_1),\ldots,(s_k,w_k)$ by $(s,w_1\cdots w_k[a])$.
+At arity zero this appends $(s,[a])$. Reject an entry whose record
+has the wrong length or an unknown tag, or whose required suffix is
+absent. Variables are nullary. A $k$-ary function or relation takes
+$k$ terms, equality takes two terms, implication takes two formulas,
+and negation and quantification take one formula. Variables and
+functions produce terms. The other constructors produce formulas.
 
-These primitive-recursive operations recover the arguments of each
-constructor in order. Each argument word is shorter than the whole word.
-Induction on sequence length proves these assertions in $\mathrm{PA}$.
+After each successful step the stack words concatenate, in order, to
+the prefix read so far. Moreover, if a prefix gives stack $\sigma$
+from the empty stack, it gives stack $\rho\sigma$ from any initial
+stack $\rho$. Induction on prefix length proves both statements in
+$\PA$, since the step replaces a suffix of $\sigma$ by a single entry
+whose word is the concatenation of the suffix words followed by the record. A word parses with
+sort $s$ when the scan succeeds and the final stack consists of one entry of that sort.
+The last step then recovers its ordered argument words, each shorter
+than the input. All these operations are primitive recursive on
+sequence codes.
 
 The predicate $\operatorname{Tm}(t)$ requires that $t$ parse as a term,
 that its variable labels satisfy $V$, and that each function label of
 arity $k$ satisfy $\mathsf{Fun}_k$. The formula
 $\operatorname{Fm}(a)$ has the analogous conditions for formulas,
 including membership in $\mathsf{Rel}_k$ for relation labels and in $V$ for
-quantifier labels. In this application of Lemma~\ref{lem:st-finite-sigma1},
-$L(x,\underline j)$ says that entry $x$ has constructor number $j$.
+quantifier labels. For each $j\in J$, let $L(x,\underline j)$ say that the record
+with code $x$ has tag $j$.
 For a constructor with a label, $D_j(x)$ asserts that the label
 of $x$ belongs to its specified carrier. For a constructor without
-a label, take $D_j(x)$ to be true. The lemma gives
+a label, take $D_j(x)$ to be true. Applying Lemma~\ref{lem:st-finite-sigma1}
+to the finite disjunction of $L(x,\underline j)\land D_j(x)$ over $j\in J$ gives
 $\Sigma_1$ formulas for membership in $\operatorname{Tm}$ and $\operatorname{Fm}$.
 For example, let $w$ be a word whose parse tree has a relation
 symbol $r$ of arity $k$ at its root and ordered term subtrees
@@ -471,9 +483,10 @@ and put $n=\operatorname{len}(w)$. An evaluation records values
 $u_0,\ldots,u_n$. The nil operation sends $p$ to $u_0$, and for
 $i<n$ the cons operation sends $((p,w_{n-1-i}),u_i)$ to $u_{i+1}$.
 Lemma~\ref{lem:st-finite-sigma1} combines the carrier and computation
-witnesses for these steps into a single code. Existential quantification
-over the evaluation and this code gives a $\Sigma_1$ graph with output
-$u_n$. Since the operations are total on their sources and lie over $P$,
+witnesses for these steps into a single code. The evaluation graph
+requires $P(p)$, $\operatorname{List}_B(w)$, and the existence of
+this code and an evaluation ending at the specified output $u_n$.
+It is therefore $\Sigma_1$. Since the operations are total on their sources and lie over $P$,
 induction in $T$ on $i\leq n$ constructs the evaluation through $u_i$
 and proves that $u_i$ is unique and satisfies $\xi(u_i)=p$.
 Thus the graph defines a morphism over $P$
@@ -593,24 +606,33 @@ Let $\operatorname{tag}(\varphi,x,t)$ be the numerical tag of the result of the
 traversal, with $1$ for success and $0$ for failure. Set $\operatorname{tag}(\varphi,x,t)=0$ if
 $\varphi$ fails to parse as a formula or $t$ fails to parse as a term. The traversal
 parses constructor tags and tests equality of numerical labels, so
-$\operatorname{tag}$ is primitive recursive independently of signature membership. On the source $D$, induction in $\PA$
-identifies success with the free-for condition. Thus the two
-inverse images of the summands of $1+\Fm$ are represented by
+$\operatorname{tag}$ is primitive recursive independently of signature membership. Write $\operatorname{FreeFor}(\varphi,x,t)$ for the condition that no free occurrence
+of $x$ in $\varphi$ lies in the scope of a quantifier binding a
+variable free in $t$. At an atom the condition holds, negation
+preserves it, and implication requires it of both subformulas.
+At a quantifier binding $x$ there is no free occurrence of $x$.
+A quantifier binding $y\ne x$ adds a binder above every free occurrence
+of $x$ in its body. Thus
 \[
- \operatorname{Adm}(\varphi,x,t)\equiv D(\varphi,x,t)\land\operatorname{tag}(\varphi,x,t)=1,
- \qquad D(\varphi,x,t)\land\operatorname{tag}(\varphi,x,t)=0 .
+ \begin{aligned}
+ &\operatorname{FreeFor}(\forall y\,\varphi,x,t)\\
+ &\quad\longleftrightarrow
+ y=x\ \lor\ \bigl(\operatorname{FreeFor}(\varphi,x,t)\land
+          (x\notin\FV(\varphi)\lor y\notin\FV(t))\bigr).
+ \end{aligned}
+\]
+These clauses and the equations of the traversal prove by induction
+in $\PA$ that, on $D$, its tag is $1$ exactly when $\operatorname{FreeFor}(\varphi,x,t)$ holds.
+The inverse images of the two summands of $1+\Fm$ therefore have
+predicates
+\[
+ \operatorname{Adm}(\varphi,x,t)\equiv D(\varphi,x,t)\land
+ \operatorname{tag}(\varphi,x,t)=1,\qquad
+ D(\varphi,x,t)\land\operatorname{tag}(\varphi,x,t)=0.
 \]
 They are complements in the subobject order of $\Fm\times V\times\Tm$.
 Pulling back $b_F$ along $\ok_{\Fm}$ gives the admissible substitution
 morphism $a_F:\Adm\to\Fm$.
-For $(\forall y\,\varphi,x,t)$ satisfying $D$, the free-for condition is
-\[
- y=x\quad\text{or}\quad
- \bigl(y\ne x\ \land\
-   (x\notin\operatorname{FV}(\varphi)
-        \text{ or }y\notin\operatorname{FV}(t))\ \land\
-   \operatorname{Adm}(\varphi,x,t)\bigr).
-\]
 Restricting $a_T$ and $b_F$ as in Appendix~\ref{app:substitution}
 gives the identity- and absent-variable substitution equations.
 \end{proof}
@@ -632,7 +654,8 @@ by Definition~\ref{def:sentence-object}.
 
 \Needspace{10\baselineskip}
 \begin{lemma}\label{lem:syntactic-derivation-initiality}
-Let $T\supseteq\PA$, let $N$ be a nonnegative integer, and let
+For any $T\supseteq\PA$, define $S_T$ by \eqref{eq:uniform} and put
+$\mathcal B_T=\Tot(\Split(S_T))$. Let $N$ be a nonnegative integer and let
 $F,R_0,\ldots,R_N$ be objects of $\mathcal B_T$. Fix morphisms
 \[
  p_n:R_n\longrightarrow F^n,\qquad
@@ -644,6 +667,8 @@ $\mathcal B_T/F$.  Its underlying object and conclusion morphism
 are represented by $\Sigma_1$ formulas.
 \end{lemma}
 \begin{proof}
+The proofs of Lemma~\ref{lem:syntactic-total-category} and
+Proposition~\ref{prop:st-list-initiality} use only $T\supseteq\PA$.
 Choose predicate presentations $i:F'\xrightarrow{\cong}F$ and
 $j_n:R'_n\xrightarrow{\cong}R_n$ with carriers $F'(z)$ and $C_n(r)$
 (Lemma~\ref{lem:syntactic-total-category}). Transport along $i,j_n$
@@ -800,7 +825,9 @@ Then the restriction idempotent
  t_A=[\operatorname{Sent}(z)\land\operatorname{Der}_A(z)]_T:
                   \omega\rightharpoonup\omega
 \]
-belongs to $S_T$, and its splitting represents that sentence theory.
+belongs to $S_T$. In $\mathcal B_T$ the inclusion
+$(\omega,t_A)\hookrightarrow S$ represented by $t_A$ is the least
+sentence theory containing $A$.
 \end{theorem}
 \begin{proof}
 Lemma~\ref{lem:syntactic-total-category} supplies regularity,

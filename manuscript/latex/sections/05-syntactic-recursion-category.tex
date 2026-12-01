@@ -47,8 +47,9 @@ if no code passes the test and $U(q)+1$ for the least passing code
 otherwise. This bounded search is primitive recursive.
 Write $\operatorname{pair}$ for the pairing of the program numbering.
 Its primitive-recursive projections $\mathsf{st},\mathsf{out}$ satisfy
-the inverse equations in $\PA$. The trace predicate records the first
-successful stage and its output by the formula
+the inverse equations in $\PA$. A trace code is
+$t=\operatorname{pair}(h,y)$, where $h$ is the least successful stage
+and $y$ is its output. Its defining predicate is
 \[
  \mathsf{Tr}(e,x,t)\quad\Longleftrightarrow\quad
  E(e,x,\mathsf{st}(t))=\mathsf{out}(t)+1
@@ -171,7 +172,8 @@ In $A\amalg B$, the first coordinates of the pairs with second
 coordinate $0$ recover $A$, and those with second coordinate $1$ recover $B$. Induction
 therefore shows that $|X|=|Y|$ implies $X=Y$. In particular, each
 object of the set presentation has a unique coding $\gamma_X$
-given by the displayed recursion. There is a functor
+given by the displayed recursion. Denote the class of $e$ in the
+set presentation by $[e]_T^{\mathrm{set}}$. There is a functor
 \[
  \Pi_T:S_T\longrightarrow S_T^{\mathrm{set}},\qquad
  \Pi_T(X)=|X|,\qquad \Pi_T([e]_T)=[e]_T^{\mathrm{set}}.
@@ -263,11 +265,12 @@ Their graphs satisfy the following equivalences in $\PA$:
 \]
 The two numerical projections are total. Composing $[h]_T$ with them
 gives $[e]_T[D_f]_T$ and $[f]_T[D_e]_T$, respectively.
-Either projection detects the domain of definition $D_e\land D_f$,
-and the two outputs determine the pair. Thus the equations characterize
-$[h]_T$ as the restriction pairing. Every input is uniquely
-even or odd in $\PA$, so the equations on the two tagged injections
-determine the copairing $[k]_T$ uniquely.
+Since both projections are total, either composite has the same
+predicate of defined inputs as $[h]_T$, namely $D_e\land D_f$.
+The two components determine each output pair, so the projection
+equations characterize $[h]_T$ as the restriction pairing. PA proves
+that every input has a unique expression $2n+i$ with $i<2$.
+The equations on the two injections therefore determine $[k]_T$.
 Put $\tau_T=[u]_T:\omega\times\omega\rightharpoonup\omega$.
 For $f=[e]_T:X\times\omega\rightharpoonup\omega$, put
 $r=[k_e]_T:X\to\omega$. Lemma~\ref{lem:arithmetized-evaluation}

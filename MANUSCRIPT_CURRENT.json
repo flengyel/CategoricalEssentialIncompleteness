@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "0df9cab452ee728c52cbd2f267c27519561d7229",
-      "sha256": "af5cfc381b1cf4d48f5cc5434e1785c92dfb8c341444bbf86fc7ba93d881005e",
-      "size": 1220295
+      "git_blob": "713a6bce7876e828c239e9125b254c5928dd5b8b",
+      "sha256": "817f803d863e90d2af8c9a56b9203a80c7cbe878d28214dc2890233b671e8c4d",
+      "size": 1225120
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -121,15 +121,15 @@
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
-      "git_blob": "a4f47341ee16f1249f94df3c16313b6eb4833bbe",
-      "sha256": "5515458435fefb85e034ac1d96a4dd2fda2dd1626cb3f06a105a68b4f6de6738",
-      "size": 13922
+      "git_blob": "ddbf38d869cd78c6db304b7f15ad8ec23489900e",
+      "sha256": "32fe34a26edbd34f7094aa9c5c4c5c440b5241c38924f87f3e03232da1f8567d",
+      "size": 14124
     },
     {
       "path": "manuscript/latex/sections/05a-internal-syntax.tex",
-      "git_blob": "f1677682000e4900dd813db9f0012a68720d6f9d",
-      "sha256": "959a2451df6abc15d832e42d41f117b47245cf8f3a9c5bc2f6d9593836a91c5f",
-      "size": 41901
+      "git_blob": "4269f59cd48efc18009e5a989d535c8f33a15b91",
+      "sha256": "993a661230e5131e42cb0e708898772decc002f9807ccd8a3d3a7231fcab8e6f",
+      "size": 43491
     },
     {
       "path": "manuscript/latex/sections/06-interpretation-in-models.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "0df9cab452ee728c52cbd2f267c27519561d7229",
-      "sha256": "af5cfc381b1cf4d48f5cc5434e1785c92dfb8c341444bbf86fc7ba93d881005e",
-      "size": 1220295
+      "git_blob": "713a6bce7876e828c239e9125b254c5928dd5b8b",
+      "sha256": "817f803d863e90d2af8c9a56b9203a80c7cbe878d28214dc2890233b671e8c4d",
+      "size": 1225120
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "fc77baa4042e12c0c2e9c036e657b94589462f70",
-      "sha256": "7b48a370daec139cddea5d012ee079754c4936174ce914cac1412291c74391e3",
-      "size": 168697
+      "git_blob": "c173069190db1e1c076f3356fabc9559f051decc",
+      "sha256": "d402b3779e5e025c25a89b5ddbba95b33434aa4816acea7081ad87b6e420d452",
+      "size": 169246
     }
   ]
 }

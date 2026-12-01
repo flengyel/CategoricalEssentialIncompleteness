@@ -1,0 +1,19 @@
+{
+  "base": "4927bcd26a0b4dfc5f01eb755056c8076729a177",
+  "method": "Uniform draw with secrets.choice after the five independent filings",
+  "questions": [
+    "Which graph proves agreement after restricting two maps to the range of a third?",
+    "What equation identifies any map that coequalizes the kernel-pair projections after composing with a section?",
+    "What forces the ordered residual stack at a formula constructor in the path for a syntax word?",
+    "What are the ambient source and complement for the admissibility subobject?",
+    "What information is discarded when a sentence derivation is mapped to its conclusion?"
+  ],
+  "selected": "Which graph proves agreement after restricting two maps to the range of a third?",
+  "initial_report_sha256": {
+    "foundations.md": "3ed8844768467e4f864054c3f4aa10e1290b818c038481895d231ebe60ce268c",
+    "induction.md": "7dd2f3dd53e663c02b9a85f19c8d40f56c1d3a8458af11057477bb76c129a753",
+    "cross.md": "73125abae0fc81042e292162dced8616d500685431bc4539f216d872058c545a",
+    "writing.md": "6ade6cb2f93f5fa1e491d77e5e1dd3e1db98fb563d46b11f99b71026eff5ffab",
+    "examples.md": "d866fdb25ee0acb4d6e88752ab5534e5ef9c2144f95fafd75da7e4e3a83cab1f"
+  }
+}
