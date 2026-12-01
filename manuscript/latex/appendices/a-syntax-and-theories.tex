@@ -2,10 +2,10 @@
 \label{app:syntax-theories}
 \label{app:fork-proofs}
 
-We construct the sentence object from initial algebras of syntax and
-variable lists that are stable under parameters. Given an axiom
-subobject, we construct the generated sentence theory as the image
-of the conclusion morphism for derivations ending in sentences.
+The sentence object is the subobject of formulas whose list of free
+variables is empty. For each axiom subobject, the image of the
+conclusion morphism on derivations ending in sentences is the
+generated sentence theory.
 
 \subsection{Categorical hypotheses and notation}
 \label{app:categorical-hypotheses}
@@ -13,8 +13,8 @@ of the conclusion morphism for derivations ending in sentences.
 Let $\mathcal D$ be a regular category with finite coproducts.
 Thus $\mathcal D$ has finite limits, every morphism factors as a
 regular epimorphism followed by a monomorphism, and regular
-epimorphisms are stable under pullback. A regular epimorphism is a
-coequalizer; the monic part of the factorization is the image.
+epimorphisms are stable under pullback. The monomorphism in this factorization represents
+the image.
 For the constructions of syntax and of first-order theories, assume
 that finite coproducts are disjoint and stable under pullback. In particular,
 a morphism into $X+Y$ decomposes its source as the coproduct of its
@@ -22,9 +22,9 @@ inverse images of the two coproduct injections.
 
 Composition is $gf=g\circ f$. Finite products and coproducts are
 chosen and parenthesized to the left. Rebracketing uses the canonical
-associativity isomorphisms determined by their projections or injections;
-terminal factors are removed by the canonical product unit isomorphisms.
-For $X\in\mathcal D$, write $X^0=1$, $X^1=X$, and
+associativity isomorphisms determined by their projections or injections. We suppress terminal factors using the
+product unit isomorphisms.
+Write $1$ for the terminal object. For $X\in\mathcal D$, put $X^0=1$, $X^1=X$, and
 $X^{n+1}=X^n\times X$ for $n\geq1$.
 For $f:X\to Y$, the morphism $f^n:X^n\to Y^n$ is the corresponding
 product morphism, with $f^0=1_1$ and $f^1=f$.
@@ -71,10 +71,10 @@ It is the unique morphism $h:X\to Y$ satisfying
 $h i_{\mathbf{t}}=f i_{\mathbf{t}}$ and
 $h i_{\mathbf{f}}=g i_{\mathbf{f}}$.
 
-We use variables to abbreviate projections from a product.
-An expression built from them denotes a composite of morphisms on
-that product. An equation between such expressions is an equality
-of morphisms with that common source. A morphism $c:1\to Y$ used
+In formulas for morphisms, variables denote generalized elements over
+a common parameter object. For variables subject to a pullback
+condition, the projections of the pullback give the universal such
+family. Equations express equalities of morphisms on these objects. A morphism $c:1\to Y$ used
 on a source $X$ denotes $c!_X:X\to Y$.
 
 Fix an object $V\in\mathcal D$ of variable names and a morphism
@@ -86,34 +86,33 @@ $\epsilon:V\times V\to\Two$ in $\mathcal D$ such that the square
  V\times V\arrow[r,"\epsilon"'] & \Two
 \end{tikzcd}
 \]
-is a pullback. Thus $V$ is equipped with decidable equality:
-its diagonal is a complemented subobject of $V\times V$, with
+is a pullback. Thus $V$ has decidable equality. Its diagonal
+is a complemented subobject of $V\times V$, with
 complement given by the pullback of $\mathbf{f}:1\to\Two$
 along $\epsilon$.
 Fix a nonnegative integer $d$. For $0\leq k\leq d$, fix objects
 $\mathsf{Fun}_k,\mathsf{Rel}_k\in\operatorname{Ob}(\mathcal D)$ of $k$-ary function and relation symbols, respectively.
 Equality is a logical symbol.
 
-For $P\in\mathcal D$, identify $\mathcal D$ with $\mathcal D/1$.
+Identify $\mathcal D$ with $\mathcal D/1$, and let $P\in\mathcal D$.
 Pullback along $!_P:P\to1$ sends $X$ to $\pi_1:P\times X\to P$ and $f$ to
 $1_P\times f$. For a nonnegative integer $r$ and an endofunctor $K$ on
 $\mathcal D^r$ built from
 finite products, coproducts, and constants, form $K_P$ on
 $(\mathcal D/P)^r$ using slice products and coproducts and replacing
 each constant $X$ by $!_P^*X$. Pullback preserves finite products
-and, by the coproduct hypotheses, finite coproducts. Applied
-componentwise, it thus gives the natural isomorphism in the composite
+and, by the coproduct hypotheses, finite coproducts. For a $K$-algebra $\iota:KA\to A$, the induced algebra in the slice is the composite
 \[
  \iota_P:K_P(!_P^*A)\xrightarrow{\sim} !_P^*(KA)
           \xrightarrow{!_P^*\iota} !_P^*A
 \]
-for each $K$-algebra $\iota:KA\to A$ with $A\in\mathcal D^r$. An initial $K$-algebra is
+in $(\mathcal D/P)^r$. An initial $K$-algebra is
 \emph{stable under parameters} if $\iota_P$ is initial for every
 $P\in\mathcal D$.
 
 \paragraph{Initial algebras from parameterized lists.}
 \label{par:initial-lists}
-Suppose every object $X$ of $\mathcal D$ has a parameterized list
+Suppose that every object $X$ of $\mathcal D$ has a parameterized list
 object $\List X$, an initial algebra for $Y\mapsto1+X\times Y$
 stable under parameters
 \cite[Lemma~2.2 and Definition~2.3]{CockettLists}.
@@ -126,148 +125,198 @@ initial derivation algebras of Appendix~\ref{app:closed-subobjects} in
 these slices and show that pullback preserves them.
 
 Work in $\mathcal D/P$. Fix an object $F$ and an integer $N\geq0$.
-Let $p_n:R_n\to F^n$ and $q_n:R_n\to F$
-give the ordered premises and conclusion of each rule of arity
-$n$, for $0\le n\le N$. At $b:B\to F$ the inference endofunctor
-$H:(\mathcal D/P)/F\to(\mathcal D/P)/F$ has summands
-$R_n\times_{F^n} B^n\to F$ with conclusion $q_n$ after projection to
-$R_n$. On morphisms use the induced morphisms of the rule
-pullbacks. Write $[]$ for the empty list and $[f]$ for the list
-with sole entry $f$. Form an internal graph with vertices
-$\List F$ and edges $(r,s)$ in $\coprod_{n=0}^N R_n\times\List F$.
-If $p_n(r)=(f_1,\ldots,f_n)$, the edge is
+For $0\leq n\leq N$, let $p_n:R_n\to F^n$ and $q_n:R_n\to F$
+give the ordered premises and conclusion of a rule of arity $n$.
+The inference endofunctor $H$ on $(\mathcal D/P)/F$ sends
+$b:B\to F$ to the coproduct of the morphisms
+$q_n\pi_1:R_n\times_{F^n}B^n\to F$, where the pullback is taken
+along $p_n$ and $b^n$. A morphism over $F$ induces the morphism
+between these pullbacks on each summand.
+
+Write $[]$ for the empty list, $[f]$ for a singleton list and
+$vw$ for the concatenation of lists $v,w$. Form the internal graph
+with vertex object $G_0=\List F$ and edge object
+$G_1=\coprod_{n=0}^N (R_n\times\List F)$. If
+$p_n(r)=(f_1,\ldots,f_n)$, the edge $(r,s)$ has source and target
 \[
- (r,s):s[f_1,\ldots,f_n]\longrightarrow s[q_n(r)],
+ (r,s):s[f_1,\ldots,f_n]\longrightarrow s[q_n(r)].
 \]
-where juxtaposition denotes concatenation of lists.
-Maietti constructs the free internal category of paths and proves
-that every graph action extends uniquely to paths. She states these
-results for list-arithmetic pretoposes and observes that a regular
-locos suffices \cite[Section 7, p.~70 and Propositions 7.3 and 7.5]{MaiettiLists}.
+Maietti constructs the free internal category on a graph and proves
+that each graph action extends uniquely to an action of this
+category. Her proofs apply in a regular locos
+\cite[Section~7, p.~70 and Propositions~7.3 and~7.5]{MaiettiLists}.
+Let $C_1$ be the object of morphisms of the free internal category on this graph. The identity paths form
+the summand $G_0$ of $C_1$. The other summand is the equalizer of
+two morphisms from nonempty edge lists to $\List G_0$. The first deletes
+the last entry of the list of targets. The second deletes the first
+entry of the list of sources \cite[Definition~7.2]{MaiettiLists}.
+Pullback between slices preserves the list operations, this equalizer,
+and the coproduct. It therefore preserves the path category, whose
+composition concatenates composable paths in the order traversed.
+For induction on paths, let $U$ parametrize a path $p$ and the
+input data over its source. In the slice over $U$, take the prefix
+of $p$ of length $\min(k,\operatorname{length}(p))$, with the identity
+at the source as the prefix of length zero. Each prefix is composable.
+At the successor step, decompose the remaining edge list into the
+empty list or a head and a tail. In the first case the prefix
+is unchanged. In the second case append the head edge to it. An equation that holds for the
+identity and is preserved by appending an edge therefore holds for
+every prefix by induction on $k$ in the natural numbers object
+$\List 1$ of the slice. Taking $k=\operatorname{length}(p)$ gives
+the equation for $p$.
 
-Let $\operatorname{Path}$ be the object of morphisms of this
-internal category. Pull back its source and target along
-$f\mapsto([],[f])$ to obtain $c:T\to F$. In the slice over $\List F$,
-prefixing by the parameter list $s$ sends a vertex $w$ to $sw$
-and an edge $(r,w)$ to $(r,sw)$. This graph morphism induces the
-morphism on paths denoted by $\operatorname{pref}_s$.
+Pull back the source-target morphism $C_1\to G_0\times G_0$
+along $f\mapsto([],[f])$ to obtain $c:T\to F$. Thus a path $t$
+over $f$ starts at $[]$ and ends at $[f]$. In the slice over
+$\List F$, prefixing by the parameter $s$ sends a vertex $w$ to
+$sw$ and an edge $(r,w)$ to $(r,sw)$. The induced functor on
+paths sends $p:w\to w'$ to $\operatorname{pref}_s(p):sw\to sw'$.
+Concatenation of prefixes gives
+$\operatorname{pref}_v\operatorname{pref}_s=\operatorname{pref}_{vs}$,
+since the two functors agree on vertices and edges.
 
-For $p_n(r)=(f_1,\ldots,f_n)$ and paths $t_i:[]\to[f_i]$, follow
-$\operatorname{pref}_{[f_1,\ldots,f_{i-1}]}(t_i)$ in premise order
-$i=1,\ldots,n$, then the edge $(r,[])$. This path ends at $[q_n(r)]$.
-For $n=0$ it is the single edge $(r,[])$. These are the rule
-operations for an $H$-algebra on $c:T\to F$.
+For $p_n(r)=(f_1,\ldots,f_n)$ and $t_i:[]\to[f_i]$, put
+$s_i=[f_1,\ldots,f_i]$ for $0\leq i\leq n$, with $s_0=[]$.
+Follow $\operatorname{pref}_{s_{i-1}}(t_i):s_{i-1}\to s_i$ in
+order and then the edge $(r,[]):s_n\to[q_n(r)]$. Denote the
+composite by $\tau_r(t_1,\ldots,t_n)$. For $n=0$ it consists of
+the single edge $(r,[])$. These operations give an $H$-algebra on $T$.
 
-Let $\beta:H(B,b)\to(B,b)$ be an algebra. Write $\List b:\List B\to\List F$
-for entrywise application of $b$. A list over $s[f_1,\ldots,f_n]$
-decomposes uniquely as $v[b_1,\ldots,b_n]$ with
-$(\List b)(v)=s$ and $b(b_i)=f_i$. Reverse the list, apply the cons
-decomposition $n$ times, and reverse the parts. For $n=0$, $v$
-is the entire list. The action of $(r,s)$ is
+Let $\beta$ be an $H$-algebra on $b:B\to F$, with operations
+$\beta_r$, and let $\List b:\List B\to\List F$ apply $b$ to
+each entry. Reversing the lists in the constructor isomorphism gives
+$\List B\cong1+(\List B\times B)$, where the second injection is
+$(v,x)\mapsto v[x]$. Under these decompositions $\List b$ is
+$1_1+(\List b\times b)$. By extensivity both squares on the
+coproduct injections are pullbacks. In particular only $[]$ maps to
+$[]$, and iterating the second square $n$ times gives a unique
+decomposition of a list over $s[f_1,\ldots,f_n]$ as
+$v[x_1,\ldots,x_n]$ with $(\List b)(v)=s$ and $b(x_i)=f_i$.
+The edge $(r,s)$ acts on this list by replacing the displayed suffix
+with $[\beta_r(x_1,\ldots,x_n)]$. The result lies over $s[q_n(r)]$.
+Write $a_B(p,w)$ for the action along a path $p$ starting at
+$(\List b)(w)$. For $t$ in $T$, the list $a_B(t,[])$ lies over
+$[c(t)]$. The two pullback squares give a unique morphism
+$e_B:T\to B$ over $F$ such that $a_B(t,[])=[e_B(t)]$.
+
+Prefixing the input of an edge by $v$ and the edge itself by
+$(\List b)(v)$ prefixes its output by $v$. Induction on the prefixes
+of $p$ gives
 \[
- v[b_1,\ldots,b_n]\longmapsto v[\beta(r,b_1,\ldots,b_n)].
+ a_B(\operatorname{pref}_{(\List b)(v)}(p),vw)=v\,a_B(p,w)
+ \qquad\bigl(p\text{ starts at }(\List b)(w)\bigr).
 \]
-The conclusion equation for $\beta$ gives the target fiber
-over $s[q_n(r)]$, so the action extends to paths. Acting along
-$t$ on the empty list yields a list over $[c(t)]$. By the same
-decomposition, the inverse image of singleton insertion along
-$\List b$ consists of the singleton lists in $\List B$. Hence the
-output is $[e_B(t)]$ for a morphism $e_B:T\to B$ over $F$.
-Prefixing an edge by $(\List b)(v)$ and its input by $v$ prefixes
-its output by $v$. This identity extends to paths and shows that
-$e_B$ preserves the rule operations.
+Thus, after the first $i$ premise paths in $\tau_r(t_1,\ldots,t_n)$,
+the list is $[e_B(t_1),\ldots,e_B(t_i)]$. The last edge gives
+$e_B(\tau_r(t_1,\ldots,t_n))=\beta_r(e_B(t_1),\ldots,e_B(t_n))$,
+also when $n=0$. Hence $e_B$ is an algebra morphism.
 
-Let $Z$ be the pullback of the source of $\operatorname{Path}$ along
-the empty-list morphism. Define $E:\List T\to Z$ by recursion on right
-append, obtained by reversing the list. Set $E([])=1_{[]}$ and
-$E(w[u])=\operatorname{pref}_s(u)E(w)$ when $E(w):[]\to s$ and
-$u$ is a path in $T$. Induction gives $(\List c)(w)$ as the target
-of $E(w)$. When $(r,s)$ acts on $w=v[t_1,\ldots,t_n]$ in the algebra
-$T$, write $w'=v[u]$ for its output. By the rule operation on $T$,
+Let $Z$ be the object of paths starting at $[]$. Define
+$E:\List T\to Z$ by recursion on right append, using reversal.
+Set $E([])=1_{[]}$ and, if $E(w):[]\to s$, put
+$E(w[u])=\operatorname{pref}_s(u)E(w)$. Induction gives
+$(\List c)(w)$ as the target of $E(w)$. Apply the path action
+to the algebra $(T,\tau)$. On an edge $(r,s)$ with input
+$w=v[t_1,\ldots,t_n]$ and $(\List c)(v)=s$, the output is
+$v[\tau_r(t_1,\ldots,t_n)]$. By the recursion for $E$ and
+composition of prefixes,
 \[
- E(w')=\operatorname{pref}_s(u)E(v)=(r,s)E(w).
+ E\bigl(v[\tau_r(t_1,\ldots,t_n)]\bigr)=(r,s)E(w).
 \]
-For $n=0$, this is the case $u=(r,[])$ and $w=v$.
-Acting from the empty list along $t$ now gives
-$E([e_T(t)])=t$. Since $E([u])=u$, we have $e_T=1_T$.
-For an algebra morphism $h:T\to B$, the entrywise map $\List h$
-commutes with every edge action and preserves the empty list.
-It therefore commutes with the path actions, giving $h=e_B$.
+This equation includes $n=0$. Induction on the edges of any path $p$
+starting at $(\List c)(w)$ now gives $E(a_T(p,w))=pE(w)$.
+Taking $w=[]$ and $p=t$ in $T$ gives $E([e_T(t)])=t$.
+Since $E([u])=u$, we have $e_T=1_T$. If $h:T\to B$ is an algebra
+morphism, its operation equations give
+$(\List h)(a_T(p,w))=a_B(p,(\List h)(w))$ on each edge and hence
+on each path. At $w=[]$ and $p=t$ this gives $[h(t)]=[e_B(t)]$.
+Thus $h=e_B$, proving initiality. For $g:P'\to P$, pullback
+preserves the path category, the pullback defining $T$, prefixing,
+and composition. The pulled-back operations therefore give the same
+construction for $g^*p_n,g^*q_n$ over $g^*F$, and $g^*T$ is initial
+for those rules.
 
-The path object is the coproduct of the vertex object and the
-equalizer on nonempty edge lists which compares their targets with
-the last entry removed and their sources with the first entry removed
-\cite[Definition 7.2]{MaiettiLists}. For $g:P'\to P$, pullback
-preserves this description, the pullback defining $T$ and the rule
-operations. Thus $g^*T\to g^*F$ is initial for the pulled-back rules
-in $(\mathcal D/P')/g^*F$.
-
-For syntax, take $F=1+1$ in $\mathcal D/P$, with summands for the
-term and formula sorts. Each constructor in
-\eqref{eq:term-functor}--\eqref{eq:formula-functor} has a coefficient
-object pulled back along $!_P$, a tuple of input sorts, and an
-output sort. For example, the quantifier coefficient is $!_P^*V$,
-and its sole input and its output both have formula sort.
-Copairing the rule data for the constructors of each arity gives
-$R_n,p_n,q_n$ with $N=\max(d,2)$. By extensivity, $(\mathcal D/P)/F$
-is equivalent to $(\mathcal D/P)^2$, under which $H$ corresponds to
-$K_P$. At $P=1$ this gives the initial algebra for $K$. Pullback
-gives its initiality over every $P$. The variable list object is $\List V$.
+For the syntax endofunctor $K$ of
+\eqref{eq:term-functor}--\eqref{eq:formula-functor}, take
+$F=1_P+1_P$, where $1_P$ is terminal in $\mathcal D/P$. Write
+$\iota_s:1_P\to F$ for the injection of sort $s$ (term or formula).
+A summand of the syntax endofunctor with coefficient $B$, input
+sorts $s_1,\ldots,s_n$ and output sort $s$ has rule morphisms
+$\langle\iota_{s_1},\ldots,\iota_{s_n}\rangle !_B:B\to F^n$
+and $\iota_s !_B:B\to F$. At arity zero the premise morphism is $!_B$.
+For example, quantification has coefficient $!_P^*V$ and one input
+of formula sort, which is also its output sort. For each arity take
+the coproduct of the coefficients and the copairings of the premise
+and conclusion morphisms. This gives $R_n,p_n,q_n$ for
+$0\le n\le\max(d,2)$. By extensivity,
+$(\mathcal D/P)/F$ is equivalent to $(\mathcal D/P)^2$, under which
+$H$ corresponds to $K_P$. At $P=1$ this gives the initial algebra
+for $K$, and pullback gives its initiality over every $P$. The
+variable list object is $\List V$.
 
 \paragraph{Lists from syntax.}
 \label{par:lists-from-syntax}
-Conversely, fix the variable object $V$. For each object $A$, take the
-signature whose only nonlogical symbols are nullary predicates indexed
-by $1+A$. Suppose its term and formula endofunctor has an initial
-algebra stable under parameters. We construct a parameterized list
-object for $A$. In the resulting formula object $F$, write $*:1\to F$
-for the atom in the first summand and $\ell:A\to F$ for the atoms
-in the second and $I:F^2\to F$ for implication. The syntax
-algebra is an isomorphism by Lambek's lemma, so its constructors
-are monic with disjoint images. Encode the empty list by $*$ and a
-list with head $x$ and tail encoded by $v$ by $I(\ell(x),v)$.
-Write $i_0:1\to1+A$ and $i_1:A\to1+A$ for the coproduct injections
-and $\chi=[\mathbf f,\mathbf t!_A]:1+A\to\Two$.
-Define $(\alpha,\beta):F\to(1+A)\times\Two$ by formula recursion.
-Set $\alpha\circ *=i_0$, $\alpha\ell=i_1$, and $\alpha=i_0!$ on
-every nonatomic constructor. For $\beta$, give $*$ the value
-$\mathbf t$, put $\beta I(u,v)=\chi(\alpha(u))\wedge_2\beta(v)$,
-and give every remaining constructor value $\mathbf f$.
-The inverse image of $i_1$ under $\alpha$ is represented by
-$\ell:A\hookrightarrow F$, by disjointness of the constructor
-summands. Thus, writing $j_L:\List A\hookrightarrow F$ for the
-true fiber of $\beta$, its inverse image along $I$ is represented
-by $\ell\times j_L:A\times\List A\hookrightarrow F^2$.
-The remaining part of the true fiber comes from $*$.
-Together the two summands give $1+A\times\List A\cong\List A$.
+Conversely, fix the variable object $V$. For each object $A$, take
+the signature whose only nonlogical symbols are nullary predicates
+indexed by $1+A$. Suppose its term and formula endofunctor has an initial
+algebra stable under parameters. We construct a parameterized list object
+for $A$. The term constructor identifies the term object with $V$,
+since the term component of the syntax endofunctor is constant at $V$.
+In the formula object $F$, let $*:1\to F$ and $\ell:A\to F$
+be the nullary predicate constructors on the two summands, and let
+$I:F^2\to F$ be implication. The atom $*$ represents the empty list. If $v$ represents a tail,
+then $I(\ell(x),v)$ represents the list with head $x$ and that tail.
 
-For a list algebra $[z,c]:1+A\times Z\to Z$, add a component
-$F\to Z$ to the recognition fold. On the implication summand,
-if $\alpha(u)=i_1(x)$ and $\beta(v)=\mathbf t$, give $I(u,v)$ the
-value $c(x,w)$, where $w$ is the value at $v$. Give all other
-cases the value $z$. The two cases form complementary subobjects,
-from the two Boolean tests on the inputs. Restriction to the true
-fiber gives a list algebra morphism. Conversely, a list algebra
-morphism extends by the value $z$ on the false fiber. The two list
-equations and the equations on that fiber give exactly the
-constructor equations of the augmented fold. Its uniqueness gives
-uniqueness of the list algebra morphism. The term carrier is $V$
-and the term component of the fold is $1_V$.
+Write $i_0:1\to1+A$ and $i_1:A\to1+A$ for the coproduct injections,
+and put $\chi=[\mathbf f,\mathbf t!_A]:1+A\to\Two$.
+Define $(\alpha,\beta):F\to(1+A)\times\Two$ by syntax recursion,
+with term component $1_V$. Set $\alpha\ell=i_1$ and
+$\alpha=i_0!$ on $*$, equality, negation, implication and
+quantification. Set $\beta\circ *=\mathbf t$ and
+$\beta I(u,v)=\chi(\alpha(u))\wedge_2\beta(v)$.
+On $\ell$, equality, negation and quantification set $\beta=\mathbf f!$.
+By Lambek's lemma the syntax algebra is an isomorphism. Its
+constructor summands are therefore disjoint, and the pullback of $i_1$
+along $\alpha$ is $\ell:A\hookrightarrow F$.
+Let $j:L\hookrightarrow F$ be the true fiber of $\beta$.
+Its pullback along $I$ is $\ell\times j:A\times L\hookrightarrow F^2$.
+Among the remaining constructor summands only $*$ lies in this fiber.
+Thus $*$ and $I(\ell\times j)$ induce the two components of an
+isomorphism $1+A\times L\xrightarrow{\sim}L$.
 
-For $B\in\mathcal D$, pullback preserves the recognition equations
-and their true fiber. Initiality of the pulled-back syntax algebra
-identifies this with recognition in $\mathcal D/B$. Applying the
-same decoding to every list algebra in the slice proves initiality
-of $B\times\List A\to B$ there.
+For a list algebra $[z,c]:1+A\times Z\to Z$, adjoin a third
+component $g:F\to Z$ to the recursion defining $(\alpha,\beta)$.
+On the implication summand, project the left argument to $1+A$
+and the right argument to $\Two\times Z$. On the summand
+with coordinates $(i_1(x),\mathbf t,w)$, use $c(x,w)$.
+Use $z$ on the complementary summands and on all other constructors.
+Thus $g\circ *=z$. On $A\times L$ we have
+$g I(\ell(x),j(v))=c(x,g j(v))$.
+These equations make $gj$ a list algebra morphism.
+Conversely, any such morphism $h:L\to Z$ extends to
+$\bar h:F\to Z$ by $z$ on the false fiber of $\beta$.
+The list algebra equations for $h$ give the constructor equations
+for $\bar h$ at $*$ and on $\ell\times j$ in the implication
+summand. On every other summand the prescribed value is $z$.
+Thus $(\alpha,\beta,\bar h)$ satisfies all the recursion
+equations, so $\bar h=g$ by initiality and $h=gj$.
+
+For any $B$, pullback along $B\to1$ preserves these products,
+coproducts and fibers. The pulled-back syntax algebra is initial
+by hypothesis. The same construction and uniqueness proof in
+$\mathcal D/B$ therefore apply to every list algebra for
+$B\times A\to B$. Hence the list algebra on $B\times L\to B$ is initial in the slice.
 
 \paragraph{Sequential colimits.}
 \label{par:initial-chain}
 If $\mathcal D$ has sequential colimits commuting with finite limits,
-then it has parameterized list objects. The functor $X\times(-)$
-preserves sequential colimits by the finite-limit hypothesis.
-The functor $1+(-)$ preserves them because the indexing category
-is nonempty and connected. Thus $J_X(Y)=1+X\times Y$ preserves
-sequential colimits, so the colimit of
+then it has parameterized list objects. For any $X$, the functor
+$X\times(-)$ preserves sequential colimits by the finite-limit hypothesis.
+A cocone from the sequence $1+Y_n$ to $Z$ consists of a single
+morphism $1\to Z$ and a cocone from $Y_n$ to $Z$, since the
+connecting morphisms are the identity on the first summand.
+It follows that $1+(-)$ preserves these colimits, as does
+$J_X(Y)=1+X\times Y$. The colimit of
 $0\to J_X0\to J_X^2 0\to\cdots$ is an initial $J_X$-algebra
 \cite[pp.~590--593]{Adamek1974}. Sequential colimits in a slice are
 computed on underlying objects. Pullback preserves them by the
@@ -278,18 +327,18 @@ to the corresponding chain and colimit in the slice.
 \subsection{Terms, formulas, and free variables}
 \label{app:first-order-syntax}
 
-Initial many-sorted algebras are used to specify abstract syntax by
-Goguen, Thatcher, Wagner, and Wright~\cite[Section 2]{GTWW}.
+Goguen, Thatcher, Wagner, and Wright use initial many-sorted algebras
+to specify abstract syntax~\cite[Section 2]{GTWW}.
 Goguen and Burstall~\cite[Section 4]{GoguenBurstall} apply this method
 to the term and sentence sorts of logical languages.
 Here the signature objects, syntax objects, and constructor morphisms
 lie in $\mathcal D$.
 
-Initial-algebra accounts of binding and substitution are developed by
-Fiore, Plotkin, and Turi~\cite[Sections 2--4]{FPT} and by
-Gabbay and Pitts~\cite[Section 6]{GabbayPitts}.
+Fiore, Plotkin, and Turi~\cite[Sections 2--4]{FPT} and
+Gabbay and Pitts~\cite[Section 6]{GabbayPitts} use initial algebras to describe
+binding and substitution.
 Katsumata~\cite[Section 2, Example 1(3)]{Katsumata} gives a first-order
-instance with a quantifier. These treatments identify expressions up to
+signature with an existential quantifier. These treatments identify expressions up to
 renaming of bound variables. The syntax defined below retains variable
 names, and formula substitution is defined on an admissibility subobject.
 
@@ -305,8 +354,7 @@ $K(X,Y)=\bigl(K_1(X,Y),K_2(X,Y)\bigr)$, where
 On a morphism $(f,g):(X,Y)\to(X',Y')$, use
 $1_V$, $1_{\mathsf{Fun}_k}\times f^k$, $f^2$,
 $1_{\mathsf{Rel}_k}\times f^k$, $g$, $g^2$, and $1_V\times g$ on
-the respective summands. Product and coproduct laws give the
-functor laws.
+the respective summands.
 
 \begin{definition}\label{def:categorical-syntax}
 A named-variable syntax object is an initial $K$-algebra
@@ -315,7 +363,7 @@ We also require a list object $W=\List V$, given by an initial
 algebra $[\nil,\cons]:1+V\times W\to W$ stable under parameters.
 \end{definition}
 
-The syntax constructors are the following morphisms in $\mathcal D$:
+The summands of $K$ give the constructor morphisms
 \begin{gather*}
  \eta:V\to\Tm,\qquad f_k:\mathsf{Fun}_k\times\Tm^k\to\Tm,\\
  {\mathsf{eq}}:\Tm^2\to\Fm,\qquad
@@ -326,8 +374,8 @@ The syntax constructors are the following morphisms in $\mathcal D$:
 \end{gather*}
 The morphism $\eta$ is the variable constructor.
 The quantifier constructor $\forall$ is indexed
-by $V$; its binding behavior is specified by the free-variable and
-substitution morphisms constructed below.
+by $V$. The free-variable and substitution morphisms below specify
+which occurrences it binds.
 For every $K$-algebra $\alpha:K(X,Y)\to(X,Y)$ there is a unique
 $(u,v):(\Tm,\Fm)\to(X,Y)$ making the square
 \[
@@ -343,6 +391,9 @@ initiality gives an algebra morphism $h:(\Tm,\Fm)\to B$.
 Then $mh=1_{(\Tm,\Fm)}$ by uniqueness and $hm=1_B$ by monicity. The same
 argument applied to $\iota_P$ gives induction in the slice over $P$.
 
+Since interchanging the factors of $V\times V$ preserves its
+diagonal, the morphisms $\epsilon(x,y)$ and $\epsilon(y,x)$ have
+the same true fiber and hence are equal.
 List initiality with parameters gives concatenation
 $+\!+:W^2\to W$, membership $\mem:V\times W\to\Two$, and
 deletion $\del:V\times W\to W$ by
@@ -363,19 +414,20 @@ Parameterized list induction gives the identities
  \mem(x,\del(y,w))&=\neg_2\epsilon(x,y)\wedge_2\mem(x,w).
 \end{align*}
 For the deletion identity at $\cons(z,w)$, on
-$[\epsilon(y,z)=\mathbf t]$ one has $y=z$. In
-$\neg_2\epsilon(x,y)\wedge_2(\epsilon(x,z)\vee_2\mem(x,w))$
-the head term then vanishes, leaving the term for the tail.
+$[\epsilon(y,z)=\mathbf t]$ we have $y=z$. Thus
+$\neg_2\epsilon(x,y)\wedge_2\epsilon(x,z)=\mathbf f$,
+and the induction hypothesis gives the equality for the tail.
 On $[\epsilon(y,z)=\mathbf f]$ the identity
 $\epsilon(x,z)\wedge_2\neg_2\epsilon(x,y)=\epsilon(x,z)$ follows
 by the diagonal pullback on the true fiber of $\epsilon(x,z)$.
-The expression is therefore the head test joined with the test
-for the tail after deletion. The two equations prove the induction step.
+The right side then reduces to
+$\epsilon(x,z)\vee_2\mem(x,\del(y,w))$ by the induction hypothesis.
+These two fibers cover $V^3\times W$.
 
 Give $(W,W)$ the $K$-algebra defined by singleton lists at variables,
 ordered concatenation at function and relation symbols and equality,
 the identity at negation, concatenation at implication, and deletion
-at quantification. The unique morphism from the initial $K$-algebra to this algebra
+at quantification. Its unique algebra morphism from $(\Tm,\Fm)$
 defines $\FV_{\Tm}:\Tm\to W$ and $\FV_{\Fm}:\Fm\to W$ by
 \begin{align*}
  \FV_{\Tm}(\eta x)&=[x],&
@@ -407,18 +459,18 @@ $\exists=\neg\circ\forall\circ(1_V\times\neg):V\times\Fm\to\Fm$.
 \label{app:substitution}
 
 To construct substitution of one term for one variable, we retain
-the original expression together with the recursive result; compare
-Gabbay and Pitts~\cite[proof of Corollary 6.7]{GabbayPitts}. Put $E=V\times\Tm$, with projections
+the original expression together with the recursive result, as in the
+structural recursion of Gabbay and Pitts~\cite[proof of Corollary 6.7]{GabbayPitts}. Put $E=V\times\Tm$, with projections
 $x:E\to V$ and $t:E\to\Tm$. For an object $Y$, write
 $O(Y)=1+Y$, with injections $\fail_Y:1\to O(Y)$ and
 $\ok_Y:Y\to O(Y)$. A morphism $g:Y\to Z$ induces
-$O(g)=1_1+g$. For a binary morphism $h:Y^2\to Y$, let
+$O(g)=1_1+g$. For a binary operation $h:Y^2\to Y$, let
 $\widehat h:O(Y)^2\to O(Y)$ restrict to $\ok_Yh$ on the
 $Y\times Y$ summand and to $\fail_Y$ on the other three summands.
 Define $\widehat\forall:V\times O(\Fm)\to O(\Fm)$ by
 $\fail_{\Fm}\,!_{V\times1}$ on $V\times1$ and $\ok_{\Fm}\forall$ on
 $V\times\Fm$.
-Distributivity of products over coproducts defines these morphisms.
+These coproduct decompositions exist by distributivity.
 
 In $(\mathcal D/E)^2$, use the carriers
 \[
@@ -426,17 +478,18 @@ In $(\mathcal D/E)^2$, use the carriers
  \qquad
  X_F=E\times(\Fm\times O(\Fm))\longrightarrow E.
 \]
-The first projection of each pair is the original expression.
-Define a $K_E$-algebra as follows, retaining the same parameter
-$(x,t)$ in every operation. At a variable $v$, the pair is
-$(\eta v,\mathsf{if}(\epsilon(v,x);t,\eta v))$.
-At a function symbol, apply its constructor separately to the
-original term components and the substituted term components.
-At equality and relation symbols, reconstruct the original formula
-and apply $\ok_{\Fm}$ to the formula formed from the substituted
-term components. At negation and implication, reconstruct the
-original formula and apply $O(\neg)$ or
-$\widehat{\Rightarrow}$ to the result components.
+In each carrier, the first component after the parameter records
+the original term or formula. Define a $K_E$-algebra over the
+parameter $(x,t)$. Every constructor acts on the original
+components by the corresponding syntax constructor. For a variable $v$, the second component is
+$\mathsf{if}(\epsilon(v,x);t,\eta v)$. Write $u_i'$ for the second
+component of a term argument and $\vec u\,'=(u_1',\dots,u_k')$.
+For a function symbol $s$ the result is $f_k(s,\vec u\,')$, and for a
+relation symbol $s$ the result is $\ok_{\Fm}r_k(s,\vec u\,')$.
+For equality the second component is $\ok_{\Fm}\mathsf{eq}(u_1',u_2')$.
+For negation and implication, write $z_i$ for the second component of
+a formula argument. The results are $O(\neg)(z_1)$ and
+$\widehat{\Rightarrow}(z_1,z_2)$, respectively.
 
 Put $X_{\forall}=V\times\Fm\times E$, with coordinates $(y,\varphi,x,t)$,
 and define the quantifier test $\chi_{\forall}:X_{\forall}\to\Two$ by
@@ -457,7 +510,7 @@ component is $\forall y\,\varphi$ and the result component is
 \end{equation}
 
 \begin{proposition}\label{prop:categorical-substitution}
-The algebra just defined and parameterized initiality determine morphisms
+The $K_E$-algebra on $(X_T,X_F)$ and parameterized initiality determine morphisms
 $a_T:\Tm\times E\to\Tm$ and
 $b_F:\Fm\times E\to O(\Fm)$.
 Admissibility and formula substitution are defined by the pullback
@@ -471,20 +524,20 @@ Admissibility and formula substitution are defined by the pullback
 The monomorphism $i_{\Adm}$ is complemented.
 \end{proposition}
 \begin{proof}
-The unique $K_E$-algebra morphism into $(X_T,X_F)$ has the original
-expression and its substitution value as its two components. Composing this algebra morphism with the
-projections to the original components gives an endomorphism of the
+The projections to the original term and formula components preserve
+each syntax constructor. Their composite with the unique
+$K_E$-algebra morphism into $(X_T,X_F)$ is therefore an endomorphism of the
 initial $K_E$-algebra, hence the identity. The result components,
-after interchanging the parameter
-and syntax factors, are $a_T$ and $b_F$. The pullback defines
-$i_{\Adm}$ and $a_F$; the coproduct hypotheses make $i_{\Adm}$ complemented.
+after interchanging the parameter and syntax factors, give $a_T$ and
+$b_F$. The pullback of $\fail_{\Fm}$ along $b_F$ complements
+$i_{\Adm}$ by extensivity.
 \end{proof}
 
 Write $y:X_{\forall}\to V$ for the binder projection.
 The morphisms $\forall\times1_E$ and
 $\pi=\langle\pi_{\Fm},\pi_E\rangle:X_{\forall}\to\Fm\times E$
-form the quantified formula and select its body, respectively,
-and retain the substitution parameter.
+send $(y,\varphi,x,t)$ to $(\forall y\,\varphi,x,t)$ and
+$(\varphi,x,t)$, respectively.
 Let $D_=$ and $D_{\ne}$ be the true and false fibers of $\epsilon(y,x)$
 in $X_{\forall}$. Equation~\eqref{eq:quantifier-fold} gives
 \begin{equation}\label{eq:admissibility-subobjects}
@@ -494,7 +547,7 @@ in $X_{\forall}$. Equation~\eqref{eq:quantifier-fold} gives
 Here meet is pullback intersection, and the disjoint join is the
 coproduct inclusion into $X_{\forall}$. On $D_=$ the substitution
 result is $\forall y\,\varphi$. If $i:Z\hookrightarrow X_{\forall}$
-represents the second summand, its inclusion in $\pi^*\Adm$ induces
+represents the second summand, the inclusion $Z\hookrightarrow\pi^*\Adm$ induces
 $\widetilde\pi:Z\to\Adm$ with $i_{\Adm}\widetilde\pi=\pi i$.
 The result on $Z$ is $\forall\langle y\circ i,a_F\widetilde\pi\rangle$.
 When $y\ne x$, the test $\chi_{\forall}$ rejects the substitution
@@ -510,8 +563,8 @@ $a_T(u,x,t)$. Define
           \Fm\times V\to\Fm\times E.
 \]
 Identity substitution satisfies $a_Te_T=\pi_{\Tm}$ and
-$b_Fe_F=\ok_{\Fm}\pi_{\Fm}$; the second equality also states
-admissibility. For substitution at
+$b_Fe_F=\ok_{\Fm}\pi_{\Fm}$. The second equality asserts
+that identity substitution is admissible. For substitution at
 an absent variable, use the subobjects
 \begin{align*}
  N_T&=[\mem(x,\FV_{\Tm}(u))=\mathbf{f}]
@@ -523,21 +576,33 @@ On $N_T$, $a_T$ is the term projection. On $N_F$, $b_F$ is
 $\ok_{\Fm}$ composed with the formula projection, so substitution
 is admissible and fixes the formula.
 
-Prove the identities by induction in the parameter slice.
-At a variable $v$, identity substitution returns $\eta v$ in both
-equality fibers. If $x$ is absent from $[v]$, the equality test is
+For identity substitution, induct on terms and formulas in
+$\mathcal D/V$, with $x$ as parameter. Take the equalizer of $a_Te_T$ and $\pi_{\Tm}$ on terms and
+the equalizer of $b_Fe_F$ and $\ok_{\Fm}\pi_{\Fm}$ on formulas.
+For absence, work over $E$. On the complement of $N_T$ take the
+whole summand, and on $N_T$ take the equalizer of $a_T$ and the
+term projection restricted to $N_T$. On the formula side use the
+complement of $N_F$ and the equalizer on $N_F$ of $b_F$ and
+$\ok_{\Fm}\pi_{\Fm}$. It suffices to show that the constructors
+preserve these subobjects.
+
+At a variable $v$, identity substitution returns $\eta v$ on both fibers of $\epsilon(v,x)$. If $x$ is absent from $[v]$, the equality test is
 false and the result is $\eta v$. Absence from a concatenation of
-occurrence lists implies absence in every argument. This supplies
-the induction step for function, relation and equality constructors.
-At a connective the successful results on the immediate subformulas
-give the original formula in the success summand.
+occurrence lists implies absence from each argument. Hence the
+induction hypotheses apply to all arguments in the absence case. In the identity case they apply without an occurrence
+condition. At a function symbol the constructor applied to the
+unchanged terms gives the original term. At equality or a relation
+symbol it gives the original formula in the $\ok_{\Fm}$ summand.
+Negation and implication send unchanged, successful subformula
+results to the original compound formula in the $\ok_{\Fm}$ summand.
 On the fiber where the binder equals the replaced variable,
 \eqref{eq:quantifier-fold} gives $\ok_{\Fm}(\forall y\,\varphi)$.
 For identity substitution with distinct names,
 $\FV_{\Tm}(\eta x)=[x]$ and $\mem(y,[x])=\epsilon(y,x)=\mathbf f$ give
 $\chi_{\forall}(y,\varphi,x,\eta x)=\mathbf t$.
 For an absent variable with distinct names, the deletion identity
-transfers the absence condition to the body. In both cases the
+gives $\mem(x,\FV_{\Fm}(\varphi))=\mathbf f$ for the body,
+so $\chi_{\forall}=\mathbf t$. In both cases the
 induction hypothesis identifies the value of the second branch with
 $\ok_{\Fm}(\forall y\,\varphi)$.
 
@@ -545,8 +610,8 @@ $\ok_{\Fm}(\forall y\,\varphi)$.
 \label{app:closed-subobjects}
 
 Aczel~\cite[Propositions 1.1.4 and 1.4.5]{Aczel} describes finitary
-inductive closure by the conclusions of finite proofs. We express the
-rule presentation in a slice category.
+inductive closure by the conclusions of finite proofs. We construct
+the least subobject closed under a given family of rules.
 Let $\mathcal D$ be regular with finite coproducts, and fix an object
 $F$ and an integer $N\geq0$. For $0\leq n\leq N$, morphisms
 $p_n:R_n\to F^n$ and $q_n:R_n\to F$ specify the ordered premises
@@ -583,29 +648,36 @@ a logical calculus, such a subobject is a deductively closed theory
 of formulas for that calculus.
 \end{definition}
 
-The algebra structure is unique because $m$ is monic. Its nullary
-part includes all axioms, and its other parts express closure under
-the inference rules. An inclusion of closed subobjects is
-an algebra morphism, by composing with the target monomorphism.
+The algebra structure is unique because $m$ is monic. Closure at
+arity $n$ means that $q_na_{n,m}$ factors through $m$. At arity
+zero this is the factorization of $q_0$ through $m$. If
+$h:(T,m)\to(U,u)$ is an inclusion of closed subobjects with algebra
+operations $\alpha,\beta$, then
+$u h\alpha=\kappa_m=u\beta H(h)$. Since $u$ is monic,
+$h\alpha=\beta H(h)$.
 
 The image construction below is an instance of Wi\ss{}mann's lifting of a
 factorization system to algebras for an endofunctor preserving its left
 class~\cite[Lemma 3.6]{Wissmann}.
 
 \begin{theorem}\label{thm:least-theorem-subobject}
-With the rule data above, suppose
+Let $H$ be the inference endofunctor of the rule morphisms
+$p_n:R_n\to F^n$ and $q_n:R_n\to F$ for $0\le n\le N$ in a regular
+category $\mathcal D$ with finite coproducts. Suppose that
 $\delta:H(D,c)\to(D,c)$ is an initial algebra in $\mathcal D/F$.
 The image of its conclusion morphism $c:D\to F$ is the least
 subobject of $F$ closed under the rules.
 \end{theorem}
 \begin{proof}
 Factor $c=me$ with $e:D\twoheadrightarrow T$ regular epic and
-$m:T\hookrightarrow F$ monic. The endofunctor $H$ preserves
-regular epimorphisms: finite products preserve them in a regular
-category, and the rule pullbacks express $B_n(e)$ as the pullback
-of $e^n$ along $b_{n,m}:B_n(T,m)\to T^n$. This includes $e^0=1_1$.
-The coproduct of the corresponding coequalizers is a coequalizer,
-so $H(e)$ is a regular epimorphism.
+$m:T\hookrightarrow F$ monic. Pullback pasting gives
+$B_n(D,c)\cong B_n(T,m)\times_{T^n}D^n$, with $B_n(e)$ the
+projection to $B_n(T,m)$. The morphism $e^n$ is a regular
+epimorphism, since finite products preserve regular epimorphisms.
+At arity zero it is $1_1$. Pullback stability now gives that each
+$B_n(e)$ is a regular epimorphism. The coproduct of their kernel-pair
+coequalizers is a coequalizer, so $H(e)=\coprod_n B_n(e)$ is a
+regular epimorphism.
 
 Writing $|H(D,c)|$ for the underlying object of the slice object,
 the equations $c\delta=\kappa_c$ and
@@ -619,8 +691,9 @@ $\kappa_mH(e)=\kappa_c$ give the commuting square
 \]
 Since $m$ is monic, $e\delta$ coequalizes the kernel pair of $H(e)$.
 The regular epimorphism $H(e)$ is its kernel-pair coequalizer, so
-there is a unique diagonal $\alpha$. In particular, $m\alpha=\kappa_m$,
-so the image is closed. If $u:U\hookrightarrow F$ is another
+there is a unique $\alpha$ with $\alpha H(e)=e\delta$.
+Then $m\alpha H(e)=\kappa_m H(e)$, and cancellation gives
+$m\alpha=\kappa_m$. Thus the image is closed. If $u:U\hookrightarrow F$ is another
 closed subobject, initiality gives an algebra morphism
 $v:(D,c)\to(U,u)$, hence $uv=c$. The image factorization gives
 a unique $w:T\to U$ with $uw=m$.
@@ -629,9 +702,11 @@ a unique $w:T\to U$ with $uw=m$.
 \subsection{First-order theories}
 \label{app:first-order-derivations}
 
-Continue with the syntax structure of
-Definition~\ref{def:categorical-syntax} and its substitution.
-Put $F=\Fm$. The propositional axiom schemes are those of
+Suppose that the finite coproducts of $\mathcal D$ are disjoint and
+stable under pullback. Fix the syntax of
+Definition~\ref{def:categorical-syntax} with formula object
+$F=\Fm$ and sentence inclusion $j:S\hookrightarrow F$.
+The propositional axiom schemes are those of
 H\'ajek and Pudl\'ak~\cite[0.10, p.~7]{HP}:
 \begin{align}
  &\varphi\Rightarrow(\psi\Rightarrow\varphi),
@@ -680,21 +755,24 @@ from $V\times F\times\Tm^2$ to $F\times E$.
 Let $L$ be the coproduct of the seven parameter objects and
 $\lambda:L\to F$ the copairing of the seven axiom-scheme morphisms.
 
-Fix an axiom subobject $i_A:A\hookrightarrow S$. Define rule objects
+Fix a subobject $i_A:A\hookrightarrow S$ of nonlogical axioms. Define rule objects
 and their premise and conclusion morphisms by
 \begin{gather*}
- R_0=L+A,\quad p_0:R_0\to1,\quad q_0=[\lambda,ji_A],\\
+ R_0=L+A,\quad p_0=!_{R_0},\quad q_0=[\lambda,ji_A]:L+A\to F,\\
  R_1=V\times F,\quad p_1=\pi_F:R_1\to F,
              \quad q_1=\forall:R_1\to F,\\
  R_2=F^2,\quad p_2=\langle\pi_1,\Rightarrow\rangle:R_2\to F^2,
              \quad q_2=\pi_2:R_2\to F.
 \end{gather*}
-These are axiom introduction, generalization, and modus ponens.
+The nullary rule introduces the logical axioms $\lambda$ and
+the nonlogical axioms $ji_A$. The unary rule is generalization,
+and the binary rule is modus ponens.
 Let $H_A:\mathcal D/F\to
 \mathcal D/F$ be the resulting inference endofunctor.
 
 \begin{theorem}\label{thm:first-order-theory}
-Suppose $H_A$ has an initial algebra with conclusion morphism
+For an axiom subobject $i_A:A\hookrightarrow S$, suppose that the
+first-order inference endofunctor $H_A$ has an initial algebra with conclusion morphism
 $c_A:D_A\to F$. Its image $T_A\hookrightarrow F$ is the least
 subobject containing the logical and nonlogical axioms and closed
 under generalization and modus ponens. In the pullback
@@ -707,16 +785,19 @@ under generalization and modus ponens. In the pullback
 the image of $c_{A,S}$ is $T_{A,S}=S\times_F T_A\hookrightarrow S$.
 \end{theorem}
 \begin{proof}
-Theorem~\ref{thm:least-theorem-subobject} gives the first assertion.
-Regular images are stable under pullback, giving the second.
+Theorem~\ref{thm:least-theorem-subobject} gives the first assertion
+for the three rules just defined. Pullback of the regular-image
+factorization of $c_A$ along $j$ gives a regular epimorphism
+$D_{A,S}\twoheadrightarrow S\times_F T_A$ followed by the
+monomorphism $S\times_F T_A\hookrightarrow S$.
 \end{proof}
 
 Suppose these initial derivation algebras exist for every axiom
 subobject of $S$. For $u:U\hookrightarrow S$, let $c_{U,S}$ be
 the sentence conclusion morphism for axioms $u$. The subobject
-$u$ is a \emph{sentence theory} if $c_{U,S}$ factors through it.
-Since $T_{U,S}$ is the image of $c_{U,S}$, this condition is
-$T_{U,S}\leq U$. Axiom introduction gives the reverse inclusion.
+$U$ is a \emph{sentence theory} if $c_{U,S}$ factors through $u$,
+equivalently, if $T_{U,S}\leq U$. Since axiom introduction gives
+$U\leq T_{U,S}$, this condition is $T_{U,S}=U$.
 Theorem~\ref{thm:first-order-reflection} therefore identifies $T_{A,S}$
 as the least sentence theory containing $A$.
 
@@ -737,33 +818,39 @@ be any restriction idempotent with $af=f$. Choose a splitting
 $a=i_a s_a$, where $i_a:Y_a\to Y$ is total, $s_a:Y\rightharpoonup Y_a$,
 and $s_a i_a=1_{Y_a}$. Then $f=i_a(s_a f)$, and $s_a f:X\to Y_a$ is
 total since $\overline{s_a f}=\overline{i_a s_a f}=\bar f=1_X$.
-The morphism $i_a$ is monic in $\mathcal D$, so the universal property
+The identity $s_a i_a=1_{Y_a}$ makes $i_a$ monic in $\mathcal D$.
+The universal property
 of the regular image gives a unique $u:I\to Y_a$ with $i_a u=m$.
 Since $a i_a=i_a$, we have $am=m$ and $a(mr)=mr$. Thus $mr\leq a$.
 Taking $a=\ran(f)$ gives $mr\leq\ran(f)$.
 \end{proof}
 
-The relation between split ranges and factorizations through restriction
-monomorphisms is developed in Cockett, Guo, and
-Hofstra~\cite[Theorem 4.7]{CGHRangeI}.
-The additional conditions for these to be regular-image factorizations
-are given in \cite[Section 3.16 and Proposition 3.17]{CGHRangeII}.
+Cockett, Guo, and Hofstra obtain a factorization system on the total
+category of a split range category. Its right class consists of the
+restriction monomorphisms \cite[Theorem 4.7]{CGHRangeI}. In a category
+with finite limits, if the right class of a pullback-stable factorization
+system consists of all monomorphisms, then its left class consists of
+the regular epimorphisms
+\cite[Section 3.16 and Proposition 3.17]{CGHRangeII}.
 
-Since $\mathcal D$ is regular, $\Par(\mathcal D,\Mono)$ is a
-split restriction category with ranges
-\cite[Theorem 4.5 and Section 4.11]{CGHRangeI}; its total subcategory
-is canonically isomorphic to $\mathcal D$.
-The sentence theory is represented in this category by
+In a regular category $\mathcal D$, the factorization into a regular
+epimorphism followed by a monomorphism is stable under pullback.
+Thus $\Par(\mathcal D,\Mono)$ is a split restriction category with
+ranges \cite[Theorem 4.5]{CGHRangeI}. The left factors are
+epimorphisms, so the range also satisfies the agreement law
+\cite[Section 4.11]{CGHRangeI}. The total subcategory of
+$\Par(\mathcal D,\Mono)$ is canonically isomorphic to $\mathcal D$. Write
+$m_A:T_{A,S}\hookrightarrow S$ for the sentence theory inclusion.
+Its partial identity is
 \[
- t_A=[S\xleftarrow{m_A}T_{A,S}\xrightarrow{m_A}S]:S\rightharpoonup S,
- \qquad m_A:T_{A,S}\hookrightarrow S.
+ t_A=[S\xleftarrow{m_A}T_{A,S}\xrightarrow{m_A}S]:S\rightharpoonup S.
 \]
 Every monomorphism in $\mathcal D$ has a partial inverse in this
 partial-map category. Lemma~\ref{lem:range-regular-image} therefore
 gives $t_A=\ran(c_{A,S})$.
 If instead $\mathcal D=\Tot(\Split(\mathcal R))$ for a restriction
-category $\mathcal R$ whose restriction splitting has ranges, require
-$m_A$ to have a partial inverse
+category $\mathcal R$ for which $\Split(\mathcal R)$ has ranges, suppose that
+$m_A$ has a partial inverse
 $r_A:S\rightharpoonup T_{A,S}$ in $\Split(\mathcal R)$.
 The same lemma gives $\ran(c_{A,S})=m_A r_A=\bar r_A$.
 
@@ -780,67 +867,74 @@ range of $\mathsf F(f):\mathsf F(X)\to\mathsf F(Y)$, since
 \label{app:propositional-theories}
 
 Let $\mathcal D$ be regular with finite coproducts, fix an
-object $X\in\operatorname{Ob}(\mathcal D)$, and suppose
+object $X$ of $\mathcal D$, and suppose that
 $G(Z)=X+Z+Z^2$ has an initial algebra
 $S$ with constructors $\theta:X\to S$, $\nu:S\to S$, and
-${\Rightarrow}:S^2\to S$. The morphism $\theta$ forms the propositional atoms. For an axiom subobject
+${\Rightarrow}:S^2\to S$ for atoms, negation and implication.
+For an axiom subobject
 $i_A:A\hookrightarrow S$, let $L=S^2+S^3+S^2$ and let
 $\lambda:L\to S$ be given by
 \eqref{eq:hilbert-one}--\eqref{eq:hilbert-three}, with $\nu$ for
 negation. Use $R_0=L+A$, $q_0=[\lambda,i_A]$, and $R_1=0$.
-The unary rule imposes no closure condition. Indeed, its premise and
-conclusion are the unique morphism $0\to S$, so the pullback
-projection $b_{1,q}:B_1(Q,q)\to Q$ satisfies $q b_{1,q}=q_1a_{1,q}$
-for every $q:Q\to S$. The binary rule has $R_2=S^2$, premise morphism
+The unary premise and conclusion morphisms coincide, since both
+are the unique morphism $0\to S$. Hence for every $q:Q\to S$, the
+pullback projection $b_{1,q}:B_1(Q,q)\to Q$ satisfies
+$q b_{1,q}=p_1a_{1,q}=q_1a_{1,q}$. This gives the unary operation
+for every subobject, even when the initial object of $\mathcal D$ is
+not strict. The binary rule has $R_2=S^2$, premise morphism
 $p_2=\langle\pi_1,\Rightarrow\rangle:S^2\to S^2$, and conclusion
 morphism $q_2=\pi_2:S^2\to S$.
 If the resulting inference endofunctor has an initial algebra,
-Theorem~\ref{thm:least-theorem-subobject} constructs the least
-subobject of $S$ containing the axioms and closed under these rules.
-Its partial identity belongs to $\Par(\mathcal D,\Mono)$.
+Theorem~\ref{thm:least-theorem-subobject} gives the least subobject
+$m:T\hookrightarrow S$ containing the axioms and closed under modus
+ponens. The span $[S\xleftarrow{m} T\xrightarrow{m} S]$ represents its
+partial identity in $\Par(\mathcal D,\Mono)$.
 In particular, subobjects $i_+:A_+\hookrightarrow X$ and
-$i_-:A_-\hookrightarrow X$ specify positive and negative atomic
-axioms by the image of
-$[\theta i_+,\nu\theta i_-]:A_++A_-\to S$. For a generalized
-element $x:Z\to A_-$ the corresponding negative axiom is the
-composite $\nu\theta i_-x:Z\to S$.
+$i_-:A_-\hookrightarrow X$ specify axioms asserting the atoms indexed
+by $A_+$ and negating those indexed by $A_-$. Their axiom subobject
+is the image of $[\theta i_+,\nu\theta i_-]:A_++A_-\to S$.
 
 \subsection{Finite supports for signed axioms}
 \label{app:finite-support-consistency}
 
-Write $i_a:a\hookrightarrow X$ and $i_b:b\hookrightarrow X$ for the
-inclusions in Proposition~\ref{prop:finite-support-consistency}. Put
-$F=\Phi_X$, $A=A_{a,b}$, and let $c:D\to F$ be the conclusion morphism
-of the initial derivation algebra for $H_A$
-(Appendix~\ref{app:first-order-derivations}).
-The maps $j_X\theta_X$ and $j_X\nu_X\theta_X$ are monic with
-disjoint images by the constructor decomposition. By extensivity,
-$[\theta_X i_a,\nu_X\theta_X i_b]$ is monic and represents $A$.
-Over a parameter object $W$, an index $u:W\to a$ gives the positive
-axiom $\theta_X i_a u$, and $w:W\to b$ gives the negative axiom
-$\nu_X\theta_X i_b w$.
+Under the hypotheses of Proposition~\ref{prop:finite-support-consistency},
+write $i_a:a\hookrightarrow X$ and $i_b:b\hookrightarrow X$ for the
+two inclusions. Put $F=\Phi_X$ and $A=A_{a,b}$. Let $c:D\to F$ be
+the conclusion morphism of the initial $H_A$-algebra of
+Appendix~\ref{app:first-order-derivations}. Let $j_X:S_X\hookrightarrow F$ be the sentence inclusion.
+The morphisms $j_X\theta_X=r_0$ and $j_X\nu_X\theta_X=\neg r_0$
+are monic, and their images lie in the disjoint constructor summands
+for nullary predicates and negation. By extensivity the copairing
+$[r_0 i_a,\neg r_0 i_b]$ is monic. Its factorization through
+$j_X$ is therefore a monomorphism
+$[\theta_X i_a,\nu_X\theta_X i_b]:a+b\hookrightarrow S_X$
+representing $A$.
 
-Give $F\times\List a\times\List b\to F$ the following $H_A$-algebra
-structure. The first coordinate is the conclusion of the rule.
-A positive axiom at $u$ has lists $([u],\nil)$, a negative axiom
-at $w$ has lists $(\nil,[w])$, and a logical axiom has two empty
-lists. Generalization retains the lists of its premise. Modus ponens
+Give the projection $F\times\List a\times\List b\to F$ an
+$H_A$-algebra structure by taking the conclusion of each rule as the
+first coordinate. For a generalized element $u:W\to a$, the rule with conclusion
+$j_X\theta_X i_a u$ has lists $([u],\nil)$. For $w:W\to b$, the
+rule with conclusion $j_X\nu_X\theta_X i_b w$ has lists
+$(\nil,[w])$. A logical axiom has two empty lists.
+Generalization retains the lists of its premise. Modus ponens
 concatenates the positive lists of its premises and concatenates
-their negative lists. The unique algebra morphism from $(D,c)$ has components
-$c$, $P:D\to\List a$, and $N:D\to\List b$.
-Thus $P(d)$ and $N(d)$ record the positive and negative nonlogical
-axioms used in a derivation $d$.
+their negative lists. The unique algebra morphism from $(D,c)$
+has components $c$, $P:D\to\List a$, and $N:D\to\List b$.
+The last two record the indices of the positive and negative
+nonlogical axioms of each derivation.
 
-Put $L=\List X$. Decidable equality on $X$ gives the list membership
+Put $L=\List X$. The equality test $\epsilon_X:X^2\to\Two$ gives the membership
 morphism $\mem:X\times L\to\Two$ by list recursion.
-In $\mathcal D/L$, give the nullary predicate with label $x$ the
-value $\mem(x,K)$. Interpret terms in the terminal object, equality
-as true, the connectives by the Boolean operations, and quantification
-by the value of the body. Syntax recursion gives $v:L\times F\to\Two$,
-with $v(K,j_X\theta_X x)=\mem(x,K)$.
+For $K$ in $L$, interpret the atom with index $x$ by $\mem(x,K)$.
+In $\mathcal D/L$, interpret terms in the terminal object $1_L:L\to L$
+and formulas in $L\times\Two\to L$. Interpret equality by $\mathbf t$,
+negation by $\neg_2$, implication by
+$u\Rightarrow_2 v=\neg_2 u\vee_2 v$, and quantification by projection
+to the truth value of the body. Syntax recursion gives the valuation
+$v:L\times F\to\Two$ with $v(K,j_X\theta_X x)=\mem(x,K)$.
 
 Define $C_+:L\times\List a\to\Two$ and $C_-:L\times\List b\to\Two$
-by list recursion in the parameter $K$:
+by the following equations for list recursion with parameter $K$.
 \[
 \begin{aligned}
  C_+(K,[])&=\mathbf t,&
@@ -849,39 +943,62 @@ by list recursion in the parameter $K$:
  C_-(K,\cons(w,n))&=\neg_2\mem(i_b w,K)\wedge_2 C_-(K,n).
 \end{aligned}
 \]
-Put $C(K,p,n)=C_+(K,p)\wedge_2 C_-(K,n)$.
+Thus $C(K,p,n)=C_+(K,p)\wedge_2 C_-(K,n)$ tests whether all the
+signed axioms with indices in the lists $p,n$ are true.
 
-Write $\Rightarrow_2$ for Boolean implication. Pull back the
-rule data along $!_L:L\to1$. By Appendix~\ref{app:categorical-hypotheses},
-the initial algebra for the reindexed rules has conclusion morphism
-$1_L\times c:L\times D\to L\times F$, identifying
-$(\mathcal D/L)/(L\times F\to L)$ with $\mathcal D/(L\times F)$.
-Let $E\hookrightarrow L\times D$ be the true fiber of
+We show that a derivation has a true conclusion whenever the signed
+axioms it uses are true. Pull the rule data back along $!_L:L\to1$.
+By Appendix~\ref{app:categorical-hypotheses}, the initial algebra for
+these rules has conclusion morphism $1_L\times c:L\times D\to L\times F$,
+under the identification of $(\mathcal D/L)/(L\times F\to L)$
+with $\mathcal D/(L\times F)$. Let $E\hookrightarrow L\times D$
+be the true fiber of the morphism
 \[
  (K,d)\longmapsto C(K,P(d),N(d))\Rightarrow_2 v(K,c(d)).
 \]
-At a signed axiom the singleton support test is its truth value.
-The logical schemes have value $\mathbf t$ by the substitution
-argument of Corollary~\ref{cor:signed-first-order-incompleteness}
-in the parameter slice. Generalization preserves both the test
-and the value. For modus ponens, list induction gives
+We check that the rules restrict to $E$. At a signed axiom the
+singleton support test equals the truth value of the axiom.
+The substitution induction in Corollary~\ref{cor:signed-first-order-incompleteness},
+with $K$ as an additional parameter, gives
+$v(K,\varphi[x:=t])=v(K,\varphi)$ on $L\times\Adm_X$.
+Thus instantiation and substitutivity of equality have value
+$\mathbf t$. Reflexivity has this value by the interpretation of equality.
+Quantifier distribution has value $h\Rightarrow_2 h$,
+where $h=v(K,\varphi)\Rightarrow_2 v(K,\psi)$, and the three
+propositional schemes are Boolean tautologies.
+Generalization preserves both the support test and the conclusion's
+truth value. For modus ponens, list induction gives
 \[
  C(K,p+\!+p',n+\!+n')=C(K,p,n)\wedge_2 C(K,p',n').
 \]
-On the true fiber of this conjunction, both premises have value
-$\mathbf t$, so the conclusion has value $\mathbf t$. On its false
-fiber the defining implication is true. Thus the rule operations
-restrict to $E$, and initiality makes the inclusion an isomorphism.
-As an equation of morphisms $L\times D\to\Two$,
+Take two premise derivations in $E$ with common parameter $K$.
+On the true fiber of this conjunction both premises have value
+$\mathbf t$, so Boolean modus ponens gives the conclusion value
+$\mathbf t$. On the false fiber the implication defining $E$ is true.
+Thus $E$ is a subalgebra of the initial algebra. Its inclusion is
+an isomorphism, so on $L\times D$ we have
 \[
  C(K,P(d),N(d))\Rightarrow_2 v(K,c(d))=\mathbf t .
 \]
 
-The true fiber of the equality test for $X$ on $a\times b$ is
-$a\times_X b=0$. Write $\List i_a:\List a\to\List X$ for entrywise
-application of $i_a$. List induction then gives
-$\mem(i_b w,(\List i_a)(p))=\mathbf f$ on $\List a\times b$.
-In Proposition~\ref{prop:finite-support-consistency}, the common
-valuation uses the concatenation of the two positive lists, mapped
-into $\List X$. This list contains both positive supports and
-omits both negative supports.
+It remains to give two derivations a common valuation. Write
+$J=\List i_a:\List a\to L$ for entrywise application of $i_a$.
+Since $\mem(y,\cons(x,K))=\epsilon_X(y,x)\vee_2\mem(y,K)$,
+induction on $s$ gives $C_+(K,s)\leq C_+(\cons(x,K),s)$
+in the Boolean order. Hence
+$C_+(Jr,r)=\mathbf t$ by induction on $r$. The empty list has this
+value. At $r=\cons(u,s)$ the head test is true by reflexivity, and
+the inequality gives $C_+(\cons(i_a u,Js),s)\geq C_+(Js,s)=\mathbf t$.
+On $a\times b$ the true fiber of the equality test for $X$ is
+$a\times_X b=0$. Induction on $r$ gives
+$\mem(i_b w,Jr)=\mathbf f$ on $b\times\List a$, and induction
+on $n$ gives $C_-(Jr,n)=\mathbf t$.
+
+For two derivations $d,e$ over the same parameter object, put
+$r=P(d)+\!+P(e)$ and $K=Jr$. The concatenation identity with
+empty negative lists gives
+$C_+(K,P(d))\wedge_2 C_+(K,P(e))=C_+(K,r)=\mathbf t$.
+Both negative lists also have test value $\mathbf t$. Applying the
+equation on $L\times D$ to each derivation gives
+$v(K,c(d))=v(K,c(e))=\mathbf t$, as required in
+Proposition~\ref{prop:finite-support-consistency}.

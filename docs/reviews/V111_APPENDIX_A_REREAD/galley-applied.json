@@ -1,0 +1,22 @@
+{
+  "baseline": "87eb8f26952fb55befa7994033ebc2875cde6e21",
+  "pages": 112,
+  "appendix_a_start": 82,
+  "appendix_b_start": 94,
+  "appendix_a_results": {
+    "A.1": 86,
+    "A.2": 87,
+    "A.3": 88,
+    "A.4": 89,
+    "A.5": 90,
+    "A.6": 91,
+    "A.7": 91
+  },
+  "retained_labels": 174,
+  "retained_numbered_destinations": 200,
+  "cited_bibliography_entries": 47,
+  "internal_links": 826,
+  "pdf": "31985e6d3e8198c35708ace89296bc69aae0ba9896c10fc5e017085a56bfd44f",
+  "archive": "4aafae321dff983105a578538b87a704e39c2b9bf9c954611adb436507322644",
+  "clean_pdf_rebuilt_from_archive": true
+}
