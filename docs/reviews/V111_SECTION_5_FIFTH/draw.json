@@ -1,0 +1,23 @@
+{
+  "source_commit": "cc965508cd71ee3571405d7013e57427e6fe6083",
+  "snapshot_manifest_sha256": "d7a74d8b391399fc9de1a512f8ef979a154392e3709494a9401f223ac9bc3eff",
+  "method": "One uniform draw with secrets.randbelow after the three independent filings.",
+  "question_pool": [
+    "1. For composable spans, which pullback projection splits the restriction of the composite's middle partial morphism?",
+    "2. For a fixed object p over T, what equations on the graph and its inverse split the idempotent on the constant Q-family?",
+    "3. What universal parameter is required by Heller's definition of a recursion category, and does the constant-family subcategory contain it?",
+    "4. For both adjunctions on partial maps, do the two naturality identities hold on both legs of every span?",
+    "5. What precisely follows from the comparison square after transposition under the postcomposition and pullback adjunction?",
+    "6. Under which condition is the unit of the right adjunction total, and which condition makes postcomposition essentially surjective?",
+    "7. In the numerical example which of r and j gives an equivalence over an infinite proper c.e. set and why?",
+    "8. Does generation of a fiber at a point require equality of the generated formula objects or only an upper bound, and how does the proof cover nullary rules?",
+    "9. Which direction of essential incompleteness requires a point, including at initial and pointless bases?",
+    "10. Which hypotheses on consistency and complementary subobjects suffice for the Boolean total extension equivalence?"
+  ],
+  "initial_reports_sha256": {
+    "M": "efbbf52367265f61634befc556715f562f34eb7f14805b475c8f0a9b0ce678bc",
+    "R": "d68f218c563918d0950aff07c31860aa6ad815578244c530b78b2e073a2aff85",
+    "W": "69a695176f95fce4f2e366e101f4cf87a2306816051cd16ebbbcba22635f9891"
+  },
+  "selected": "9. Which direction of essential incompleteness requires a point, including at initial and pointless bases?"
+}
