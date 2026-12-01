@@ -1,0 +1,14 @@
+diff --git a/manuscript/latex/preface.tex b/manuscript/latex/preface.tex
+index f49c8a6..d718958 100644
+--- a/manuscript/latex/preface.tex
++++ b/manuscript/latex/preface.tex
+@@ -37,0 +38,9 @@ where $\bar s$ is the restriction idempotent of $s$
++To see when a pair of disjoint subobjects generates an essentially
++incomplete theory (Corollary~\ref{cor:signed-first-order-incompleteness}),
++begin with Sections~\ref{sec:preliminaries} and~\ref{subsec:theories-and-interpretation},
++then read Corollary~\ref{cor:domain-incompleteness} and
++Sections~\ref{sec:internal-adjunctions} and~\ref{sec:free-first-order-theories}.
++Consult Appendix~\ref{app:syntax-theories} for the construction of syntax
++and derivations. For the diagonal comparison, read Section~\ref{sec:lifting}
++together with its application to incompleteness in Theorem~\ref{thm:logical-comparison}.
++

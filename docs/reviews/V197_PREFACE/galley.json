@@ -1,0 +1,83 @@
+{
+  "baseline": "bb6b9c89f2f63f27bd04e2859e7d395b14c11f3a",
+  "version": 197,
+  "pages": 119,
+  "section_1_start": 5,
+  "section_2_start": 11,
+  "preface_page": 4,
+  "preface_reading_guide_links": {
+    "cor:signed-first-order-incompleteness": "4.8",
+    "sec:preliminaries": "2",
+    "subsec:theories-and-interpretation": "4.1",
+    "cor:domain-incompleteness": "4.3",
+    "sec:internal-adjunctions": "4.4",
+    "sec:free-first-order-theories": "4.6",
+    "app:syntax-theories": "A",
+    "sec:lifting": "3",
+    "thm:logical-comparison": "4.2"
+  },
+  "post_preface_first_page": 5,
+  "post_preface_changed_rendered_pages": [],
+  "post_preface_changed_text_or_positions": [],
+  "post_preface_changed_link_annotations": [],
+  "section_1_end": 11,
+  "related_work_pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "references_start": 116,
+  "numbered_results_and_definitions_checked": 82,
+  "auxiliary_page_exceptions": {},
+  "uses_of_pageref_in_manuscript": 0,
+  "retained_bibliography_keys": 54,
+  "new_bibliography_entries": {},
+  "renumbered_bibliography_entries": {},
+  "bibliography_label_and_destination_checks": 140,
+  "table_of_contents_page_changes": {},
+  "retained_labels": 174,
+  "added_labels": [],
+  "labels_with_changed_printed_pages": {},
+  "cited_bibliography_entries": 54,
+  "internal_links": 871,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 234--237"
+  ],
+  "underfull_box_location": "bibliography.tex, PourEl",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/README.md",
+    "latex/preamble.tex",
+    "latex/preface.tex"
+  ],
+  "pdf": "2a9d007454a44ae737bb1c38a273871ddb7c496e69b44724a312a8e800592db7",
+  "archive": "04fe6833c9aeee3abc3884a7ae1ccd14ae4472cdeb1d676a9d0fb0ea7e2ed1d9",
+  "preface_tex_sha256": "58dcd698606b0e8de4145302038b30a9fe92d1e860767debb49aba3a540687b8",
+  "section_1_tex_sha256": "726b1fcab36cd78202b8d7be0be32c97f51fe8ad251fd7805ddaabe5c949eabf",
+  "bibliography_tex_sha256": "d0bbcfc74ec068620afc04fe0328aa00d84cb21912ab8e49d071a6b3f8333d55",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 119,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 119,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      1,
+      4
+    ],
+    "outside_page_text_boxes": []
+  },
+  "visual_inspection": {
+    "pages_reviewed": [
+      1,
+      4,
+      5
+    ],
+    "preface_footnote_and_acknowledgment_fit_on_page_4": true,
+    "new_clipping_or_overlap": false
+  }
+}
