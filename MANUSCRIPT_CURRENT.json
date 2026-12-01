@@ -19,9 +19,9 @@
     },
     {
       "path": "manuscript/latex/appendices/a-syntax-and-theories.tex",
-      "git_blob": "91bb58fffa205674da9d20c06cc4d8ecc5c595eb",
-      "sha256": "8e9a772f23bd9e80c9a5e5923583d23fa9f63ae1f09025288d7c6d806fbfcb64",
-      "size": 38525
+      "git_blob": "f8bc26c18fb86e3991e43ef6132df507d8083920",
+      "sha256": "ffeec870ab548b88526064b1d22283eecf2c4d34b55be9e49fb12999870151c0",
+      "size": 41641
     },
     {
       "path": "manuscript/latex/appendices/b-three-point-cosheaves.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "1c3b230be59feed04282ffd9aa8f3b79748312dc",
-      "sha256": "977c9f7b25d0c28f7746f25bde5bf6bc855952f95a8bdf6f9c79a81118479be1",
-      "size": 1182326
+      "git_blob": "b8d29a8e85e82b05435d95b84fa66b74d1161f41",
+      "sha256": "1541779d456812c2899f753c19644ce59b6a78360c8065059fdd261ee39c9710",
+      "size": 1187910
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -175,15 +175,15 @@
     },
     {
       "path": "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf",
-      "git_blob": "1c3b230be59feed04282ffd9aa8f3b79748312dc",
-      "sha256": "977c9f7b25d0c28f7746f25bde5bf6bc855952f95a8bdf6f9c79a81118479be1",
-      "size": 1182326
+      "git_blob": "b8d29a8e85e82b05435d95b84fa66b74d1161f41",
+      "sha256": "1541779d456812c2899f753c19644ce59b6a78360c8065059fdd261ee39c9710",
+      "size": 1187910
     },
     {
       "path": "manuscript/logical_consequence_v111_source.zip",
-      "git_blob": "5adb9b19f485a5419e0e40b7966d36e449804122",
-      "sha256": "5343b07d7a4d5c2b441a8202dd365f701f7488f585eadc1b177fa0e2076077fe",
-      "size": 161627
+      "git_blob": "d34803d7eb8d791bbc315a6bf972e79e32c37988",
+      "sha256": "1c1685b9da2fe30aba18c0ae1d36e41239cdd6367f53c8ae370acb035a499bc1",
+      "size": 162473
     }
   ]
 }
