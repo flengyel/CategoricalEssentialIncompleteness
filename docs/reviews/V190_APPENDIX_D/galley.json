@@ -1,0 +1,69 @@
+{
+  "baseline": "1139b015fd1febf35edd6c9cd265644f803ef572",
+  "version": 190,
+  "pages": 117,
+  "appendix_d_start": 108,
+  "appendix_e_start": 111,
+  "appendix_d_results": {
+    "thm:faithful": [
+      "D.1",
+      108
+    ],
+    "cor:pair": [
+      "D.2",
+      109
+    ],
+    "prop:standard-separability-counterexample": [
+      "D.3",
+      110
+    ]
+  },
+  "retained_labels": 174,
+  "labels_with_changed_printed_pages": {},
+  "cited_bibliography_entries": 47,
+  "internal_links": 852,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ],
+  "underfull_box_location": "bibliography.tex, lines 198\u2013201",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/README.md",
+    "latex/appendices/d-faithful-family.tex",
+    "latex/preamble.tex"
+  ],
+  "pdf": "e53b8bd06cd46ee1f1bc5c40df4f5fd3f4b23ea8c4618a8c30e24433d0e00690",
+  "archive": "31f2c98815d4bd05a8139ab8a1c18f5da6f62aa3c5730e6648b307193741afc1",
+  "appendix_d_source": "831934748d63dfbecee85f9fb691d27be80908f24f0c8402b7b06249f0ea3df7",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 117,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 117,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      1,
+      3,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "outside_page_text_boxes": []
+  },
+  "table_of_contents_page_changes": {
+    "subsection.D.3": {
+      "old_page": 110,
+      "new_page": 111
+    }
+  }
+}

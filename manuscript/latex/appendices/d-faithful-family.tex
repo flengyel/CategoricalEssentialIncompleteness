@@ -1,8 +1,8 @@
 \section{Faithful model interpretations and theory extension}\label{app:faithful-family}
 
-Fix a consistent theory $T\supseteq\PA$.
-Let $\mathcal M_T$ be the set of all structures for the language of
-arithmetic with underlying set $\N$ that satisfy $T$.
+All theories in this appendix are in the language of arithmetic.
+Fix a consistent extension $T$ of $\PA$, and let $\mathcal M_T$ be the
+set of models of $T$ with underlying set $\N$.
 Completeness and
 the downward L\"owenheim--Skolem theorem imply
 $\mathcal M_T\ne\varnothing$: every model of $T$ is infinite, and a
@@ -103,20 +103,20 @@ $\zeta=\mathsf{quot}_{\PA,T}(\zeta_0)$. Define
  a_0=(\zeta d)^*(1_\omega+0_\omega),\qquad a_1=(\zeta d)^*(0_\omega+1_\omega).
 \]
 Then $a_0,a_1$ are inseparable in $S_T$. For every consistent
-extension $T'\supseteq T$, their images under $\mathsf{quot}_{T,T'}$ form the
-inseparable pair defined by the same formulas in $S_{T'}$.
+extension $T'\supseteq T$, let $Q=\mathsf{quot}_{T,T'}$. The pair
+$Q(a_0),Q(a_1)$ is the inseparable diagonal pair for $Q(\tau)$ and
+$Q(\zeta)$ in $S_{T'}$.
 \end{corollary}
 \begin{proof}
 Corollary~\ref{cor:model-pair} gives the first assertion, since
 $\mathcal M_T\ne\varnothing$.
-Write $\mathsf{quot}=\mathsf{quot}_{T,T'}$. Given
-$f:X\times\omega\rightharpoonup\omega$ in $S_{T'}$, choose an index
+Given $f:X\times\omega\rightharpoonup\omega$ in $S_{T'}$, choose an index
 $e$ with $f=[e]_{T'}$. Then $\tilde f=[e]_T:X\times\omega\rightharpoonup\omega$
-satisfies $\mathsf{quot}(\tilde f)=f$. Choose a total $g:X\to\omega$ in $S_T$
-with $\tilde f=\tau(g\times1_\omega)$. Then $\mathsf{quot}(g)$ is
-total and $f=\mathsf{quot}(\tau)(\mathsf{quot}(g)\times1_\omega)$.
-Thus $\mathsf{quot}(\tau)$ is Turing in $S_{T'}$. Since
-$\mathsf{quot}$ preserves the operations defining $a_0,a_1$,
+satisfies $Q(\tilde f)=f$. Choose a total $g:X\to\omega$ in $S_T$
+with $\tilde f=\tau(g\times1_\omega)$. Then $Q(g)$ is
+total and $f=Q(\tau)(Q(g)\times1_\omega)$.
+Thus $Q(\tau)$ is a Turing morphism in $S_{T'}$. Since
+$Q$ preserves the operations defining $a_0,a_1$,
 Corollary~\ref{cor:model-pair} applied to $T'$ gives inseparability
 of their images.
 \end{proof}
@@ -142,10 +142,15 @@ definition of $h$ give
  \quad\Longleftrightarrow\quad (m,m)\notin\operatorname{dom}(t).
 \]
 
-The restriction lattices of $\mathcal D_T$ are Boolean, so every image
-of a disjoint source pair has a separator. Lemma~\ref{lem:switch}
-supplies lifts for sections associated with complementary restriction
-idempotents of $S_T$.
+Taking coordinate domains identifies the restriction idempotents on
+a family $A$ in $\mathcal D_T$ with the Boolean lattice
+$\prod_{M\in\mathcal M_T}\mathcal P(A_M)$.
+For disjoint restriction idempotents $a,b$ on $X$ in $S_T$, the pair
+$F_T(a),F_T(b)$ is therefore separated by $F_T(a)$ and its complement.
+For complementary $c,c'$ on $X$ in $S_T$, Lemma~\ref{lem:switch} gives
+a total $s:X\to X+X$ whose interpretation in every $M\in\mathcal M_T$
+is, under the coproduct identification, the unique section of
+$\nabla_{X_M}(F_M(c')+F_M(c))$.
 
 \begin{proposition}\label{prop:standard-separability-counterexample}
 Assume that $\PA$ is consistent. There are $\Sigma_1$ formulas
@@ -176,15 +181,16 @@ $[C_0]_{\PA},[C_1]_{\PA}$ to $[\alpha]_{T'},[\beta]_{T'}$,
 respectively. These are the images of the diagonal pair for
 $\tau_{\PA}$ and $\zeta$ of Section~\ref{subsec:arithmetic-internal-comparison},
 so Corollary~\ref{cor:pair} makes them inseparable in $S_{T'}$.
-By \eqref{eq:domain-order} the quotient preserves order. Conjunction
-and disjunction represent meets and joins in both categories, so it
-also preserves complementary pairs. A separator of $[C_0]_{\PA},[C_1]_{\PA}$
-would therefore separate $[\alpha]_{T'},[\beta]_{T'}$.
+The quotient preserves order by \eqref{eq:domain-order} and preserves
+complements because it preserves meets, joins, zero and identity.
+It would therefore send a separator of $[C_0]_{\PA},[C_1]_{\PA}$
+in $S_{\PA}$ to a separator of $[\alpha]_{T'},[\beta]_{T'}$ in $S_{T'}$,
+contradicting their inseparability.
 \end{proof}
 
 \subsection{Provability of numeral instances}
 
-Suppose in addition that $T$ is computably enumerable.
+In this subsection suppose that $T$ is computably enumerable.
 For a restriction idempotent
 $c=[C]_T$ on $\omega$, define the subset of the standard natural numbers
 \begin{equation}\label{eq:observation}
@@ -220,10 +226,12 @@ $\PA$ is consistent. With $G$ as in the proof of
 Proposition~\ref{prop:standard-separability-counterexample}, take the unary
 predicates $A(x)\equiv G$ and $B(x)\equiv(x=x)$.
 Their standard domains are $\varnothing$ and $\N$. In $\PA$ their
-disjointness is equivalent to $\neg G$, which consistency makes
-unprovable. Proposition~\ref{prop:standard-separability-counterexample}
-shows that even a proof of disjointness in $\PA$ does not suffice to
-reflect separability.
+disjointness is equivalent to $\neg G$, which is unprovable in $\PA$
+by G\"odel's second incompleteness theorem. In
+Proposition~\ref{prop:standard-separability-counterexample}, $\PA$ proves
+$C_0,C_1$ disjoint. The recursive set $\varnothing$ separates
+their two empty standard domains, yet their restriction idempotents are
+inseparable in $S_{\PA}$.
 
 \subsection{The theory of the standard model}
 
