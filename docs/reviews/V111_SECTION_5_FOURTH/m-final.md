@@ -1,0 +1,9 @@
+# Final reply and candidate judgment, mathematical referee M
+
+Accept the Section 5 candidate with SHA-256 2228431e0ca8671f1eff6644c2e808fd97489cacfd60ef616247f21cb7455dab. No mathematical correction or substantive expository repair remains necessary.
+
+I compared the candidate directly with the frozen source. For fixed slice endpoints p and q, the added equation qh=p bar(h) characterizes the ambient arrows underlying slice arrows: totality of f identifies bar(fm†) with mm†. Conversely bar(h)m=m, giving qhm=pm and the stipulated span. For the span with both legs m, the composites of [1,m] and [m,1] are [m,m] and the identity, since the pullback of a mono along itself is its domain. These arrows lie over the displayed base. This proves the splitness used at the end of the lemma.
+
+The pair ke and e k⁻¹ meets the split-object morphism equations. The first has restriction e, and the second is its left inverse. In particular ke is monic in the ambient category, so also among total arrows. A graph with this as second component is monic. Its partial inverse exists by the stated hypothesis on all total monomorphisms. If the chosen splittings of e and d have structure maps mₑ,rₑ and m_d,r_d, the correspondence in the final paragraph of 5.1 sends an arrow g between the splitting objects to h=m_d g rₑ and sends h=dhe to r_d h mₑ. These are inverse, and fullness places every such h in the original full subcategory. This proves full faithfulness independently of the graph argument proving essential surjectivity. The resulting functor respects restrictions by the splitting construction.
+
+The opening now states the consistency hypothesis of 5.3. Both §5.2 edits resolve the ambiguities found by W and preserve the types and quantifiers. I accept R's reconstruction, W's two copyedits and the candidate treatment of the numerical example. No further changes are needed.

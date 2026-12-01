@@ -6,8 +6,8 @@ be its restriction idempotent completion, and put $\mathcal D=\Tot(\mathscr C)$.
 To an internal theory $t:T\hookrightarrow S$ in $\mathcal D$ we associate
 the category of partial maps in the slice $\mathcal D/T$.
 An inclusion of theories induces a fully
-faithful functor between their associated categories. By
-Theorem~\ref{thm:associated-incompleteness}, essential incompleteness of
+faithful functor between their associated categories. For consistent $t$,
+Theorem~\ref{thm:associated-incompleteness} shows that essential incompleteness of
 the constant family $1_T\times t:T\times T\hookrightarrow T\times S$
 over $T$ implies essential incompleteness of $t$. The converse holds
 when the theorem object $T$ has a point. Here $1$ denotes the terminal
@@ -46,6 +46,17 @@ $p:X\to T$ to $q:Y\to T$ is a span $X\xleftarrow{m}A\xrightarrow{f}Y$
 with $m$ monic and $pm=qf$, up to isomorphism of its middle object
 commuting with both legs.
 Composition is by pullback. The total category of $\mathscr C[T]$ is $\mathcal D/T$.
+We identify a partial morphism over $T$ with its underlying partial
+morphism $h:X\rightharpoonup Y$ in $\mathscr C$. For the span above,
+$h=fm^\dagger$ satisfies $qh=qfm^\dagger=pmm^\dagger=p\bar h$.
+Conversely, if $qh=p\bar h$, choose a splitting $\bar h=mm^\dagger$.
+Then $hm$ is total and $qhm=pm$, so the span with legs $m,hm$ lies over $T$.
+
+Every restriction idempotent on $p$ is represented by a span
+$X\xleftarrow{m}A\xrightarrow{m}X$. It splits through $pm:A\to T$.
+The total morphism into $p$ has legs $1_A,m$, and its partial inverse has
+legs $m,1_A$. Their composites are the identity on $pm$ and the given
+restriction idempotent on $p$.
 
 \begin{lemma}[Turing structure in partial slices]
 \label{lem:partial-slice-turing}
@@ -60,7 +71,7 @@ Under the product identification
 $(T\times Q)\times_T(T\times Q)\cong T\times(Q\times Q)$, its
 Turing morphism is
 $1_T\times\tau:T\times(Q\times Q)\rightharpoonup T\times Q$ over $T$.
-Let $\mathscr R[T]$ be the full restriction subcategory on the objects
+Let $\mathscr R[T]$ be the full restriction subcategory of $\mathscr C[T]$ on the objects
 $T\times X\to T$ for $X\in\mathscr R$. Then $\mathscr R[T]$ is a
 recursion category and
 \[
@@ -73,9 +84,11 @@ $\mathscr C$. For $f:X\rightharpoonup Y$, split $\bar f=mr$.
 The total morphism $fm$ satisfies $!_Yfm=!_Xm$, so composition with
 $r$ gives $!_Yf=!_X\bar f$.
 
-Every split object $(X,e)$ has a total embedding into $(X,1_X)$
-and a partial retraction. An isomorphism $X\cong Q$ in $\mathscr R$
-makes $(X,e)$ a retract of $Q$. The Turing morphism extends as in
+Identify $Q$ with $(Q,1_Q)$ in $\mathscr C$. For a split object $(X,e)$,
+choose an isomorphism $k:X\to Q$ in $\mathscr R$. The morphism
+$ke:(X,e)\to Q$ is total since $\overline{ke}=e$, and
+$ek^{-1}:Q\rightharpoonup(X,e)$ is its left inverse since
+$(ek^{-1})(ke)=e=1_{(X,e)}$. The Turing morphism extends as in
 Cockett--Hofstra~\cite[Section 3.5]{CockettHofstra}.
 A morphism $(X,e)\times Q\rightharpoonup Q$ is represented in $\mathscr R$
 by $f:X\times Q\rightharpoonup Q$ with $f(e\times1_Q)=f$.
@@ -84,8 +97,9 @@ Then $f=\tau((ae)\times1_Q)$, and $ae:(X,e)\to Q$ is total since
 $\overline{ae}=e$.
 Thus $\mathscr C$ is Turing.
 
-For $p:X\to T$, a total embedding $m_X:X\to Q$ gives a monomorphism
-$m=\langle p,m_X\rangle:X\hookrightarrow T\times Q$. Its partial inverse
+For $p:X\to T$, choose a total morphism $m_X:X\to Q$ with a left
+inverse as above. Then $m_X$ is monic, so
+$m=\langle p,m_X\rangle:X\hookrightarrow T\times Q$ is monic. Its partial inverse
 $m^\dagger:T\times Q\rightharpoonup X$ is a retraction over $T$ since
 $m^\dagger m=1_X$ and $p m^\dagger=\pi_1mm^\dagger=\pi_1\overline{m^\dagger}$.
 The slice product of $p$ and $T\times Q\to T$ is
@@ -114,13 +128,14 @@ The middle object of the zero span is initial in $\mathcal D/T$.
 Pullback stability of the initial object makes the product of the
 zero span with any partial map a zero span. Fullness supplies the parameter
 $\langle p,a\rangle$ whenever $p$ is a projection $T\times X\to T$ with $X\in\mathscr R$.
-For each $p:X\to T$, the graph embedding $m=\langle p,m_X\rangle$ satisfies
-$m^\dagger m=1_X$ and $mm^\dagger=\overline{m^\dagger}$ over $T$.
-Thus $m$ and $m^\dagger$ split the restriction idempotent
-$\overline{m^\dagger}$ on $T\times Q\to T$ through $p$.
-Since $\mathscr R[T]$ is full and $\mathscr C[T]$ is split,
-the inclusion $\mathscr R[T]\hookrightarrow\mathscr C[T]$ induces
-the claimed restriction equivalence.
+Since $\mathscr C[T]$ is split, the full inclusion of $\mathscr R[T]$
+extends to $\Split(\mathscr R[T])$. This extension is fully faithful. Indeed, between splittings of restriction idempotents
+$e,d$ on constant families, morphisms correspond to morphisms $h$ between
+those families with $h=dhe$. Every $p:X\to T$ splits
+$mm^\dagger$ on $T\times Q\to T$ by the morphism
+$m=\langle p,m_X\rangle$ and its partial inverse constructed above.
+Thus the extension is essentially surjective and gives the stated
+restriction equivalence.
 \end{proof}
 
 If $\Tot(\mathscr R)$ had a terminal object, isotypicality would make
@@ -195,8 +210,8 @@ For the adjunctions between the categories of partial maps, it suffices
 that $\mathcal D$ have pullbacks and that $i:T\hookrightarrow U$ be monic.
 Postcomposition sends $p:X\to T$ to $ip:X\to U$ and retains each
 span. Given $q:Y\to T$, a span $X\xleftarrow{m}A\xrightarrow{f}Y$
-over $U$ satisfies $ipm=iqf$. Cancelling $i$ gives $pm=qf$, the
-unique morphism $A\to T$ making both legs lie over $T$.
+over $U$ satisfies $ipm=iqf$. Cancelling $i$ gives $pm=qf$. This common
+composite is the unique morphism $A\to T$ making both legs lie over $T$.
 Isomorphisms of spans preserve this morphism, so $\Sigma_i$ is fully
 faithful. Retaining the span preserves its restriction and gives
 $\Sigma_j\Sigma_i=\Sigma_{ji}$.
@@ -262,8 +277,8 @@ the functor $\Sigma_i$ can be written
 \[
  \Split(\mathscr R[T])\xrightarrow{\Sigma_i}\Split(\mathscr R[U]).
 \]
-For $p:X\to T$ and $q:Y\to T$, monicity of $i$ gives
-$ipx=iqy$ if and only if $px=qy$ for every $x:W\to X$, $y:W\to Y$.
+Let $p:X\to T$ and $q:Y\to T$. For every object $W$ and all morphisms
+$x:W\to X$, $y:W\to Y$, monicity of $i$ gives $ipx=iqy$ if and only if $px=qy$.
 Thus $X\times_T Y\to X\times_U Y$ is an isomorphism preserving the
 two projections, so $\Sigma_i$ preserves binary restriction products.
 Its value at the restriction terminal object $1_T:T\to T$ is $i:T\to U$,

@@ -1,0 +1,20 @@
+{
+  "baseline": "ca06f83b7c0154fa9f4ab08fa0f9db74acf4407a",
+  "pages": 116,
+  "section_5_tex_sha256": "2228431e0ca8671f1eff6644c2e808fd97489cacfd60ef616247f21cb7455dab",
+  "section_5_start": 26,
+  "section_6_start": 32,
+  "section_5_results": {
+    "5.1": 27,
+    "5.2": 28,
+    "5.3": 30
+  },
+  "retained_labels": 174,
+  "retained_numbered_destinations": 200,
+  "cited_bibliography_entries": 47,
+  "internal_links": 851,
+  "pdf": "9711747ea1659366ab25fae98dcaf57e7e7b414543893a9a8e6d09d5b831ab3f",
+  "archive": "affbd67bea8b5e06edb953c5bdb211369254e2989108b51cdd47d50156398281",
+  "clean_pdf_rebuilt_from_archive": true,
+  "archive_entries_verified": 27
+}

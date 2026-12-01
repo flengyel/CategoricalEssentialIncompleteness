@@ -1,0 +1,17 @@
+{
+  "base": "ca06f83b7c0154fa9f4ab08fa0f9db74acf4407a",
+  "snapshot_manifest_sha256": "87ac5a9ba8555bc51d6d6d67afd1181507bcf866eee11267d3b1105b3249db23",
+  "questions": [
+    "Why is the product zero span in the constant-family subcategory a zero morphism?",
+    "How does a complete extension of a constant theory give an extension of the original theory at a point?",
+    "Which functor is an equivalence for an infinite c.e. subset, and when does the inclusion give a different outcome?",
+    "What do the two comparison maps between theorem families imply after pullback?"
+  ],
+  "method": "One uniform draw with secrets.choice after all three initial filings.",
+  "selected": "Which functor is an equivalence for an infinite c.e. subset, and when does the inclusion give a different outcome?",
+  "initial_report_sha256": {
+    "m.md": "f2c276465f5ffd45f9d2bfb8137065693408e98659d1a1889703775423634dcf",
+    "r.md": "e280ff592494b442e6b62af12ba9d05bfefab5f95a83faa0a8529a59b0bdfae4",
+    "w.md": "fe8130eee685a4bd247d98c11de0a09fe5375b0284c8cf374c29582e0533a66b"
+  }
+}
