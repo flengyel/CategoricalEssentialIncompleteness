@@ -46,8 +46,8 @@
     "source_archive_matches": true,
     "pdf_copy_matches": true,
     "sha256": {
-      "FORMALIZATION_STATUS_V111.md": "cb4894d6aa5291649804a6d486ef3c958b83ce7f8fae259a87e21cbbf9363279",
-      "MANUSCRIPT_CURRENT.json": "2f34c13647e9bbd5bd34a0a06188170a45dd1b34ca7e032c7d20deb068511e10",
+      "FORMALIZATION_STATUS_V111.md": "e85f845c09f996a911d1de4c636bf4e1ed152c9be0960d4e28f32b2ab9345839",
+      "MANUSCRIPT_CURRENT.json": "32f393b5a8e7b8d47a54a330ec3c13075184407d3a2c89faac50878efd52cd57",
       "manuscript/latex/abstract.tex": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
       "manuscript/latex/appendices/a-syntax-and-theories.tex": "ce8515a5532b3b119571738313bfe97f400d55ca0d1a19ee486fd4d29ff00592",
       "manuscript/latex/appendices/b-three-point-cosheaves.tex": "0f1d0f1855416e6573aa9a8e2adb6d458b2a1ee7cee01d0bcb0c4770c74f83ca",
@@ -55,15 +55,15 @@
       "manuscript/latex/appendices/d-faithful-family.tex": "d6c6496c604b47ec13c57bb58c86dca7bf6f4499a1c417b5234500bf0a7612ec",
       "manuscript/latex/appendices/e-reading-lean-proofs.tex": "162a7e4f48d23aa9ca9acec2992aea658051aab7b66a470ce0b7f5954e27edb5",
       "manuscript/latex/bibliography.tex": "e2b73a34fb2c148437f30a2433d8574e607561684aeb2ca4aa08456bf10ffe07",
-      "manuscript/latex/main.pdf": "9711747ea1659366ab25fae98dcaf57e7e7b414543893a9a8e6d09d5b831ab3f",
+      "manuscript/latex/main.pdf": "8d6d6281b541ae61caf154666ecc2d5a753850d6354c6bc14e67101356b4fa56",
       "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
       "manuscript/latex/preamble.tex": "d015b34e47dd0f664b075e4cd8605afc1a1d48189818b87bc3f847f60fdbfbdc",
       "manuscript/latex/preface.tex": "3e6c5a4a08d149c200a145a2ae8ed4f9c2a74deb6ccec5739493e9ae8f8d2129",
       "manuscript/latex/sections/01-introduction.tex": "a85b18f54f5b46e47da9c6c0f65c65055609bda6cc0bdfa68e4f366a3354f695",
       "manuscript/latex/sections/02-categorical-preliminaries.tex": "301a3e03bd886899700909f1a67b7c6f6ea0c870b757950cd09d6cb2e100b725",
       "manuscript/latex/sections/03-sections-and-inseparability.tex": "e491e074b9707c82ad2b6598aba8ae2280d77060dd9bcce617a64757ad6e593d",
-      "manuscript/latex/sections/03a-internal-theories.tex": "0e58f79e27cb2d1d85b1027248aafcb796baf0d6f141266d2894d127ba9faa93",
-      "manuscript/latex/sections/03b-internal-adjunctions.tex": "64e13ed6345968712a461f3f516cbf3044bd3851ca54e5902f5bd429d947cbbc",
+      "manuscript/latex/sections/03a-internal-theories.tex": "d8a9cd47ac4d87f99c4c64391d5f8b104c5ce11281b306902d2250be5fe1e4a7",
+      "manuscript/latex/sections/03b-internal-adjunctions.tex": "b51cb80c67c18a002e72c06744aa2732a2d65184d0a639b82039aac7325ef5ae",
       "manuscript/latex/sections/04-miller-sequences.tex": "670d18665e1eac9b2925f7e6f26ed49df5371e8e0b183034289298ecae504a2b",
       "manuscript/latex/sections/04-theory-extensions.tex": "2228431e0ca8671f1eff6644c2e808fd97489cacfd60ef616247f21cb7455dab",
       "manuscript/latex/sections/05-syntactic-recursion-category.tex": "8011f084ab0f19669b24bd82fa0e3269855c5cd2051a373997cefc410b8350e9",
@@ -75,8 +75,8 @@
       "manuscript/latex/sections/08c-numerical-realization.tex": "fc7b1b1d0cdc1786035f9d7179d54c6cf6baf6eee053394f8604b53a23627b70",
       "manuscript/latex/sections/08d-numerical-incompleteness.tex": "ae36d3ac8ea9fe430b4a7ff86e5031cff2aa6e92553cf41fb681e755a2bb1465",
       "manuscript/latex/sections/09-three-point-space.tex": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe",
-      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "9711747ea1659366ab25fae98dcaf57e7e7b414543893a9a8e6d09d5b831ab3f",
-      "manuscript/logical_consequence_v111_source.zip": "affbd67bea8b5e06edb953c5bdb211369254e2989108b51cdd47d50156398281"
+      "manuscript/logical_consequence_and_essential_incompleteness_v111.pdf": "8d6d6281b541ae61caf154666ecc2d5a753850d6354c6bc14e67101356b4fa56",
+      "manuscript/logical_consequence_v111_source.zip": "8d99295b1639a0c97569a5c1059689070b0c34837958bf44592b78b2c7a7fc2d"
     }
   }
 }

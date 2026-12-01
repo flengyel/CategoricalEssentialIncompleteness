@@ -1,0 +1,23 @@
+{
+  "source_commit": "5e577122ec9b3c25ceaff26adfad32c39c52c6e7",
+  "snapshot_manifest_sha256": "d7a74d8b391399fc9de1a512f8ef979a154392e3709494a9401f223ac9bc3eff",
+  "method": "One uniform draw with secrets.randbelow after the three independent filings.",
+  "question_pool": [
+    "1. Does extension through chosen splittings preserve all the operations used in Proposition 4.1, and what factorization gives the least idempotent?",
+    "2. In Theorem 4.2, which inverse images commute with interpretation and which nonzero identity makes the target contradiction possible?",
+    "3. What hypotheses on inverse images and consistency make the separation argument of Corollary 4.3 hold?",
+    "4. Which image and adjunction prove the generation reflection for arbitrary axiom morphisms?",
+    "5. Does inverse translation preserve closed theories using the sequent comparison at every rule arity, and what supports functorial composition?",
+    "6. Which assumptions establish the comparison of deduction in Proposition 4.6, including nonmonic translated axiom morphisms?",
+    "7. What defines the category of consistent presentations and the unit and counit of the free first-order adjunction?",
+    "8. How do the evaluation, quantifiers, and equality supply a complete consistent extension from a complementary separator in Corollary 4.8?",
+    "9. Why does finite support imply consistency, including unequal finite supports and the empty variable or atom cases when permitted?",
+    "10. Which conclusions about arithmetic, Miller uniformity and the cosheaf are statements here and which require later hypotheses?"
+  ],
+  "initial_reports_sha256": {
+    "M": "c4fdb674c3c92838cf4e20c6af11a14cd03d991d5bab46a1c446f9e70b47bc7f",
+    "R": "e67a34e975348e5effd31181fe33734c1513d100853eb0093ff28b5660dc2ccc",
+    "W": "3c3cfd0f4d924f651f29b8717fa33dfd0cad7f25734a63196019346d0c41e653"
+  },
+  "selected": "8. How do the evaluation, quantifiers, and equality supply a complete consistent extension from a complementary separator in Corollary 4.8?"
+}

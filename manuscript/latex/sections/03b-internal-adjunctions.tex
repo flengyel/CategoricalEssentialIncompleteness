@@ -24,13 +24,14 @@ Write $\operatorname{Th}_{\mathcal D}(S)$ for the sentence theories,
 ordered by inclusion. Equivalently, these are the subobjects $T$ with
 $\operatorname{Gen}(T)=T$.
 
-\begin{theorem}[Generation reflection]\label{thm:first-order-reflection}
+\begin{theorem}[Reflection into sentence theories]\label{thm:first-order-reflection}
 Fix a first-order syntax as in Definition~\ref{def:categorical-syntax}
 in a regular category $\mathcal D$ with disjoint, pullback-stable
 finite coproducts. Suppose there is an initial derivation algebra
 for every axiom subobject of the sentence object $S$. Then
 $\operatorname{Gen}$ on $\operatorname{Sub}_{\mathcal D}(S)$ is
-extensive, monotone, and idempotent. It is left adjoint to the inclusion
+extensive, monotone, and idempotent. With codomain
+$\operatorname{Th}_{\mathcal D}(S)$, it is left adjoint to the inclusion
 $\iota:\operatorname{Th}_{\mathcal D}(S)\hookrightarrow
 \operatorname{Sub}_{\mathcal D}(S)$. Thus, for every axiom
 subobject $A$ and sentence theory $T$,
@@ -121,8 +122,10 @@ $\rho_n:R_n^P\to R_n^Q$ with
  p_n^Q\rho_n=\sigma_{\Phi}^{n}p_n^P,\qquad
  q_n^Q\rho_n=\sigma_{\Phi}q_n^P.
 \]
-For $n=0$, $\rho_0$ sends instances of the seven logical axiom
-schemes to logical axiom instances. For generalization and modus ponens
+The object $R_0^P$ consists of instances of the seven logical axiom schemes.
+For nonlogical axioms $i_A:A\hookrightarrow S_P$, the nullary rule object
+of $H_A$ is $R_0^P+A$, with conclusion morphism $[q_0^P,j_P i_A]$.
+For generalization and modus ponens
 one may take $\rho_1=1_V\times\sigma_\Phi$ and
 $\rho_2=\sigma_\Phi\times\sigma_\Phi$, respectively.
 The translation consists of $\sigma_{\Tm},\sigma_\Phi,\sigma_S$.
@@ -282,7 +285,7 @@ For a closed $B$, adjunction gives $LRB\leq B$, and hence
 \]
 Thus $\operatorname{Gen}_1(RB)\leq RB$. Axiom introduction gives
 the reverse inequality, so $RB$ is closed. The restricted adjunction
-follows from the generation reflection.
+follows from Theorem~\ref{thm:first-order-reflection}.
 \end{proof}
 
 Suppose $G$ has a right adjoint $G^{\mathrm R}:\mathcal D_2\to\mathcal D_1$
@@ -341,8 +344,11 @@ $p_A$ with components $h\,Gk_A$ and $\sigma Gc_{A,S_1}$.
 \subsection{Free first-order theories and inseparability}
 \label{sec:free-first-order-theories}
 
-Assume additionally that every monomorphism of $\mathcal D$ has a
-partial inverse in $\mathscr C$. Weak choice in $\mathscr C$
+Let $\mathscr C$ be a split restriction category and
+$\mathcal D=\Tot(\mathscr C)$ its total category. As in
+Section~\ref{sec:internal-adjunctions}, suppose that $\mathcal D$ is regular
+with disjoint, pullback-stable finite coproducts. Assume that every
+monomorphism of $\mathcal D$ has a partial inverse in $\mathscr C$. Weak choice in $\mathscr C$
 (Section~\ref{subsec:products-coproducts-local-connectedness}) implies this
 condition. Indeed, let $m:A\hookrightarrow X$ be monic in $\mathcal D$
 and suppose $mu=mv$ for $u,v:W\rightharpoonup A$. Since $m$ is total,
@@ -513,7 +519,7 @@ $\nu_P^*T\leq\sigma_S^*\nu_Q^*U$. Thus $\sigma_S$ is a morphism of pairs.
 
 For each assignment $f:X\to S_P$, the inverse image $\widehat f_S^*T$
 is a sentence theory by Theorem~\ref{thm:translation-galois}.
-By the generation reflection (Theorem~\ref{thm:first-order-reflection}),
+By Theorem~\ref{thm:first-order-reflection},
 it contains $T_{a,b}$ exactly when it contains $A_{a,b}$.
 Since $\widehat f_S\theta_X=f$ and $\widehat f_S$ preserves negation,
 the latter holds exactly when $a\leq f^*T$ and $b\leq f^*(\nu_P^*T)$.
@@ -619,7 +625,10 @@ $\mathbf{t}$. Reflexivity has that value by the interpretation of
 equality, and quantifier distribution has it because quantification leaves
 each truth value unchanged. The propositional schemes have value
 $\mathbf{t}$, and modus ponens and generalization preserve truth.
-Thus $U=(v j_X)^*\mathbf{t}\hookrightarrow S_X$ is closed. Negation
+Hence the subobject $K=v^*\mathbf t\hookrightarrow\Phi_X$ is closed under the
+logical rules. Put $U=j_X^*K=(vj_X)^*\mathbf t$. Since $j_{X,!}U\le K$,
+leastness gives $C_{P_X}(U)\le K$. Pullback along $j_X$ gives
+$\operatorname{Gen}_{P_X}(U)\le U$, and axiom introduction gives equality. Negation
 interchanges true and false, so $\nu_X^*U=(v j_X)^*\mathbf{f}$.
 The two fibers are complementary, proving consistency and completeness.
 Since $v j_X\theta_X=d$, the signed axioms lie in $U$, whence
@@ -650,11 +659,14 @@ makes both conclusions true.
 Let $m:M\hookrightarrow S_X$ represent $T_{a,b}\wedge\nu_X^*T_{a,b}$.
 Both $m$ and $\nu_Xm$ factor through $T_{a,b}$. Pulling the regular
 epimorphism from sentence derivations onto $T_{a,b}$ back along these
-factorizations gives two covers of $M$. On their fiber product a
-sentence and its negation are true under the same assignment. Its
-two constant morphisms to $\Two$ with values $\mathbf t$ and $\mathbf f$
-therefore agree. Since the coproduct injections $\mathbf t,\mathbf f:1\to\Two$
-are disjoint and the initial object is strict, the fiber product is initial.
-It covers $M$, so $M$ is zero.
+factorizations gives two regular epimorphisms onto $M$. Let $p:W\to M$
+be the induced morphism from their fiber product. It is a regular epimorphism
+by pullback stability and composition. Over $W$ the two derivations
+have sentence conclusions $mp$ and $\nu_Xmp$. The same list $K$ makes
+both true, so preservation of negation gives $\mathbf t!_W=\mathbf f!_W$.
+Thus $W$ maps to the pullback of the disjoint injections
+$\mathbf t,\mathbf f:1\to\Two$. This pullback is initial, so strictness
+gives $W\cong0$. The regular epimorphism $p$ is therefore also monic,
+and $M\cong0$.
 Corollary~\ref{cor:signed-first-order-incompleteness} gives the equivalence.
 \end{proof}

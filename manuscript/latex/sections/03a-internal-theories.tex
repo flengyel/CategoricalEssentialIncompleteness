@@ -133,7 +133,7 @@ such that $v h=\widehat F(m_A)$. Put
  d_W=[\widehat F S\xleftarrow{v}W\xrightarrow{v}\widehat F S]:
  \widehat F S\rightharpoonup\widehat F S.
 \]
-If $d_W(\widehat F\nu)^*d_W=0$, then
+For sentence negation $\nu:S\to S$, if $d_W(\widehat F\nu)^*d_W=0$, then
 $\widehat F(t_A)(\widehat F\nu)^*\widehat F(t_A)=0$.
 \end{proposition}
 \begin{proof}
@@ -143,9 +143,10 @@ every monomorphism of $\mathcal E$ has a partial inverse.
 Lemma~\ref{lem:range-regular-image} therefore identifies the range
 of $\widehat F(c_{A,S})$ with the partial identity on its regular
 image in $\mathcal E$. The splitting equations for $\widehat F(t_A)$
-show that $\widehat F(m_A)$ represents this image.
-Factorization through $v$ implies
-$\widehat F(t_A)\le d_W$. Monotonicity of inverse image and meet
+show that $\widehat F(m_A)$ represents this image. Since
+$\widehat F(c_{A,S})$ factors through $v$, its image factors as
+$\widehat F(m_A)=vh$. The factor $h$ is unique because $v$ is monic.
+This factorization gives $\widehat F(t_A)\le d_W$. Monotonicity of inverse image and meet
 then gives
 \[
  \widehat F(t_A)(\widehat F\nu)^*\widehat F(t_A)
@@ -160,7 +161,7 @@ $v k=\widehat F(c_{A,S})$. If validity and its inverse image under
 negation are disjoint, the proposition then gives consistency of the
 interpreted sentence theory.
 
-\subsection{Incompleteness from semantic consistency}
+\subsection{Semantic consistency and a lifted conditional}
 
 \begin{theorem}\label{thm:logical-comparison}
 Let $\mathscr R,\mathcal A$ and $F$ satisfy the hypotheses on the
@@ -216,8 +217,12 @@ applied to $k$ and the two idempotents with zero inverse image, gives
 \]
 Since $k$ is total and $1_{FU}=F(1_U)\ne0$, its range is nonzero.
 Thus $t\vee(\widehat F\nu)^*t\ne1_{\widehat F S}$.
-If $t_A\vee\nu^*t_A=1_S$, applying $\widehat F$ and using
-preservation of joins and inverse images would give
+Since $\widehat F$ preserves restrictions,
+\[
+ \widehat F(\nu^*t_A)=\widehat F(\overline{t_A\nu})
+ =\overline{t\,\widehat F(\nu)}=(\widehat F\nu)^*t .
+\]
+If $t_A\vee\nu^*t_A=1_S$, preservation of binary joins would therefore give
 $t\vee(\widehat F\nu)^*t=1_{\widehat F S}$, a contradiction.
 \end{proof}
 
