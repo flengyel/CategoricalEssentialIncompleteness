@@ -1,0 +1,1158 @@
+{
+  "baseline": "c04b4599da3fbbb3b9277678b2747fa69f7a25c7",
+  "version": 194,
+  "pages": 119,
+  "section_1_start": 5,
+  "section_2_start": 11,
+  "references_start": 116,
+  "numbered_results_and_definitions_checked": 82,
+  "auxiliary_page_exceptions": {},
+  "uses_of_pageref_in_manuscript": 0,
+  "retained_bibliography_keys": 51,
+  "new_bibliography_entries": {
+    "Ehrenfeucht": {
+      "number": 17,
+      "page": 117,
+      "citations": 1,
+      "external_urls_in_entry": []
+    },
+    "Ershov": {
+      "number": 18,
+      "page": 117,
+      "citations": 1,
+      "external_urls_in_entry": [
+        "https://doi.org/10.1002/malq.19750210164"
+      ]
+    }
+  },
+  "renumbered_bibliography_entries": {
+    "FPT": [
+      17,
+      19
+    ],
+    "GabbayPitts": [
+      18,
+      20
+    ],
+    "Goedel1931": [
+      19,
+      21
+    ],
+    "GoguenBurstall": [
+      20,
+      22
+    ],
+    "GTWW": [
+      21,
+      23
+    ],
+    "HP": [
+      22,
+      24
+    ],
+    "Heller": [
+      23,
+      25
+    ],
+    "HH": [
+      24,
+      26
+    ],
+    "Janiczak": [
+      25,
+      27
+    ],
+    "Jerabek": [
+      26,
+      28
+    ],
+    "Katsumata": [
+      27,
+      29
+    ],
+    "Keisler": [
+      28,
+      30
+    ],
+    "KirstPeters": [
+      29,
+      31
+    ],
+    "Lengyel2004": [
+      30,
+      32
+    ],
+    "Lengyel2006": [
+      31,
+      33
+    ],
+    "Corrections": [
+      32,
+      34
+    ],
+    "Composition": [
+      33,
+      35
+    ],
+    "MaiettiLists": [
+      34,
+      36
+    ],
+    "MartinPourEl": [
+      35,
+      37
+    ],
+    "Miller2004": [
+      36,
+      38
+    ],
+    "Montagna": [
+      37,
+      39
+    ],
+    "MPV": [
+      38,
+      40
+    ],
+    "PourEl": [
+      39,
+      41
+    ],
+    "PourEl1970": [
+      40,
+      42
+    ],
+    "Ramesh2023": [
+      41,
+      43
+    ],
+    "RobinsonRosolini": [
+      42,
+      44
+    ],
+    "RosoliniThesis": [
+      43,
+      45
+    ],
+    "Rosolini": [
+      44,
+      46
+    ],
+    "Shoenfield": [
+      45,
+      47
+    ],
+    "Smullyan": [
+      46,
+      48
+    ],
+    "vanDijkGO": [
+      47,
+      49
+    ],
+    "VisserEHU": [
+      48,
+      50
+    ],
+    "Voutsadakis": [
+      49,
+      51
+    ],
+    "Wissmann": [
+      50,
+      52
+    ],
+    "WittocxMarienDenecker": [
+      51,
+      53
+    ]
+  },
+  "bibliography_label_and_destination_checks": 137,
+  "table_of_contents_page_changes": {
+    "subsection.5.1": {
+      "old_page": 27,
+      "new_page": 28
+    },
+    "subsection.7.1": {
+      "old_page": 47,
+      "new_page": 48
+    },
+    "section.8": {
+      "old_page": 53,
+      "new_page": 54
+    },
+    "subsection.8.1": {
+      "old_page": 53,
+      "new_page": 54
+    },
+    "subsection.8.2": {
+      "old_page": 56,
+      "new_page": 57
+    },
+    "subsection.8.3": {
+      "old_page": 58,
+      "new_page": 59
+    },
+    "subsection.8.4": {
+      "old_page": 59,
+      "new_page": 60
+    },
+    "section*.7": {
+      "old_page": 63,
+      "new_page": 64
+    },
+    "section*.8": {
+      "old_page": 64,
+      "new_page": 65
+    },
+    "subsection.8.5": {
+      "old_page": 65,
+      "new_page": 66
+    },
+    "subsection.8.6": {
+      "old_page": 66,
+      "new_page": 67
+    },
+    "subsection.8.7": {
+      "old_page": 67,
+      "new_page": 68
+    },
+    "section.9": {
+      "old_page": 68,
+      "new_page": 69
+    },
+    "subsection.9.1": {
+      "old_page": 69,
+      "new_page": 70
+    },
+    "subsection.9.2": {
+      "old_page": 71,
+      "new_page": 72
+    },
+    "subsection.9.3": {
+      "old_page": 72,
+      "new_page": 73
+    },
+    "subsection.9.4": {
+      "old_page": 76,
+      "new_page": 77
+    },
+    "section.10": {
+      "old_page": 76,
+      "new_page": 77
+    },
+    "subsection.10.1": {
+      "old_page": 78,
+      "new_page": 79
+    },
+    "subsection.10.2": {
+      "old_page": 79,
+      "new_page": 80
+    },
+    "subsection.10.3": {
+      "old_page": 80,
+      "new_page": 81
+    },
+    "subsection.10.4": {
+      "old_page": 83,
+      "new_page": 84
+    },
+    "subsection.10.5": {
+      "old_page": 86,
+      "new_page": 87
+    },
+    "appendix.A": {
+      "old_page": 86,
+      "new_page": 87
+    },
+    "subsection.A.1": {
+      "old_page": 86,
+      "new_page": 87
+    },
+    "section*.9": {
+      "old_page": 88,
+      "new_page": 89
+    },
+    "section*.10": {
+      "old_page": 89,
+      "new_page": 90
+    },
+    "section*.11": {
+      "old_page": 90,
+      "new_page": 91
+    },
+    "subsection.A.2": {
+      "old_page": 90,
+      "new_page": 91
+    },
+    "subsection.A.3": {
+      "old_page": 92,
+      "new_page": 93
+    },
+    "subsection.A.4": {
+      "old_page": 94,
+      "new_page": 95
+    },
+    "subsection.A.5": {
+      "old_page": 95,
+      "new_page": 96
+    },
+    "subsection.A.6": {
+      "old_page": 97,
+      "new_page": 98
+    },
+    "subsection.A.7": {
+      "old_page": 97,
+      "new_page": 98
+    },
+    "appendix.B": {
+      "old_page": 98,
+      "new_page": 99
+    },
+    "subsection.B.1": {
+      "old_page": 98,
+      "new_page": 99
+    },
+    "subsection.B.2": {
+      "old_page": 100,
+      "new_page": 101
+    },
+    "subsection.B.3": {
+      "old_page": 102,
+      "new_page": 103
+    },
+    "subsection.B.4": {
+      "old_page": 103,
+      "new_page": 104
+    },
+    "subsection.B.5": {
+      "old_page": 104,
+      "new_page": 105
+    },
+    "appendix.C": {
+      "old_page": 105,
+      "new_page": 106
+    },
+    "appendix.D": {
+      "old_page": 108,
+      "new_page": 109
+    },
+    "subsection.D.1": {
+      "old_page": 109,
+      "new_page": 110
+    },
+    "subsection.D.2": {
+      "old_page": 110,
+      "new_page": 111
+    },
+    "subsection.D.3": {
+      "old_page": 111,
+      "new_page": 112
+    },
+    "appendix.E": {
+      "old_page": 111,
+      "new_page": 112
+    },
+    "subsection.E.1": {
+      "old_page": 111,
+      "new_page": 112
+    },
+    "subsection.E.2": {
+      "old_page": 112,
+      "new_page": 113
+    },
+    "subsection.E.3": {
+      "old_page": 112,
+      "new_page": 113
+    },
+    "subsection.E.4": {
+      "old_page": 113,
+      "new_page": 114
+    },
+    "subsection.E.5": {
+      "old_page": 114,
+      "new_page": 115
+    },
+    "subsection.E.6": {
+      "old_page": 114,
+      "new_page": 115
+    },
+    "subsection.E.7": {
+      "old_page": 114,
+      "new_page": 115
+    },
+    "section*.12": {
+      "old_page": 115,
+      "new_page": 116
+    }
+  },
+  "retained_labels": 174,
+  "added_labels": [],
+  "labels_with_changed_printed_pages": {
+    "prop:interpreted-theory": [
+      17,
+      18
+    ],
+    "thm:associated-incompleteness": [
+      31,
+      32
+    ],
+    "eq:syntactic-support": [
+      36,
+      37
+    ],
+    "eq:syntactic-totality": [
+      36,
+      37
+    ],
+    "eq:syntactic-derivation-fold": [
+      45,
+      46
+    ],
+    "lem:switch": [
+      47,
+      48
+    ],
+    "prop:model-total-regular": [
+      48,
+      49
+    ],
+    "lem:semantic-substitution": [
+      49,
+      50
+    ],
+    "eq:semantic-substitution": [
+      49,
+      50
+    ],
+    "prop:standard-code-soundness": [
+      50,
+      51
+    ],
+    "lem:ultrapower-comparison": [
+      51,
+      52
+    ],
+    "eq:ultrapower-predicate-comparison": [
+      51,
+      52
+    ],
+    "thm:ultrapower-soundness": [
+      52,
+      53
+    ],
+    "eq:ultrapower-soundness-factorization": [
+      52,
+      53
+    ],
+    "sec:arithmetic": [
+      53,
+      54
+    ],
+    "subsec:arithmetic-internal-comparison": [
+      53,
+      54
+    ],
+    "lem:arithmetic-diagonal-representation": [
+      54,
+      55
+    ],
+    "lem:arithmetic-proof-search": [
+      54,
+      55
+    ],
+    "thm:arithmetic-internal-comparison": [
+      55,
+      56
+    ],
+    "subsec:indexed-arithmetic-theories": [
+      56,
+      57
+    ],
+    "prop:arithmetic-theory-fibers": [
+      57,
+      58
+    ],
+    "subsec:uniform-independent-sentences": [
+      58,
+      59
+    ],
+    "thm:uniform-independent-sentences": [
+      58,
+      59
+    ],
+    "subsec:numerical-realization": [
+      59,
+      60
+    ],
+    "prop:numerical-structure": [
+      60,
+      61
+    ],
+    "par:numerical-parameterized-lists": [
+      63,
+      64
+    ],
+    "prop:arithmetic-theory-realization": [
+      63,
+      64
+    ],
+    "sec:numerical-incompleteness": [
+      65,
+      66
+    ],
+    "subsec:numerical-incompleteness": [
+      65,
+      66
+    ],
+    "eq:arithmetic-domain-inclusions": [
+      66,
+      67
+    ],
+    "subsec:arithmetic-associated-categories": [
+      67,
+      68
+    ],
+    "lem:arithmetic-signed-theory": [
+      67,
+      68
+    ],
+    "cor:arithmetic-associated-categories": [
+      67,
+      68
+    ],
+    "sec:miller": [
+      68,
+      69
+    ],
+    "sec:miller-category": [
+      69,
+      70
+    ],
+    "lem:miller-unanimity": [
+      69,
+      70
+    ],
+    "prop:miller-category": [
+      70,
+      71
+    ],
+    "eq:miller-diagonal-pair": [
+      70,
+      71
+    ],
+    "sec:miller-cuts": [
+      71,
+      72
+    ],
+    "lem:miller-cut-reduction": [
+      71,
+      72
+    ],
+    "cor:miller-cuts-inseparable": [
+      72,
+      73
+    ],
+    "subsec:miller-field-theory": [
+      72,
+      73
+    ],
+    "prop:miller-theory-realization": [
+      72,
+      73
+    ],
+    "lem:miller-parameterized-deduction": [
+      74,
+      75
+    ],
+    "eq:miller-theory": [
+      75,
+      76
+    ],
+    "thm:miller-incompleteness": [
+      75,
+      76
+    ],
+    "cor:miller-associated-categories": [
+      76,
+      77
+    ],
+    "sec:cosheaves": [
+      76,
+      77
+    ],
+    "eq:universal-fork": [
+      77,
+      78
+    ],
+    "subsec:fork-complementary-domains": [
+      78,
+      79
+    ],
+    "eq:endpoint-functor": [
+      79,
+      80
+    ],
+    "prop:endpoint": [
+      79,
+      80
+    ],
+    "eq:probe-domain": [
+      79,
+      80
+    ],
+    "subsec:fork-propositional-theories": [
+      80,
+      81
+    ],
+    "prop:fork-syntax-initial": [
+      80,
+      81
+    ],
+    "prop:fork-proof-initial": [
+      82,
+      83
+    ],
+    "thm:fork-proof-presentation": [
+      82,
+      83
+    ],
+    "eq:atomic-inequalities": [
+      82,
+      83
+    ],
+    "thm:cosheaf-observation": [
+      82,
+      83
+    ],
+    "cor:cosheaf-essential-incompleteness": [
+      83,
+      84
+    ],
+    "subsec:fork-first-order": [
+      83,
+      84
+    ],
+    "prop:fork-first-order-realization": [
+      83,
+      84
+    ],
+    "prop:fork-first-order-conservative": [
+      84,
+      85
+    ],
+    "cor:fork-associated-theories": [
+      86,
+      87
+    ],
+    "app:syntax-theories": [
+      86,
+      87
+    ],
+    "app:fork-proofs": [
+      86,
+      87
+    ],
+    "app:categorical-hypotheses": [
+      86,
+      87
+    ],
+    "par:initial-lists": [
+      88,
+      89
+    ],
+    "par:lists-from-syntax": [
+      89,
+      90
+    ],
+    "par:initial-chain": [
+      90,
+      91
+    ],
+    "app:first-order-syntax": [
+      90,
+      91
+    ],
+    "eq:term-functor": [
+      90,
+      91
+    ],
+    "eq:formula-functor": [
+      90,
+      91
+    ],
+    "def:categorical-syntax": [
+      91,
+      92
+    ],
+    "def:sentence-object": [
+      92,
+      93
+    ],
+    "app:substitution": [
+      92,
+      93
+    ],
+    "eq:quantifier-fold": [
+      92,
+      93
+    ],
+    "prop:categorical-substitution": [
+      93,
+      94
+    ],
+    "eq:admissibility-subobjects": [
+      93,
+      94
+    ],
+    "app:closed-subobjects": [
+      94,
+      95
+    ],
+    "def:deductively-closed": [
+      94,
+      95
+    ],
+    "thm:least-theorem-subobject": [
+      94,
+      95
+    ],
+    "app:first-order-derivations": [
+      95,
+      96
+    ],
+    "eq:hilbert-one": [
+      95,
+      96
+    ],
+    "eq:hilbert-two": [
+      95,
+      96
+    ],
+    "eq:hilbert-three": [
+      95,
+      96
+    ],
+    "eq:hilbert-instantiation": [
+      95,
+      96
+    ],
+    "eq:hilbert-distribution": [
+      95,
+      96
+    ],
+    "eq:hilbert-reflexivity": [
+      95,
+      96
+    ],
+    "eq:hilbert-equality": [
+      95,
+      96
+    ],
+    "thm:first-order-theory": [
+      96,
+      97
+    ],
+    "lem:range-regular-image": [
+      96,
+      97
+    ],
+    "app:propositional-theories": [
+      97,
+      98
+    ],
+    "app:finite-support-consistency": [
+      97,
+      98
+    ],
+    "app:fork-structure": [
+      98,
+      99
+    ],
+    "prop:fork-cosheaves": [
+      99,
+      100
+    ],
+    "prop:fork-total": [
+      99,
+      100
+    ],
+    "prop:fork-structure": [
+      100,
+      101
+    ],
+    "prop:fork-local": [
+      101,
+      102
+    ],
+    "lem:fork-dominance": [
+      102,
+      103
+    ],
+    "lem:fork-frames": [
+      102,
+      103
+    ],
+    "app:fork-turing": [
+      103,
+      104
+    ],
+    "thm:fork-turing": [
+      103,
+      104
+    ],
+    "eq:fork-turing-endpoint": [
+      103,
+      104
+    ],
+    "eq:fork-turing-check": [
+      103,
+      104
+    ],
+    "eq:fork-specialization": [
+      104,
+      105
+    ],
+    "prop:fork-recursion": [
+      104,
+      105
+    ],
+    "cor:fork-karoubi": [
+      105,
+      106
+    ],
+    "prop:fork-distinction": [
+      105,
+      106
+    ],
+    "app:lifting-counterexample": [
+      105,
+      106
+    ],
+    "prop:missing-lift": [
+      106,
+      107
+    ],
+    "app:faithful-family": [
+      108,
+      109
+    ],
+    "thm:faithful": [
+      108,
+      109
+    ],
+    "cor:pair": [
+      109,
+      110
+    ],
+    "prop:standard-separability-counterexample": [
+      110,
+      111
+    ],
+    "eq:observation": [
+      110,
+      111
+    ],
+    "eq:faithful-observation": [
+      111,
+      112
+    ],
+    "app:reading-lean-proofs": [
+      111,
+      112
+    ]
+  },
+  "cited_bibliography_entries": 53,
+  "internal_links": 860,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 229--232"
+  ],
+  "underfull_box_location": "bibliography.tex, PourEl",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/README.md",
+    "latex/bibliography.tex",
+    "latex/preamble.tex",
+    "latex/sections/01-introduction.tex"
+  ],
+  "pdf": "e4b1ee81db1e7f48dc8f0ebcc79647441f799a7883a0dcdc5a2db261bb9b0d65",
+  "archive": "2d92ce145a408d34e5d2fb183a25348a733dd0ccfe722505939382ea2f6835b2",
+  "section_1_tex_sha256": "d71006c90fe7bf4dff74499ba011512b2f42bdf177308130289a21c42c0b846b",
+  "bibliography_tex_sha256": "536f04a4d595752eee4e3a8554f7cadd45d67f348c91fba89be868731afe83b1",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 119,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 117,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "outside_page_text_boxes": []
+  },
+  "section_1_end": 11,
+  "related_work_pages": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "visual_inspection": {
+    "whole_document_changed_pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "pages_reviewed_at_larger_scale": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      116,
+      117,
+      118,
+      119
+    ],
+    "new_clipping_or_overlap": false
+  }
+}

@@ -86,7 +86,8 @@ already implies consistency of $T_{a,b}$
 
 \subsection{Inseparable pairs from diagonal computations}
 
-Where do inseparable pairs come from? A Turing morphism
+Where do inseparable pairs come from? Suppose the recursion category
+$\mathscr R$ has ranges and binary restriction coproducts. A Turing morphism
 $\tau:U\times U\rightharpoonup U$ evaluates programs on arguments.
 Choose an isomorphism $U\cong U+U$. Evaluating a program on itself
 and taking the inverse images of the two output summands gives disjoint
@@ -176,11 +177,11 @@ Corollary~\ref{cor:arithmetic}).
 Montagna asked whether an effectively inseparable pair can fail to be
 effectively inseparable under standard interpretation
 \cite[Remark~3.1]{Montagna}. If $\PA$ is consistent, there are two
-restriction idempotents on $\omega$ in $S_{\PA}$ with no complementary
+restriction idempotents on the numerical object $\omega$ of $S_{\PA}$ with no complementary
 separator even though both representing predicates have empty truth sets in $\N$
 (Proposition~\ref{prop:standard-separability-counterexample}).
 For which pairs of $\PA$-provably disjoint $\Sigma_1$ predicates does
-recursive separability of their standard domains imply separability of
+recursive separability of their truth sets in $\N$ imply separability of
 the represented restriction idempotents in $S_{\PA}$?
 
 For a program $e$, adjoin to $\PA$ all arithmetic sentences on whose
@@ -188,8 +189,12 @@ codes $e$ halts, and denote the resulting axioms by $\Gamma_e$.
 There is a morphism from the numerical object to the sentence object
 in $\Tot(\Split(S_{\PA}))$ whose standard interpretation, at every $e$
 with $\Gamma_e$ consistent, gives the code of a sentence independent of
-$\Gamma_e$ (Theorem~\ref{thm:uniform-independent-sentences}). If $\PA$ is
-consistent, the diagonal pair also generates a consistent, essentially
+$\Gamma_e$ (Theorem~\ref{thm:uniform-independent-sentences}).
+When $\PA$ is consistent, the standard interpretation of this morphism
+witnesses effective extensibility
+of the chosen presentation of $\PA$ in Pour-El's sense
+\cite[p.~272]{PourEl1970}. Under the same assumption, the diagonal pair
+also generates a consistent, essentially
 incomplete theory in the first-order language whose only nonlogical symbols
 are nullary predicates indexed by $\omega$
 (Lemma~\ref{lem:arithmetic-signed-theory}).
@@ -226,10 +231,11 @@ Section~\ref{sec:cosheaves} constructs $\mathscr R_X$ as a full subcategory
 of the category of partial maps in $\mathcal E$ with monic domain inclusions.
 This recursion category is not restriction equivalent to the category of
 partial recursive functions (Proposition~\ref{prop:fork-distinction}).
-A separator of two disjoint c.e.\ subfunctors partitions each vertex
-set into two parts containing their respective components. Membership
-in each part is decidable on that vertex set, and the two transition
-maps preserve the parts.
+Let $Y$ be a diagram in $\mathcal E$ with maps $u_j:Y_0\to Y_j$ for
+$j=1,2$, and let $A,B$ be disjoint c.e.\ subfunctors of $Y$.
+A separator consists of subsets $C_i\subseteq Y_i$ decidable on $Y_i$
+with $A_i\subseteq C_i$ and $B_i\cap C_i=\varnothing$ for $i=0,1,2$,
+such that $u_j^{-1}(C_j)=C_0$ for $j=1,2$.
 We construct an internal propositional theory whose evaluations at the
 endpoints $1$ and $2$ are consistent. Every consistent extension of either endpoint
 theory in its language with a c.e.\ axiom set leaves an atom undecided
@@ -309,11 +315,16 @@ a Turing morphism $X\times X\rightharpoonup X+X$ are inseparable whenever $1_X\n
 Section~\ref{subsec:di-paola-heller-diagonal} gives their hypotheses
 and the argument in restriction-category notation.
 
-Bernardi obtained fixed-point and inseparability results from precomplete
-equivalence relations. On the natural numbers, precompleteness means
-that each partial recursive function agrees modulo the relation, wherever
-it is defined, with some total recursive function. One example relates two program
-indices when $\PA$ proves that they compute the same partial function \cite[Sections~2--3, pp.~125--128]{Bernardi}.
+An equivalence relation $R$ on $\N$ is \emph{precomplete} if each
+partial recursive function agrees, wherever it is defined, with a total
+recursive function modulo $R$. For such an $R$, Ershov's fixed-point
+theorem gives, for every total recursive $f:\N\to\N$, an $n$ with
+$f(n)\mathrel R n$ \cite{Ershov}.
+Any two distinct $R$-classes are recursively inseparable. Bernardi
+extends the fixed-point theorem to dominical recursion categories. In
+one of his numerical examples, two program indices are equivalent if
+$\PA$ proves that they compute the same partial function
+\cite[\S2, Proposition~2, and \S3, Corollary~1]{Bernardi}.
 Montagna obtained effectively inseparable pairs of domains in his
 syntactic recursion category for $\PA$
 \cite[pp.~105--108 and Remark~3.1]{Montagna}. Di Paola and Montagna
@@ -416,6 +427,10 @@ Proposition~\ref{prop:finite-support-consistency} gives consistency of
 $T_{B,C}$. By Corollary~\ref{cor:signed-first-order-incompleteness},
 $T_{B,C}$ is essentially incomplete exactly when the corresponding
 extension of $\mathsf{Jan}$ is essentially undecidable.
+Ehrenfeucht constructed a c.e.\ theory whose provable and refutable
+sentence codes have a recursive separator, although every consistent
+c.e.\ extension in its language is undecidable
+\cite{Ehrenfeucht}\cite[\S2.4, after Theorem~9]{VisserEHU}.
 
 Je\v{r}\'{a}bek takes a finitary
 consequence relation on a countable set of formulas and gives a translation

@@ -1,0 +1,69 @@
+diff --git a/manuscript/latex/bibliography.tex b/manuscript/latex/bibliography.tex
+index 88dccac..078a19b 100644
+--- a/manuscript/latex/bibliography.tex
++++ b/manuscript/latex/bibliography.tex
+@@ -91,0 +92,10 @@ extensions of Peano arithmetic}, J. Symbolic Logic \textbf{56} (1991),
++\bibitem{Ehrenfeucht}
++A.~Ehrenfeucht, \emph{Separable theories},
++Bull. Acad. Polon. Sci. S\'er. Sci. Math. Astronom. Phys.
++\textbf{9} (1961), no.~1, 17--19.
++
++\bibitem{Ershov}
++Yu.~L. Ershov, \emph{Theorie der Numerierungen II},
++Z. Math. Logik Grundlagen Math. \textbf{21} (1975), 473--584.
++\href{https://doi.org/10.1002/malq.19750210164}{doi:10.1002/malq.19750210164}.
++
+diff --git a/manuscript/latex/sections/01-introduction.tex b/manuscript/latex/sections/01-introduction.tex
+index 08c2d8c..6425844 100644
+--- a/manuscript/latex/sections/01-introduction.tex
++++ b/manuscript/latex/sections/01-introduction.tex
+@@ -89 +89,2 @@ already implies consistency of $T_{a,b}$
+-Where do inseparable pairs come from? A Turing morphism
++Where do inseparable pairs come from? Suppose the recursion category
++$\mathscr R$ has ranges and binary restriction coproducts. A Turing morphism
+@@ -179 +180 @@ effectively inseparable under standard interpretation
+-restriction idempotents on $\omega$ in $S_{\PA}$ with no complementary
++restriction idempotents on the numerical object $\omega$ of $S_{\PA}$ with no complementary
+@@ -183 +184 @@ For which pairs of $\PA$-provably disjoint $\Sigma_1$ predicates does
+-recursive separability of their standard domains imply separability of
++recursive separability of their truth sets in $\N$ imply separability of
+@@ -191,2 +192,6 @@ with $\Gamma_e$ consistent, gives the code of a sentence independent of
+-$\Gamma_e$ (Theorem~\ref{thm:uniform-independent-sentences}). If $\PA$ is
+-consistent, the diagonal pair also generates a consistent, essentially
++$\Gamma_e$ (Theorem~\ref{thm:uniform-independent-sentences}).
++When $\PA$ is consistent, the standard interpretation of this morphism
++witnesses effective extensibility
++of the chosen presentation of $\PA$ in Pour-El's sense
++\cite[p.~272]{PourEl1970}. Under the same assumption, the diagonal pair
++also generates a consistent, essentially
+@@ -229,4 +234,5 @@ partial recursive functions (Proposition~\ref{prop:fork-distinction}).
+-A separator of two disjoint c.e.\ subfunctors partitions each vertex
+-set into two parts containing their respective components. Membership
+-in each part is decidable on that vertex set, and the two transition
+-maps preserve the parts.
++Let $Y$ be a diagram in $\mathcal E$ with maps $u_j:Y_0\to Y_j$ for
++$j=1,2$, and let $A,B$ be disjoint c.e.\ subfunctors of $Y$.
++A separator consists of subsets $C_i\subseteq Y_i$ decidable on $Y_i$
++with $A_i\subseteq C_i$ and $B_i\cap C_i=\varnothing$ for $i=0,1,2$,
++such that $u_j^{-1}(C_j)=C_0$ for $j=1,2$.
+@@ -312,5 +318,10 @@ and the argument in restriction-category notation.
+-Bernardi obtained fixed-point and inseparability results from precomplete
+-equivalence relations. On the natural numbers, precompleteness means
+-that each partial recursive function agrees modulo the relation, wherever
+-it is defined, with some total recursive function. One example relates two program
+-indices when $\PA$ proves that they compute the same partial function \cite[Sections~2--3, pp.~125--128]{Bernardi}.
++An equivalence relation $R$ on $\N$ is \emph{precomplete} if each
++partial recursive function agrees, wherever it is defined, with a total
++recursive function modulo $R$. For such an $R$, Ershov's fixed-point
++theorem gives, for every total recursive $f:\N\to\N$, an $n$ with
++$f(n)\mathrel R n$ \cite{Ershov}.
++Any two distinct $R$-classes are recursively inseparable. Bernardi
++extends the fixed-point theorem to dominical recursion categories. In
++one of his numerical examples, two program indices are equivalent if
++$\PA$ proves that they compute the same partial function
++\cite[\S2, Proposition~2, and \S3, Corollary~1]{Bernardi}.
+@@ -418,0 +430,4 @@ extension of $\mathsf{Jan}$ is essentially undecidable.
++Ehrenfeucht constructed a c.e.\ theory whose provable and refutable
++sentence codes have a recursive separator, although every consistent
++c.e.\ extension in its language is undecidable
++\cite{Ehrenfeucht}\cite[\S2.4, after Theorem~9]{VisserEHU}.
