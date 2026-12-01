@@ -1,0 +1,114 @@
+{
+  "baseline": "6d94ce256cd8da1a546d009352654117b5f8ea94",
+  "version": 191,
+  "pages": 117,
+  "appendix_e_start": 111,
+  "references_start": 115,
+  "table_of_contents_page_changes": {
+    "subsection.E.4": {
+      "old_page": 112,
+      "new_page": 113
+    },
+    "subsection.E.6": {
+      "old_page": 113,
+      "new_page": 114
+    },
+    "section*.12": {
+      "old_page": 114,
+      "new_page": 115
+    }
+  },
+  "appendix_e_links": {
+    "subsections": {
+      "E.1": {
+        "title": "Restriction and extension of an interpretation",
+        "distinct_urls": 4,
+        "page": 111
+      },
+      "E.2": {
+        "title": "Separators and complete extensions",
+        "distinct_urls": 4,
+        "page": 111
+      },
+      "E.3": {
+        "title": "One valuation for two derivations",
+        "distinct_urls": 9,
+        "page": 112
+      },
+      "E.4": {
+        "title": "The lift of a conditional",
+        "distinct_urls": 4,
+        "page": 113
+      },
+      "E.5": {
+        "title": "Evaluation of a theory in the slice",
+        "distinct_urls": 2,
+        "page": 113
+      },
+      "E.6": {
+        "title": "A uniform choice of independent sentences",
+        "distinct_urls": 2,
+        "page": 114
+      },
+      "E.7": {
+        "title": "Finite proofs and the theorem domain for a Miller sequence",
+        "distinct_urls": 6,
+        "page": 114
+      }
+    },
+    "github_file_line_targets_checked": 29,
+    "distinct_git_blobs_checked": 22,
+    "git_commits_by_source_ref": {
+      "727a6d50e2e7f40691514bf6d8a7163f0bbc2410": "727a6d50e2e7f40691514bf6d8a7163f0bbc2410",
+      "cei-manuscript-v109": "55f5e1ce2c6bd12fd8352112f42d2273f3c674ef",
+      "cei-v72-palomar-v3": "efda31344ec6420142468ab28af9d96deab571e7",
+      "cei-v94-palomar-v4": "62fdf74cf37c8ef8126b2a6ea97acc10d76b3f0f"
+    },
+    "link_targets_by_source_ref": {
+      "727a6d50e2e7f40691514bf6d8a7163f0bbc2410": 6,
+      "cei-manuscript-v109": 1,
+      "cei-v72-palomar-v3": 2,
+      "cei-v94-palomar-v4": 20
+    },
+    "registry_url_in_pdf": "https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000009&version=3"
+  },
+  "retained_labels": 174,
+  "labels_with_changed_printed_pages": {},
+  "cited_bibliography_entries": 47,
+  "internal_links": 852,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ],
+  "underfull_box_location": "bibliography.tex, lines 198\u2013201",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/README.md",
+    "latex/appendices/e-reading-lean-proofs.tex",
+    "latex/preamble.tex"
+  ],
+  "pdf": "78c38ee9488a9e95526fc08c141f97555209566fcce33476e7f8b39e53df39d2",
+  "archive": "6b89e633ac004d91e05a0155112ef65a05eebc8e54531e9ef2c85c57752683b7",
+  "appendix_e_source": "23244db19bb95b5598a07843cb3de5c4922864a5bdc90376892dcd8a290f2d4a",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 117,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 117,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      1,
+      3,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117
+    ],
+    "outside_page_text_boxes": []
+  }
+}

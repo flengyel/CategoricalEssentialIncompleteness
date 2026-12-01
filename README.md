@@ -1,14 +1,14 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v190 · 1 December 2026
+**Florian Lengyel** · Manuscript v191 · 1 December 2026
 
-[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v190.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v190_source.zip)
+[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v191.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v191_source.zip)
 
-[Manuscript handoff](docs/CODEX_MANUSCRIPT_V190_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
+[Manuscript handoff](docs/CODEX_MANUSCRIPT_V191_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. The Lean proof of the free first-order adjunction uses the initial syntax and derivation algebras. Appendix A.1 proves in the manuscript that the existence of these algebras for all atom objects is equivalent to the parameterized-list hypothesis of Theorem 4.7. Both directions of this equivalence remain to be formalized. For Proposition 4.9, Lean proves consistency assuming soundness for one derivation under a list valuation. Appendix A.7 proves this premise by induction with the list as a parameter. That induction remains to be formalized. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V190.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. The Lean proof of the free first-order adjunction uses the initial syntax and derivation algebras. Appendix A.1 proves in the manuscript that the existence of these algebras for all atom objects is equivalent to the parameterized-list hypothesis of Theorem 4.7. Both directions of this equivalence remain to be formalized. For Proposition 4.9, Lean proves consistency assuming soundness for one derivation under a list valuation. Appendix A.7 proves this premise by induction with the list as a parameter. That induction remains to be formalized. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V191.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
@@ -18,7 +18,7 @@ In their 1987 paper *Dominical categories: recursion theory without elements*, R
 
 ## Build and verify
 
-Lemma 6.4 applies to an arbitrary binary $\Sigma_1$ formula and a fixed finite family of unary $\Sigma_1$ formulas. The application uses the primitive-recursive program that reads constructor numbers from parsed words. Lean proof development, the WSL2 replay and Comparator are on hold until the author explicitly resumes them. [Verification record](docs/CODEX_MANUSCRIPT_V190_HANDOFF.md)
+Lemma 6.4 applies to an arbitrary binary $\Sigma_1$ formula and a fixed finite family of unary $\Sigma_1$ formulas. The application uses the primitive-recursive program that reads constructor numbers from parsed words. Lean proof development, the WSL2 replay and Comparator are on hold until the author explicitly resumes them. [Verification record](docs/CODEX_MANUSCRIPT_V191_HANDOFF.md)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. The manuscript-only check runs from the repository root.
 

@@ -1,6 +1,6 @@
 # Development of the manuscript
 
-The current manuscript is v190. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v191. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
@@ -16,6 +16,7 @@ The current manuscript is v190. The table records changes to the comparison theo
 | v188 | The 77 manuscript revisions after the first v111 commit bring the edition number to v188. This edition incorporates the Appendix B revision at `e117879`. A fresh reading of all ten numbered results required no further change to the text. | [Manuscript history through the Appendix B revision](https://github.com/flengyel/CategoricalEssentialIncompleteness/commits/e1178794fd49db2a7dc6a3800b63358cb0b31b90/manuscript/latex) · [v188 edition](CODEX_MANUSCRIPT_V188_HANDOFF.md) |
 | v189 | Proposition C.1 exhibits the failure of the conclusion of Theorem 3.1 when section lifting is omitted. The separator satisfies $P\vee N=1_{\mathbb N}$, and the interpreted identity is nonzero. The proof gives the domain of the Turing morphism and an idempotent index for each source endomorphism in the comparison with the 2006 theorem. | [Appendix C](../manuscript/latex/appendices/c-section-lifting.tex) · [v189 edition](CODEX_MANUSCRIPT_V189_HANDOFF.md) |
 | v190 | Appendix D identifies the images of the Turing morphism and the coproduct isomorphism under theory extension. In Proposition D.3 the quotient would send a source separator to a separator of the diagonal pair in the extension. The recursive set $\varnothing$ separates the two empty standard domains. | [Appendix D review](reviews/V190_APPENDIX_D/README.md) · [v190 edition](CODEX_MANUSCRIPT_V190_HANDOFF.md) |
+| v191 | Appendix E gives the arithmetic predicate used for induction on the length of a signed derivation, including nonstandard lengths. It states why restriction of a translation respects both signed axioms, and where evaluation of a slice theory requires a point. | [Appendix E review](reviews/V191_APPENDIX_E/README.md) · [v191 edition](CODEX_MANUSCRIPT_V191_HANDOFF.md) |
 
 ## Verification and registration
 
