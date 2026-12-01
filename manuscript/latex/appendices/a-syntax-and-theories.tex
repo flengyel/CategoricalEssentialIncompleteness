@@ -24,7 +24,8 @@ Composition is $gf=g\circ f$. Finite products and coproducts are
 chosen and parenthesized to the left. Rebracketing uses the canonical
 associativity isomorphisms determined by their projections or injections. We suppress terminal factors using the
 product unit isomorphisms.
-Write $1$ for the terminal object. For $X\in\mathcal D$, put $X^0=1$, $X^1=X$, and
+Write $0$ for the initial object, $1$ for the terminal object, and $!_X:X\to1$ for the unique morphism.
+For $X\in\mathcal D$, put $X^0=1$, $X^1=X$, and
 $X^{n+1}=X^n\times X$ for $n\geq1$.
 For $f:X\to Y$, the morphism $f^n:X^n\to Y^n$ is the corresponding
 product morphism, with $f^0=1_1$ and $f^1=f$.
@@ -153,20 +154,22 @@ entry of the list of sources \cite[Definition~7.2]{MaiettiLists}.
 Pullback between slices preserves the list operations, this equalizer,
 and the coproduct. It therefore preserves the path category, whose
 composition concatenates composable paths in the order traversed.
-For induction on paths, let $U$ parametrize a path $p$ and the
-input data over its source. In the slice over $U$, take the prefix
-of $p$ of length $\min(k,\operatorname{length}(p))$, with the identity
-at the source as the prefix of length zero. Each prefix is composable.
+Write $\operatorname{src},\operatorname{tgt}:C_1\to G_0$ for source
+and target. Given $\rho:I\to G_0$, let $U=C_1\times_{G_0}I$
+be the pullback of $\operatorname{src}$ and $\rho$. Its projections
+give a path $p$ and an element of $I$ over the source of $p$.
+In the slice over $U$, let $k$ range over the natural numbers object
+$\List 1$. Take the prefix of $p$ consisting of its first
+$\min(k,\operatorname{length}(p))$ edges, with the identity at its
+source as the prefix of length zero. Each prefix is composable.
 At the successor step, decompose the remaining edge list into the
 empty list or a head and a tail. In the first case the prefix
 is unchanged. In the second case append the head edge to it. An equation that holds for the
 identity and is preserved by appending an edge therefore holds for
-every prefix by induction on $k$ in the natural numbers object
-$\List 1$ of the slice. Taking $k=\operatorname{length}(p)$ gives
+every prefix by induction on $k$. Taking $k=\operatorname{length}(p)$ gives
 the equation for $p$.
 
-Pull back the source-target morphism $C_1\to G_0\times G_0$
-along $f\mapsto([],[f])$ to obtain $c:T\to F$. Thus a path $t$
+Pull back $\langle\operatorname{src},\operatorname{tgt}\rangle:C_1\to G_0^2$ along $f\mapsto([],[f])$ to obtain $c:T\to F$. Thus a path $t$
 over $f$ starts at $[]$ and ends at $[f]$. In the slice over
 $\List F$, prefixing by the parameter $s$ sends a vertex $w$ to
 $sw$ and an edge $(r,w)$ to $(r,sw)$. The induced functor on
@@ -182,9 +185,11 @@ order and then the edge $(r,[]):s_n\to[q_n(r)]$. Denote the
 composite by $\tau_r(t_1,\ldots,t_n)$. For $n=0$ it consists of
 the single edge $(r,[])$. These operations give an $H$-algebra on $T$.
 
-Let $\beta$ be an $H$-algebra on $b:B\to F$, with operations
-$\beta_r$, and let $\List b:\List B\to\List F$ apply $b$ to
-each entry. Reversing the lists in the constructor isomorphism gives
+For an $H$-algebra on $b:B\to F$, let
+$\beta_n:R_n\times_{F^n}B^n\to B$ be its operation of arity $n$.
+Write $\beta_r(\vec x)=\beta_n(r,\vec x)$, so that
+$b\beta_r(\vec x)=q_n(r)$. Let $\List b:\List B\to\List F$ apply
+$b$ to each entry. Reversing the lists in the constructor isomorphism gives
 $\List B\cong1+(\List B\times B)$, where the second injection is
 $(v,x)\mapsto v[x]$. Under these decompositions $\List b$ is
 $1_1+(\List b\times b)$. By extensivity both squares on the
@@ -211,8 +216,10 @@ the list is $[e_B(t_1),\ldots,e_B(t_i)]$. The last edge gives
 $e_B(\tau_r(t_1,\ldots,t_n))=\beta_r(e_B(t_1),\ldots,e_B(t_n))$,
 also when $n=0$. Hence $e_B$ is an algebra morphism.
 
-Let $Z$ be the object of paths starting at $[]$. Define
-$E:\List T\to Z$ by recursion on right append, using reversal.
+Let $Z$ be the object of paths starting at $[]$. The morphism
+$E:\List T\to Z$ composes a list of proof paths in order, prefixing
+each path by the conclusions of its predecessors. List reversal lets
+us define $E$ recursively by adjoining the last entry.
 Set $E([])=1_{[]}$ and, if $E(w):[]\to s$, put
 $E(w[u])=\operatorname{pref}_s(u)E(w)$. Induction gives
 $(\List c)(w)$ as the target of $E(w)$. Apply the path action
@@ -357,10 +364,10 @@ $1_{\mathsf{Rel}_k}\times f^k$, $g$, $g^2$, and $1_V\times g$ on
 the respective summands.
 
 \begin{definition}\label{def:categorical-syntax}
-A named-variable syntax object is an initial $K$-algebra
-$\iota:K(\Tm,\Fm)\to(\Tm,\Fm)$ stable under parameters.
-We also require a list object $W=\List V$, given by an initial
-algebra $[\nil,\cons]:1+V\times W\to W$ stable under parameters.
+A named-variable syntax object for this signature is an initial
+$K$-algebra $\iota:K(\Tm,\Fm)\to(\Tm,\Fm)$ stable under parameters.
+Fix also the variable-list object $W=\List V$ with initial algebra
+$[\nil,\cons]:1+V\times W\to W$ stable under parameters.
 \end{definition}
 
 The summands of $K$ give the constructor morphisms
@@ -385,7 +392,8 @@ $(u,v):(\Tm,\Fm)\to(X,Y)$ making the square
  K(X,Y)\arrow[r,"\alpha"'] & (X,Y)
 \end{tikzcd}
 \]
-commute. The same property holds in every slice with parameters.
+commute. For every $P$, the induced algebra $\iota_P$ has this
+universal property in $(\mathcal D/P)^2$.
 For a subalgebra inclusion $m:B\hookrightarrow(\Tm,\Fm)$,
 initiality gives an algebra morphism $h:(\Tm,\Fm)\to B$.
 Then $mh=1_{(\Tm,\Fm)}$ by uniqueness and $hm=1_B$ by monicity. The same
@@ -602,9 +610,10 @@ $\FV_{\Tm}(\eta x)=[x]$ and $\mem(y,[x])=\epsilon(y,x)=\mathbf f$ give
 $\chi_{\forall}(y,\varphi,x,\eta x)=\mathbf t$.
 For an absent variable with distinct names, the deletion identity
 gives $\mem(x,\FV_{\Fm}(\varphi))=\mathbf f$ for the body,
-so $\chi_{\forall}=\mathbf t$. In both cases the
-induction hypothesis identifies the value of the second branch with
-$\ok_{\Fm}(\forall y\,\varphi)$.
+so $\chi_{\forall}=\mathbf t$. In both cases with $y\ne x$, the
+induction hypothesis gives $z=\ok_{\Fm}(\varphi)$ for the body.
+Equation~\eqref{eq:quantifier-fold} therefore gives the result
+$\widehat\forall(y,z)=\ok_{\Fm}(\forall y\,\varphi)$.
 
 \subsection{Inference rules and deductively closed subobjects}
 \label{app:closed-subobjects}
@@ -912,10 +921,11 @@ representing $A$.
 
 Give the projection $F\times\List a\times\List b\to F$ an
 $H_A$-algebra structure by taking the conclusion of each rule as the
-first coordinate. For a generalized element $u:W\to a$, the rule with conclusion
-$j_X\theta_X i_a u$ has lists $([u],\nil)$. For $w:W\to b$, the
-rule with conclusion $j_X\nu_X\theta_X i_b w$ has lists
-$(\nil,[w])$. A logical axiom has two empty lists.
+first coordinate. On the positive axiom summand $a$, an index $u:W\to a$ gives
+the conclusion $j_X\theta_X i_a u$ and lists $([u],\nil)$. On the
+negative axiom summand $b$, an index $w:W\to b$ gives the conclusion
+$j_X\nu_X\theta_X i_b w$ and lists $(\nil,[w])$. On the logical
+axiom summand both lists are empty.
 Generalization retains the lists of its premise. Modus ponens
 concatenates the positive lists of its premises and concatenates
 their negative lists. The unique algebra morphism from $(D,c)$
@@ -971,10 +981,14 @@ truth value. For modus ponens, list induction gives
 \[
  C(K,p+\!+p',n+\!+n')=C(K,p,n)\wedge_2 C(K,p',n').
 \]
-Take two premise derivations in $E$ with common parameter $K$.
-On the true fiber of this conjunction both premises have value
-$\mathbf t$, so Boolean modus ponens gives the conclusion value
-$\mathbf t$. On the false fiber the implication defining $E$ is true.
+Let $(K,d_1)$ and $(K,d_2)$ in $E$ be the premises of a modus ponens
+instance, with $c(d_1)=\varphi$ and $c(d_2)=\varphi\Rightarrow\psi$.
+On the true fiber of the combined support test, both premise tests are
+true. By the definition of $E$, we have
+$v(K,\varphi)=\mathbf t$ and
+$v(K,\varphi)\Rightarrow_2 v(K,\psi)=\mathbf t$. Hence
+$v(K,\psi)=\mathbf t$. On the false fiber of the combined test the
+implication defining $E$ is true.
 Thus $E$ is a subalgebra of the initial algebra. Its inclusion is
 an isomorphism, so on $L\times D$ we have
 \[

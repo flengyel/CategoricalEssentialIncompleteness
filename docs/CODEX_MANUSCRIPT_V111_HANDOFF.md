@@ -6,10 +6,10 @@ Theorem 4.7 assumes that the total category is a regular locos, a regular extens
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `31985e6d3e8198c35708ace89296bc69aae0ba9896c10fc5e017085a56bfd44f` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `4aafae321dff983105a578538b87a704e39c2b9bf9c954611adb436507322644` |
+| [Manuscript PDF, 112 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `b72a55fa853477a7d3ccf5079dadeeb706a4d93dbb587855e34fa1ff3fbbc6ce` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `2789aace443bc8b4f8f119be3ed2bd3fe80bf156f9cc07c0bbc5cb5f4e2dae19` |
 
-A clean build from the source archive reproduced the revised PDF. All 174 existing labels retain their numbers. The PDF contains 47 cited bibliography entries and 826 internal links. Corollary 4.8 and its Boolean-assignment construction appear on p. 25. Lemma 6.8 and equation (8) appear on p. 42, Proposition 10.2 begins on p. 76, the two implications of the list criterion begin on pp. 83 and 85, and Proposition D.3 begins on p. 105. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Current galley](reviews/V111_APPENDIX_A_REREAD/galley-applied.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
+A clean build from the source archive reproduced the revised PDF. All 174 existing labels retain their numbers. The PDF contains 47 cited bibliography entries and 827 internal links. Corollary 4.8 and its Boolean-assignment construction appear on p. 25. Lemma 6.8 and equation (8) appear on p. 42, Proposition 10.2 begins on p. 76, the two implications of the list criterion begin on pp. 83 and 85, and Proposition D.3 begins on p. 105. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Current galley](reviews/V111_APPENDIX_A_THIRD/galley-applied.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
 Lemma 6.4 allows any binary $\Sigma_1$ formula $L(x,w)$ and any fixed finite family $(D_j(x))_{j<m}$ of unary $\Sigma_1$ formulas. Each sequence entry $x$ must admit some $j<m$ for which $L(x,\underline j)\land D_j(x)$ holds. The finite disjunction over $j$ is $\Sigma_1$, so the lemma’s first assertion gives a $\Sigma_1$ formula for the condition on all entries, with the equivalence provable in PA. The proof allows partial and many-valued relations. When $m=0$, the disjunction is false and the condition on all entries holds exactly at length zero. [Lemma and proof](../manuscript/latex/sections/05a-internal-syntax.tex#L296) · [Correspondence](../FORMALIZATION_STATUS_V111.md#numbered-statements)
 
@@ -27,7 +27,7 @@ Section 2 proves totality of the factor in the subobject order, specifies which 
 
 ## Palomar manuscript source
 
-The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-appendix-a-reread-20261130`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
+The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-appendix-a-third-20261130`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
 
 ## Formalization status
 

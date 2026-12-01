@@ -1,0 +1,1 @@
+**M1.R2 sustained and resolved.** I checked the final wording of Definition A.1, lines 366–371. The named-variable syntax object is the initial two-sorted algebra stable under parameters. The definition separately fixes the initial variable-list algebra and requires its stability under parameters. This preserves the defined term and both hypotheses of v111. No objection remains.
