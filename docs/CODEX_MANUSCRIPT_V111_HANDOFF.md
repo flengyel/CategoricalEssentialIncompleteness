@@ -6,10 +6,10 @@ Theorem 4.7 assumes that the total category is a regular locos, a regular extens
 
 | v111 artifact | SHA-256 |
 |---|---|
-| [Manuscript PDF, 116 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `48412926ef13523cc415b3a217edd94ecdb62407e7f27f2c4762da890235b8a0` |
-| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `4eb82039b3b665d7536716b6b7b9eec37e4e8438cc55ddca35350171af60218a` |
+| [Manuscript PDF, 116 pages](../manuscript/logical_consequence_and_essential_incompleteness_v111.pdf) | `ed58a892c15a59d93941ff67908c7c9c6c25202c40b185cb3a6d18bd309d9a10` |
+| [LaTeX source archive](../manuscript/logical_consequence_v111_source.zip) | `bd7ccf56e9ee99bc25e71aa69061b0c05d6f2c1f3fe5176d7f8ed8ce5a2f8597` |
 
-A clean build from the source archive reproduced the revised PDF. All 174 existing labels retain their numbers. The PDF contains 47 cited bibliography entries and 852 internal links. Corollary 4.8 and its Boolean-assignment construction appear on pp. 25–26. Lemma 6.8 begins on p. 43 and equation (8) appears on p. 44, Proposition 10.2 begins on p. 80, the two implications of the list criterion begin on pp. 87 and 89, and Proposition D.3 begins on p. 109. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Current galley](reviews/V111_SECTION_4_NINTH/galley-applied.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
+A clean build from the source archive reproduced the revised PDF. All 174 existing labels retain their numbers. The PDF contains 47 cited bibliography entries and 852 internal links. Corollary 4.8 and its Boolean-assignment construction appear on pp. 25–26. Lemma 6.8 begins on p. 43 and equation (8) appears on p. 44, Proposition 10.2 begins on p. 80, the two implications of the list criterion begin on pp. 87 and 89, and Proposition D.3 begins on p. 109. [Manuscript receipt](V111_MANUSCRIPT_VERIFICATION.json) · [Current galley](reviews/V111_SECTION_2_THIRD/galley-applied.json) · [Abstract compared with the approved arXiv text](reviews/V111_FRONT_MATTER/abstract-diff.md) · [179 copyediting dispositions](reviews/V111_CLAUDE_COPY_CHECK/README.md)
 
 Lemma 6.4 allows any binary $\Sigma_1$ formula $L(x,w)$ and any fixed finite family $(D_j(x))_{j<m}$ of unary $\Sigma_1$ formulas. Each sequence entry $x$ must admit some $j<m$ for which $L(x,\underline j)\land D_j(x)$ holds. The finite disjunction over $j$ is $\Sigma_1$, so the lemma’s first assertion gives a $\Sigma_1$ formula for the condition on all entries, with the equivalence provable in PA. The proof allows partial and many-valued relations. When $m=0$, the disjunction is false and the condition on all entries holds exactly at length zero. [Lemma and proof](../manuscript/latex/sections/05a-internal-syntax.tex#L313) · [Correspondence](../FORMALIZATION_STATUS_V111.md#numbered-statements)
 
@@ -21,13 +21,15 @@ Section 4 makes explicit the initiality and parameter stability used to recover 
 
 Section 3.3 identifies the total conditional in Di Paola and Heller’s proof of Theorem 8.15 and their use of inverse images of binary joins. The range argument in Theorem 3.1 and its specialization to the same separator use range agreement twice. [Section 3 review](reviews/V111_SECTION_3/README.md) · [Proof correspondence](../FORMALIZATION_STATUS_V111.md#section-3)
 
+Section 2 now declares the morphisms before stating the restriction axioms and range agreement. [Third Section 2 review](reviews/V111_SECTION_2_THIRD/README.md)
+
 Section 2 identifies the partial inverse in a splitting of a restriction idempotent. For a partial function $p$, its sections choose one preimage under $p$ for each point of $\operatorname{im}(p)$ and are undefined elsewhere. If $p$ is injective on its domain, its inverse on the image is its unique section. [Second Section 2 review](reviews/V111_SECTION_2_REREAD/README.md)
 
 Section 2 proves totality of the factor in the subobject order, specifies which restriction a $P$-structure induces, and defines sections before imposing weak choice on partial monomorphisms. It compares the conventions for local connectedness, zeros and typed Turing morphisms with their sources. Lemma 5.1 chooses a Turing morphism in the source recursion category and constructs a Turing object in the slice. The Lean source extends the chosen evaluator to split objects and then to the slice. The correspondence retains the existing verification status. [Section 2 review](reviews/V111_SECTION_2/README.md) · [Lemma 5.1 correspondence](../FORMALIZATION_STATUS_V111.md#section-5)
 
 ## Palomar manuscript source
 
-The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-section4-ninth-20261201`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
+The prepared Palomar abstract is the complete v111 manuscript abstract. The three declarations selected for Comparator are listed separately in `status.scope` and `alignment`. The PDF URL in the [metadata](../Lean/formalization.yaml) uses the fixed edition branch `cei-manuscript-v111-section2-third-20261201`. Appendix E.2 and E.3 retain the two citations to the published v3 solution for manuscript v72. A future registration of the present manuscript requires a new candidate under the existing entry ID, the author’s explicit resumption of verification, and the [release procedure](CODEX_WSL2_PALOMAR_SUBMISSION.md).
 
 ## Formalization status
 

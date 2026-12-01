@@ -3,16 +3,15 @@
 \subsection{Partial maps and restriction idempotents}\label{subsec:restriction-idempotents}
 
 Composition is written $gf=g\circ f$, so $f$ is applied first.
-A \emph{restriction category} is a category $\mathcal C$ with a
-morphism $\bar f:X\rightharpoonup X$ for each $f:X\rightharpoonup Y$,
-subject to the identities of Cockett and Lack~\cite[Section~2.1.1]{CockettLack},
+In a \emph{restriction category} $\mathcal C$, each $f:X\rightharpoonup Y$
+has a restriction $\bar f:X\rightharpoonup X$. For $g:X\rightharpoonup Z$
+and $h:Y\rightharpoonup W$, the axioms~\cite[Section~2.1.1]{CockettLack} are
 \[
  f\bar f=f,\qquad
  \bar f\bar g=\bar g\bar f,\qquad
  \overline{g\bar f}=\bar g\bar f,\qquad
  \bar h f=f\overline{hf}.
 \]
-Here $g:X\rightharpoonup Z$ and $h:Y\rightharpoonup Z$.
 The morphisms $\bar f$ are idempotent. They are called
 \emph{restriction idempotents}, or \emph{domains} in
 recursion-category terminology \cite[Section~5]{Heller}.
@@ -58,11 +57,10 @@ Thus inverse image is order-preserving (it preserves meets), and it
 preserves the greatest restriction idempotent when $f$ is total.
 The \emph{range} $\ran(f)$ of $f:X\rightharpoonup Y$ is the least
 restriction idempotent $r$ on $Y$ for which $rf=f$
-\cite[Section~6]{Heller}. We require the agreement law
+\cite[Section~6]{Heller}. For parallel $g,h:Y\rightharpoonup Z$ we require the agreement law
 \[
  gf=hf\quad\Longrightarrow\quad
- g\ran(f)=h\ran(f)
- \qquad(g,h:Y\rightharpoonup Z).
+ g\ran(f)=h\ran(f).
 \]
 Together with $\overline{\ran(f)}=\ran(f)$ and $\ran(f)f=f$, this
 agreement law (RR.5) implies the equational range axioms of Cockett,

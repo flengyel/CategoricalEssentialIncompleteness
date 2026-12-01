@@ -1,0 +1,42 @@
+{
+  "baseline": "ae2af34927568ad2b767b699a6e2c93b066573d0",
+  "version": 111,
+  "pages": 116,
+  "section_2_start": 10,
+  "section_3_start": 13,
+  "retained_labels": 174,
+  "labels_with_changed_printed_pages": {},
+  "cited_bibliography_entries": 47,
+  "internal_links": 852,
+  "unresolved_internal_links": 0,
+  "latex_warnings": [],
+  "overfull_boxes": 0,
+  "underfull_boxes": [
+    "Underfull \\hbox (badness 1371) in paragraph at lines 198--201"
+  ],
+  "underfull_box_location": "bibliography.tex, lines 198\u2013201",
+  "archive_entries_verified": 27,
+  "archive_members_changed_from_baseline": [
+    "latex/sections/02-categorical-preliminaries.tex"
+  ],
+  "pdf": "ed58a892c15a59d93941ff67908c7c9c6c25202c40b185cb3a6d18bd309d9a10",
+  "archive": "bd7ccf56e9ee99bc25e71aa69061b0c05d6f2c1f3fe5176d7f8ed8ce5a2f8597",
+  "section_2_source": "bef0b017a08100a14b07feebeb9c85781d73dadaf05183a24e7e877789e31789",
+  "clean_pdf_rebuilt_from_archive": true,
+  "whole_document_raster_comparison": {
+    "page_count": 116,
+    "raster_resolution_dpi": 108,
+    "baseline_page_count": 116,
+    "removed_baseline_pages": [],
+    "changed_pages": [
+      10,
+      11
+    ],
+    "outside_page_text_boxes": []
+  },
+  "visually_inspected_pages": [
+    10,
+    11
+  ],
+  "visual_inspection": "The declarations and equations in \u00a72.1 are legible on pp. 10\u201311. The Section 2.2 heading and its first display remain on p. 11."
+}
