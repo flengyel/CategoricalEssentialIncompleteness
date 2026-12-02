@@ -1,6 +1,6 @@
-# The Kleene and history numberings in §6.1
+# The Kleene and history numberings in Lemma 6.1
 
-The first reading used the v197 source at `65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d`. The manuscript fixes a computation test $K(e,x,q)$ and an output reader $U(q)$. Its stage searches for the least accepted computation code. Its trace stores that stage and its result using the program numbering's pairing. The syntactic product uses the separately specified exponential pairing. Lemma 6.1 quantifies over arbitrary arithmetical program indices, inputs and results inside PA. These quantifiers include nonstandard elements of its models. [Manuscript §6.1](../../../manuscript/latex/sections/05-syntactic-recursion-category.tex#L41)
+The first reading used the v197 source at `65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d`. The manuscript fixes a computation test $K(e,x,q)$ and an output reader $U(q)$. Its stage searches for the least accepted computation code. Its trace stores that stage and its result using the program numbering's pairing. The syntactic product uses the separately specified exponential pairing. Lemma 6.1 quantifies over arbitrary arithmetical program indices, inputs and results inside PA. These quantifiers include nonstandard elements of its models. [Opening of §6](../../../manuscript/latex/sections/05-syntactic-recursion-category.tex#L41)
 
 ## Primary sources and their roles
 
