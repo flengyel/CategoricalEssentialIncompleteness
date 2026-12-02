@@ -1450,6 +1450,8 @@ import all CategoricalEssentialIncompleteness.V46SequenceComputationLaws
 import all CategoricalEssentialIncompleteness.V46KleeneLeastDeduction
 import all CategoricalEssentialIncompleteness.V46KleeneSystemCodes
 import all CategoricalEssentialIncompleteness.V46SyntaxInternalPaths
+import all CategoricalEssentialIncompleteness.V46PrintedSyntaxDecidability
+import all CategoricalEssentialIncompleteness.V46PartialFunctionFamilyMonomorphisms
 meta import Lean.Util.CollectAxioms
 meta import Lean.Elab.Command
 
