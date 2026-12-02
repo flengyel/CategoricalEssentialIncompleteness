@@ -25,3 +25,5 @@ Following the build-guard patch review on 2 December, Florian Lengyel directed W
 The two readers’ 65 recovered proof modules and both concrete regression modules now have serial focused evidence in docs/reviews/V197_WSL2_DEVELOPMENT/ASSERTION_PROOFS_KERNEL.json.gz. The receipt binds 201 successful commands to the final module bytes and preserves the preceding failed attempts. The sorted source digests, dependency revisions and permitted-axiom output distinguish this run from the independent reports at d4c38076. The active proof work continues with the native PA evaluation and the sentence assignment.
 
 For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/NATIVE_SIGNED_SEARCH.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_INDEXED_SENTENCES_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
+
+For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_IMMEDIATE_INFERENCES_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
