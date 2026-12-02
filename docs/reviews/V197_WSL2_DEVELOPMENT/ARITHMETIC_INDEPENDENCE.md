@@ -31,7 +31,7 @@ Declaration names have prefix `CategoricalEssentialIncompleteness.V46`.
 
 The §8.3 specialization proof uses the project's history evaluator and its PA-proved parameter theorem. Its formula, search index and specialized output are explicit throughout that presentation. Identification with the fixed external Kleene numbering in §6.1 requires the native arithmetization discussed in the numbering comparison. [Arithmetic coding review](ARITHMETIC_CODES.md) · [Primary sources, both translation directions and the obstruction](EVALUATOR_NUMBERINGS.md)
 
-The numerical and syntactic isomorphisms in §8.4 were checked on their successful derivation-word presentations. The companion construction gives a word-to-recursive-tree isomorphism over judgments for syntactic presentations. Direct identification of the two printed paired-tree relabelings on the numerical and syntactic carriers and the occurrence-traversal formula of Lemma 6.8 are separate obligations. [Arithmetic coding review](ARITHMETIC_CODES.md)
+The §8.4 comparison on successful derivation words induces the comparison of the paired codes. The separate passage record identifies the numerical label and ordered children at each constructor, the standard interpreted PA carrier, the inverse programs over sentences and their fixed conclusion image. The arithmetical occurrence formula of Lemma 6.8 has its own correspondence. [Paired proof relabelling](PAIRED_PROOF_RELABELING.md) · [Arithmetic coding review](ARITHMETIC_CODES.md)
 
 ## Focused verification
 
