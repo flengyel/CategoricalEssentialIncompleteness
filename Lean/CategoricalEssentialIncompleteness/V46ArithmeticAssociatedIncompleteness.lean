@@ -40,6 +40,12 @@ def point : pointDomain ⟶ (U.val : TotalSplit 𝗣𝗔) := (point_factors U).c
 
 theorem point_over : point U ≫ U.val.arrow = theoremPoint := (point_factors U).choose_spec
 
+/-- For an extension the point used for evaluation is the image of the original theorem point. -/
+theorem point_extension (h : (ArithmeticSignedTotal.theory (F₀)).val ≤ U.val) :
+    point U = signedPoint ≫ Subobject.ofLE _ _ h := by
+  apply (cancel_mono U.val.arrow).mp
+  exact (point_over U).trans (extensionPoint_over U h).symm
+
 /-- This is the constant theorem family, with its closure proved from the constructed
 parameterized deduction algebras. -/
 def constantTheory : FirstOrderReflection.Theory (proofs (U.val : TotalSplit 𝗣𝗔)) :=

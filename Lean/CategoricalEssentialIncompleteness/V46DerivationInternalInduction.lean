@@ -28,15 +28,17 @@ variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T]
 variable {Fm : PredicateCategory T} {bound : ℕ} (R : RulePresentation Fm bound)
 
-/-- A Pi-one predicate closed under the typed rule constructors holds on every internal
-derivation code, including nonstandard codes. -/
-theorem model_rule_induction (φ : 𝚷₁.Semiformula M 1)
+/-- Rule induction below any length bound in the model. Both the bound and the
+derivation code range over internal natural numbers. -/
+theorem model_rule_induction_below (φ : 𝚷₁.Semiformula M 1)
     (step : ∀ (i : Fin (bound + 1))
       (r : Obj T M (R.ruleObject (derivationAlgebra T R).a i)),
       (∀ k : Fin i.val,
         φ.val.Eval ![((F T M).map (typedChild T R i k) r).val] id) →
       φ.val.Eval ![((F T M).map (derivationConstructor T R i) r).val] id) :
-    ∀ d : Obj T M (derivationAlgebra T R).a.left, φ.val.Eval ![d.val] id := by
+    letI : M↓[ℒₒᵣ] ⊧* 𝗣𝗔 := models_of_subtheory (U := T) inferInstance
+    ∀ (n : M) (d : Obj T M (derivationAlgebra T R).a.left),
+      len d.val < n → φ.val.Eval ![d.val] id := by
   let : M↓[ℒₒᵣ] ⊧* 𝗣𝗔 := models_of_subtheory (U := T) inferInstance
   let Q : M → Prop := fun n =>
     ∀ d : Obj T M (derivationAlgebra T R).a.left,
@@ -47,23 +49,34 @@ theorem model_rule_induction (φ : 𝚷₁.Semiformula M 1)
     refine ⟨.mkPi “n. ∀ d l, !C.val d → !L.val l d → l < n → !φ.val d”, ?_⟩
     intro v
     simp [C, L, Q, Obj, PredicateInterpretation.Obj]
-  have all : ∀ n : M, Q n := by
-    intro n
-    induction n using ISigma1.pi1_succ_induction
-    · exact hQ
-    case zero =>
-      intro d hd
-      exact False.elim (not_lt_zero hd)
-    case succ n ih =>
-      intro d hd
-      obtain ⟨i, r, hr⟩ := derivation_constructor_cases T M R d
-      subst d
-      apply step i r
-      intro k
-      apply ih
-      exact lt_of_lt_of_le (typed_children_smaller T R M i r k)
-        (Arithmetic.lt_succ_iff_le.mp hd)
+  change ∀ n : M, Q n
+  intro n
+  induction n using ISigma1.pi1_succ_induction
+  · exact hQ
+  case zero =>
+    intro d hd
+    exact False.elim (not_lt_zero hd)
+  case succ n ih =>
+    intro d hd
+    obtain ⟨i, r, hr⟩ := derivation_constructor_cases T M R d
+    subst d
+    apply step i r
+    intro k
+    apply ih
+    exact lt_of_lt_of_le (typed_children_smaller T R M i r k)
+      (Arithmetic.lt_succ_iff_le.mp hd)
+
+/-- A Pi-one predicate closed under the typed rule constructors holds on every internal
+derivation code, including nonstandard codes. -/
+theorem model_rule_induction (φ : 𝚷₁.Semiformula M 1)
+    (step : ∀ (i : Fin (bound + 1))
+      (r : Obj T M (R.ruleObject (derivationAlgebra T R).a i)),
+      (∀ k : Fin i.val,
+        φ.val.Eval ![((F T M).map (typedChild T R i k) r).val] id) →
+      φ.val.Eval ![((F T M).map (derivationConstructor T R i) r).val] id) :
+    ∀ d : Obj T M (derivationAlgebra T R).a.left, φ.val.Eval ![d.val] id := by
+  let : M↓[ℒₒᵣ] ⊧* 𝗣𝗔 := models_of_subtheory (U := T) inferInstance
   intro d
-  exact all (len d.val + 1) d (by simp)
+  exact model_rule_induction_below T M R φ step (len d.val + 1) d (by simp)
 
 end CategoricalEssentialIncompleteness.V46.SyntacticDerivation.InternalInduction

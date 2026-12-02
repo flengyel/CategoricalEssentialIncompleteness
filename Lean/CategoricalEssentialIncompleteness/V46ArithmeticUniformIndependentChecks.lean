@@ -50,4 +50,19 @@ example :
             (ArithmeticIndexedAxioms.fiberAxioms ArithmeticIndexedPAEnumeration.axiomCodes e)).val.Evalb
               ![NamedArithmeticProofSearch.negationWord ℕ word] :=
   ArithmeticUniformIndependent.uniform_independent_sentence_codes
+
+example (e : ℕ) : ArithmeticUniformIndependent.output e =
+    UniformTrace.specialize (SyntacticSearch.searchIndex
+      (ArithmeticUniformSearch.inputGraph ArithmeticUniformIndependent.positive
+        ArithmeticUniformIndependent.negative)) e :=
+  ArithmeticUniformIndependent.output_eq_specialize e
+
+#print axioms ParameterizedProgramSpecialization.relation
+#print axioms ParameterizedProgramSpecialization.value
+#print axioms ParameterizedProgramSpecialization.total
+#print axioms ParameterizedProgramSpecialization.application
+#print axioms ArithmeticUniformSearch.specialization_equation
+#print axioms ArithmeticUniformIndependent.fiber_model
+#print axioms ArithmeticUniformIndependent.output_eq_specialize
+#print axioms ArithmeticUniformIndependent.specialized_independent_sentences
 end CategoricalEssentialIncompleteness.V46.ArithmeticUniformIndependentChecks

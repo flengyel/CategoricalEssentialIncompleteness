@@ -60,9 +60,14 @@ example (U : GlobalTheory)
     SubobjectInseparable U.val ((Subobject.pullback (ArithmeticSignedTotal.negation (F₀))).obj U.val) :=
   extension_inseparable U hExt hcU
 
-#print axioms NullaryLogicalPoint.formula_closed
-#print axioms NullaryLogicalPoint.logicalInstance_formula
-#print axioms NullaryLogicalPoint.factors
+#print axioms GeneralizedReflexivity.formula_closed
+#print axioms GeneralizedReflexivity.instanceLabel_formula
+#print axioms GeneralizedReflexivity.factors
+#print axioms ArithmeticAssociatedDeduction.variableZero_value
+#print axioms ArithmeticAssociatedDeduction.generalization_diagram
+#print axioms ArithmeticAssociatedDeduction.signedPoint_over
+#print axioms ArithmeticAssociatedDeduction.extensionPoint_over
+#print axioms ArithmeticAssociatedIncompleteness.point_extension
 #print axioms ArithmeticAssociatedDeduction.proofs
 #print axioms ArithmeticAssociatedDeduction.initial
 #print axioms ArithmeticAssociatedDeduction.pointDomain_terminal

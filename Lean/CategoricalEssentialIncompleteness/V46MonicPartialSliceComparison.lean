@@ -99,17 +99,18 @@ theorem full : (postcompose i).Full where
         (Over.OverMorphism.ext (Category.id_comp s.l.left))
         (Over.OverMorphism.ext (Category.id_comp s.r.left))
 
-theorem proper (h : ¬ IsIso i) : ¬ (postcompose i).EssSurj := by
-  intro surj
-  let := surj
-  let Z : Par (Over U) := ⟨Over.mk (𝟙 U)⟩
-  let X := (postcompose i).objPreimage Z
-  let e := (postcompose i).objObjPreimageIso Z
+/-- The identity family over the larger base detects a proper inclusion. -/
+theorem identity_not_in_essImage (h : ¬ IsIso i) :
+    ¬ (postcompose i).essImage (⟨Over.mk (𝟙 U)⟩ : Par (Over U)) := by
+  rintro ⟨X, ⟨e⟩⟩
   let k := totalValue e.inv (iso_total e.symm)
   have hk : (k.left ≫ X.obj.hom) ≫ i = 𝟙 U := by
     rw [Category.assoc]
     exact Over.w k
   apply h
   exact ⟨⟨k.left ≫ X.obj.hom, (cancel_mono i).mp (by simp [Category.assoc, hk]), hk⟩⟩
+
+theorem proper (h : ¬ IsIso i) : ¬ (postcompose i).EssSurj :=
+  fun surj => identity_not_in_essImage i h (surj.mem_essImage _)
 
 end CategoricalEssentialIncompleteness.V46.MonicPartialSliceComparison

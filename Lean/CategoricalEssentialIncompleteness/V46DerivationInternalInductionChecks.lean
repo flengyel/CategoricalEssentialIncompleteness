@@ -32,6 +32,7 @@ example (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
     ∀ d : Obj T M (derivationAlgebra T R).a.left, φ.val.Eval ![d.val] id :=
   model_rule_induction T M R φ step
 
+#print axioms model_rule_induction_below
 #print axioms model_rule_induction
 
 end CategoricalEssentialIncompleteness.V46.SyntacticDerivation.InternalInduction.Checks

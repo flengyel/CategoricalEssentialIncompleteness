@@ -134,6 +134,12 @@ theorem output_mem (C C' : Predicate₂) (e : M) :
     ((SyntacticModel.modelRangeFunctor 𝗣𝗔 M).map_total
       (diagonal C C') (diagonal_total C C')) e
 
+/-- The value of the total source morphism is the specialized index in every PA model. -/
+theorem output_eq_specialize (C C' : Predicate₂) (e : M) :
+    output M C C' e = UniformTrace.specialize (index C C' : M) e :=
+  (ParameterizedProgramSpecialization.value (index C C') e (output M C C' e)).mp
+    (output_mem M C C' e)
+
 /-- The same total sentence morphism has exactly the code Θ(n) when n is an output of the
 one source g at e. -/
 theorem sentenceMorphism_value_at (C C' : Predicate₂) (φ : Formula)

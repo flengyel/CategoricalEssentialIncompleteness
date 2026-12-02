@@ -45,6 +45,19 @@ def sentence : ArithmeticIndexedAxioms.parameter ⟶ ArithmeticIndexedAxioms.sen
 
 def output (e : ℕ) : ℕ := ArithmeticUniformSearch.output ℕ positive negative e
 
+/-- The standard value is the result of specializing the single joint search program at the theory index. -/
+theorem output_eq_specialize (e : ℕ) :
+    output e = UniformTrace.specialize (ArithmeticUniformSearch.index positive negative) e := by
+  simpa only [output, natCast_nat] using ArithmeticUniformSearch.output_eq_specialize ℕ positive negative e
+
+/-- External consistency of this fiber supplies a semantic model of its named sentence axioms. -/
+theorem fiber_model (e : ℕ)
+    (hc : Entailment.Consistent (ArithmeticNamedProofConnectives.system (gamma e))) :
+    ∃ (K : Type) (s : ORingStructure K), letI := s;
+      ∀ ρ : ℕ → K, NamedGammaSoundness.Models functionSymbols relationSymbols bound (gamma e)
+        ArithmeticNamedTranslation.functions ArithmeticNamedTranslation.relations ρ :=
+  NamedGammaModel.exists_model_all_assignments (gamma e) (ArithmeticIndexedPAEnumeration.fiber_extendsPA e) hc
+
 private theorem standard_parameter_cast (P : 𝚺₁.Semisentence 2) (e z : ℕ) :
     P.val.Evalb (M := ℕ) ![e,z] ↔
       P.val.Evalb (M := ℕ) ![@Nat.cast ℕ (natCast ℕ) e,z] :=
@@ -216,5 +229,29 @@ theorem uniform_independent_sentences :
   have hr := NamedArithmeticDiagonalBounds.standard_instance_result ArithmeticDiagonalCodes.alpha.val (output e)
   obtain ⟨hclosed,hpos,hneg⟩ := independent_instance e hc
   exact ⟨φ,hclosed,hr.1.symm.trans (sentence_value e).symm,hpos,hneg⟩
+
+/-- The total sentence morphism has the printed specialization value at every index and gives
+a sentence independent of each consistent indexed theory. -/
+theorem specialized_independent_sentences :
+    let a := ArithmeticUniformSearch.index positive negative
+    ∃ q : ArithmeticIndexedAxioms.parameter ⟶ ArithmeticIndexedAxioms.sentence,
+      (∀ e : ℕ, ((PredicateInterpretation.canonicalDomainFunctor 𝗣𝗔 ℕ).map q
+        (NamedArithmeticLiteralTotal.omegaPoint 𝗣𝗔 ℕ e)).val.val =
+          NamedArithmeticFixedSubstitution.value NamedArithmeticDiagonalBounds.namedAlpha
+            (UniformTrace.specialize a e)) ∧
+      ∀ e : ℕ, Entailment.Consistent (ArithmeticNamedProofConnectives.system (gamma e)) →
+        let φ := NamedArithmeticDiagonalBounds.instanceFormula ArithmeticDiagonalCodes.alpha.val
+          (UniformTrace.specialize a e)
+        φ.freeVariables = [] ∧
+          formulaCode φ = ((PredicateInterpretation.canonicalDomainFunctor 𝗣𝗔 ℕ).map q
+            (NamedArithmeticLiteralTotal.omegaPoint 𝗣𝗔 ℕ e)).val.val ∧
+          ¬ SyntacticNamedHilbert.Derives functionSymbols relationSymbols bound (gamma e) φ ∧
+          ¬ SyntacticNamedHilbert.Derives functionSymbols relationSymbols bound (gamma e) (.neg φ) := by
+  refine ⟨sentence, fun e => (sentence_value e).trans (congrArg _ (output_eq_specialize e)), ?_⟩
+  intro e hc
+  rw [← output_eq_specialize e]
+  obtain ⟨hf, hp, hn⟩ := independent_instance e hc
+  have he := NamedArithmeticDiagonalBounds.standard_instance_result ArithmeticDiagonalCodes.alpha.val (output e)
+  exact ⟨hf, he.1.symm.trans (sentence_value e).symm, hp, hn⟩
 
 end CategoricalEssentialIncompleteness.V46.ArithmeticUniformIndependent

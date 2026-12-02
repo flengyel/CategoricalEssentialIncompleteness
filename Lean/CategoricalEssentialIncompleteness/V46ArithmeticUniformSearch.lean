@@ -9,6 +9,7 @@ public import CategoricalEssentialIncompleteness.V46SyntacticSearch
 public import CategoricalEssentialIncompleteness.V46ExponentialPairing
 public import CategoricalEssentialIncompleteness.V46PrintedObjectCodingModels
 public import CategoricalEssentialIncompleteness.V46ParameterizedTuringDiagonal
+public import CategoricalEssentialIncompleteness.V46ParameterizedProgramSpecialization
 
 /-! # Joint functional search for the uniform arithmetic construction
 
@@ -193,18 +194,31 @@ theorem lift_printed_coordinates (C C' : Predicate₂) :
     _ = numberSearch C C' := by
       rw [Iso.inv_hom_id,Iso.inv_hom_id,Category.id_comp,Category.comp_id]
 
-/-- This is a single chosen source morphism, rather than a pointwise
-choice of a different diagonalization in every numeral fiber. -/
+/-- The total morphism computing the index of the joint search with its first argument fixed. -/
 def diagonal (C C' : Predicate₂) : omegaObject 𝗣𝗔 ⟶ omegaObject 𝗣𝗔 :=
-  Classical.choose (ParameterizedTuringDiagonal.arithmetic_parameter_diagonal (lift C C'))
+  ParameterizedProgramSpecialization.morphism (index C C')
 
 theorem diagonal_total (C C' : Predicate₂) : isTotal (diagonal C C') :=
-  (Classical.choose_spec (ParameterizedTuringDiagonal.arithmetic_parameter_diagonal (lift C C'))).1
+  ParameterizedProgramSpecialization.total (index C C')
+
+/-- Before diagonal substitution, application of the specialized index recovers the two-input search. -/
+theorem specialization_equation (C C' : Predicate₂) :
+    nearProd_map (diagonal C C') (𝟙 (omegaObject 𝗣𝗔)) ≫ ArithmeticDiagonalCodes.sourceTau ≫
+      (omegaCoprodIso 𝗣𝗔).inv = lift C C' := by
+  exact (Category.assoc _ _ _).symm.trans
+    ((congrArg (· ≫ (omegaCoprodIso 𝗣𝗔).inv)
+      (ParameterizedProgramSpecialization.application (index C C'))).trans (Category.assoc _ _ _))
 
 theorem diagonal_equation (C C' : Predicate₂) :
     diagonal C C' ≫ diag (omegaObject 𝗣𝗔) ≫ ArithmeticDiagonalCodes.sourceTau ≫
       (omegaCoprodIso 𝗣𝗔).inv =
-        partialPairing (𝟙 (omegaObject 𝗣𝗔)) (diagonal C C') ≫ lift C C' :=
-  (Classical.choose_spec (ParameterizedTuringDiagonal.arithmetic_parameter_diagonal (lift C C'))).2
+        partialPairing (𝟙 (omegaObject 𝗣𝗔)) (diagonal C C') ≫ lift C C' := by
+  let g := diagonal C C'
+  have he : partialPairing (𝟙 (omegaObject 𝗣𝗔)) g ≫ nearProd_map g (𝟙 (omegaObject 𝗣𝗔)) =
+      g ≫ diag (omegaObject 𝗣𝗔) := by
+    rw [CategoryTheory.PCategory.partialPairing_comp_nearProd_map, Category.id_comp, Category.comp_id]
+    simpa only [Category.comp_id, CategoryTheory.PCategory.partialPairing_id_id] using
+      (CategoryTheory.PCategory.comp_partialPairing g (𝟙 (omegaObject 𝗣𝗔)) (𝟙 (omegaObject 𝗣𝗔))).symm
+  rw [← specialization_equation, ← Category.assoc (partialPairing (𝟙 _) g), he, Category.assoc]
 
 end CategoricalEssentialIncompleteness.V46.ArithmeticUniformSearch
