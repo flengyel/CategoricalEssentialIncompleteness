@@ -39,3 +39,9 @@ For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.m
 For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_SINGLETON_PROGRAMS_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
 
 For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_BOUNDED_DEDUCTION_RECORDS_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
+
+For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_PARAMETER_EQUATION_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
+
+For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_INFERENCE_CONSTRUCTORS_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
+
+For the proof group in docs/reviews/V197_WSL2_DEVELOPMENT/EQUATIONAL_NUMBERING.md, the WSL2 evidence is docs/reviews/V197_WSL2_DEVELOPMENT/KLEENE_GROUND_SPECIALIZATION_KERNEL.json.gz. The tested declarations, exact invocations, resource limits and dependency pins are recorded there.
