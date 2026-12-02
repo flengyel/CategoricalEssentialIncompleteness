@@ -146,13 +146,9 @@ theorem source_pull_support (f : (N) ⟶ (SC)) (c : Idem (SC)) (n : ℕ) :
   rw [PartialFunctions.support_pull]
   rfl
 
-theorem lower_bound (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ))
-    (hext : RealClosedBounds.Extends a Γ) :
-    CutInseparability.SourceSplit.lowerIdem a ≤ Idem.pull (theta a) (theoremIdem a Γ hΓ) := by
-  apply (CutInseparability.SourceSplit.support_le_iff a _ _).mpr
-  intro n hn
-  rw [CutInseparability.SourceSplit.lowerIdem_support] at hn
-  have hp := RealClosedBounds.lower_cut_gamma_theta a Γ hext n hn
+theorem theta_proof_mem (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ)) (n : ℕ)
+    (hp : RealClosedBounds.Proof Γ (OrderedFieldSyntax.thetaSentence n)) :
+    n ∈ CutInseparability.SourceSplit.support a (Idem.pull (theta a) (theoremIdem a Γ hΓ)) := by
   have ht : (NamedProofImage.sentencePoint (P) σ π d (OrderedFieldSyntax.thetaSentence n)
       (OrderedFieldSyntax.thetaSentence_closed n)).val∈CarrierIdempotents.support (theoremIdem a Γ hΓ) :=
     (literal_theorem_mem a Γ hΓ
@@ -164,16 +160,12 @@ theorem lower_bound (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ))
     (NamedProofImage.sentencePoint_word (P) σ π d (OrderedFieldSyntax.thetaSentence n)
       (OrderedFieldSyntax.thetaSentence_closed n))
 
-theorem upper_bound (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ))
-    (hext : RealClosedBounds.Extends a Γ) :
-    CutInseparability.SourceSplit.upperIdem a ≤
-      Idem.pull (theta a) (Idem.pull (negation a) (theoremIdem a Γ hΓ)) := by
-  apply (CutInseparability.SourceSplit.support_le_iff a _ _).mpr
-  intro n hn
-  rw [CutInseparability.SourceSplit.upperIdem_support] at hn
+theorem theta_refutation_mem (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ)) (n : ℕ)
+    (hp : RealClosedBounds.Proof Γ (.neg (OrderedFieldSyntax.thetaSentence n))) :
+    n ∈ CutInseparability.SourceSplit.support a
+      (Idem.pull (theta a) (Idem.pull (negation a) (theoremIdem a Γ hΓ))) := by
   let s := NamedProofImage.sentencePoint (P) σ π d (OrderedFieldSyntax.thetaSentence n)
     (OrderedFieldSyntax.thetaSentence_closed n)
-  have hp := RealClosedBounds.upper_cut_gamma_negtheta a Γ hext n hn
   have ht : (NamedProofImage.sentencePoint (P) σ π d (.neg (OrderedFieldSyntax.thetaSentence n))
       (OrderedFieldSyntax.thetaSentence_closed n)).val∈CarrierIdempotents.support (theoremIdem a Γ hΓ) :=
     (literal_theorem_mem a Γ hΓ
@@ -191,6 +183,23 @@ theorem upper_bound (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ))
   exact (TheorySentenceMorphisms.theta_graph (P) n s.val).mpr
     (NamedProofImage.sentencePoint_word (P) σ π d (OrderedFieldSyntax.thetaSentence n)
       (OrderedFieldSyntax.thetaSentence_closed n))
+
+theorem lower_bound (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ))
+    (hext : RealClosedBounds.Extends a Γ) :
+    CutInseparability.SourceSplit.lowerIdem a ≤ Idem.pull (theta a) (theoremIdem a Γ hΓ) := by
+  apply (CutInseparability.SourceSplit.support_le_iff a _ _).mpr
+  intro n hn
+  rw [CutInseparability.SourceSplit.lowerIdem_support] at hn
+  exact theta_proof_mem a Γ hΓ n (RealClosedBounds.lower_cut_gamma_theta a Γ hext n hn)
+
+theorem upper_bound (Γ : Set ℕ) (hΓ : Uniform.Enumerable (P) (·∈Γ))
+    (hext : RealClosedBounds.Extends a Γ) :
+    CutInseparability.SourceSplit.upperIdem a ≤
+      Idem.pull (theta a) (Idem.pull (negation a) (theoremIdem a Γ hΓ)) := by
+  apply (CutInseparability.SourceSplit.support_le_iff a _ _).mpr
+  intro n hn
+  rw [CutInseparability.SourceSplit.upperIdem_support] at hn
+  exact theta_refutation_mem a Γ hΓ n (RealClosedBounds.upper_cut_gamma_negtheta a Γ hext n hn)
 
 /-- Derivability extension, using finite replacement of nonlogical leaves.
 There is no uniform choice of a proof for each nonlogical sentence of T_a. -/

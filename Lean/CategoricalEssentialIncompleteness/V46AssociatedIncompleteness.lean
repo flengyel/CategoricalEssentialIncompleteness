@@ -51,6 +51,25 @@ variable (logicalTheorem : Z ⟶ P.syntaxData.sentenceObject) (hZ : IsTerminal Z
 variable (factors : ∀ U : P.Theories, P.Consistent U.val →
   ∃ point : Z ⟶ (U.val : Tot C), point ≫ U.val.arrow = logicalTheorem)
 
+include hQ hZ in
+/-- Evaluate a closed slice extension and a partial decision at a point of this theory. -/
+theorem associated_incompleteness_at_point (U : P.Theories) (hcU : P.Consistent U.val)
+    (point : Z ⟶ (U.val : Tot C)) :
+    (P.EssentiallyIncomplete U ↔
+      AssociatedClosedTheories.EssentiallyIncomplete P (U.val : Tot C) (Q (U.val : Tot C))
+        (constantTheory P (U.val : Tot C) (Q (U.val : Tot C)) (hQ (U.val : Tot C)) U)) ∧
+    (¬ P.Complete U.val ↔
+      ¬ isTotal ((PartialSliceTheoryFamilies.constantFunctor inverses (U.val : Tot C)).map
+        (theoryDecision inverses P U.val hcU))) ∧
+    (SubobjectInseparable U.val ((Subobject.pullback P.syntaxData.sentenceNegation).obj U.val) ↔
+      ¬ RestrictionRetraction.HasTotalExtension
+        ((PartialSliceTheoryFamilies.constantFunctor inverses (U.val : Tot C)).map
+          (theoryDecision inverses P U.val hcU))) := by
+  exact ⟨essential_incomplete_iff P (U.val : Tot C) (Q (U.val : Tot C))
+      (hQ (U.val : Tot C)) point hZ U hcU,
+    incomplete_iff_decision_not_total inverses P U.val hcU point hZ,
+    subobject_inseparable_iff_no_total_extension inverses P U.val hcU point hZ⟩
+
 include hQ factors hZ in
 /-- The full equivalence quantifies over all closed slice extensions. The displayed
 Boolean conclusions use the partial-slice functor. -/
@@ -66,10 +85,7 @@ theorem associated_incompleteness (U : P.Theories) (hcU : P.Consistent U.val) :
         ((PartialSliceTheoryFamilies.constantFunctor inverses (U.val : Tot C)).map
           (theoryDecision inverses P U.val hcU))) := by
   obtain ⟨point, _⟩ := factors U hcU
-  exact ⟨essential_incomplete_iff P (U.val : Tot C) (Q (U.val : Tot C))
-      (hQ (U.val : Tot C)) point hZ U hcU,
-    incomplete_iff_decision_not_total inverses P U.val hcU point hZ,
-    subobject_inseparable_iff_no_total_extension inverses P U.val hcU point hZ⟩
+  exact associated_incompleteness_at_point inverses P Q hQ hZ U hcU point
 
 include hQ factors hZ in
 /-- The final clause holds for every consistent closed extension of the

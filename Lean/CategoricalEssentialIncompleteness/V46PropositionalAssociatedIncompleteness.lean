@@ -91,6 +91,20 @@ def familyDecision :=
   (PartialSliceTheoryFamilies.constantFunctor m (U.val : Tot C)).map
     (BooleanPartialDecision.decision m U.val ((Subobject.pullback n).obj U.val) hc)
 
+include hP hZ in
+/-- Evaluate the propositional constant family at a point of the individual theorem object. -/
+theorem associated_incompleteness_at_point (z : Z ⟶ (U.val : Tot C)) :
+    (EssentiallyIncomplete n i P U ↔ EssentiallyIncomplete ((Bᵤ).map n)
+      (implication (Bᵤ) i) (Q _) (constantTheory n i P _ (Q _) (hQ _) U)) ∧
+    (¬ Complete n U.val ↔ ¬ isTotal (familyDecision m n i P U hc)) ∧
+    (SubobjectInseparable U.val ((Subobject.pullback n).obj U.val) ↔
+      ¬ RestrictionRetraction.HasTotalExtension (familyDecision m n i P U hc)) := by
+  exact ⟨essential_iff n i P hP _ (Q _) (hQ _) z hZ U hc,
+    (not_congr ((AssociatedCategory.constant_total_iff m z hZ _).trans
+      (BooleanPartialDecision.total_iff m _ _ hc))).symm,
+    (BooleanPartialDecision.inseparable_iff_noTotalExtension m _ _ hc).trans
+      (AssociatedCategory.noTotalExtension_iff m z hZ _).symm⟩
+
 include hP factors hZ in
 theorem associated_incompleteness :
     (EssentiallyIncomplete n i P U ↔ EssentiallyIncomplete ((Bᵤ).map n)
@@ -99,11 +113,7 @@ theorem associated_incompleteness :
     (SubobjectInseparable U.val ((Subobject.pullback n).obj U.val) ↔
       ¬ RestrictionRetraction.HasTotalExtension (familyDecision m n i P U hc)) := by
   obtain ⟨z, _⟩ := factors U hc
-  exact ⟨essential_iff n i P hP _ (Q _) (hQ _) z hZ U hc,
-    (not_congr ((AssociatedCategory.constant_total_iff m z hZ _).trans
-      (BooleanPartialDecision.total_iff m _ _ hc))).symm,
-    (BooleanPartialDecision.inseparable_iff_noTotalExtension m _ _ hc).trans
-      (AssociatedCategory.noTotalExtension_iff m z hZ _).symm⟩
+  exact associated_incompleteness_at_point m n i P hP Q hQ hZ U hc z
 
 include hP factors hZ in
 theorem associated_reduction {X : Tot C} (a b : Subobject X) (hab : SubobjectInseparable a b)
