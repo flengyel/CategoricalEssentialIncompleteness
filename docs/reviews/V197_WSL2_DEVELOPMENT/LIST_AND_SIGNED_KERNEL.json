@@ -1,0 +1,326 @@
+{
+  "kind": "Focused development kernel replay",
+  "frozen_manuscript_commit": "65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d",
+  "proof_development_base": "61e824f91df2148bc27baeaaff42e000a54143e3",
+  "worktree_parent_at_start": "4d353fc5393f5f312ff92569b1c68a36d9c18d08",
+  "tested_sources": "Source SHA-256 hashes identify the working-tree snapshot elaborated and replayed in this receipt.",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "compiler_commit": "11acb17ec6b07a8f9e9173e6845197929540936b",
+  "lake_manifest_sha256": "dd5f7f867d71fe154419da53bf44efc1b981c7f395ad2eb899bca923d27626a3",
+  "git_dependency_revisions_checked": 16,
+  "strict_command": "lean -DwarningAsError=true -o <private-build>/<module-path>.olean <module-path>.lean",
+  "kernel_command": "leanchecker --verbose <module>",
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "started_utc": "2026-12-02T02:56:37Z",
+  "modules": [
+    {
+      "module": "CategoricalEssentialIncompleteness.V46WeakChoiceTotalMonomorphisms",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46WeakChoiceTotalMonomorphisms.lean",
+      "source_sha256": "7f4bc18a151e0b039025a649f844da76d0be19d1664c6226d8dbada11dcb539a",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "fa795a64f49d4a43da76ffd4a851deb6b599965f31f5fcfe607783172a8d87e6"
+      },
+      "olean_sha256": "13e88153ac68ddef6e28fe351c04576557ea5437a45144fbba43b0dab3cb77ed"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ReindexedRuleInitiality",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46ReindexedRuleInitiality.lean",
+      "source_sha256": "504da0655927235958d45d3dcdc2647183b6787eb4514fa749bd22eb7a5a02cd",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "b8c0b74aa9a5375162512b271db6dbc042e9c864c56fac76d6ca80c485fe7f1b"
+      },
+      "olean_sha256": "e632c4b95a3c93fd9d6de40fb8f64d53e56d4dbcd81f432d142afe949cb15a74"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ReindexedRuleInitialityChecks",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46ReindexedRuleInitialityChecks.lean",
+      "source_sha256": "9baf6b1b7b7cc621e72cd47d11e941608a76710cb7f6ce7af1c7b175f675934d",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "d0125763cd2184d4d3a8fa84eabab63bbaf1bfe291b9edcf1eeb8a93aedbd212",
+        "inspected_declarations": {
+          "CategoricalEssentialIncompleteness.V46.ListAlgebra.FunctorComparison.pullbackLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.pathsIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.mapCompose": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.proofFamilyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.mapPrefix": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.algebraIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.constantInitial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.pullbackInitial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "5ff59dc3204cfde3ad6fb4e2fb1d4f088bef43dc27857598a014d92e60a5ad90"
+      },
+      "olean_sha256": "df91b28a898c029539593d01028646c68c44c32b9079568b7a3ab121307b794d"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46SyntaxFromParameterizedLists",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedLists.lean",
+      "source_sha256": "ec00a9b7f4fae53b949880e1a5cb387365fd56b35ab6726951420e6696df2c9e",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "f216ce0f5a68dcfa96f0723f65dc10215b82be1025300b5f226b1c6f2c4f14b8"
+      },
+      "olean_sha256": "28541952d6be33910182d839dcc8a7c500336204300fc72d5e34564b5899ac68"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ChosenSyntaxReindexing",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46ChosenSyntaxReindexing.lean",
+      "source_sha256": "41a352bf184c8e967220dc1e6620c82826c58a80df17a1b4a35e1752c7ce27df",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "a2077c524be149dc70ca2cd1ac6428213b0dbf42888fb4adcca4d8fc2a7da618"
+      },
+      "olean_sha256": "27d1727498430817992653d0cc2e20486d334b6b3d477458c1dc5ac524d58500"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46SyntaxFromParameterizedListsChecks",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedListsChecks.lean",
+      "source_sha256": "e524dcec75b5069064b6a102f90f1d3b3d43df9d577c8cb2522a27e20afa485a",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "608d74f4093fdccca6ee4f9bbf4234b454174e01471ae5d6143a9fef13e2098c",
+        "inspected_declarations": {
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.imageStructure_term": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.imageStructure_formula": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.nativeSyntaxImageInitial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.chosenPullbackInitial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.syntaxStable": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.syntaxFromLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.syntaxPullbackInitial": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.nullaryFromLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.adjunctionFromLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.TwoSortedSyntaxRules.signedAdjunctionFromLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "0c2f48e3ba91afc771189d32a0a585208af9533afc7eb2ac1d42805f394ede48"
+      },
+      "olean_sha256": "4ebec75e0115f6656b40b61914df53b19fb83f992a40b2838f62232a6000b633"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ParameterizedListCriterion",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterion.lean",
+      "source_sha256": "3b81ef909e3b197ebda569a27dd8a238565a051f9abb94c30aa495bf85f6a353",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "ae1d3d1b5ae624797fb0541a2b296edff3b5fc7bbc5f09df7254a197ae8ad367"
+      },
+      "olean_sha256": "4fe0779988545764dfaee6caa84dec98a936a703fd38f0dc83597150816fc97b"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46ParameterizedListCriterionChecks",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterionChecks.lean",
+      "source_sha256": "54f310e8066bde20e0a3f309449b17792c97c5735ef5784e976cd3e57468f00b",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "669b9a7863d41abaf65ba1179b2b71bdc863cecae4c337c8651959371a1fc5f9",
+        "inspected_declarations": {
+          "CategoricalEssentialIncompleteness.V46.parameterizedLists_iff_nullarySyntax": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.InternalGraphPaths.Action.existsUniqueAction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.targetParts_square": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.nonemptyIso": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.mapNonempty": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "0f107b8fc2b50d8f1a57c8e12f68827ea4cfe12fdf91b9faee351600ae1b7a7c"
+      },
+      "olean_sha256": "02f81471177dfe8fa51e1062b5e6dc2ae37254b40bc4ef7acbe53f23c7041693"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46SignedConsistencyFromLists",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromLists.lean",
+      "source_sha256": "3df576aaceb32d025dff21fac1c0fac75ac29a07a9920338a00b4dd1ec4f79ff",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "8dfe1ec1f87f603d6c054bbf07c59112412353efa3d74475ef2dbe364e3171e1"
+      },
+      "olean_sha256": "65155f0440817739deaf253a8e4077d841d3060db67138825948e3d5cef314aa"
+    },
+    {
+      "module": "CategoricalEssentialIncompleteness.V46SignedConsistencyFromListsChecks",
+      "source": "Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromListsChecks.lean",
+      "source_sha256": "0db3b0c1108ae3feec607d3c71d6c8d827a92d146d1c786b41f589ca9ffd8795",
+      "strict": {
+        "exit": 0,
+        "output_sha256": "883c791b41663e17e4425ce6eb0ca10ecd8de1908da12c25851b0d685ee1b54d",
+        "inspected_declarations": {
+          "CategoricalEssentialIncompleteness.V46.RestrictionSubobjects.partialMonoOfTotalMono": [
+            "propext"
+          ],
+          "CategoricalEssentialIncompleteness.V46.RestrictionSubobjects.monoInversesOfWeakChoice": [
+            "propext"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.theory_isGLB": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.initialOverLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.supportSoundFromLists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.essential_incomplete_iff_no_subobject_separator": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.essential_incomplete_iff_inseparable_from_lists": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.consistent_and_essential_incomplete_iff": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "CategoricalEssentialIncompleteness.V46.SignedFirstOrder.consistent_and_essential_incomplete_iff_inseparable": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "kernel": {
+        "exit": 0,
+        "output_sha256": "705904cb2386ef13c33949c867a83b4c33bb7b981eed77f06b330dfc5887d39b"
+      },
+      "olean_sha256": "b93154d2131a97a731a46446bbd894cb0f72226d7471d8c7f009fca1a1c8576b"
+    }
+  ],
+  "ended_utc": "2026-12-02T03:00:38Z"
+}
