@@ -29,7 +29,7 @@ Declaration names have prefix `CategoricalEssentialIncompleteness.V46`.
 
 ## Coding dependencies
 
-The §8.3 specialization proof uses the project's history evaluator and its PA-proved parameter theorem. Its formula, search index and specialized output are explicit throughout that presentation. Identification with the fixed external Kleene numbering in §6.1 requires the numbering comparison recorded in the [arithmetic coding review](ARITHMETIC_CODES.md).
+The §8.3 specialization proof uses the project's history evaluator and its PA-proved parameter theorem. Its formula, search index and specialized output are explicit throughout that presentation. Identification with the fixed external Kleene numbering in §6.1 requires the native arithmetization discussed in the numbering comparison. [Arithmetic coding review](ARITHMETIC_CODES.md) · [Primary sources, both translation directions and the obstruction](EVALUATOR_NUMBERINGS.md)
 
 The numerical and syntactic isomorphisms in §8.4 were checked on their successful derivation-word presentations. The companion construction gives a word-to-recursive-tree isomorphism over judgments for syntactic presentations. Direct identification of the two printed paired-tree relabelings on the numerical and syntactic carriers and the occurrence-traversal formula of Lemma 6.8 are separate obligations. [Arithmetic coding review](ARITHMETIC_CODES.md)
 
@@ -51,4 +51,4 @@ V46GeneralizedReflexivity
 V46ParameterizedProgramSpecialization
 ```
 
-Each changed module passed `lean -DwarningAsError=true -o <private-build>/CategoricalEssentialIncompleteness/<module>.olean CategoricalEssentialIncompleteness/<module>.lean` against the pinned imports. The three changed check modules printed 28 axiom reports. Every report contains only `propext`, `Classical.choice` and `Quot.sound`. The toolchain is Lean 4.35.0-rc2 at `11acb17ec6b07a8f9e9173e6845197929540936b`, with all sixteen package revisions from `Lean/lake-manifest.json`. All eleven newly generated object files passed `leanchecker --verbose CategoricalEssentialIncompleteness.<module>`. The full audit receipt identifies the integrated commit.
+Each changed module passed `lean -DwarningAsError=true -o <private-build>/CategoricalEssentialIncompleteness/<module>.olean CategoricalEssentialIncompleteness/<module>.lean` against the pinned imports. The three changed check modules printed 28 axiom reports. Every report contains only `propext`, `Classical.choice` and `Quot.sound`. The toolchain is Lean 4.35.0-rc2 at `11acb17ec6b07a8f9e9173e6845197929540936b`, with all sixteen package revisions from `Lean/lake-manifest.json`. All eleven newly generated object files passed `leanchecker --verbose CategoricalEssentialIncompleteness.<module>`. The full audit receipt identifies the integrated commit. [Module hashes, strict output and kernel replays](ARITHMETIC_INDEPENDENCE_KERNEL.json.gz)

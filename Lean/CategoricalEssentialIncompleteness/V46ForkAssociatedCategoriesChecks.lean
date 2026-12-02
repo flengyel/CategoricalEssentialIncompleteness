@@ -93,6 +93,8 @@ example :
 #print axioms MonicPartialSliceComparison.faithful
 #print axioms MonicPartialSliceComparison.proper
 #print axioms logicalTheorem_factors
+#print axioms basePoint_value
+#print axioms point_of_inclusion
 #print axioms point_value
 #print axioms base_domains
 #print axioms essentially_incomplete

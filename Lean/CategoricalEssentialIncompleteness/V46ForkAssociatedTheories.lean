@@ -45,6 +45,20 @@ def point : ⊤_ Object ⟶ (U.val : Object) :=
 theorem point_value : point U hExt ≫ U.val.arrow = truth ≫ embedding :=
   U.val.factorThru_arrow _ _
 
+/-- The propositional proof of the distinguished atom implying itself gives
+a point in the original first-order sentence theory of Corollary 10.9. -/
+def basePoint : ⊤_ Object ⟶ (base : Object) :=
+  base.factorThru logicalTheorem logicalTheorem_factors
+
+theorem basePoint_value : basePoint ≫ base.arrow = truth ≫ embedding :=
+  base.factorThru_arrow _ _
+
+/-- The point used to evaluate over an extension is the image of that proof. -/
+theorem point_of_inclusion (i : (base : Object) ⟶ (U.val : Object))
+    (hi : i ≫ U.val.arrow = base.arrow) : point U hExt = basePoint ≫ i := by
+  apply (cancel_mono U.val.arrow).mp
+  rw [point_value, Category.assoc, hi, basePoint_value]
+
 include hExt in
 theorem base_domains (hc : U.val ⊓ refutation U.val = ⊥) :
     SubobjectInseparable U.val (refutation U.val) :=
