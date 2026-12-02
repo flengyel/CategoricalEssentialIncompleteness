@@ -1470,6 +1470,8 @@ import all CategoricalEssentialIncompleteness.V46KleenePrincipalConclusionPA
 import all CategoricalEssentialIncompleteness.V46KleeneRawReadoutPA
 import all CategoricalEssentialIncompleteness.V46KleenePrimeEnumerationPA
 import all CategoricalEssentialIncompleteness.V46KleeneSystemCoordinatesPA
+import all CategoricalEssentialIncompleteness.V46KleeneTermGrammarPA
+import all CategoricalEssentialIncompleteness.V46KleeneSystemMembershipPA
 meta import Lean.Util.CollectAxioms
 meta import Lean.Elab.Command
 
