@@ -1,4 +1,10 @@
-CEI v197 (2 December 2026)
+CEI v197 (3 December 2026)
+
+The full serial WSL2 replay of proof commit dd149268c7c417fe7f9cfb5382d332972a610bd7 passed on 3 December. All 2,644 commands exited 0. The transitive axiom audit counted 1,274 retained and 49,188 current declarations and found only propext, Quot.sound and Classical.choice. The native verification.json has SHA-256 f8c96bc9f52b05020a6736f12774efff8cf092ff1a43e6ddc9f1d3a044e13968. Evidence-only commit 192fe07660d01b72f31d308d7fd372dc2c3ea43e publishes the receipt and complete command archive under docs/reviews/V197_WSL2_DEVELOPMENT as EDITION_REPLAY_DD149268.json.gz and EDITION_COMMANDS_DD149268.tar.gz. The tested version is v197 at the published manuscript commit 65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d.
+
+The two independent whole-paper reports on that candidate are docs/reviews/V197_WSL2_AUDITS/dd149268/reader-one/REPORT.md and docs/reviews/V197_WSL2_AUDITS/dd149268/reader-two/REPORT.md. Each reader found zero mathematical errors, Lean omissions and proof gaps for the explicitly chosen Kleene computation test and output reader. Both identify three citation details still to be checked in the cited editions. The second reader also records one ambiguity in how §6.1 identifies the bounded PA formulas. The clean-report count is 0 of 2. The audit index and docs/reviews/V197_WSL2_DEVELOPMENT/OPEN_CITATION_SOURCES.md identify the pages and the precise PA comparison for a different choice of formulas.
+
+Earlier WSL2 handoff entries
 
 On 1 December Florian Lengyel issued docs/CEI_V197_WSL2_FORMALIZATION_PROMPT.md in WSL2 and resumed local Lean proof development, focused builds, kernel replays and independent whole-paper correspondence audits. The manuscript is fixed at 65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d on cei-manuscript-v197. At resumption origin/main was 61e824f91df2148bc27baeaaff42e000a54143e3. Its manifest and LaTeX tree match the edition branch. Comparator preflight, release tags, Palomar intake and registration remain on hold.
 
