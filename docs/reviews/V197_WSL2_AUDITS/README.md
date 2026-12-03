@@ -10,3 +10,12 @@ Both readers reconstructed v197 before consulting Lean or the correspondence. Th
 Both readers identified the PA comparison for the computation numbering in Lemma 6.1 and the resulting choice of sentence in Theorem 8.6. The second also found the substitution-tag discrepancy in Proposition 6.7 on malformed input. Both dated the descriptions of proof status in Appendix E to the earlier revisions it cites. The original passages outstanding in §1 are Ehrenfeucht (1961), pp. 17–19, the theorem in the German publication of Ershov (1975), and the proof of Martin and Pour-El (1970), Theorem I. The ledgers identify the evidence from the other sources for these citations.
 
 The first reconstruction has SHA-256 `7dd89f6b6428d1586a3f28b06763dad49c6eed50344d67b43a4f4ffc9dc50951` and the second has SHA-256 `8a31373e4d94c30fcd52c659fa371284c84dc6bc094422acd4a280c212b49668`. The second reader completed the independent reconstruction and clause judgments before seeing a summary of the first reader’s findings. The first archive has SHA-256 `44784346865e409a4e4fca4f9782232ef49cdd6d0446d9d8094a35ec9c9f9364` and the second has SHA-256 `61f97372ed8585a0c5998d14bce59297d40cb3c4cea75906bd7f0907aec4c43b`. Each archive includes its constituent files’ checksums.
+
+## Independent manuscript reconstructions for the next proof revision
+
+Two readers reconstructed the abstract, Preface, §§1–10 and Appendices A–E from the 26 TeX inputs at `c54322a1bc2c2b6aecdc4a64bee0d972787d39fd`. Those files agree byte for byte with the published v197 sources at `65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d`. Each reader sealed the reconstruction before checking the 140 citation occurrences across 54 works. The archives contain their own records, source locators and checksums. Their whole-paper comparisons with Lean await a tested proof revision and its full kernel receipt. [Edition-specific citation findings](../V197_WSL2_DEVELOPMENT/OPEN_CITATION_SOURCES.md)
+
+| Reader | Reconstruction manifest SHA-256 | Citation manifest SHA-256 |
+| --- | --- | --- |
+| [First reader’s records](FIRST_MANUSCRIPT_READING_65C9FE0B.zip) | `fe9ef5ba53c10a98880cae7e89d8116c82dd1230b43223765159d4b4bcc91ac8` | `baf8cd157f197151131f2608655867b98a9dc280db0422429d2564f0d5a90e23` |
+| [Second reader’s records](SECOND_MANUSCRIPT_READING_65C9FE0B.zip) | `8f44b1d48537afe0df73093563227da1a612f4ccad24af02a2eb92ebfea3822a` | `5c3a23ff79f3708b3afc3af6022371a22a5fa7ef17e697b8c40edec0ac5a6fcd` |
