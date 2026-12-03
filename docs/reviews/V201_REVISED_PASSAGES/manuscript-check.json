@@ -1,0 +1,88 @@
+{
+  "edition": 201,
+  "base_commit": "68c927c3f017dcad1ff718524ef7ac68642c1fc8",
+  "reviewed_tex_manifest_sha256": "ebdfaca901e4c5e95bf6db3458a9a1163f60876b24f903cf5f2d164cf8ef0d15",
+  "tex_inputs": 26,
+  "numbered_results_identical_to_v200_and_v197": 79,
+  "numbered_definitions_identical_to_v200_and_v197": 3,
+  "theorem_8_6_statement_and_proof_identical_to_v200_and_v197": true,
+  "verified_correspondence_source_anchors": 82,
+  "bibliography_entries": 57,
+  "citation_keys_resolved": true,
+  "approved_abstract_from": "193398d3908fc7a1831af3d599a48f1a9e42d827",
+  "approved_abstract_git_blob": "3fa3cb68a2d46ec93cf3ab4754114247de3d876d",
+  "abstract_word_count": 205,
+  "abstract_agreement": [
+    "original LaTeX",
+    "typeset PDF",
+    "source archive",
+    "README",
+    "arXiv metadata",
+    "prepared Palomar text",
+    "formalization project description"
+  ],
+  "pdf_pages": 120,
+  "printed_passages": {
+    "Splitting the restriction idempotents of": [
+      7
+    ],
+    "integers with infinite complement": [
+      9
+    ],
+    "the first premise's concluding equation": [
+      34
+    ],
+    "the least k": [
+      60
+    ],
+    "This primitive-recursive function is strictly increasing": [
+      60
+    ],
+    "conclusions of finite derivations": [
+      61
+    ]
+  },
+  "manuscript_diff_applies_to_base": true,
+  "pdf_sha256": "c10944c6da170ad06b241746499794fb68361c30836059caec5347eabaf1e3a3",
+  "source_archive_sha256": "6957c30baffbe42a7608403c213ed6ad96d72f160fe53d529f09cfda274f1c43",
+  "archive_rebuild_pdf_sha256": "b1723bb55c771d400f0e6fa3b1a0016739e2ffcdc0c285e8cbf3605b2af5194e",
+  "pdf_bytes_equal_except_for_trailer_identifier": true,
+  "build_logs_checked": [
+    "source build",
+    "archive rebuild"
+  ],
+  "last_full_kernel_candidate": "dd149268c7c417fe7f9cfb5382d332972a610bd7",
+  "lean_proof_source_change_against_that_candidate": false,
+  "verification_scope": "manuscript-only",
+  "editions_compared": [
+    197,
+    198,
+    199,
+    200,
+    201
+  ],
+  "printed_numbered_statements_sha256": "2d23975647e82263c45fb5a7d2af9f6340c73234488d5b563c5db7efc9af9527",
+  "theorem_8_6_statement_and_proof_sha256": "b56bf9a05ef51bb7636bb6d969b8a6a3c38fa58cdbbe91e0af5f1411b5593a97",
+  "approved_abstract_identical_to_v200": true,
+  "preface_identical_to_v200": true,
+  "word_coding_test": {
+    "word_codes_checked_per_suffix": 8193,
+    "positive_suffix_codes": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8,
+      15,
+      16,
+      31,
+      32,
+      63,
+      64
+    ],
+    "equalities_checked": 98316,
+    "comparison": "decode by successive 2-adic valuations, prepend entries to suffix in reverse order, and compare with w + c*2^bit_length(w)",
+    "cases": "all codes from 0 through 8192 inclusive for each suffix, with strict increase and output greater than input checked"
+  }
+}

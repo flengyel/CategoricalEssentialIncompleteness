@@ -1,3 +1,9 @@
+CEI v201 (3 December 2026)
+
+MANUSCRIPT_CURRENT.json selects v201. The v200-to-v201 manuscript changes are in docs/reviews/V201_REVISED_PASSAGES/manuscript.diff. FORMALIZATION_STATUS_V201.md records the corresponding obligations for the next whole-paper reading, including the globally increasing extension of negation in §8.3.
+
+The last full WSL2 replay tested v197 at dd149268c7c417fe7f9cfb5382d332972a610bd7. V201 has manuscript-only verification. Follow docs/CODEX_MANUSCRIPT_V201_HANDOFF.md and preserve the interrupted checkout and the previous receipts.
+
 CEI v200 (3 December 2026)
 
 MANUSCRIPT_CURRENT.json selects v200. The edition restores the November 29 abstract. The revised body passages and their separate proof correspondence are in docs/reviews/V200_REVISED_PASSAGES/manuscript.diff and FORMALIZATION_STATUS_V200.md.

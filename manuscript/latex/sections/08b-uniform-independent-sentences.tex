@@ -24,6 +24,23 @@ $f(e)$ codes a sentence $\sigma_e$ such that
 The rules $\mathcal R$ are fixed as $W$ varies
 \cite[p.~61, Definition~8 and note~9]{PourEl}.
 
+The arithmetic syntax also satisfies Pour-El's conditions on G\"odel
+codes \cite[pp.~56, 59]{PourEl}. The parser and the free-variable test
+decide the sets of formula and sentence codes. Let $d>0$ code the
+one-record word for negation. For a word code $s$, take the least
+$k\ge 0$ such that $2^k>s$. Prepending a record of code $a$ to
+a word of code $t$ gives $2^a(2t+1)$
+(Section~\ref{sec:st-parameterized-syntax}). Thus appending the negation
+record places the binary digits of $d$ starting at position $k$ and gives
+$s+d\,2^k$. This primitive-recursive function is strictly increasing
+and exceeds its input. On formula codes it agrees with
+$\operatorname{Neg}$ of Section~\ref{subsec:arithmetic-internal-comparison}.
+Iterating negation on $0=0$ and on $x=x$ for a variable $x$ gives
+infinitely many sentence codes and infinitely many open formula codes,
+respectively. Enumerating the sentence conclusions of finite derivations
+gives the c.e.\ set of theorem codes. Classical logic proves each
+sentence equivalent to its double negation.
+
 For $\PA$, let $A$ be the chosen sentence axioms and fix $b\in A$.
 Take as $\mathcal R$ generalization, modus ponens and the rule that from $b$
 one may infer any logical axiom instance of

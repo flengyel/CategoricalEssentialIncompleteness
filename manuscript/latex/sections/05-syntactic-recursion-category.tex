@@ -96,7 +96,14 @@ Each operand code is a prime exponent in its parent code. Thus for the
 next pair $i',j'$ we have $2(i'+j')\le i+j$, and the intervals $[s,2s)$
 are disjoint. The two marks recover $i$ and $j$. Every $s$ is at most
 $\lfloor\log_2 a\rfloor+\lfloor\log_2 b\rfloor$, so both integers are
-less than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
+less than $2(ab+1)^2$. In Df\,10 let $L=\bar y$ be the numerical premise
+and $v$ be Kleene's first variable. Test for a term $u$ containing $v$
+such that $u[L/v]$ and $u[\bar y/v]$ are the old and new right sides,
+respectively. Replacing the selected occurrences of $L$ in the old right
+side by $v$ lowers its code, since $v$ has smaller code than $L$.
+Thus the search for $u$ need only examine term codes below the code of
+the first premise's concluding equation. Only initial equation codes $c$
+with $2^c\le q$ can occur in a deduction
 of code at most $q$, since its leaves have codes $[c]=2^c$ and each
 premise code is an exponent in its parent code. For $q>0$ every such
 premise code is at most $\lfloor\log_2 q\rfloor$, so the truth values

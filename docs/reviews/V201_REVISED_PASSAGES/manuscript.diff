@@ -1,0 +1,61 @@
+diff --git a/manuscript/latex/sections/01-introduction.tex b/manuscript/latex/sections/01-introduction.tex
+index 48814ee..1c8153b 100644
+--- a/manuscript/latex/sections/01-introduction.tex
++++ b/manuscript/latex/sections/01-introduction.tex
+@@ -215,4 +215,5 @@ in Section~\ref{subsec:uniform-independent-sentences}
+-If $\PA$ is consistent, the restriction idempotents in $S_{\PA}$ for even and
+-odd outputs on the diagonal generate a consistent, essentially
+-incomplete theory in the first-order language whose only nonlogical symbols
+-are nullary predicates indexed by $\omega$
++Splitting the restriction idempotents of $S_{\PA}$ for even and odd diagonal
++outputs gives two subobjects of $\omega$ in $\Tot(\Split(S_{\PA}))$.
++If $\PA$ is consistent, these subobjects generate a consistent, essentially
++incomplete internal theory in the first-order language whose only nonlogical
++symbols are nullary predicates indexed by $\omega$
+@@ -373,5 +374,5 @@ of one equivalence relation. Every c.e.\ extension of $U$ in the same
+-language is axiomatizable over $U$ by one sentence. They start with the
+-axioms for an equivalence relation and at most one class of each positive
+-finite size. To obtain $U$ they adjoin sentences $\theta_n$ or
+-$\neg\theta_n$, where $\theta_n$ says
+-that exactly one class has $n$ elements
++language is axiomatizable over $U$ by one sentence. Their starting axioms
++require an equivalence relation with at most one class of each positive
++finite size. To obtain $U$ they effectively enumerate a set of positive
++integers with infinite complement. When $n$ enters this set, they adjoin
++either the assertion that exactly one class has $n$ elements or its negation
+diff --git a/manuscript/latex/sections/05-syntactic-recursion-category.tex b/manuscript/latex/sections/05-syntactic-recursion-category.tex
+index e0e27ed..50d1034 100644
+--- a/manuscript/latex/sections/05-syntactic-recursion-category.tex
++++ b/manuscript/latex/sections/05-syntactic-recursion-category.tex
+@@ -99 +99,8 @@ $\lfloor\log_2 a\rfloor+\lfloor\log_2 b\rfloor$, so both integers are
+-less than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
++less than $2(ab+1)^2$. In Df\,10 let $L=\bar y$ be the numerical premise
++and $v$ be Kleene's first variable. Test for a term $u$ containing $v$
++such that $u[L/v]$ and $u[\bar y/v]$ are the old and new right sides,
++respectively. Replacing the selected occurrences of $L$ in the old right
++side by $v$ lowers its code, since $v$ has smaller code than $L$.
++Thus the search for $u$ need only examine term codes below the code of
++the first premise's concluding equation. Only initial equation codes $c$
++with $2^c\le q$ can occur in a deduction
+diff --git a/manuscript/latex/sections/08b-uniform-independent-sentences.tex b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+index 13513e4..356c032 100644
+--- a/manuscript/latex/sections/08b-uniform-independent-sentences.tex
++++ b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+@@ -26,0 +27,17 @@ The rules $\mathcal R$ are fixed as $W$ varies
++The arithmetic syntax also satisfies Pour-El's conditions on G\"odel
++codes \cite[pp.~56, 59]{PourEl}. The parser and the free-variable test
++decide the sets of formula and sentence codes. Let $d>0$ code the
++one-record word for negation. For a word code $s$, take the least
++$k\ge 0$ such that $2^k>s$. Prepending a record of code $a$ to
++a word of code $t$ gives $2^a(2t+1)$
++(Section~\ref{sec:st-parameterized-syntax}). Thus appending the negation
++record places the binary digits of $d$ starting at position $k$ and gives
++$s+d\,2^k$. This primitive-recursive function is strictly increasing
++and exceeds its input. On formula codes it agrees with
++$\operatorname{Neg}$ of Section~\ref{subsec:arithmetic-internal-comparison}.
++Iterating negation on $0=0$ and on $x=x$ for a variable $x$ gives
++infinitely many sentence codes and infinitely many open formula codes,
++respectively. Enumerating the sentence conclusions of finite derivations
++gives the c.e.\ set of theorem codes. Classical logic proves each
++sentence equivalent to its double negation.
++
