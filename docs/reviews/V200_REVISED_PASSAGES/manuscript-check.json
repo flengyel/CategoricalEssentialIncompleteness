@@ -1,0 +1,57 @@
+{
+  "edition": 200,
+  "base_commit": "72752c64516b7dec87428ad677fef597b09bc1a8",
+  "reviewed_tex_manifest_sha256": "c98ac85df33c35385fb460ccf6ca28ab0dd4ac6d058b0132dafbe74ad5cd1d2d",
+  "tex_inputs": 26,
+  "numbered_results_identical_to_v199_and_v197": 79,
+  "numbered_definitions_identical_to_v199_and_v197": 3,
+  "theorem_8_6_statement_and_proof_identical_to_v199_and_v197": true,
+  "verified_correspondence_source_anchors": 82,
+  "bibliography_entries": 57,
+  "citation_keys_resolved": true,
+  "restored_abstract_from": "193398d3908fc7a1831af3d599a48f1a9e42d827",
+  "restored_abstract_git_blob": "3fa3cb68a2d46ec93cf3ab4754114247de3d876d",
+  "abstract_word_count": 205,
+  "abstract_agreement": [
+    "original LaTeX",
+    "typeset PDF",
+    "source archive",
+    "README",
+    "arXiv metadata",
+    "prepared Palomar text",
+    "formalization project description"
+  ],
+  "pdf_pages": 120,
+  "printed_passages": {
+    "on their own index": [
+      7
+    ],
+    "Every c.e. extension of": [
+      9
+    ],
+    "Bernardi extends": [
+      9
+    ],
+    "At compound expressions": [
+      34
+    ],
+    "the arguments of the universal interpreter": [
+      35
+    ],
+    "Pour-El presents a theory": [
+      60
+    ]
+  },
+  "manuscript_diff_applies_to_base": true,
+  "pdf_sha256": "d6626f9f56b1a040c41ab9971a262b7bd6feadd3d698fc5fc17640d362ffe0e2",
+  "source_archive_sha256": "88b8b20e50d8d4c641816685c691fd1250852a17aff2eef78187ec6ba20450c8",
+  "archive_rebuild_pdf_sha256": "dfac8e72326854cc188bf35cbbe74763889c2155e94178898c567956ea59fcdc",
+  "pdf_bytes_equal_except_for_trailer_identifier": true,
+  "build_logs_checked": [
+    "source build",
+    "archive rebuild"
+  ],
+  "last_full_kernel_candidate": "dd149268c7c417fe7f9cfb5382d332972a610bd7",
+  "lean_proof_source_change_against_that_candidate": false,
+  "verification_scope": "manuscript-only"
+}

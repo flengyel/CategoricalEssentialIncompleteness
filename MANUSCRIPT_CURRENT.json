@@ -1,11 +1,11 @@
 {
   "repository": "flengyel/CategoricalEssentialIncompleteness",
-  "version": 199,
+  "version": 200,
   "date": "2026-12-03",
   "entry_point": "manuscript/latex/main.tex",
-  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v199.pdf",
-  "source_archive": "manuscript/logical_consequence_v199_source.zip",
-  "correspondence": "FORMALIZATION_STATUS_V199.md",
+  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v200.pdf",
+  "source_archive": "manuscript/logical_consequence_v200_source.zip",
+  "correspondence": "FORMALIZATION_STATUS_V200.md",
   "statement_audit": "CategoricalEssentialIncompleteness.CurrentStatementAudit",
   "axiom_audit": "CategoricalEssentialIncompleteness.CurrentAxiomAudit",
   "production_prefix": "CategoricalEssentialIncompleteness.V46",
@@ -13,9 +13,9 @@
   "files": [
     {
       "path": "manuscript/latex/abstract.tex",
-      "git_blob": "199db10817d43b7c619917e0eb54b0f085b6533e",
-      "sha256": "003e3fe78c39cbb417ef629e823ddf784ea38b1b409f100eaa5153bce300a358",
-      "size": 1775
+      "git_blob": "3fa3cb68a2d46ec93cf3ab4754114247de3d876d",
+      "sha256": "0f384114812f468826b1bd1c181924a08b73bd7b57dc43f5aba4db41f8c3d91e",
+      "size": 1496
     },
     {
       "path": "manuscript/latex/appendices/a-syntax-and-theories.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "501f036250031673fee36b291a0b18fc6dbff418",
-      "sha256": "368c922fea16f0f4db82a50629d08ea2d2b17205ec51620dbe40f53e891f9a22",
-      "size": 1263932
+      "git_blob": "a3e5048d6675e865ee29cb38aa7b27a5e97e1767",
+      "sha256": "d6626f9f56b1a040c41ab9971a262b7bd6feadd3d698fc5fc17640d362ffe0e2",
+      "size": 1267350
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -67,8 +67,8 @@
     },
     {
       "path": "manuscript/latex/preamble.tex",
-      "git_blob": "8e1f7cede0c0d88f0451e191504e5ba925cb9fc0",
-      "sha256": "5d5d6baf5999c18a64b8ee569917d2e449ea66b899390e25b289d90f1e7f8890",
+      "git_blob": "0bccbbe65c86a4df73a452a8fd24d0bd2c42a12b",
+      "sha256": "caeee143687662f79dcb8f0f670af7661d72a688ff2e80ef64d6064ee532e965",
       "size": 1741
     },
     {
@@ -79,9 +79,9 @@
     },
     {
       "path": "manuscript/latex/sections/01-introduction.tex",
-      "git_blob": "5900011742a036dd43a12bc1953b83b1d6afbd97",
-      "sha256": "ca754b487e127a509e7d9ff48620146e623b86d5060eeaa70bbfc300d9937da5",
-      "size": 31081
+      "git_blob": "48814ee1a1744c5592838ff87124ca0b40617b35",
+      "sha256": "d91165d7177fd1dadfe21b07a6a0880e3d26158f82f7272c260ec4d4332e18d7",
+      "size": 31348
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
@@ -121,9 +121,9 @@
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
-      "git_blob": "be9ecc7e8303249bdc0326ef74a3940b9129c7f0",
-      "sha256": "3e47e6b2d629a0d42362e479fab3c25298f675239e8b622f68039f195ea7cd2b",
-      "size": 17433
+      "git_blob": "e0e27ed4c191417f6dd44f57b462eff325eff357",
+      "sha256": "e1204a6b04f443f2d4b7c18b9b5e559981de30bd1bc137a50acb2676aa3ba96b",
+      "size": 18673
     },
     {
       "path": "manuscript/latex/sections/05a-internal-syntax.tex",
@@ -139,9 +139,9 @@
     },
     {
       "path": "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex",
-      "git_blob": "4b95a8eecfa5dc454efdfc038c02618c22129795",
-      "sha256": "91e6a55318eb7594264afec8a06e7cbfb1ab1277df120b4c3cf933a7d3250a32",
-      "size": 22768
+      "git_blob": "1cea334015c19ce82b3af72df266d2e8bf459f50",
+      "sha256": "6bb0450da0cc5df6363533a73e0540bc0c4c29d02e36ab0b33a330229a1648c5",
+      "size": 22772
     },
     {
       "path": "manuscript/latex/sections/08a-uniform-theories.tex",
@@ -151,9 +151,9 @@
     },
     {
       "path": "manuscript/latex/sections/08b-uniform-independent-sentences.tex",
-      "git_blob": "deb4bfaff70fffbbacc6c20d519787694bec602e",
-      "sha256": "565258affdf4a22bed62ed92f40263367b985f00aebc035ffd59bc45416a9df6",
-      "size": 6677
+      "git_blob": "13513e43045ca1210b3aea45d8a8f4a629fab24d",
+      "sha256": "653054757dede2c90e1c3fd7c89f878e841d09c2e4a680eec57f42b3dd1ed82f",
+      "size": 6806
     },
     {
       "path": "manuscript/latex/sections/08c-numerical-realization.tex",
@@ -174,16 +174,16 @@
       "size": 43979
     },
     {
-      "path": "manuscript/logical_consequence_and_essential_incompleteness_v199.pdf",
-      "git_blob": "501f036250031673fee36b291a0b18fc6dbff418",
-      "sha256": "368c922fea16f0f4db82a50629d08ea2d2b17205ec51620dbe40f53e891f9a22",
-      "size": 1263932
+      "path": "manuscript/logical_consequence_and_essential_incompleteness_v200.pdf",
+      "git_blob": "a3e5048d6675e865ee29cb38aa7b27a5e97e1767",
+      "sha256": "d6626f9f56b1a040c41ab9971a262b7bd6feadd3d698fc5fc17640d362ffe0e2",
+      "size": 1267350
     },
     {
-      "path": "manuscript/logical_consequence_v199_source.zip",
-      "git_blob": "9bb9a4f37b1416fe437485acd17a667c526a97bc",
-      "sha256": "e1370f6a359764ddc980c1b237a745ced7380f236ba9bba3e7950ffafccca7f5",
-      "size": 176709
+      "path": "manuscript/logical_consequence_v200_source.zip",
+      "git_blob": "6a375965cf095256dcab50a719d1700da8dd8f62",
+      "sha256": "88b8b20e50d8d4c641816685c691fd1250852a17aff2eef78187ec6ba20450c8",
+      "size": 177014
     }
   ]
 }

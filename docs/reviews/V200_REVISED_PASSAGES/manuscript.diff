@@ -1,0 +1,234 @@
+diff --git a/manuscript/latex/abstract.tex b/manuscript/latex/abstract.tex
+index 199db10..3fa3cb6 100644
+--- a/manuscript/latex/abstract.tex
++++ b/manuscript/latex/abstract.tex
+@@ -7,20 +7,18 @@ monograph aims to realize their objective. Instead of representing
+-computable functions in a given theory, we begin with a recursion category
+-and construct internal first-order theories. The construction takes place
+-in the category of total morphisms of the restriction idempotent
+-completion. We assume this category is a regular locos. Its parameterized
+-lists supply first-order syntax and finite derivations for a variable
+-object with decidable equality. Under weak choice in the
+-completion, restriction idempotents represent all subobjects of the locos.
+-Two disjoint subobjects index atoms to assert and atoms to refute. The
+-generated theory is the regular image of the conclusion morphism for
+-derivations ending in sentences. Suppose this theory is consistent. It is
+-essentially incomplete, meaning that it has no complete consistent internal
+-extension in its language, exactly when the pair is inseparable. It is
+-initial among consistent theories with an assignment of sentences provable
+-on the first subobject and refutable on the second. This construction is
+-left adjoint to taking a consistent theory to its theorem and refutation
+-subobjects. We construct consistent, essentially incomplete theories in
+-three such total categories, using Montagna's syntactic category for Peano
+-arithmetic (assuming Peano arithmetic is consistent), uniform oracle
+-computation from all binary representations of a fixed Miller sequence, and
+-cosheaves on a three-point space.
++computable functions in a given theory, we begin with a recursion
++category and construct, under additional hypotheses, first-order
++theories internal to its restriction idempotent completion. Suppose the
++subobjects represented by a disjoint pair of restriction idempotents
++generate a consistent theory.
++That theory is essentially incomplete, meaning that it has no complete
++consistent internal extension in its language, exactly when the pair is
++inseparable. It is also initial among consistent theories with an
++assignment of sentences that are provable on the first subobject and
++refutable on the second. These initial theories assemble into a left
++adjoint to the functor taking a theory to its theorem and refutation
++subobjects. For each of three recursion categories, we construct a
++consistent, essentially incomplete theory internal to its restriction
++idempotent completion. The examples use Montagna's syntactic category
++for Peano arithmetic (assuming that Peano
++arithmetic is consistent), uniform oracle computation from all binary
++representations of a fixed Miller sequence, and cosheaves on a three-point
++space.
+diff --git a/manuscript/latex/sections/01-introduction.tex b/manuscript/latex/sections/01-introduction.tex
+index 5900011..48814ee 100644
+--- a/manuscript/latex/sections/01-introduction.tex
++++ b/manuscript/latex/sections/01-introduction.tex
+@@ -183,5 +183,4 @@ and of its interpretation in each such $M$
+-The primitive-recursive
+-map $n\mapsto\ulcorner\alpha(\underline n)\urcorner$ sends the even
+-diagonal halting set into the theorem codes
+-of $T$ and the odd diagonal halting set into its refutation codes.
+-Since the two halting sets are recursively inseparable, so are the
++The primitive-recursive map $n\mapsto\ulcorner\alpha(\underline n)\urcorner$
++sends indices of programs that halt on their own index with even output
++into the theorem codes of $T$, and those that do so with odd output
++into its refutation codes. Since these two sets of indices are recursively inseparable, so are the
+@@ -206,2 +205,2 @@ the represented restriction idempotents in $S_{\PA}$?
+-For a program $e$, adjoin to $\PA$ all arithmetic sentences on whose
+-codes $e$ halts, and denote the resulting axioms by $\Gamma_e$.
++For a program index $e$, let $\Gamma_e$ consist of the chosen $\PA$ axioms
++and all arithmetic sentences on whose codes the program with index $e$ halts.
+@@ -216,2 +215,2 @@ in Section~\ref{subsec:uniform-independent-sentences}
+-Under the same assumption, the diagonal pair
+-also generates a consistent, essentially
++If $\PA$ is consistent, the restriction idempotents in $S_{\PA}$ for even and
++odd outputs on the diagonal generate a consistent, essentially
+@@ -350,5 +349,5 @@ is an $n$ with $f(n)\mathrel R n$
+-It follows that any two distinct $R$-classes are recursively inseparable. Bernardi
+-extends the fixed-point theorem to dominical recursion categories. In
+-one of his numerical examples, two program indices are equivalent if
+-$\PA$ proves that they compute the same partial function
+-\cite[\S2, Proposition~2, and \S3, Corollary~1]{Bernardi}.
++It follows that any two distinct $R$-classes are recursively inseparable
++\cite[p.~126, Proposition~2(b)]{Bernardi}. Bernardi extends the fixed-point
++theorem to dominical recursion categories \cite[\S3, Corollary~1]{Bernardi}.
++In one of his numerical examples, two program indices are equivalent exactly when
++$\PA$ proves that they compute the same partial function \cite[p.~125]{Bernardi}.
+@@ -372,5 +371,6 @@ idempotents \cite[Sections~5.3 and 7.1, Theorem~7.8]{CockettComputability}.
+-Martin and Pour-El constructed an essentially undecidable c.e.\ theory
+-of one equivalence relation for which every c.e.\ extension in the same
+-language is axiomatizable by adjoining one sentence. Their base axioms
+-allow at most one equivalence class of each positive finite size. They
+-adjoin sentences $\theta_n$ or $\neg\theta_n$, where $\theta_n$ says
++Martin and Pour-El constructed an essentially undecidable c.e.\ theory $U$
++of one equivalence relation. Every c.e.\ extension of $U$ in the same
++language is axiomatizable over $U$ by one sentence. They start with the
++axioms for an equivalence relation and at most one class of each positive
++finite size. To obtain $U$ they adjoin sentences $\theta_n$ or
++$\neg\theta_n$, where $\theta_n$ says
+@@ -427,2 +427,2 @@ If a predicate $H$ in a consistent system strongly separates a
+-recursively inseparable pair, the provable and refutable sentence
+-codes are recursively inseparable \cite[Chapter~III, \S17,
++recursively inseparable pair, the sets of codes of the system's provable and
++refutable sentences are recursively inseparable \cite[Chapter~III, \S17,
+@@ -431 +431 @@ that $n\mapsto\ulcorner H(n)\urcorner$ be computable for that $H$.
+-The inverse image of a recursive separator of the sentence codes would
++The inverse image of a recursive separator of these two sets would
+@@ -467,2 +467,2 @@ extension of $\mathsf{Jan}$ is essentially undecidable.
+-Ehrenfeucht constructed a c.e.\ theory whose provable and refutable
+-sentence codes have a recursive separator, although every consistent
++Ehrenfeucht constructed a c.e.\ theory for which a recursive set separates
++the codes of provable sentences from the codes of refutable sentences, although every consistent
+diff --git a/manuscript/latex/sections/05-syntactic-recursion-category.tex b/manuscript/latex/sections/05-syntactic-recursion-category.tex
+index be9ecc7..e0e27ed 100644
+--- a/manuscript/latex/sections/05-syntactic-recursion-category.tex
++++ b/manuscript/latex/sections/05-syntactic-recursion-category.tex
+@@ -52,8 +52,9 @@ A deduction node with conclusion of code $c$ has code $[c]$, $[c,s]$
+-or $[c,s,t]$ (Df\,12). At a leaf, $c$ codes an equation of the system.
+-At a node $[c,s]$, substitute one numeral for all occurrences of a
+-variable in the concluding equation of the deduction $s$. The variable
+-must occur in that equation (Df\,9). At a node $[c,s,t]$, the deduction
+-$s$ concludes with a closed equation and $t$ with an equation giving
+-the value of a function letter at numeral arguments. In the right side
+-of the first equation replace one or more occurrences of the left side
+-of the second by its right-hand numeral (Df\,10).
++or $[c,s,t]$ (Df\,12), where $s,t$ code the premise deductions.
++At a leaf, $c$ codes an equation of the system. At a node $[c,s]$,
++the equation of code $c$ is obtained from the concluding equation of
++the premise by substituting one numeral for every occurrence of a variable
++that occurs there (Df\,9). At a node $[c,s,t]$, the deduction coded by $s$
++concludes with a closed equation and the deduction coded by $t$ concludes
++with an equation giving the value of a function letter at numeral arguments. The equation of code $c$
++is obtained by replacing, in the right side of the first equation, one or
++more occurrences of the left side of the second by its right-hand numeral (Df\,10).
+@@ -65,2 +66,2 @@ at the head of the left side of the system's last equation. For a
+-fixed system and input, Kleene's $T_1$ selects the least deduction
+-code satisfying this test. We write it as
++fixed system and input, Kleene's predicate $T_1(e,x,q)$ holds exactly
++when $q$ is the least code satisfying the test. We denote it by $K$, so
+@@ -86,5 +87,13 @@ arithmetical definitions.\footnote{At each node use the bounded tests for
+-prime exponents, term formation and substitution. For example, a
+-proposed substitution between expressions with codes $a,b$ fails if
+-a discrepancy occurs at the heads or along corresponding operands.
+-Such a path can be recorded by two binary tables, each of code less
+-than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
++prime exponents, term formation and substitution. To test whether
++substituting a term for a variable in the expression of code $a$ gives
++the expression of code $b$, compare the proposed result with the replacing
++term at that variable. At other variables and at zero require equality.
++At compound expressions require equal head symbols and equal arities,
++then compare the corresponding operands. A failure is witnessed by a path to a failed comparison.
++For each pair of positive operand codes $i,j$ below the roots on this
++path, mark bit $s=i+j$ in one integer and bit $s+i$ in another.
++Each operand code is a prime exponent in its parent code. Thus for the
++next pair $i',j'$ we have $2(i'+j')\le i+j$, and the intervals $[s,2s)$
++are disjoint. The two marks recover $i$ and $j$. Every $s$ is at most
++$\lfloor\log_2 a\rfloor+\lfloor\log_2 b\rfloor$, so both integers are
++less than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
+@@ -99 +108 @@ sets, the possible principal function-letter codes and the inputs
+-deduction code with those initial equations, letter and input.
++deduction code for the equations coded in $B$, the letter and the input.
+@@ -107,3 +116,10 @@ is primitive recursive.
+-Write $\operatorname{pair}$ for the pairing of the program numbering.
+-Its primitive-recursive projections $\mathsf{st},\mathsf{out}$ satisfy
+-the inverse equations in $\PA$. A trace code is
++For the arguments of the universal interpreter and the entries of a trace,
++use the pairing
++\[
++ \operatorname{pair}(a,b)=
++ \begin{cases} b^2+a & a<b,\\ a^2+a+b & b\le a.\end{cases}
++\]
++For $m=\lfloor\sqrt{t}\rfloor$ and $r=t-m^2$, its inverse
++$(\mathsf{st}(t),\mathsf{out}(t))$ is $(r,m)$ if $r<m$ and
++$(m,r-m)$ otherwise. These projections are primitive recursive,
++and $\PA$ proves the inverse equations. A trace code is
+@@ -164,7 +180,14 @@ In particular, PA proves $\forall a\exists!p\,G_{k_e}(a,p)$.
+-The universal interpreter and the formalized parameter theorem for
+-Kleene's numbering~\cite[p.~108]{Montagna} now apply to $G$.
+-For the program pairing the primitive-recursive parameter function $s_0$ satisfies
+-$G(s_0(d,a),x,y)\leftrightarrow G(d,\operatorname{pair}(a,x),y)$ in $\PA$.
+-On input $\langle e,x\rangle$, let $u$ decode $e,x$ and apply the
+-interpreter to $\operatorname{pair}(e,x)$. Choose a program $v$ that, on input
+-$\operatorname{pair}(e,\operatorname{pair}(a,x))$, computes $\langle a,x\rangle$ and runs $e$ on that input.
++Let $u_0$ be an index for the universal interpreter on inputs
++$\operatorname{pair}(e,x)$, and let $s_0:\N^2\to\N$ be the primitive-recursive
++parameter function for this pairing. The interpreter and the formalized
++parameter theorem~\cite[p.~108]{Montagna} give the universal closures in $\PA$ of
++\[
++ \begin{aligned}
++ G_{u_0}(\operatorname{pair}(e,x),y)&\longleftrightarrow G(e,x,y),\\
++ G(s_0(d,a),x,y)&\longleftrightarrow G(d,\operatorname{pair}(a,x),y).
++ \end{aligned}
++\]
++Choose an index $u$ for the program that decodes $\langle e,x\rangle$ and
++runs the interpreter on $\operatorname{pair}(e,x)$. Choose an index $v$
++for the program that decodes $\operatorname{pair}(e,\operatorname{pair}(a,x))$
++and runs the program with index $e$ on $\langle a,x\rangle$.
+diff --git a/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex b/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex
+index 4b95a8e..1cea334 100644
+--- a/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex
++++ b/manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex
+@@ -45 +45 @@ whose conclusions are sentences. Consequently
+-is the set of sentence codes derivable from $\Gamma$.
++is the set of codes of sentences derivable from $\Gamma$.
+diff --git a/manuscript/latex/sections/08b-uniform-independent-sentences.tex b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+index deb4bfa..13513e4 100644
+--- a/manuscript/latex/sections/08b-uniform-independent-sentences.tex
++++ b/manuscript/latex/sections/08b-uniform-independent-sentences.tex
+@@ -5,3 +5,3 @@ Pour-El presents a theory by a c.e.\ set $A$ of sentence axioms and a
+-uniformly c.e.\ sequence $R$ of inference relations on formulas, each
+-with a fixed positive number of premises. Write $\Gamma\vdash_R\varphi$
+-when the rules $R$ derive the formula $\varphi$ from the axioms $\Gamma$.
++uniformly c.e.\ sequence $\mathcal R$ of inference relations on formulas, each
++with a fixed positive number of premises. Write $\Gamma\vdash_{\mathcal R}\varphi$
++when the rules $\mathcal R$ derive the formula $\varphi$ from the axioms $\Gamma$.
+@@ -10,2 +10,2 @@ respect to the presentation. Thus for every c.e.\ set $W$ of additional sentence
+-consistent and $\Gamma\nvdash_R\neg\sigma$ for a sentence $\sigma$,
+-then $\Gamma\cup\{\sigma\}$ is consistent under $R$
++consistent and $\Gamma\nvdash_{\mathcal R}\neg\sigma$ for a sentence $\sigma$,
++then $\Gamma\cup\{\sigma\}$ is consistent under $\mathcal R$
+@@ -14 +14 @@ then $\Gamma\cup\{\sigma\}$ is consistent under $R$
+-A presentation $(A,R)$ of a consistent theory is \emph{effectively
++A presentation $(A,\mathcal R)$ of a consistent theory is \emph{effectively
+@@ -17 +17 @@ property. Let $W$ be a c.e.\ set of sentences in the same language,
+-and suppose $\Gamma=A\cup W$ is consistent under $R$. For every program
++and suppose $\Gamma=A\cup W$ is consistent under $\mathcal R$. For every program
+@@ -21,2 +21,2 @@ $f(e)$ codes a sentence $\sigma_e$ such that
+- \Gamma\nvdash_R\sigma_e\qquad\text{and}\qquad
+- \Gamma\nvdash_R\neg\sigma_e .
++ \Gamma\nvdash_{\mathcal R}\sigma_e\qquad\text{and}\qquad
++ \Gamma\nvdash_{\mathcal R}\neg\sigma_e .
+@@ -24 +24 @@ $f(e)$ codes a sentence $\sigma_e$ such that
+-The rules $R$ are fixed as $W$ varies
++The rules $\mathcal R$ are fixed as $W$ varies
+@@ -28 +28 @@ For $\PA$, let $A$ be the chosen sentence axioms and fix $b\in A$.
+-Take as $R$ generalization, modus ponens and the rule that from $b$
++Take as $\mathcal R$ generalization, modus ponens and the rule that from $b$
+@@ -34 +34 @@ formula $\varphi$,
+- A\cup W\vdash_R\varphi\quad\Longleftrightarrow\quad
++ A\cup W\vdash_{\mathcal R}\varphi\quad\Longleftrightarrow\quad
+@@ -41 +41 @@ yields a contradiction, the deduction theorem for sentence assumptions
+-gives $A\cup W\vdash_R\neg\sigma$. This proves essential consistency.
++gives $A\cup W\vdash_{\mathcal R}\neg\sigma$. This proves essential consistency.

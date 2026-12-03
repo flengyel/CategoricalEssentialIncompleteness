@@ -49,21 +49,22 @@ consists of $x$ successors of zero. Its code $N(x)$ satisfies
 $N(0)=21$ and $N(x+1)=[23,N(x)]$.
 
 A deduction node with conclusion of code $c$ has code $[c]$, $[c,s]$
-or $[c,s,t]$ (Df\,12). At a leaf, $c$ codes an equation of the system.
-At a node $[c,s]$, substitute one numeral for all occurrences of a
-variable in the concluding equation of the deduction $s$. The variable
-must occur in that equation (Df\,9). At a node $[c,s,t]$, the deduction
-$s$ concludes with a closed equation and $t$ with an equation giving
-the value of a function letter at numeral arguments. In the right side
-of the first equation replace one or more occurrences of the left side
-of the second by its right-hand numeral (Df\,10).
+or $[c,s,t]$ (Df\,12), where $s,t$ code the premise deductions.
+At a leaf, $c$ codes an equation of the system. At a node $[c,s]$,
+the equation of code $c$ is obtained from the concluding equation of
+the premise by substituting one numeral for every occurrence of a variable
+that occurs there (Df\,9). At a node $[c,s,t]$, the deduction coded by $s$
+concludes with a closed equation and the deduction coded by $t$ concludes
+with an equation giving the value of a function letter at numeral arguments. The equation of code $c$
+is obtained by replacing, in the right side of the first equation, one or
+more occurrences of the left side of the second by its right-hand numeral (Df\,10).
 
 Let $S_1(e,x,q)$ be Kleene's ternary predicate of Df\,13. It tests
 whether $q$ codes a deduction from the system of code $e$ concluding
 $F(\bar x)=\bar y$ for some $y$, where $F$ is the function letter
 at the head of the left side of the system's last equation. For a
-fixed system and input, Kleene's $T_1$ selects the least deduction
-code satisfying this test. We write it as
+fixed system and input, Kleene's predicate $T_1(e,x,q)$ holds exactly
+when $q$ is the least code satisfying the test. We denote it by $K$, so
 \[
  K(e,x,q)\equiv S_1(e,x,q)\land\forall r<q\,\neg S_1(e,x,r).
 \]
@@ -83,11 +84,19 @@ codes \cite[p.~115, Note~1]{Montagna}, define the output $U$ in $\PA$ by
 \]
 The predicates $S_1$, $K$, $V$ and the graph of $U$ have bounded
 arithmetical definitions.\footnote{At each node use the bounded tests for
-prime exponents, term formation and substitution. For example, a
-proposed substitution between expressions with codes $a,b$ fails if
-a discrepancy occurs at the heads or along corresponding operands.
-Such a path can be recorded by two binary tables, each of code less
-than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
+prime exponents, term formation and substitution. To test whether
+substituting a term for a variable in the expression of code $a$ gives
+the expression of code $b$, compare the proposed result with the replacing
+term at that variable. At other variables and at zero require equality.
+At compound expressions require equal head symbols and equal arities,
+then compare the corresponding operands. A failure is witnessed by a path to a failed comparison.
+For each pair of positive operand codes $i,j$ below the roots on this
+path, mark bit $s=i+j$ in one integer and bit $s+i$ in another.
+Each operand code is a prime exponent in its parent code. Thus for the
+next pair $i',j'$ we have $2(i'+j')\le i+j$, and the intervals $[s,2s)$
+are disjoint. The two marks recover $i$ and $j$. Every $s$ is at most
+$\lfloor\log_2 a\rfloor+\lfloor\log_2 b\rfloor$, so both integers are
+less than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
 of code at most $q$, since its leaves have codes $[c]=2^c$ and each
 premise code is an exponent in its parent code. For $q>0$ every such
 premise code is at most $\lfloor\log_2 q\rfloor$, so the truth values
@@ -96,7 +105,7 @@ of code less than $2(q+1)$. A set $B$ of the allowable initial
 equation codes is recorded by $\sum_{c\in B}2^c<2(q+1)$. Search these
 sets, the possible principal function-letter codes and the inputs
 (the latter two at most $q$), testing whether $q$ is the least
-deduction code with those initial equations, letter and input.
+deduction code for the equations coded in $B$, the letter and the input.
 Conversely, any such set of equations can be made into a system with
 the specified principal letter by appending an equation with that head
 and code greater than $q$. Its leaf cannot occur in a deduction of
@@ -104,9 +113,16 @@ code at most $q$.}
 At stage $h$ search $q\le h$ for $K(e,x,q)$. If there is such a $q$,
 put $E(e,x,h)=U_0(q)+1$. Otherwise put $E(e,x,h)=0$. This search
 is primitive recursive.
-Write $\operatorname{pair}$ for the pairing of the program numbering.
-Its primitive-recursive projections $\mathsf{st},\mathsf{out}$ satisfy
-the inverse equations in $\PA$. A trace code is
+For the arguments of the universal interpreter and the entries of a trace,
+use the pairing
+\[
+ \operatorname{pair}(a,b)=
+ \begin{cases} b^2+a & a<b,\\ a^2+a+b & b\le a.\end{cases}
+\]
+For $m=\lfloor\sqrt{t}\rfloor$ and $r=t-m^2$, its inverse
+$(\mathsf{st}(t),\mathsf{out}(t))$ is $(r,m)$ if $r<m$ and
+$(m,r-m)$ otherwise. These projections are primitive recursive,
+and $\PA$ proves the inverse equations. A trace code is
 $t=\operatorname{pair}(h,y)$, where $h$ is the least successful stage
 and $y$ is the output of the halting computation. The trace predicate is
 \[
@@ -161,13 +177,20 @@ $k_e\in\N$ for which PA proves
 In particular, PA proves $\forall a\exists!p\,G_{k_e}(a,p)$.
 \end{lemma}
 \begin{proof}
-The universal interpreter and the formalized parameter theorem for
-Kleene's numbering~\cite[p.~108]{Montagna} now apply to $G$.
-For the program pairing the primitive-recursive parameter function $s_0$ satisfies
-$G(s_0(d,a),x,y)\leftrightarrow G(d,\operatorname{pair}(a,x),y)$ in $\PA$.
-On input $\langle e,x\rangle$, let $u$ decode $e,x$ and apply the
-interpreter to $\operatorname{pair}(e,x)$. Choose a program $v$ that, on input
-$\operatorname{pair}(e,\operatorname{pair}(a,x))$, computes $\langle a,x\rangle$ and runs $e$ on that input.
+Let $u_0$ be an index for the universal interpreter on inputs
+$\operatorname{pair}(e,x)$, and let $s_0:\N^2\to\N$ be the primitive-recursive
+parameter function for this pairing. The interpreter and the formalized
+parameter theorem~\cite[p.~108]{Montagna} give the universal closures in $\PA$ of
+\[
+ \begin{aligned}
+ G_{u_0}(\operatorname{pair}(e,x),y)&\longleftrightarrow G(e,x,y),\\
+ G(s_0(d,a),x,y)&\longleftrightarrow G(d,\operatorname{pair}(a,x),y).
+ \end{aligned}
+\]
+Choose an index $u$ for the program that decodes $\langle e,x\rangle$ and
+runs the interpreter on $\operatorname{pair}(e,x)$. Choose an index $v$
+for the program that decodes $\operatorname{pair}(e,\operatorname{pair}(a,x))$
+and runs the program with index $e$ on $\langle a,x\rangle$.
 The interpreter equation and the inverse equations for the two pairings give in $\PA$
 \[
  G_v(\operatorname{pair}(e,\operatorname{pair}(a,x)),y)\longleftrightarrow G(e,\langle a,x\rangle,y).

@@ -2,43 +2,43 @@
 \label{subsec:uniform-independent-sentences}
 
 Pour-El presents a theory by a c.e.\ set $A$ of sentence axioms and a
-uniformly c.e.\ sequence $R$ of inference relations on formulas, each
-with a fixed positive number of premises. Write $\Gamma\vdash_R\varphi$
-when the rules $R$ derive the formula $\varphi$ from the axioms $\Gamma$.
+uniformly c.e.\ sequence $\mathcal R$ of inference relations on formulas, each
+with a fixed positive number of premises. Write $\Gamma\vdash_{\mathcal R}\varphi$
+when the rules $\mathcal R$ derive the formula $\varphi$ from the axioms $\Gamma$.
 Pour-El assumes that the theory is \emph{essentially consistent} with
 respect to the presentation. Thus for every c.e.\ set $W$ of additional sentences, if $\Gamma=A\cup W$ is
-consistent and $\Gamma\nvdash_R\neg\sigma$ for a sentence $\sigma$,
-then $\Gamma\cup\{\sigma\}$ is consistent under $R$
+consistent and $\Gamma\nvdash_{\mathcal R}\neg\sigma$ for a sentence $\sigma$,
+then $\Gamma\cup\{\sigma\}$ is consistent under $\mathcal R$
 \cite[p.~60, Definitions~5--7 and Remark~2]{PourEl}.
 
-A presentation $(A,R)$ of a consistent theory is \emph{effectively
+A presentation $(A,\mathcal R)$ of a consistent theory is \emph{effectively
 extensible} if there is a total recursive $f:\N\to\N$ with the following
 property. Let $W$ be a c.e.\ set of sentences in the same language,
-and suppose $\Gamma=A\cup W$ is consistent under $R$. For every program
+and suppose $\Gamma=A\cup W$ is consistent under $\mathcal R$. For every program
 index $e$ whose halting set is the set of G\"odel numbers of $W$,
 $f(e)$ codes a sentence $\sigma_e$ such that
 \[
- \Gamma\nvdash_R\sigma_e\qquad\text{and}\qquad
- \Gamma\nvdash_R\neg\sigma_e .
+ \Gamma\nvdash_{\mathcal R}\sigma_e\qquad\text{and}\qquad
+ \Gamma\nvdash_{\mathcal R}\neg\sigma_e .
 \]
-The rules $R$ are fixed as $W$ varies
+The rules $\mathcal R$ are fixed as $W$ varies
 \cite[p.~61, Definition~8 and note~9]{PourEl}.
 
 For $\PA$, let $A$ be the chosen sentence axioms and fix $b\in A$.
-Take as $R$ generalization, modus ponens and the rule that from $b$
+Take as $\mathcal R$ generalization, modus ponens and the rule that from $b$
 one may infer any logical axiom instance of
 Appendix~\ref{app:first-order-derivations}. Write $\vdash$ for derivability
 in that appendix. For every set $W$ of additional sentences and every
 formula $\varphi$,
 \[
- A\cup W\vdash_R\varphi\quad\Longleftrightarrow\quad
+ A\cup W\vdash_{\mathcal R}\varphi\quad\Longleftrightarrow\quad
  A\cup W\vdash\varphi .
 \]
 Replace each logical axiom leaf by an inference from the axiom $b$.
 In the reverse direction replace each use of this rule by the logical
 axiom at its conclusion. If adjoining a sentence $\sigma$ to $A\cup W$
 yields a contradiction, the deduction theorem for sentence assumptions
-gives $A\cup W\vdash_R\neg\sigma$. This proves essential consistency.
+gives $A\cup W\vdash_{\mathcal R}\neg\sigma$. This proves essential consistency.
 The following theorem uses the Turing morphism of $S_{\PA}$ to construct
 a morphism whose standard interpretation supplies $f$.
 

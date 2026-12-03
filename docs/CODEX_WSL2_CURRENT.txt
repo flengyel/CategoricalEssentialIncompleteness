@@ -1,3 +1,9 @@
+CEI v200 (3 December 2026)
+
+MANUSCRIPT_CURRENT.json selects v200. The edition restores the November 29 abstract. The revised body passages and their separate proof correspondence are in docs/reviews/V200_REVISED_PASSAGES/manuscript.diff and FORMALIZATION_STATUS_V200.md.
+
+The last full kernel replay tested v197 at dd149268c7c417fe7f9cfb5382d332972a610bd7. V200 has manuscript-only verification. For the next full reading, follow docs/CODEX_MANUSCRIPT_V200_HANDOFF.md and preserve the interrupted checkout and all earlier receipts.
+
 CEI v199 (3 December 2026)
 
 MANUSCRIPT_CURRENT.json selects v199. The revised mathematical text and the separate correspondence are in docs/reviews/V199_REVISED_PASSAGES/manuscript.diff and FORMALIZATION_STATUS_V199.md. The latter identifies the exact bounded formulas and gives the source anchors for all numbered statements.
