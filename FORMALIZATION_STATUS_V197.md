@@ -4,7 +4,7 @@
 
 The correspondence covers 79 numbered results, three numbered definitions, their proof dependencies, and the unnumbered arguments through Appendix E. The [numbered table](#numbered-statements) records the Lean declarations. The unchanged passages and their applications are also documented in the [two v84 assertion inventories](docs/reviews/V84_WSL2_AUDITS/README.md).
 
-The clause ledger follows the abstract, Preface, §§1–10 and Appendices A–E in recursive input order. For each mathematical clause it carries the second reader’s inference and proof locations into the proof sources at `c54322a1bc2c2b6aecdc4a64bee0d972787d39fd`. It identifies all 162 supplementary declarations promoted from that report and the focused checks for the changes in §§6 and 8. [Clause correspondence and evidence](docs/reviews/V197_WSL2_DEVELOPMENT/PASSAGES.md#correspondence-for-individual-clauses)
+The clause ledger follows the abstract, Preface, §§1–10 and Appendices A–E in recursive input order. For each mathematical clause it carries the second reader’s inference and proof locations into the proof sources at `a9d0fdaef418750ba4ee889b17cb961857755160`. It identifies all 162 supplementary declarations promoted from that report and the focused checks for the changes in §§6 and 8. [Clause correspondence and evidence](docs/reviews/V197_WSL2_DEVELOPMENT/PASSAGES.md#correspondence-for-individual-clauses)
 
 ## Verification of this edition
 
