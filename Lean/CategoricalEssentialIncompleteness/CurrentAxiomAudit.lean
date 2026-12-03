@@ -1577,6 +1577,8 @@ import all CategoricalEssentialIncompleteness.V46KleeneGroundParameterPA
 import all CategoricalEssentialIncompleteness.V46KleeneGroundParameterGraphPA
 import all CategoricalEssentialIncompleteness.V46KleeneInstantiatedDeductions
 import all CategoricalEssentialIncompleteness.V46KleeneWitnessGuard
+import all CategoricalEssentialIncompleteness.V46KleeneDeductionRecordStages
+import all CategoricalEssentialIncompleteness.V46KleeneBoundedDeductionTable
 meta import Lean.Util.CollectAxioms
 meta import Lean.Elab.Command
 
