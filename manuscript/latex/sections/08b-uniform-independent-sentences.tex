@@ -1,20 +1,26 @@
 \subsection{Uniform independent sentences}
 \label{subsec:uniform-independent-sentences}
 
-Pour-El's notion of \emph{effective extensibility} concerns a presentation
-$(A,R)$ of a consistent theory by c.e.\ axioms $A$ and a uniformly
-c.e.\ family $R$ of finitary inference rules \cite{PourEl}.
-With $R$ fixed, one total recursive function $f:\N\to\N$ must have
+Pour-El presents a theory by a c.e.\ set $A$ of sentence axioms and a
+c.e.\ sequence $R$ of c.e.\ finitary inference relations on formulas,
+each with at least one premise. She assumes that whenever an extension
+by c.e.\ sentence axioms is consistent, adjoining any sentence it does not refute
+preserves consistency \cite[p.~60, Definitions~5--7 and Remark~2]{PourEl}.
+The presentation $(A,R)$ of a consistent theory is \emph{effectively
+extensible} if, with $R$ fixed, one total recursive function $f:\N\to\N$ has
 the following property. Whenever $e$ indexes a c.e.\ set $W_e$ of sentences in the
 same language and $A\cup W_e$ is consistent under $R$, the number
 $f(e)$ codes a sentence $\sigma_e$ such that
 $A\cup W_e\nvdash_R\sigma_e$ and $A\cup W_e\nvdash_R\neg\sigma_e$
-\cite[pp.~272, 274, Definitions~5, 6(b) and~8]{PourEl1970}.\footnote{The
-conclusion of Definition~8 on p.~274 prints $\cap$ for $\cup$. On
-p.~272 Pour-El specifies a sentence outside both the theorem set and
-the refutation set of the extension.}
-For PA we keep the logical calculus of Appendix~\ref{app:first-order-derivations}
-fixed and adjoin arithmetic sentences to the chosen PA sentence axioms.
+\cite[p.~61, Definition~8 and note~9]{PourEl}.
+For PA take the chosen sentence axioms as $A$ and fix an axiom $b\in A$.
+Use generalization, modus ponens and the rule that from $b$ one may infer
+any logical axiom instance of Appendix~\ref{app:first-order-derivations}.
+Replace each logical axiom leaf by an application of this rule to $b$.
+Conversely, replace each use of the rule by its conclusion as a logical
+axiom leaf. The two presentations thus derive the same
+formulas after adjoining any set of sentence axioms. The deduction
+theorem for sentence assumptions gives Pour-El's consistency condition.
 The Turing morphism of $S_{\PA}$ gives the required assignment in $\mathcal B$.
 
 \begin{theorem}[Uniform independent sentences]

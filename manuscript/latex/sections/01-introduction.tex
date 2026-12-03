@@ -211,7 +211,8 @@ with $\Gamma_e$ consistent, gives the code of a sentence independent of
 $\Gamma_e$ (Theorem~\ref{thm:uniform-independent-sentences}).
 When $\PA$ is consistent, the standard interpretation of this morphism
 witnesses effective extensibility
-of the chosen presentation of $\PA$ in Pour-El's sense
+of the presentation of $\PA$ given in
+Section~\ref{subsec:uniform-independent-sentences}, in Pour-El's sense
 \cite[p.~272]{PourEl1970}. Under the same assumption, the diagonal pair
 also generates a consistent, essentially
 incomplete theory in the first-order language whose only nonlogical symbols
@@ -342,7 +343,10 @@ An equivalence relation $R$ on $\N$ is \emph{precomplete} if each
 partial recursive function agrees, wherever it is defined, with a total
 recursive function modulo $R$. For such an $R$, Ershov's fixed-point
 theorem gives, for every total recursive $f:\N\to\N$, an $n$ with
-$f(n)\mathrel R n$ \cite{Ershov}.
+$f(n)\mathrel R n$ \cite[Ch.~II, \S4, Proposition~8, p.~161, and
+the remark on p.~162]{Ershov1977}. Barendregt and Terwijn's
+Theorem~3.1 gives this statement for the quotient numbering
+$n\mapsto[n]_R$ \cite[p.~1153]{BarendregtTerwijn}.
 Any two distinct $R$-classes are recursively inseparable. Bernardi
 extends the fixed-point theorem to dominical recursion categories. In
 one of his numerical examples, two program indices are equivalent if
@@ -365,10 +369,13 @@ idempotents \cite[Sections~5.3 and 7.1, Theorem~7.8]{CockettComputability}.
 
 \subsubsection{Inseparable sets and theories}
 
-For the propositional theory in the opening paragraph, Martin and
-Pour-El chose a recursively inseparable c.e.\ pair $A,B$ for which
-every c.e.\ extension in the same language is axiomatizable over the
-theory by a single formula \cite[proof of Theorem~I]{MartinPourEl}.
+In the proof of Theorem~I, Martin and Pour-El enumerate axioms of the
+form $\theta_n$ or $\neg\theta_n$, where $\theta_n$ says that exactly
+one equivalence class has $n$ elements \cite[pp.~205--207]{MartinPourEl}.
+In the propositional formulation, the recursively inseparable c.e.\ pair
+$A,B$ in the opening paragraph can be chosen so that every c.e.\
+extension in the same language is axiomatizable over the theory by a
+single formula \cite[p.~246]{Downey}.
 For any recursively inseparable c.e.\ pair $A,B$, Cheng uses a first-order
 language with zero, successor and a unary predicate $P$. His axioms
 distinguish the numerals $\underline n$ and assert $P(\underline n)$ for

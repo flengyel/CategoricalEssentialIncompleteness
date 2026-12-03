@@ -43,8 +43,8 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v197/manuscript/logical_consequence_and_essential_incompleteness_v197.pdf
-    location: Version 197, 1 December 2026. Theorem 4.7 (statement and initiality clause p. 25, proof pp. 25–26). Corollary 4.8 and its Boolean-assignment construction (pp. 26–27). The existential consequence of Lemma 8.9 (p. 68).
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v198/manuscript/logical_consequence_and_essential_incompleteness_v198.pdf
+    location: Version 198, 3 December 2026. Theorem 4.7 (statement and initiality clause p. 25, proof pp. 25–26). Corollary 4.8 and its Boolean-assignment construction (pp. 26–27). The existential consequence of Lemma 8.9 (p. 68).
     author_endorsement: participated
   - title: There are no minimal essentially undecidable theories
     authors: [Juvenal Murwanashyaka, Fedor Pakhomov, Albert Visser]
@@ -104,12 +104,11 @@ fidelity:
     this isomorphism. CEIPalomar.IsNullaryCalculus specifies the nullary syntax
     and deduction data. ManuscriptChecks.isNullaryCalculus_of_data supplies this
     hypothesis from the presentation data. Appendix A.1 derives these data
-    from the parameterized lists of a regular locos. The generic construction
-    from lists and the converse from parameter-stable syntax for all atom objects
-    remain to be formalized. The printed proof of the arithmetic example uses Proposition 4.9.
-    The Lean theorem for Proposition 4.9 assumes soundness for one derivation under a list valuation.
-    Appendix A.7 proves this by induction on derivations with the list as a parameter.
-    Lean proves the arithmetic consistency assertion directly for coded derivations.
+    from the parameterized lists of a regular locos. The v197 WSL2 proof
+    sources include the syntax construction from lists, the converse for
+    parameter-stable syntax on all atom objects, and the list-parameter
+    induction supplying soundness in Proposition 4.9. The complete replay
+    tested commit dd149268c7c417fe7f9cfb5382d332972a610bd7.
 
 review:
   status: agent-reviewed
@@ -125,15 +124,15 @@ review:
 alignment:
   namespace: CEIPalomar
   statements:
-    - source: Corollary 4.8 of manuscript v197 (pp. 26–27), subobject formulation
+    - source: Corollary 4.8 of manuscript v198 (pp. 26–27), subobject formulation
       lean: CEIPalomar.essential_incomplete_iff_inseparable
       module: CEIPalomar.Solution
       note: CEIPalomar.ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains derives the restriction-idempotent equivalence from this declaration.
-    - source: Proof of Corollary 4.8 of manuscript v197 (p. 27), Boolean assignment
+    - source: Proof of Corollary 4.8 of manuscript v198 (p. 27), Boolean assignment
       lean: CEIPalomar.boolean_assignment
       module: CEIPalomar.Solution
       note: The closed, consistent, complete theory depends only on the assignment. It contains the signed theory of each pair assigned true on the first subobject and false on the second.
-    - source: Existential consequence of Lemma 8.9 of manuscript v197 (p. 68)
+    - source: Existential consequence of Lemma 8.9 of manuscript v198 (p. 68)
       lean: CEIPalomar.exists_inseparable_example
       module: CEIPalomar.Solution
       note: The category, the variable and index objects, the calculus, and the two subobjects are existentially quantified.

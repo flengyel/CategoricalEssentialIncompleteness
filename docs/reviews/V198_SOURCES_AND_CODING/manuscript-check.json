@@ -1,0 +1,36 @@
+{
+  "source_base": "116eb8593a67c04769f45cabe007f85ecf04c08d",
+  "previous_kernel_candidate": "dd149268c7c417fe7f9cfb5382d332972a610bd7",
+  "tex_manifest_sha256": "48d417d377232be3ad32ef9ead82c4f4329fdcb4399bd5dcd3b92926376f8e6b",
+  "tex_inputs": 26,
+  "numbered_result_statements_identical_to_v197": 79,
+  "numbered_definition_bodies_identical_to_v197": 3,
+  "theorem_8_6_statement_and_proof_identical_to_v197": true,
+  "indexed_numbered_rows_and_source_anchors_verified": 82,
+  "bibliography_entries": 57,
+  "citation_keys_resolved": true,
+  "proof_source_tree": "bb472939b2f8018f39dd53905ff99c0855f048c4",
+  "lean_source_diff_against_previous_kernel_candidate": [],
+  "pdf_pages": 119,
+  "pdf_title": "Logical consequence and essential incompleteness in recursion categories \u2013 Version 198",
+  "printed_page_locations": {
+    "related_work": [
+      9
+    ],
+    "deduction_test": [
+      34
+    ],
+    "extensibility_definition": [
+      59
+    ]
+  },
+  "pinned_bounded_formula_links_in_pdf": [
+    "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/dd149268c7c417fe7f9cfb5382d332972a610bd7/Lean/CategoricalEssentialIncompleteness/V46KleeneBoundedRulesComputation.lean#L42",
+    "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/dd149268c7c417fe7f9cfb5382d332972a610bd7/Lean/CategoricalEssentialIncompleteness/V46KleeneBoundedValidity.lean#L43"
+  ],
+  "pdf_sha256": "47dfd497e392bb91b5ca3368b7479fcf62fe6a59d1bc851bf5d7af3fa676bfda",
+  "independent_source_archive_build_pdf_sha256": "6e0453f53e2e26ba81e69f4588cc833660d9c290808c12f7d0f14e07a03a7bc8",
+  "independent_build_compared_bytewise_excluding_pdf_trailer_id": true,
+  "only_raw_pdf_difference_is_trailer_id": true,
+  "log_checks": "Both final passes have no unresolved references, missing glyphs, font warnings or overfull boxes."
+}

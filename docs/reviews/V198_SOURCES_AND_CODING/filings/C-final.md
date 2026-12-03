@@ -1,0 +1,14 @@
+# Seat C · Final filing and correction · 3 December 2026
+
+**Accept all four passages in the final v198 snapshot** (`48d417d377232be3ad32ef9ead82c4f4329fdcb4399bd5dcd3b92926376f8e6b`, manifest and file hashes verified). I sustain A/F6 and withdraw my endorsement in `C-reciprocal.md` of the intermediate “first symbol” wording. My citation to Kleene’s informal description on p. 266 overlooked the effect of postfix successor on the printed order. The final wording in `05-syntactic-recursion-category.tex`, lines 43–48, resolves A/F6.
+
+**Independent check.** Write \(C_0=(f(0)=0)\) and \(C_1=(f(0)'=0)\), with \(f\) Kleene’s first function letter. Both are equations under Dfs 4–5, so \(Z=(C_0,C_1)\) is a system under Df 6. Its one-leaf deduction \(Y=(C_0)\) satisfies Df 12. In the prime-exponent coding, let \((v)_i\) denote component \(i\). The concluding equation has left head \((((Y)_0)_1)_0=29\), the code of \(f\). The last system equation has left head \(((C_1)_1)_0=23\), the code of successor. This follows directly from Df 4, which represents the printed postfix term \(r'\) by \((\prime,r)\). Df 13 compares these two heads and rejects \(Y\) at input zero. For the reordered system \((C_1,C_0)\), the same deduction has matching heads, zero as the argument and a numeral as its right side, so Df 13 accepts. Thus the new sentence gives the correct results on both systems. See Kleene, pp. 264, 277–278, and `V46KleeneBoundedRulesComputation.lean`, lines 26–40, where the two tests share the single variable `p`. [Kleene, later printing](https://www.scribd.com/document/438963505/Kleene-Introduction-to-Metamathematics-1971-pdf)
+
+| Final passage | Vote and decisive check |
+|---|---|
+| §1.5.2, Ershov and Barendregt–Terwijn | Accept. Ershov’s p. 162 remark gives the unary conclusion, and the quotient numbering instantiates B–T’s Theorem 3.1 on p. 1153. |
+| §1.5.3, Martin–Pour-El and Downey | Accept. The signed first-order generators and the chosen propositional pair with principal c.e. extensions are attributed separately to their actual sources. |
+| Opening of §6 and Lemma 6.1 | Accept. Df 13 now uses the correct two operands. The unique least deduction and its decoded numeral determine the stage, trace and graph in every model of PA. The fixed section returns the numeric specialization for each fixed program. |
+| §1.4 and §8.3, Pour-El and Theorem 8.6 | Accept. The fixed axiom \(b\) converts all logical axiom instances, including open ones, to a c.e. one-premise rule. The proof translations preserve all consequences under each added sentence set. The standard output for index \(e\) is still \(\Theta(s(a_\ell,e))\). |
+
+C/F1 and C/F2 remain resolved. The prior filing records my judgment on the intermediate text. No independent Lean rebuild or whole-paper assessment was performed.

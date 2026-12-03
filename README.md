@@ -1,14 +1,14 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v197 · 1 December 2026
+**Florian Lengyel** · Manuscript v198 · 3 December 2026
 
-[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v197.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v197_source.zip)
+[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v198.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v198_source.zip)
 
-[Manuscript handoff](docs/CODEX_MANUSCRIPT_V197_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
+[Manuscript handoff](docs/CODEX_MANUSCRIPT_V198_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
 
-Appendix E connects seven worked arguments to their Lean declarations. The correspondence table covers the paper’s 79 numbered results and three numbered definitions. The Lean proof of the free first-order adjunction uses the initial syntax and derivation algebras. Appendix A.1 proves in the manuscript that the existence of these algebras for all atom objects is equivalent to the parameterized-list hypothesis of Theorem 4.7. Both directions of this equivalence remain to be formalized. For Proposition 4.9, Lean proves consistency assuming soundness for one derivation under a list valuation. Appendix A.7 proves this premise by induction with the list as a parameter. That induction remains to be formalized. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence by theorem](FORMALIZATION_STATUS_V197.md#numbered-statements) · [Lean sources](Lean/CategoricalEssentialIncompleteness/)
+Appendix E follows seven arguments into their Lean proofs. The correspondence table indexes all 79 numbered results and three numbered definitions. The WSL2 replay of the v197 proof sources passed all 2,644 commands. Version 198 specifies the computation predicate and output function used for Lemma 6.1 and Theorem 8.6 and revises three literature citations. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence](FORMALIZATION_STATUS_V198.md) · [Review of the revised passages](docs/reviews/V198_SOURCES_AND_CODING/README.md)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
@@ -18,7 +18,7 @@ In their 1987 paper *Dominical categories: recursion theory without elements*, R
 
 ## Build and verify
 
-Lemma 6.4 applies to an arbitrary binary $\Sigma_1$ formula and a fixed finite family of unary $\Sigma_1$ formulas. The application uses the primitive-recursive program that reads constructor numbers from parsed words. Lean proof development, the WSL2 replay and Comparator are on hold until the author explicitly resumes them. [Verification record](docs/CODEX_MANUSCRIPT_V197_HANDOFF.md)
+The latest complete kernel receipt is for v197 at `dd149268`. The v198 handoff records the manuscript checks and the evidence required for whole-paper sign-off. [Verification record](docs/CODEX_MANUSCRIPT_V198_HANDOFF.md)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. The manuscript-only check runs from the repository root.
 

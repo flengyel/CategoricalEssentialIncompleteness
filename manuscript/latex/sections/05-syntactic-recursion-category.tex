@@ -38,12 +38,25 @@ The numerical pairing, its two projections, and division with
 remainder by $2$ are primitive recursive. PA proves their defining
 and inverse equations.
 
-Use Kleene's computation predicate $K(e,x,q)$ and output function
-$U(q)$ as in Montagna~\cite[p.~115, Note~1]{Montagna}. The predicate
-says that $q$ codes a halting computation of program $e$ on input
-$x$, and $U(q)$ reads its output.
-At stage $h$ test the codes $q\le h$. Define $E(e,x,h)$ to be $0$
-if no code passes the test and $U(q)+1$ for the least passing code
+Use Kleene's prime-exponent coding of unary equational computations
+\cite[\S\S56--57, pp.~278--281]{Kleene1952}. In PA let $D(e,x,q)$
+be the unary test of Df\,13. It checks that $q$ codes a deduction
+from the system coded by $e$ (Df\,12). The left side of the concluding
+equation must be a function letter applied to the numeral for $x$.
+That letter must also be the head of the left-hand term of the
+system's last equation. The right side of the concluding equation
+must be a numeral. Put
+\[
+ K(e,x,q)\equiv D(e,x,q)\land\forall r<q\,\neg D(e,x,r).
+\]
+If $K(e,x,q)$ holds for some $e,x$, let $U(q)$ be the value of the
+right-hand numeral (Df\,15). Otherwise put $U(q)=0$, as in
+Montagna~\cite[p.~115, Note~1]{Montagna}.\footnote{The bounded PA formulas
+for \href{https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/dd149268c7c417fe7f9cfb5382d332972a610bd7/Lean/CategoricalEssentialIncompleteness/V46KleeneBoundedRulesComputation.lean\#L42}{$K(e,x,q)$}
+and \href{https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/dd149268c7c417fe7f9cfb5382d332972a610bd7/Lean/CategoricalEssentialIncompleteness/V46KleeneBoundedValidity.lean\#L43}{$U(q)=y$}
+are given in the formalization.}
+At stage $h$ test $K(e,x,q)$ for $q\le h$. Set $E(e,x,h)=0$ if no
+code passes, and $E(e,x,h)=U(q)+1$ for the unique passing code
 otherwise. This bounded search is primitive recursive.
 Write $\operatorname{pair}$ for the pairing of the program numbering.
 Its primitive-recursive projections $\mathsf{st},\mathsf{out}$ satisfy
@@ -62,10 +75,10 @@ The graph of evaluation is
  \qquad G_e(x,y)=G(\underline e,x,y).
 \]
 Here and below primitive-recursive symbols abbreviate their defining
-formulas in $\PA$~\cite[p.~644]{DPM}. In $\PA$ the first successful
-stage is the least $q$ satisfying $K(e,x,q)$. Determinism gives the
-same output for all halting computations on the given program and input,
-by induction on the computation steps in $\PA$. Thus $\PA$ proves
+formulas in $\PA$~\cite[p.~644]{DPM}. If $K(e,x,q)$ holds, every
+stage below $q$ returns zero and stage $q$ returns $U(q)+1$.
+Conversely, at the first successful stage $h$ the passing code must
+be $h$ itself. Thus $\PA$ proves
 \[
  G(e,x,y)\longleftrightarrow\exists q\,\bigl(K(e,x,q)\land U(q)=y\bigr).
 \]
@@ -128,7 +141,8 @@ $\operatorname{comp}(f,e)=\operatorname{s}(c,\langle f,e\rangle)$,
 which is primitive recursive. In $\PA$, the code of any witnessing
 pair bounds the least successful code. Conversely, a successful test
 supplies witnesses to both graphs, with intermediate value
-$\mathsf{out}(t)$. By determinism $G$ is provably functional, so all
+$\mathsf{out}(t)$. The least deduction and its output are unique in
+$\PA$, so $G$ is provably functional and all
 successful tests give the same final output. This proves~\eqref{eq:composition}.
 For $k_e$, use an index for the primitive-recursive function
 $a\mapsto\operatorname{s}(e,a)$, whose defining equation and

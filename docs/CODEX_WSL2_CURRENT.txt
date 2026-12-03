@@ -1,3 +1,9 @@
+CEI v198 (3 December 2026)
+
+MANUSCRIPT_CURRENT.json selects v198. Section 6 gives the computation predicate and output reader before Lemma 6.1. Sections 1 and 8.3 revise the three source attributions. See docs/CODEX_MANUSCRIPT_V198_HANDOFF.md, FORMALIZATION_STATUS_V198.md and docs/reviews/V198_SOURCES_AND_CODING/README.md.
+
+The v197 replay receipt below applies to dd149268c7c417fe7f9cfb5382d332972a610bd7. The v198 manuscript revision resets the whole-paper clean-report count to 0 of 2. For v198 sign-off, replay the new candidate and obtain two independent full readings against that same revision. Preserve the earlier WSL2 evidence, recovery procedure and interrupted checkout.
+
 CEI v197 (3 December 2026)
 
 The full serial WSL2 replay of proof commit dd149268c7c417fe7f9cfb5382d332972a610bd7 passed on 3 December. All 2,644 commands exited 0. The transitive axiom audit counted 1,274 retained and 49,188 current declarations and found only propext, Quot.sound and Classical.choice. The native verification.json has SHA-256 f8c96bc9f52b05020a6736f12774efff8cf092ff1a43e6ddc9f1d3a044e13968. Evidence-only commit 192fe07660d01b72f31d308d7fd372dc2c3ea43e publishes the receipt and complete command archive under docs/reviews/V197_WSL2_DEVELOPMENT as EDITION_REPLAY_DD149268.json.gz and EDITION_COMMANDS_DD149268.tar.gz. The tested version is v197 at the published manuscript commit 65c9fe0b87aff149539bd8ea8c0aa83b5b8d2a6d.
