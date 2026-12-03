@@ -19,3 +19,7 @@ In the category presented by computation histories, the translated assignment se
 ## Focused verification
 
 The 10 modules each passed strict elaboration, a Lake build and kernel replay in the pinned environment. The 55 declaration queries returned only permitted axioms. The receipt has SHA-256 `59f4ede905d2828399ceae2bd91142635fa89819feecedb07461bfef5997ceab` and includes earlier attempts, the successful commands, source and imported object digests, and the sixteen package revisions. [Focused receipt](KLEENE_INDEXED_SENTENCES_KERNEL.json.gz)
+
+## The signed search on original computation numbers
+
+The bounded test for the least equational deduction and its zero-default reader fix the formula used in the diagonal. The single signed program has both PA search laws for the image of the indexed conclusion. Specializing this program and substituting into that same diagonal gives the displayed word at each standard index. Consistency of the associated arithmetic theory excludes its two signs. [The word, the total morphism and the two exclusions](../../../Lean/CategoricalEssentialIncompleteness/V46KleeneOriginalProgramPairing.lean) · [Bounded evaluation at the original first stage](EQUATIONAL_NUMBERING.md#bounded-evaluation-at-the-original-first-stage)
