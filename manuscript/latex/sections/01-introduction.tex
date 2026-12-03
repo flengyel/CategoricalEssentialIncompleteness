@@ -205,15 +205,15 @@ the represented restriction idempotents in $S_{\PA}$?
 
 For a program $e$, adjoin to $\PA$ all arithmetic sentences on whose
 codes $e$ halts, and denote the resulting axioms by $\Gamma_e$.
-There is a morphism from the numerical object to the sentence object
-in $\Tot(\Split(S_{\PA}))$ whose standard interpretation, at every $e$
-with $\Gamma_e$ consistent, gives the code of a sentence independent of
-$\Gamma_e$ (Theorem~\ref{thm:uniform-independent-sentences}).
-When $\PA$ is consistent, the standard interpretation of this morphism
-witnesses effective extensibility
-of the presentation of $\PA$ given in
-Section~\ref{subsec:uniform-independent-sentences}, in Pour-El's sense
-\cite[p.~272]{PourEl1970}. Under the same assumption, the diagonal pair
+Theorem~\ref{thm:uniform-independent-sentences} constructs a morphism
+from the numerical object to the sentence object in $\Tot(\Split(S_{\PA}))$.
+Its standard interpretation is a total recursive function on program indices.
+Whenever $\Gamma_e$ is consistent, the value at $e$ codes a sentence
+independent of $\Gamma_e$. If $\PA$ is consistent, this function witnesses
+effective extensibility in Pour-El's sense for the presentation of $\PA$
+in Section~\ref{subsec:uniform-independent-sentences}
+\cite[p.~61, Definition~8]{PourEl}\cite[p.~272]{PourEl1970}.
+Under the same assumption, the diagonal pair
 also generates a consistent, essentially
 incomplete theory in the first-order language whose only nonlogical symbols
 are nullary predicates indexed by $\omega$
@@ -339,15 +339,15 @@ a Turing morphism $X\times X\rightharpoonup X+X$ are inseparable whenever $1_X\n
 Section~\ref{subsec:di-paola-heller-diagonal} gives their hypotheses
 and the argument in restriction-category notation.
 
-An equivalence relation $R$ on $\N$ is \emph{precomplete} if each
-partial recursive function agrees, wherever it is defined, with a total
-recursive function modulo $R$. For such an $R$, Ershov's fixed-point
-theorem gives, for every total recursive $f:\N\to\N$, an $n$ with
-$f(n)\mathrel R n$ \cite[Ch.~II, \S4, Proposition~8, p.~161, and
-the remark on p.~162]{Ershov1977}. Barendregt and Terwijn's
-Theorem~3.1 gives this statement for the quotient numbering
-$n\mapsto[n]_R$ \cite[p.~1153]{BarendregtTerwijn}.
-Any two distinct $R$-classes are recursively inseparable. Bernardi
+An equivalence relation $R$ on $\N$ is \emph{precomplete} if for each
+partial recursive $\psi:\N\rightharpoonup\N$ there is a total recursive
+$g:\N\to\N$ with $\psi(x)\mathrel R g(x)$ wherever $\psi(x)$ is defined.
+For such an $R$, Ershov's fixed-point theorem for the quotient numbering
+$n\mapsto[n]_R$ says that for every total recursive $f:\N\to\N$ there
+is an $n$ with $f(n)\mathrel R n$
+\cite[Ch.~II, \S4, Proposition~8, p.~161, and remark on p.~162]{Ershov1977}%
+\cite[p.~1153, Theorem~3.1]{BarendregtTerwijn}.
+It follows that any two distinct $R$-classes are recursively inseparable. Bernardi
 extends the fixed-point theorem to dominical recursion categories. In
 one of his numerical examples, two program indices are equivalent if
 $\PA$ proves that they compute the same partial function
@@ -369,13 +369,18 @@ idempotents \cite[Sections~5.3 and 7.1, Theorem~7.8]{CockettComputability}.
 
 \subsubsection{Inseparable sets and theories}
 
-In the proof of Theorem~I, Martin and Pour-El enumerate axioms of the
-form $\theta_n$ or $\neg\theta_n$, where $\theta_n$ says that exactly
-one equivalence class has $n$ elements \cite[pp.~205--207]{MartinPourEl}.
-In the propositional formulation, the recursively inseparable c.e.\ pair
-$A,B$ in the opening paragraph can be chosen so that every c.e.\
-extension in the same language is axiomatizable over the theory by a
-single formula \cite[p.~246]{Downey}.
+Martin and Pour-El constructed an essentially undecidable c.e.\ theory
+of one equivalence relation for which every c.e.\ extension in the same
+language is axiomatizable by adjoining one sentence. Their base axioms
+allow at most one equivalence class of each positive finite size. They
+adjoin sentences $\theta_n$ or $\neg\theta_n$, where $\theta_n$ says
+that exactly one class has $n$ elements
+\cite[Theorem~I and its proof, pp.~205--207]{MartinPourEl}.
+Downey gives the propositional version in the language with atoms $p_n$
+\cite[p.~246 and note~1]{Downey}. For some recursively inseparable c.e.\
+sets $A,B$, the axioms $p_n$ for $n\in A$ and $\neg p_n$ for $n\in B$
+generate a theory $T$ for which every c.e.\ extension in this language
+is axiomatizable over $T$ by one formula.
 For any recursively inseparable c.e.\ pair $A,B$, Cheng uses a first-order
 language with zero, successor and a unary predicate $P$. His axioms
 distinguish the numerals $\underline n$ and assert $P(\underline n)$ for

@@ -1,9 +1,10 @@
 # Development of the manuscript
 
-The current manuscript is v198. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v199. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
+| v199 | The introduction states the Martin–Pour-El extension theorem and its propositional form. Section 6 distinguishes one program input from the three arguments of the deduction predicate and gives the bounded output graph. Section 8.3 specifies the indices and rules in effective extensibility. | [Manuscript changes](reviews/V199_REVISED_PASSAGES/manuscript.diff) |
 | v198 | Section 6 defines the least Kleene deduction and its output before Lemma 6.1. Sections 1 and 8.3 give page references for Ershov’s recursion theorem, the Martin–Pour-El construction and Pour-El’s fixed-rule definition of effective extensibility. | [Source and manuscript review](reviews/V198_SOURCES_AND_CODING/README.md) |
 | v84 | Appendix C identifies the missing lift in the 2006 comparison argument. A section exists in the target although no source morphism maps to it. The source diagonal pair in the counterexample has a separator. The v94 introduction sets out the additional hypotheses of Corollary 3.3. | [Appendix C revision](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/b7bf333810d653be90d2d1ce1678ad81345f98b3) · [v94 §1](CODEX_MANUSCRIPT_V94_HANDOFF.md) |
 | Companion note, §5 | Hermida’s Theorem 3.2.3 assumes that the functor over the base left adjoint preserves cartesian morphisms. Identifying two distinct propositional atoms gives an instance where the free-theory functor fails that hypothesis. | [Counterexample and citation](https://github.com/flengyel/CategoricalEssentialIncompleteness/commit/4720f298b44d2c32ccca7bf59fedaf05bb07aec7) |

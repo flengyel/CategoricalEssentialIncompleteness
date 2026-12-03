@@ -1,0 +1,43 @@
+{
+  "base_edition": "v198",
+  "base_commit": "5c099337388bc34b652d80d8349ab2a0640e3f80",
+  "reviewed_tex_manifest_sha256": "8802ddd7d4435cc72bac0dfa3db9aa23e79d34933fdf8250b38d2e5906171b55",
+  "tex_inputs": 26,
+  "numbered_results_identical_to_v197_and_v198": 79,
+  "numbered_definitions_identical_to_v197_and_v198": 3,
+  "theorem_8_6_entire_statement_and_proof_identical_to_v197_and_v198": true,
+  "checked_numbered_correspondence_anchors": 82,
+  "pinned_formula_links_verified_in_separate_correspondence": 4,
+  "bibliography_entries": 57,
+  "citation_keys_resolved": true,
+  "pdf_pages": 120,
+  "printed_page_locators": {
+    "Its standard interpretation is a total recursive function": [
+      7
+    ],
+    "quotient numbering": [
+      9
+    ],
+    "Downey gives the propositional version": [
+      9
+    ],
+    "prime-exponent coding": [
+      34
+    ],
+    "If two trace pairs succeed": [
+      35
+    ],
+    "Pour-El presents a theory": [
+      60
+    ]
+  },
+  "pdf_sha256": "368c922fea16f0f4db82a50629d08ea2d2b17205ec51620dbe40f53e891f9a22",
+  "archive_pdf_sha256": "5d156a1769e7f40fba311bf8c9da4b10a25c7323e3137a21d81529ec0ce0b994",
+  "pdf_bytes_equal_except_for_trailer_identifier": true,
+  "source_archive_sha256": "e1370f6a359764ddc980c1b237a745ced7380f236ba9bba3e7950ffafccca7f5",
+  "latex_log_checks": "Both final builds have no unresolved citations or references, missing glyphs, font warnings, or overfull boxes.",
+  "last_kernel_candidate": "dd149268c7c417fe7f9cfb5382d332972a610bd7",
+  "proof_source_tree_at_that_candidate": "bb472939b2f8018f39dd53905ff99c0855f048c4",
+  "lean_proof_source_change_against_that_candidate": false,
+  "verification_scope": "manuscript-only"
+}

@@ -38,26 +38,72 @@ The numerical pairing, its two projections, and division with
 remainder by $2$ are primitive recursive. PA proves their defining
 and inverse equations.
 
-Use Kleene's prime-exponent coding of unary equational computations
-\cite[\S\S56--57, pp.~278--281]{Kleene1952}. In PA let $D(e,x,q)$
-be the unary test of Df\,13. It checks that $q$ codes a deduction
-from the system coded by $e$ (Df\,12). The left side of the concluding
-equation must be a function letter applied to the numeral for $x$.
-That letter must also be the head of the left-hand term of the
-system's last equation. The right side of the concluding equation
-must be a numeral. Put
+In what follows, primitive-recursive symbols abbreviate their defining
+formulas in $\PA$~\cite[p.~644]{DPM}. Use Kleene's prime-exponent coding
+of systems of equations and their deductions
+\cite[\S\S56--57, pp.~276--281]{Kleene1952}. Write
+$[a_0,\ldots,a_k]=\prod_{i=0}^k p_i^{a_i}$, where $p_i$ is the
+$(i+1)$st prime. For a prime $p$ and $w>0$, write $v_p(w)$ for the
+exponent of $p$ in $w$. In Kleene's equational language the numeral $\bar x$
+consists of $x$ successors of zero. Its code $N(x)$ satisfies
+$N(0)=21$ and $N(x+1)=[23,N(x)]$.
+
+A deduction node with conclusion of code $c$ has code $[c]$, $[c,s]$
+or $[c,s,t]$ (Df\,12). At a leaf, $c$ codes an equation of the system.
+At a node $[c,s]$, substitute one numeral for all occurrences of a
+variable in the concluding equation of the deduction $s$. The variable
+must occur in that equation (Df\,9). At a node $[c,s,t]$, the deduction
+$s$ concludes with a closed equation and $t$ with an equation giving
+the value of a function letter at numeral arguments. In the right side
+of the first equation replace one or more occurrences of the left side
+of the second by its right-hand numeral (Df\,10).
+
+Let $S_1(e,x,q)$ be Kleene's ternary predicate of Df\,13. It tests
+whether $q$ codes a deduction from the system of code $e$ concluding
+$F(\bar x)=\bar y$ for some $y$, where $F$ is the function letter
+at the head of the left side of the system's last equation. For a
+fixed system and input, Kleene's $T_1$ selects the least deduction
+code satisfying this test. We write it as
 \[
- K(e,x,q)\equiv D(e,x,q)\land\forall r<q\,\neg D(e,x,r).
+ K(e,x,q)\equiv S_1(e,x,q)\land\forall r<q\,\neg S_1(e,x,r).
 \]
-If $K(e,x,q)$ holds for some $e,x$, let $U(q)$ be the value of the
-right-hand numeral (Df\,15). Otherwise put $U(q)=0$, as in
-Montagna~\cite[p.~115, Note~1]{Montagna}.\footnote{The bounded PA formulas
-for \href{https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/dd149268c7c417fe7f9cfb5382d332972a610bd7/Lean/CategoricalEssentialIncompleteness/V46KleeneBoundedRulesComputation.lean\#L42}{$K(e,x,q)$}
-and \href{https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/dd149268c7c417fe7f9cfb5382d332972a610bd7/Lean/CategoricalEssentialIncompleteness/V46KleeneBoundedValidity.lean\#L43}{$U(q)=y$}
-are given in the formalization.}
-At stage $h$ test $K(e,x,q)$ for $q\le h$. Set $E(e,x,h)=0$ if no
-code passes, and $E(e,x,h)=U(q)+1$ for the unique passing code
-otherwise. This bounded search is primitive recursive.
+Let $U_0$ be Kleene's primitive-recursive decoding function (Df\,15).
+If a deduction of code $q$ concludes $F(\bar x)=\bar y$, its concluding
+equation has code $v_2(q)$, its right side has code $v_5(v_2(q))=N(y)$,
+and $U_0(q)=y$.
+Following Montagna's convention for numbers that are not computation
+codes \cite[p.~115, Note~1]{Montagna}, define the output $U$ in $\PA$ by
+\[
+ V(q)\ \longleftrightarrow\ \exists e\,\exists x\,K(e,x,q),\qquad
+ U(q)=
+ \begin{cases}
+ U_0(q) & \text{if }V(q),\\
+ 0      & \text{otherwise}.
+ \end{cases}
+\]
+The predicates $S_1$, $K$, $V$ and the graph of $U$ have bounded
+arithmetical definitions.\footnote{At each node use the bounded tests for
+prime exponents, term formation and substitution. For example, a
+proposed substitution between expressions with codes $a,b$ fails if
+a discrepancy occurs at the heads or along corresponding operands.
+Such a path can be recorded by two binary tables, each of code less
+than $2(ab+1)^2$. Only initial equation codes $c$ with $2^c\le q$ can occur in a deduction
+of code at most $q$, since its leaves have codes $[c]=2^c$ and each
+premise code is an exponent in its parent code. For $q>0$ every such
+premise code is at most $\lfloor\log_2 q\rfloor$, so the truth values
+of the deduction test on all possible premises fit in a binary table
+of code less than $2(q+1)$. A set $B$ of the allowable initial
+equation codes is recorded by $\sum_{c\in B}2^c<2(q+1)$. Search these
+sets, the possible principal function-letter codes and the inputs
+(the latter two at most $q$), testing whether $q$ is the least
+deduction code with those initial equations, letter and input.
+Conversely, any such set of equations can be made into a system with
+the specified principal letter by appending an equation with that head
+and code greater than $q$. Its leaf cannot occur in a deduction of
+code at most $q$.}
+At stage $h$ search $q\le h$ for $K(e,x,q)$. If there is such a $q$,
+put $E(e,x,h)=U_0(q)+1$. Otherwise put $E(e,x,h)=0$. This search
+is primitive recursive.
 Write $\operatorname{pair}$ for the pairing of the program numbering.
 Its primitive-recursive projections $\mathsf{st},\mathsf{out}$ satisfy
 the inverse equations in $\PA$. A trace code is
@@ -74,11 +120,10 @@ The graph of evaluation is
  \exists t\,\bigl(\mathsf{Tr}(e,x,t)\land\mathsf{out}(t)=y\bigr),
  \qquad G_e(x,y)=G(\underline e,x,y).
 \]
-Here and below primitive-recursive symbols abbreviate their defining
-formulas in $\PA$~\cite[p.~644]{DPM}. If $K(e,x,q)$ holds, every
-stage below $q$ returns zero and stage $q$ returns $U(q)+1$.
-Conversely, at the first successful stage $h$ the passing code must
-be $h$ itself. Thus $\PA$ proves
+If $K(e,x,q)$ holds, every stage below $q$ returns zero and stage $q$
+returns $U(q)+1$. Conversely, if $h$ is the first nonzero stage, its
+witness $q\le h$ must equal $h$, since stage $q$ already returns
+$U(q)+1$. Thus $\PA$ proves
 \[
  G(e,x,y)\longleftrightarrow\exists q\,\bigl(K(e,x,q)\land U(q)=y\bigr).
 \]
@@ -141,9 +186,12 @@ $\operatorname{comp}(f,e)=\operatorname{s}(c,\langle f,e\rangle)$,
 which is primitive recursive. In $\PA$, the code of any witnessing
 pair bounds the least successful code. Conversely, a successful test
 supplies witnesses to both graphs, with intermediate value
-$\mathsf{out}(t)$. The least deduction and its output are unique in
-$\PA$, so $G$ is provably functional and all
-successful tests give the same final output. This proves~\eqref{eq:composition}.
+$\mathsf{out}(t)$. For fixed $e,x$, at most one $q$ satisfies
+$K(e,x,q)$, and its concluding numeral determines the output. Hence
+$\PA$ proves that $G$ is functional. If two trace pairs succeed,
+functionality of $G(e,x,-)$ gives the same intermediate value $y$,
+and functionality of $G(f,y,-)$ gives the same final value.
+This proves~\eqref{eq:composition}.
 For $k_e$, use an index for the primitive-recursive function
 $a\mapsto\operatorname{s}(e,a)$, whose defining equation and
 totality are provable in PA.
