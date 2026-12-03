@@ -1,0 +1,47 @@
+{
+  "edition": 202,
+  "base_commit": "304c79df99adf339ec05bc43677591af8018ca15",
+  "verification_scope": "manuscript-only",
+  "last_full_kernel_candidate": "dd149268c7c417fe7f9cfb5382d332972a610bd7",
+  "tex_inputs": 26,
+  "numbered_results": 79,
+  "numbered_definitions": 3,
+  "changed_numbered_statements_since_v201": [],
+  "changed_numbered_proofs_since_v201": [],
+  "verified_correspondence_source_anchors": 82,
+  "front_matter_forward_references_resolved": [
+    "subsec:products-coproducts-local-connectedness",
+    "cor:signed-first-order-incompleteness",
+    "sec:preliminaries",
+    "subsec:theories-and-interpretation",
+    "cor:domain-incompleteness",
+    "sec:internal-adjunctions",
+    "sec:free-first-order-theories",
+    "app:syntax-theories",
+    "sec:lifting",
+    "thm:logical-comparison",
+    "app:reading-lean-proofs"
+  ],
+  "protected_abstract_git_blob": "3fa3cb68a2d46ec93cf3ab4754114247de3d876d",
+  "abstract_words": 205,
+  "preface_identical_to_v201": true,
+  "bibliography_entries": 57,
+  "citation_keys_resolved": true,
+  "changed_manuscript_inputs": [
+    "manuscript/latex/appendices/e-reading-lean-proofs.tex",
+    "manuscript/latex/sections/02-categorical-preliminaries.tex"
+  ],
+  "manuscript_diff_applies_to_base": true,
+  "reviewed_tex_manifest_sha256": "3abea4859a87a19cac6cde914d95ef3cce4348358781cb00968b7e9548344d60",
+  "pdf_pages": 121,
+  "pdf_sha256": "de45325bf4a333ff6d0e05e01a4913cf4018076f2eabeb61695cce2ed3f4ba0a",
+  "source_archive_sha256": "8843ec695144266f547b22ec96fa68c91d1a1d6c0a5df61d7a663b4212a35514",
+  "archive_rebuild_pdf_sha256": "fc9cde3cf5e46de2a703c80eb4b98a9435bf4c34e756c6f379670beceef86b7b",
+  "pdf_equal_except_for_trailer_identifier": true,
+  "registered_locations": {
+    "adjunction": 26,
+    "unit": 27,
+    "criterion": 27,
+    "arithmetic": 70
+  }
+}

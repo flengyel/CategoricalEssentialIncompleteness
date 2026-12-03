@@ -1,9 +1,10 @@
 # Development of the manuscript
 
-The current manuscript is v201. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v202. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
+| v202 | Version 202 names Cockett and Lack’s construction of the Karoubi envelope and corrects the account of three proof obligations in Appendix E. | [Manuscript changes](reviews/V202_REVISED_PASSAGES/manuscript.diff) |
 | v201 | Identifies the category of the signed arithmetic theory, specifies the set of sizes to which Martin and Pour-El assign signs, gives the bound for selective replacement in Kleene’s second rule, and verifies Pour-El’s numerical negation convention. | [Manuscript changes](reviews/V201_REVISED_PASSAGES/manuscript.diff) |
 | v200 | Restores the 205-word abstract of 29 November, specifies the base theory in the Martin–Pour-El theorem and the two numerical pairings in §6, and gives the bounded test for a failed substitution. | [Manuscript changes](reviews/V200_REVISED_PASSAGES/manuscript.diff) |
 | v199 | The introduction states the Martin–Pour-El extension theorem and its propositional form. Section 6 distinguishes one program input from the three arguments of the deduction predicate and gives the bounded output graph. Section 8.3 specifies the indices and rules in effective extensibility. | [Manuscript changes](reviews/V199_REVISED_PASSAGES/manuscript.diff) |

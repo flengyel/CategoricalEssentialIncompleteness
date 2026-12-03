@@ -1,3 +1,9 @@
+CEI v202 (3 December 2026)
+
+MANUSCRIPT_CURRENT.json selects v202. Version 202 names Cockett and Lack’s construction of the Karoubi envelope and corrects the account of three proof obligations in Appendix E. See docs/reviews/V202_REVISED_PASSAGES/manuscript.diff and FORMALIZATION_STATUS_V202.md.
+
+The last complete WSL2 replay tested v197 at dd149268c7c417fe7f9cfb5382d332972a610bd7. The v202 checks cover the manuscript. The instructions for the next whole-paper reading are in docs/CODEX_MANUSCRIPT_V202_HANDOFF.md.
+
 CEI v201 (3 December 2026)
 
 MANUSCRIPT_CURRENT.json selects v201. The v200-to-v201 manuscript changes are in docs/reviews/V201_REVISED_PASSAGES/manuscript.diff. FORMALIZATION_STATUS_V201.md records the corresponding obligations for the next whole-paper reading, including the globally increasing extension of negation in §8.3.
