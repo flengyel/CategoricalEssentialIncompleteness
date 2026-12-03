@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxConservation
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxParserLaws
 
-/-! # The plain singleton parser and the same literal-word object -/
+/-! # Equivalence of the two acceptance predicates for postfix words -/
 
 @[expose] public section
 
@@ -45,8 +45,8 @@ variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
         run a b word 1 = adjoin ⟪stored, if formula then 1 else 0⟫ 0 + 1 := by
   cases formula <;> simp [plainCarrier]
 
-/-- The comparison fixes every literal word, also at nonstandard model
-lengths, and retains precisely the original coefficient predicate. -/
+/-- The two acceptance predicates agree on every word in every model of PA,
+including words of nonstandard length. -/
 theorem carrier_plain_model (formula : Bool) (a b : RawPolynomial) (word : M) :
     (carrier formula a b).val.Evalb ![word] ↔
       (plainCarrier formula a b).val.Evalb ![word] := by
@@ -113,8 +113,8 @@ theorem carrier_plain_pa (formula : Bool) (a b : RawPolynomial) :
 
 variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
 
-/-- The graph is literal numeric identity; only its source and target
-predicates are compared by the proved PA parser invariant. -/
+/-- The identity on word codes gives a morphism between the two carriers
+because PA proves the acceptance predicates equivalent. -/
 def toPlainMorphism (formula : Bool) (a b : RawPolynomial) :
     GraphMorphism T (carrier formula a b) (plainCarrier formula a b) where
   graph := GraphMorphism.identityGraph (carrier formula a b)

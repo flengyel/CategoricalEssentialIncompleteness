@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46TotalSentenceImages
 
-/-! # Literal source sentence idempotents for arbitrary total-split morphisms -/
+/-! # Restriction idempotents for sentence images in the total split category -/
 
 @[expose] public section
 

@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46KleeneProgramClasses
 public import CategoricalEssentialIncompleteness.V46KleenePrintedEvaluationPA
 public import CategoricalEssentialIncompleteness.V46KleeneIdentityProgramPA
 
-/-! # Identities and composition on the printed morphism classes -/
+/-! # Identities and composition of morphisms represented by equational program indices -/
 
 @[expose] public section
 noncomputable section

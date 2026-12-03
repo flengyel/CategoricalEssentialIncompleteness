@@ -239,8 +239,8 @@ theorem numerical_iff_graph_enumerable (z : Family) (f : ℕ → Part ℕ) :
     Numerical z f ↔ Enumerable z (fun a : ℕ × ℕ => a.2 ∈ f a.1) :=
   ⟨numerical_graph_enumerable,numerical_of_graph_enumerable⟩
 
-/-- The prescribed manuscript realization property, with original formal
-objects and their already proved recursive numerical bijections. -/
+/-- A program represents a partial function when, for every oracle in the family,
+it computes the function on the numerical codes of its inputs and outputs. -/
 def Represented (z : Family) (X Y : Ty) (f : X.carrier → Part Y.carrier) : Prop :=
   ∃ e : ℕ,∀ p ∈ z.oracles,∀ x y,
     y ∈ f x ↔ Y.toNat y ∈ OracleProgram.numberedEval e p (X.toNat x)

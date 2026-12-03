@@ -68,8 +68,8 @@ theorem transportORing_standardModel {M : Type} [ORingStructure M] (e : M ≃ �
     · exact propext e.symm.injective.eq_iff.symm
     · rfl
 
-/-- Downward Löwenheim--Skolem followed by a bijection with `ℕ`.
-Only the theory PA is used to show that the countable carrier is infinite. -/
+/-- Every model of PA is elementarily equivalent to a model with carrier `ℕ`,
+by downward Löwenheim–Skolem and the infinitude of models of PA. -/
 theorem exists_nat_elementary (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔] :
     ∃ s : ORingStructure ℕ, ∀ φ : ArithmeticSentence,
       (letI := s; ℕ↓[ℒₒᵣ] ⊧ φ) ↔ M↓[ℒₒᵣ] ⊧ φ := by
@@ -93,7 +93,7 @@ theorem exists_nat_elementary (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧
   rw [transportORing_standardModel]
   exact (Tarski.Structure.ElementaryEquiv.ofEquiv e).models.symm.trans he.models
 
-/-- The exact model index of the manuscript. -/
+/-- Arithmetic structures on `ℕ` satisfying the theory `T`. -/
 def ModelIndex (T : ArithmeticTheory) :=
   {s : ORingStructure ℕ // letI := s; ℕ↓[ℒₒᵣ] ⊧* T}
 
@@ -121,7 +121,7 @@ theorem modelIndex_nonempty (hT : Consistent T) : Nonempty (ModelIndex T) := by
 open CategoryTheory FailureOfComposition.TypedProgramCategory
 open FailureOfComposition FailureOfComposition.ConcreteEvaluator FailureOfComposition.ProofSearch
 
-/-- Uniform graph equality is detected by precisely the models on `ℕ`. -/
+/-- Interpretation in all models of `T` with carrier `ℕ` is jointly faithful. -/
 theorem joint_faithful_nat {Q R : CodedProgramCategory T} (f g : Q ⟶ R)
     (h : ∀ (s : ORingStructure ℕ) (hs : letI := s; ℕ↓[ℒₒᵣ] ⊧* T),
       letI := s; letI := hs; (functor T ℕ).map f = (functor T ℕ).map g) : f = g := by

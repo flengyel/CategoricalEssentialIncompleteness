@@ -47,7 +47,7 @@ example (r u:ℕ) (hr:r∈R.obj.support) (hu:u∈A.obj.support) :
       Part.some (Nat.pair r (Nat.pair r u)) :=
   Part.eq_some_iff.mpr ((Raw.constantRawIso_hom_graph R A B X Y .term r u _).mpr ⟨⟨hr,hu⟩,rfl⟩)
 
-/-- A coefficient label retains its whole literal payload. -/
+/-- On the coefficient summand the isomorphism fixes the pair consisting of the parameter and the coefficient. -/
 example (C:Total.TotalCategory P) (r u:ℕ) (hr:r∈R.obj.support) (hu:u∈C.obj.support) :
     Total.val (Raw.constantRawIso R A B X Y (.coefficient C)).hom.left.hom (Nat.pair r u)=
       Part.some (Nat.pair r u) :=

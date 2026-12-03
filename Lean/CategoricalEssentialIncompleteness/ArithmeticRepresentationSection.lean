@@ -218,7 +218,7 @@ def representationSectionOfPairs (T : ArithmeticTheory) [Entailment.Consistent T
   (internalDiagonalData T).sectionOfRepresentative (internalRepresentative T hrep)
     (internalRepresentative_condition T hrep)
 
-/-- Strong numeralwise definability of recursive sets supplies the internal section. -/
+/-- A consistent theory that strongly defines every recursive set numeralwise has a representation section. -/
 def representationSectionOfDefinability (T : ArithmeticTheory) [Entailment.Consistent T]
     (hdef : ∀ A : Set ℕ, ComputablePred (· ∈ A) →
       ∃ φ : ArithmeticSemisentence 1,
@@ -269,8 +269,8 @@ def globalDomainPair (a : ComplementaryPair (Numerical.Domain Numerical.nat)) :
         ((Numerical.enrichedDomainEquiv Numerical.nat).symm neg)) _ = _
     simp only [Equiv.apply_symm_apply]
 
-/-- The internal section exists exactly when every recursive set has a strong
-numeralwise definition in the theory. -/
+/-- A consistent theory has a representation section if and only if it strongly
+defines every recursive set numeralwise. -/
 theorem representationSection_iff_definability (T : ArithmeticTheory)
     [Entailment.Consistent T] :
     Nonempty (internalDiagonalData T).RepresentationSection ↔

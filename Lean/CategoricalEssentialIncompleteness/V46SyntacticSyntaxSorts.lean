@@ -74,8 +74,8 @@ instance sorts_definable' (Γ m) : Γ-[m + 1]-Function₁ (sorts : M → M) :=
 @[simp] theorem sorts_eq_zero (stack : M) : sorts stack = 0 ↔ stack = 0 := by
   rcases nil_or_adjoin stack with rfl | ⟨block, tail, rfl⟩ <;> simp
 
-/-- The failure bit and the untouched tail's sort skeleton; the raw
-payload of a successful reconstruction is deliberately discarded. -/
+/-- Return zero on failure. On success, record the sequence of sorts
+in the unconsumed part of the stack. -/
 noncomputable def remainderKey (result : M) : M :=
   if result = 0 then 0 else adjoin 0 (sorts (sndIdx result))
 

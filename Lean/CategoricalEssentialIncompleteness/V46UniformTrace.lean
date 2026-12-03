@@ -88,8 +88,8 @@ def sectionSentence (e : ℕ) : ArithmeticSentence :=
   let E := eventualGraph e
   “∀ x y, !G.val !!(e) x y ↔ !E.val x y”
 
-/-- At every external index the same PA graph agrees with the production
-stage presentation at all internal inputs and outputs. -/
+/-- For each standard program index, PA proves that the corresponding section
+of the uniform graph is equivalent to the eventual computation graph. -/
 theorem section_PA (e : ℕ) : 𝗣𝗔 ⊢ sectionSentence e := by
   apply complete.{0} 𝗣𝗔
   intro M _ _

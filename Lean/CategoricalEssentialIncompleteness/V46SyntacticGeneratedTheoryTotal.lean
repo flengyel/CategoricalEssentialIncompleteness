@@ -78,8 +78,8 @@ theorem sentence_theory_pullback {A : TotalSplit T} (axioms : A ⟶ (S).sentence
       (Subobject.pullback (S).sentenceInclusion).obj (formulaTheory T V σ π d axioms) :=
   (generated_theory T V σ π d axioms).2.2.2
 
-/-- Nonlogical axioms factor through the image of the sentence-conclusion map, rather than
-merely through the formula image. -/
+/-- The morphism giving the nonlogical axioms factors through the image
+of the projection from sentence proofs to their conclusions. -/
 theorem sentence_axioms_factor {A : TotalSplit T} (axioms : A ⟶ (S).sentenceObject) :
     ∃ a : A ⟶ image (sentenceConclusion T V σ π d axioms),
       a ≫ image.ι (sentenceConclusion T V σ π d axioms) = axioms := by
@@ -163,8 +163,8 @@ theorem sentence_range_regular_image {A : TotalSplit T} (axioms : A ⟶ (S).sent
       (image.fac c)
   simpa only [hfac] using h
 
-/-- The literal source predicate Sent(z) ∧ ∃p G_e(p,z), in the inverse equivalence chart,
-presents the sentence image. -/
+/-- Under the inverse equivalence, the sentence image is represented by the predicate
+for sentence codes in the image of the program for the conclusion map. -/
 def sentenceSourceCarrier {A : TotalSplit T} (axioms : A ⟶ (S).sentenceObject) : Carrier :=
   TotalSentenceImages.sentencePredicate T (conclusion T V σ π d axioms) (S).sentenceInclusion
 

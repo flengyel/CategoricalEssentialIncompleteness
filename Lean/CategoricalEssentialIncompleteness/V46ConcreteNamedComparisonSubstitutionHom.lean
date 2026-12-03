@@ -56,8 +56,8 @@ theorem computedFormula_commutes :
   intro q
   exact computedFormula_commutes_model T V σ π d M q
 
-/-- Every constructor equation has been proved before this algebra morphism is formed; no
-commutation or initiality field is supplied. -/
+/-- The term and formula homomorphism equations give an algebra homomorphism whose
+underlying morphism is `computedStatePair`. -/
 def computedSubstitutionHom : (A₀) ⟶ (S).substitutionAlgebra where
   f := computedStatePair T V σ π d
   h := Prod.ext (computedTerm_commutes T V σ π d) (computedFormula_commutes T V σ π d)

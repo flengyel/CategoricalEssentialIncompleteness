@@ -12,7 +12,7 @@ public import Foundation.FirstOrder.Syntax.Classical.PrimrecCoding
 /-!
 # Arithmetic syntax in the numerical category
 
-Sentence codes are the range of the existing `Encodable.encode` function.
+Sentence codes are the range of `Encodable.encode` on arithmetic sentences.
 Canonical decoding uses `Encodable.decode₂`, which checks that re-encoding the
 decoded formula recovers its input. Thus a noncanonical input is rejected even
 when the underlying decoder returns a formula.

@@ -8,12 +8,12 @@ module
 public import CategoricalEssentialIncompleteness.V46UniformTraceConstants
 public import CategoricalEssentialIncompleteness.V46UniformTracePairing
 
-/-! # A parameter compiler for each fixed standard program
+/-! # Specialization of a program with a fixed standard index
 
-The parameter is arbitrary data in the PA model. Only the template index is external
-and fixed, which is exactly where the existing persistence theorem is used. The new
-dynamic constant/pair/composition indices are handled by their internal stage
-equations and independently proved soundness.
+The template index is a standard natural number. The parameter and input
+range over an arbitrary model of PA. The proof uses persistence of successful
+stages for the template and the stage equations for constant programs, pairing,
+and composition for the specialized index.
 -/
 
 @[expose] public section
@@ -55,8 +55,8 @@ theorem standard_graph_stages_iff (v : ℕ) (input output : M) :
   simpa only [numeral_eq_natCast_app, Matrix.cons_val_zero, Matrix.cons_val_one] using
     hreordered
 
-/-- The program index in this theorem is deliberately a fixed Nat.
-It is never instantiated by a free model-valued program variable. -/
+/-- For a standard program index, a successful evaluation at one stage
+has the same output at every later stage. -/
 theorem standard_stage_persist (v : ℕ) (s t input output : M) (hst : s ≤ t)
     (h : evalnGraphFormula.val.Evalb ![output + 1, s, (v : M), input]) :
     evalnGraphFormula.val.Evalb ![output + 1, t, (v : M), input] := by
@@ -110,8 +110,8 @@ instance templateIndex_definable (v : ℕ) : 𝚺₁-Function₁ (templateIndex 
 instance templateIndex_definable' (v : ℕ) (Γ m) : Γ-[m + 1]-Function₁ (templateIndex v : M → M) :=
   (templateIndex_definable v).of_sigmaOne
 
-/-- Soundness applies to every successful stage of the newly generated
-program, with no sufficient-fuel premise. -/
+/-- Each successful stage of the specialized program gives an output
+of the template on the paired parameter and input. -/
 theorem template_stage_sound (v : ℕ) (a s input output : M)
     (h : evalnGraphFormula.val.Evalb ![output + 1, s, templateIndex v a, input]) :
     graph.val.Evalb ![(v : M), ⟪a, input⟫, output] := by

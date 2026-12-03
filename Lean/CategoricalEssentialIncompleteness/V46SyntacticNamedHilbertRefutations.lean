@@ -25,8 +25,8 @@ local notation "S" => plainCategoricalSyntax 𝗣𝗔 variableCarrier σ π d
 local notation "Fm" => NamedFiniteSyntax.Formula (Symbols σ) (Symbols π) d
 local notation "G" => F 𝗣𝗔 ℕ
 
-/-- Negation is read through the graph of the categorical constructor; its input and
-output are literal formula words. -/
+/-- The graph of the negation constructor relates the code of a formula
+to the code of its negation. -/
 theorem negation_graph_word (φ : Fm) :
     (chosenGraph 𝗣𝗔 (S).negationConstructor).graph.val.Evalb
       ![formulaCode φ,formulaCode (.neg φ)] := by

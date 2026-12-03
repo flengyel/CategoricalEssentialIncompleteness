@@ -14,7 +14,7 @@ public import CategoricalEssentialIncompleteness.GlobalTotals
 Evaluation at the unique element of the terminal type identifies global morphisms with
 numerical partial recursive morphisms. Constant families give the inverse functor. The
 comparison preserves restriction, zeros, and partial products, and restricts to an
-equivalence of the total-arrow categories.
+equivalence of the subcategories of total morphisms.
 -/
 
 @[expose] public section
@@ -62,7 +62,7 @@ def globalConstants : Numerical ⥤ enrichedRestriction.GlobalCategory where
 @[simp] theorem globalEvaluation_globalConstants {X Y : Numerical} (f : X ⟶ Y) :
     globalEvaluation.map (globalConstants.map f) = f := rfl
 
-/-- The global partial-arrow category of the Set-enrichment is equivalent to
+/-- The category of global morphisms of the Set-enrichment is equivalent to
 the numerical category. -/
 def enrichedGlobalEquivalence : enrichedRestriction.GlobalCategory ≌ Numerical where
   functor := globalEvaluation
@@ -159,7 +159,7 @@ def globalTotalConstants : Total ⥤ enrichedRestriction.GlobalTotal where
   apply WideSubcategory.hom_ext
   rfl
 
-/-- The equivalence on global morphisms restricts to the total-arrow categories. -/
+/-- The equivalence on global morphisms restricts to the subcategories of total morphisms. -/
 def enrichedGlobalTotalEquivalence : enrichedRestriction.GlobalTotal ≌ Total where
   functor := globalTotalEvaluation
   inverse := globalTotalConstants

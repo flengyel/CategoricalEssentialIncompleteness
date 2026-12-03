@@ -206,8 +206,8 @@ def coordinateOneSortInitial : IsInitial (coordinateOneSort R N) :=
     (coordinateData (SyntaxPolynomial.constructors R N) .unit).1
     (coordinateData (SyntaxPolynomial.constructors R N) .unit).2.1
 
-/-- Initiality gives a complete constructor-preserving comparison to the
-already constructed numerical syntax algebra. -/
+/-- The one-sorted algebra in numerical coordinates is isomorphic to the
+numerical syntax algebra by uniqueness of initial algebras. -/
 def coordinateOneSortIso : coordinateOneSort R N ≅ NumericalSyntax.oneSortAlgebra R N :=
   (coordinateOneSortInitial R N).uniqueUpToIso (NumericalSyntax.oneSortInitial R N)
 

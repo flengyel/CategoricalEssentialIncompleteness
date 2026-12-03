@@ -192,7 +192,7 @@ def sumCopairGraph {C D E : PredicateCategory T} (f : C ⟶ E) (g : D ⟶ E) : G
       (∃ y, z = Arithmetic.pair y 1 ∧ relation T g M y w) := by
   simp [sumCopairGraph]
 
-/-- Both branches are genuinely represented total graphs. -/
+/-- The copairing acts by `f` on the left summand and by `g` on the right. -/
 def sumCopair {C D E : PredicateCategory T} (f : C ⟶ E) (g : D ⟶ E) :
     GraphMorphism T (sumCarrier C D) E where
   graph := sumCopairGraph T f g

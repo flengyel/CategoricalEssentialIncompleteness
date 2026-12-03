@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.LocalLifting
 public import PCats.DomSemilattice
 
-/-! # Comparison with the existing P-category formalization -/
+/-! # Comparison of restriction structures and P-category structures -/
 
 @[expose] public section
 

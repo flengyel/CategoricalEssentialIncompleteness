@@ -41,8 +41,8 @@ def sentenceDomain (c : P ⟶ Fm) (j : S ⟶ Fm) : Carrier :=
   let G := sentenceGraph T c j
   .mkSigma “p. ∃ z, !G.val p z”
 
-/-- The literal predicate Th(z) = ∃p G_e(p,z) at the selected conclusion
-index, before any replacement by a T-equivalent graph formula. -/
+/-- The predicate `∃ p, Gₑ(p, z)` defines the image of the program graph
+for the index `e` selected for the conclusion map. -/
 def programTheorems (c : P ⟶ Fm) : Carrier :=
   imageCarrier (eventualGraph (conclusionIndex T c))
 
@@ -158,8 +158,8 @@ theorem rangeClass_model (q : ProgramQuotient T)
   induction q using Quotient.inductionOn with
   | _ q => exact rangeIndex_graph_equation q x y
 
-/-- The selected range class is the literal sentence-and-theorem
-partial identity on the original numerical object. -/
+/-- The range class of the sentence program is the partial identity
+on sentence codes in the image of the conclusion map. -/
 theorem sentenceProgram_rangeClass (c : P ⟶ Fm) (j : S ⟶ Fm) :
     rangeClass T (sentenceProgram T c j).val = predicateClass T (theoryCarrier T c j) := by
   apply programClass_ext T
@@ -179,8 +179,8 @@ theorem sentenceProgram_range (c : P ⟶ Fm) (j : S ⟶ Fm) :
   change rangeClass T (sentenceProgram T c j).val = predicateClass T (theoryCarrier T c j)
   exact sentenceProgram_rangeClass T c j
 
-/-- The range is exactly the literal restriction idempotent
-[Sent(z) ∧ ∃p G_e(p,z)]_T appearing in the manuscript. -/
+/-- The range of the sentence program is the restriction idempotent
+defined by the conjunction of sentencehood and membership in the program image. -/
 theorem sentenceProgram_range_literal (c : P ⟶ Fm) (j : S ⟶ Fm) :
     rangeArrow T (sentenceProgram T c j) =
       (predicateIdem T (programTheoryCarrier T c j)).hom := by
@@ -215,8 +215,8 @@ def programTheoryIso (c : P ⟶ Fm) (j : S ⟶ Fm) :
           ⟨y.val, (programTheoryCarrier_theory T c j M y.val).mpr y.property⟩
         exact ⟨x, Subtype.ext (PredicateInterpretation.map_inclusion_val T M _ x)⟩)
 
-/-- The literal source idempotent's splitting represents the generated sentence image,
-with the sentence chart proved above. -/
+/-- Splitting the idempotent defined by the program predicate gives an object
+isomorphic to the image of the sentence projection under realization. -/
 def programTheorySplittingIso (c : P ⟶ Fm) (j : S ⟶ Fm) [Mono j] :
     interpretedObject T (programTheoryCarrier T c j) ≅
       (realization T).obj (image (CategoryTheory.Limits.pullback.snd c j)) :=

@@ -26,14 +26,14 @@ open CategoricalEssentialIncompleteness.LocalConnectedness
 namespace CategoricalEssentialIncompleteness.V46.ArithmeticUniformSearch
 open NamedArithmeticSignature
 
-/-- The numerical matrix C(e,x)=P(e,Θ(x)). The substitution graph has
-its existing output/input coordinate order. -/
+/-- Substitute the numeral for `x` for variable zero in `φ`, and let `w` be the code
+of the resulting formula. The positive predicate at `(e, x)` asserts `P(e, w)`. -/
 def positive (P : Predicate₂) (φ : Formula) : Predicate₂ :=
   let H := NamedArithmeticFixedSubstitution.graph φ
   .mkSigma “e x. ∃ word, !H.val word x ∧ !P.val e word”
 
-/-- The numerical matrix C'(e,x)=P(e,Neg(Θ(x))) uses the proved total
-primitive-recursive extension of the literal negation constructor. -/
+/-- Substitute the numeral for `x` for variable zero in `φ`, and let `n` be the code
+of the negation of the resulting formula. The negative predicate asserts `P(e, n)`. -/
 def negative (P : Predicate₂) (φ : Formula) : Predicate₂ :=
   let H := NamedArithmeticFixedSubstitution.graph φ
   let Neg := NamedArithmeticProofSearch.negationWordGraph

@@ -7,7 +7,7 @@ module
 
 public import Foundation.Vorspiel.Computability
 
-/-! # Exact finite syntax for the three-point application -/
+/-! # Recursive coding of propositional formulas for the three-point space -/
 
 @[expose] public section
 

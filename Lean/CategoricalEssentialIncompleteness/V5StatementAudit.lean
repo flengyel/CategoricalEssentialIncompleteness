@@ -322,7 +322,7 @@ set_option pp.fullNames true
 #check @CategoricalEssentialIncompleteness.LocalConnectedness.EnumerableCarriers.classicalSplitEquivalence
 #check @CategoricalEssentialIncompleteness.LocalConnectedness.fork_not_restriction_equivalent
 
--- Appendix C, including literal category structure and exact pair comparison.
+-- Appendix C: the oracle restriction category, its diagonal pair, and the failure of section lifting.
 #check @CategoricalEssentialIncompleteness.LocalConnectedness.OracleComputation.HasApproximation.of_eq
 #check @CategoricalEssentialIncompleteness.LocalConnectedness.OracleComputation.HasApproximation.of_partrec
 #check @CategoricalEssentialIncompleteness.LocalConnectedness.OracleComputation.HasApproximation.oracle

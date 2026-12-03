@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxInterpretation
 
 
-/-! # Sigma-one evaluation maps on the literal two-sort postfix carriers -/
+/-! # Σ₁ evaluation graphs for postfix terms and formulas -/
 
 @[expose] public section
 noncomputable section

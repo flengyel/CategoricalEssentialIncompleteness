@@ -13,7 +13,7 @@ public import CategoricalEssentialIncompleteness.V46KleeneReverseAdapterLawsPA
 /-! # The reverse translation for the fixed history checker
 
 The checker for the bounded history matrix supplies a finite primitive-
-recursive definition tree. Its actual defining equations remain valid
+recursive definition tree. Its defining equations remain valid
 when the three reserved symbols receive their history interpretations.
 The resulting PA proof gives both the parameter theorem and the signed
 independence search for the equational computation graph.
@@ -34,8 +34,8 @@ open KleeneComputation.DiagonalProofBounds KleeneComputation.SignedSearch Kleene
 section Models
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 
-/-- The root of the actual checker signature computes the gate's bounded
-four-argument test at each tuple of internal values. -/
+/-- The root function symbol of the history checker computes the bounded
+four-argument test for each assignment in the model of PA. -/
 theorem checker_dispatch (a : M → M) : WitnessGuard.checkGraph.val.Evalb ![
     dispatch (helpers checker.2 3 []) (functionAt 3 []:M) 5 a,a 1,a 2,a 3,a 4] := by
   have ha : (fun j : Fin 4 => a ((j.val+1:ℕ):M)) = ![a 1,a 2,a 3,a 4] := by
@@ -57,7 +57,7 @@ theorem extended_selects (d i : M) :
     (helpers checker.2 3 []) checker_dispatch a
   exact h.trans (helpers_selects checker.2 3 [] r hr a)
 
-/-- Every actual checker axiom is true under all assignments after adding
+/-- Every axiom of the history checker is true under all assignments after adding
 the three reserved function symbols. -/
 theorem extended_rows (d i : M) {q : M} (hq : memberAt (baseProgram:M) q) :
     satisfies (interpretation (adapterSignature 0 1 rootLetter 2 d i (helpers checker.2 3 []))) q :=
@@ -79,8 +79,8 @@ theorem native_parameter_PA :
       (ReverseTranslation.parameterGraph translationGraph) :=
   ReverseTranslation.parameter_PA translationGraph reverse_translation_PA
 
-/-- One standard diagonal program and one standard signed search use the
-actual equational graph and its translated theory indices. -/
+/-- There are standard indices for the diagonal program and signed proof search
+for the equational computation graph with the translated theory indices. -/
 theorem native_assignment : ∃ d a : ℕ, (𝗣𝗔 ⊢ diagonalSentence computationGraph d) ∧
     searchLaws computationGraph d (translatedProvability (historyIndexGraph computationGraph)) a ∧
     IndependentSentenceAssignment computationGraph d (ReverseTranslation.specialize translate a) :=

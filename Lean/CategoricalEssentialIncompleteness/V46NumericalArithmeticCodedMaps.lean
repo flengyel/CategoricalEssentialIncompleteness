@@ -27,8 +27,8 @@ def encodedMap (f : X ⟶ Y) : @Quiver.Hom (PredicateCategory 𝗧𝗔) inferIns
     (NumericalCoordinates.codedPredicate X) (NumericalCoordinates.codedPredicate Y) :=
   E.inverse.map f
 
-/-- The chosen inverse presentation is decoded by the already proved
-coefficient chart; no inverse-equivalence label is identified by fiat. -/
+/-- Decoding the image of an encoded morphism agrees with applying the
+original morphism after decoding its source. -/
 theorem decode_natural (f : X ⟶ Y) :
     NumericalCoordinates.predicateMap (encodedMap f) ≫ (NumericalCoordinates.codedObjectIso Y).hom =
       (NumericalCoordinates.codedObjectIso X).hom ≫ f := by

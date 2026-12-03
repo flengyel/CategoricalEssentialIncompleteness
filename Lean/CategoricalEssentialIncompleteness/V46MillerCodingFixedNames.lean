@@ -56,8 +56,8 @@ def recodeRange : RangeFunctor (Object P) (Object Q) where
 variable (b : ℕ × ℕ ≃ ℕ) (hb : Computable b) (a : Point) (p : Bits)
   (hp : decodeName b p = a)
 
-/-- Restriction of a represented partial function to one *original* name
-p; the target contains all p-recursive partial functions. -/
+/-- Evaluation with the fixed name `p` of the point gives a functor to the
+category of partial functions recursive in `p`. -/
 def fixedNameFunctor : RangeFunctor (PointObject a) (RelativeObject p) :=
   recodeRange (namePermutation_computable b hb) (by
     intro u hu
@@ -75,8 +75,8 @@ private theorem index_first (n : ℕ) : namePermutation b (Nat.pair n 0) = b (n,
   simp [namePermutation, Nat.pairEquiv, Nat.unpair_pair]
 
 include hb in
-/-- A single foreign program decides the printed set by its actual first
-digit. Both set inclusions hold for every original name of each point. -/
+/-- One program in the acceptable enumeration decides whether the first digit of coordinate
+`n` is zero. For every name of the point, this test separates its lower and upper cuts. -/
 theorem fixed_separator {E : ℕ → Bits → ℕ → Part ℕ} (h : AcceptableEnumeration E) :
     ∃ d : ℕ, (∀ p : Bits, ∀ n, E d p n = Part.some (1-(p (b (n,0))).val)) ∧
       ∀ a : Point, ∀ p : Bits, decodeName b p = a →
@@ -90,8 +90,8 @@ theorem fixed_separator {E : ℕ → Bits → ℕ → Part ℕ} (h : AcceptableE
     simpa only [CutDigits.separator, Function.comp_apply, index_first] using
       CutDigits.separates_point a _ ((decodeName_canonical b p).trans hp)
 
-/-- The inclusion's image of the selected foreign evaluator fails the
-Turing property in the full category of partial functions recursive in p. -/
+/-- The fixed-name functor sends the evaluator for the acceptable enumeration to a morphism
+that fails the Turing morphism property in the category of partial functions recursive in `p`. -/
 theorem mapped_evaluator_not_turing {E : ℕ → Bits → ℕ → Part ℕ} (h : AcceptableEnumeration E)
     (q : ℕ → ℚ) (onto : Function.Surjective q)
     (he : ∃ f : ℕ → ℕ, Computable f ∧ ∀ n, Rationals.q (f n) = q n) (ha : MillerAt E b q a) :

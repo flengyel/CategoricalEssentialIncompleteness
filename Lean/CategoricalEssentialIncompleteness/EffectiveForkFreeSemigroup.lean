@@ -195,8 +195,8 @@ def wordInternalSemigroup (Y : Object) : InternalSemigroup where
   total := wordConcatenate_total Y
   associative := wordConcatenate_associative Y
 
-/-- The manuscript's free-semigroup property, for every internal semigroup and total
-morphism. Component algebra structures are derived here. -/
+/-- Each total morphism from `Y` to the underlying object of an internal semigroup
+extends uniquely to a total semigroup homomorphism on the nonempty words over `Y`. -/
 theorem internal_free_semigroup (M : InternalSemigroup) (Y : Object)
     (f : Y ⟶ M.carrier) (hf : isTotal f) :
     ∃! k : words Y ⟶ M.carrier,isTotal k ∧ wordSingleton Y ≫ k=f ∧

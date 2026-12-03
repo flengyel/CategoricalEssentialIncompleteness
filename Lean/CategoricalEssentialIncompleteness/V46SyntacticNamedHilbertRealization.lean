@@ -32,8 +32,8 @@ local notation "Fm" => NamedFiniteSyntax.Formula (Symbols σ) (Symbols π) d
 local notation "G" => F 𝗣𝗔 ℕ
 local notation "D" => SyntacticFiniteNamedDerivations.Derives 𝗣𝗔 variableCarrier σ π d Γ ℕ
 
-/-- Literal enumerated sentencehood supplies a point of the filtered axiom domain. Its
-word coordinate is the original formula. -/
+/-- Every closed formula enumerated by `Γ` gives a point of the axiom object
+whose image under the axiom map is the code of that formula. -/
 theorem axiom_point (φ : Fm) (henum : Γ.val.Evalb ![formulaCode φ])
     (hsent : φ.freeVariables = []) :
     ∃ p : Obj 𝗣𝗔 ℕ (SyntacticAxiomPredicates.axiomCarrier 𝗣𝗔 variableCarrier σ π d Γ),
@@ -127,8 +127,8 @@ theorem native_derives {φ : Fm} (h : Derives σ π d Γ φ) : D (formulaPoint �
       erw [pairPoint_snd] at h
       exact h
 
-/-- A finite named proof supplies a point of the constructed Γ proof object with precisely
-the literal conclusion word. -/
+/-- A finite derivation from `Γ` gives a point of the proof object
+whose image under the conclusion map is the code of the derived formula. -/
 theorem native_realizes {φ : Fm} (h : Derives σ π d Γ φ) :
     ∃ p : Obj 𝗣𝗔 ℕ (SyntacticGeneratedAxioms.proofs 𝗣𝗔 variableCarrier σ π d Γ).a.left,
       ((G).map (SyntacticGeneratedAxioms.conclusion 𝗣𝗔 variableCarrier σ π d Γ) p).val =
@@ -137,8 +137,8 @@ theorem native_realizes {φ : Fm} (h : Derives σ π d Γ φ) :
     𝗣𝗔 variableCarrier σ π d Γ ℕ (native_derives σ π d Γ h)
   exact ⟨p,(congrArg Subtype.val hp).trans (formulaPoint_value σ π d φ)⟩
 
-/-- Sentence conclusions enter the literal selected theorem program.
-Open derived formulas are not reclassified as sentences. -/
+/-- If a derivation from `Γ` concludes with a closed formula,
+its code satisfies the theorem predicate in the standard model. -/
 theorem native_sentence_theorem {φ : Fm} (h : Derives σ π d Γ φ)
     (hs : φ.freeVariables = []) :
     (SyntacticGeneratedAxioms.literalTheoremCarrier 𝗣𝗔 variableCarrier σ π d Γ).val.Evalb
@@ -154,9 +154,9 @@ theorem native_sentence_theorem {φ : Fm} (h : Derives σ π d Γ φ)
   · simpa only [formulaPoint_value,termPolynomial,formulaPolynomial] using (formulaPoint σ π d φ).property
   · exact (@sentence_formulaCode_iff σ π d φ).mpr hs
 
-/-- A finite named sentence proof yields its individual PA proof in the selected positive
-theorem predicate. This is Sigma-one completeness, rather than an identification of
-deductive calculi. -/
+/-- For each closed formula derivable from `Γ`, PA proves that the numeral
+for its code satisfies the theorem predicate. This follows from
+Σ₁-completeness applied to that instance. -/
 theorem native_sentence_numeral_PA {φ : Fm} (h : Derives σ π d Γ φ)
     (hs : φ.freeVariables = []) :
     𝗣𝗔 ⊢ ((SyntacticGeneratedAxioms.literalTheoremCarrier

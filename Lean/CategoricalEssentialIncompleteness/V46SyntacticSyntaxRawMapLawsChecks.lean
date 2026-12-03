@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxRawMapLaws
 
-/-! # Explicit signature checks for RawMapLaws -/
+/-! # Polynomial action preserves pointwise equivalence of graphs -/
 
 @[expose] public section
 

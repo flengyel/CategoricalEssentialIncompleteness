@@ -156,7 +156,7 @@ theorem inverse_lift {X Y A : Set ℕ} (f : Representative (discrete X) (discret
       rw [Category.assoc, ← inverse_square f hA, ← Category.assoc, hl]
       exact h
 
-/-- The support inverse-image square has the full categorical pullback property. -/
+/-- The pullback of a support inclusion along a morphism of equality PERs is the inclusion of the inverse image. -/
 theorem inverse_isPullback {X Y A : Set ℕ} (f : Representative (discrete X) (discrete Y))
     (hA : A ⊆ Y) :
     IsPullback

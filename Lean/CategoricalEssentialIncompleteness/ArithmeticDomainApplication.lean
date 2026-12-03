@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.ArithmeticProofDomains
 public import CategoricalEssentialIncompleteness.ClassicalDiagonalArithmetic
 public import CategoricalEssentialIncompleteness.ArithmeticFormulaSubstitution
 
-/-! # The arithmetic application through the new categorical chain -/
+/-! # The theorem and refutation domains of extensions of PA -/
 
 @[expose] public section
 
@@ -100,7 +100,7 @@ theorem theta_refutation_support (T : ArithmeticTheory) [T.RE] :
   simp only [Part.mem_some_iff, exists_eq_left]
   exact and_iff_right (thetaCode_closed n)
 
-/-- First numeral-substitution inclusion in Section 7. -/
+/-- An even diagonal output at `n` implies that PA proves `thetaSentence n`. -/
 theorem even_le_theorems : SplitObject.includedIdem evenDiagonal ≤ Idem.pull theta (theoremIdem 𝗣𝗔) := by
   apply (splitSupport_le_iff _ _).mpr
   intro n hn
@@ -109,8 +109,8 @@ theorem even_le_theorems : SplitObject.includedIdem evenDiagonal ≤ Idem.pull t
   rw [theta_theorem_support]
   exact (mem_theoremCodes_encode 𝗣𝗔 (thetaSentence n)).mpr (output_numeral_provable 0 n ha)
 
-/-- Second numeral-substitution inclusion, using the odd computation and
-PA-provable universal disjointness. -/
+/-- An odd diagonal output at `n` implies that PA refutes `thetaSentence n`,
+since PA proves that the two output parities are disjoint. -/
 theorem odd_le_refutations : SplitObject.includedIdem oddDiagonal ≤
     Idem.pull theta (Idem.pull negation (theoremIdem 𝗣𝗔)) := by
   apply (splitSupport_le_iff _ _).mpr
@@ -140,9 +140,9 @@ theorem theorem_refutation_disjoint (T : ArithmeticTheory) [T.RE] (hT : Consiste
     exact hn.2)
   exact ArithmeticRepresentation.consistent_not_both T φ ⟨hp, hneg⟩
 
-/-- The domain-incompleteness corollary applied to the classical pair constructed by the
-section-lifting theorem, the sentence/proof objects, and the two proved base
-inclusions. -/
+/-- For every consistent c.e. extension of PA, the theorem and refutation domains
+are inseparable, and their join is strictly below the identity on the
+object of sentences. -/
 theorem categorical_arithmetic (T : ArithmeticTheory) [𝗣𝗔 ⪯ T] [T.RE] (hT : Consistent T) :
     Inseparable (theoremIdem T) (Idem.pull negation (theoremIdem T)) ∧
       theoremIdem T ⊔ Idem.pull negation (theoremIdem T) ≠ ⊤ :=

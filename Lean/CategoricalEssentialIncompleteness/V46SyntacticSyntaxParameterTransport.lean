@@ -53,9 +53,9 @@ theorem parameterComponent_sum (a c : SyntaxPolynomial I) (X : C × C) :
   rw [Category.assoc, coprod.map_map]
   rfl
 
-/-- The full comparison square is proved structurally. Its left edge is the
-parameterComparison used by the manuscript interface, and its right edge is the
-comparison in the target category. -/
+/-- Transporting the parameter comparison along the slice equivalence commutes
+with the polynomial comparison, after identifying the constant families
+in the source and target categories. -/
 theorem parameterComponent_comparison (p : SyntaxPolynomial I) (X : C × C) :
     (parameterComponent E b f g χ p X).hom ≫
       SyntaxPolynomial.parameterComparison Q

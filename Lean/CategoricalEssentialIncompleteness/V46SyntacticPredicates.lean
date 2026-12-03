@@ -626,8 +626,8 @@ instance realization_essSurj : (realization T).EssSurj := by
 
 instance realization_isEquivalence : (realization T).IsEquivalence := {}
 
-/-- The predicate presentation and the total restriction splitting are
-equivalent in the fixed production program presentation. -/
+/-- The realization functor induces an equivalence between the predicate category
+and the category of total maps in the restriction splitting. -/
 def predicateEquivalence : PredicateCategory T ≌ TotalSplit T :=
   (realization T).asEquivalence
 

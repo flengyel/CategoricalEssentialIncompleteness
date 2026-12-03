@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46KleeneOriginalPresentation
 public import CategoricalEssentialIncompleteness.V46KleeneOriginalNativeParameter
 public import CategoricalEssentialIncompleteness.V46KleeneOriginalProofPullback
 
-/-! # The printed stages, parameter function and independent word -/
+/-! # Kleene computation stages, specialization, and independent sentences -/
 
 @[expose] public section
 noncomputable section

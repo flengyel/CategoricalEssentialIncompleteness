@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.LocalLifting
 
-/-! # Local lifting with a proved comparison of restriction structures -/
+/-! # Section lifting when the given restriction agrees with the restriction induced by the P-category -/
 
 @[expose] public section
 

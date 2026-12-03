@@ -209,8 +209,8 @@ theorem binary_sound (I : TermInterpretation M) {c d e : M} (hb : binaryStep c d
   rw [he s] at hl
   exact (congrArg (I.value s) hleft).trans ((hd s).trans (hl.trans hr.symm))
 
-/-- Soundness for all internal Df12 deduction codes from a system whose
-actual member equations hold under the given interpretation. -/
+/-- In a model of PA, an interpretation satisfying the equations of a system
+satisfies the conclusion of every internal Df12 deduction from that system. -/
 theorem deduction_sound (I : TermInterpretation M) (z : M)
     (haxiom : ∀ c : M, memberAt z c → satisfies I c) (w : M) (hw : derives z w) :
     satisfies I (coordinate 0 w) := by

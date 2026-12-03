@@ -41,8 +41,8 @@ theorem name_nonempty (b : ℕ × ℕ ≃ ℕ) (a : Point) : ∃ p : Bits, decod
   obtain ⟨p,hp⟩ := representations_nonempty a
   exact ⟨_, (decodeName_inverse b p).trans hp⟩
 
-/-- A computable reindexing identifies foreign evaluation on recoded names
-with canonical evaluation, simultaneously for all indices and inputs. -/
+/-- A computable translation sends programs in the given effective enumeration
+to programs in the canonical enumeration, accounting for the change of oracle coding. -/
 theorem atCanonicalNames {E : ℕ → Bits → ℕ → Part ℕ} (h : EffectiveEnumeration E)
     (b : ℕ × ℕ ≃ ℕ) (hb : Computable b) :
     ∃ t : ℕ → ℕ, Computable t ∧ ∀ e p n,

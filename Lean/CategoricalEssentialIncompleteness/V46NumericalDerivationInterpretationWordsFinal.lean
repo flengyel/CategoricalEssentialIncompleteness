@@ -173,8 +173,8 @@ abbrev sourceProofWord_value := scalar_composition
   (fun x => x.val) (fun x => x.val) (fun x => x.val)
   (success_inclusion_value (SyntacticDerivation.validatorFold 𝗣𝗔 R).f) (ordinaryWordIso_value R)
 
-/-- The word-preserving morphism is the SAME unique algebra morphism as
-that used in the already constructed successful pullback comparison. -/
+/-- By initiality, the composite of the two algebra isomorphisms induces
+the same morphism on carriers as the direct isomorphism to words. -/
 theorem ordinaryWordIso_unique :
     (sourceOrdinaryIso R).hom.f ≫ (NumericalDerivation.ordinaryWordAlgebraIso (interpretedRules R)).hom.f =
       (ordinaryWordIso R).hom.f :=

@@ -23,8 +23,8 @@ open CategoricalEssentialIncompleteness.V46.SyntacticSyntax
 
 namespace CategoricalEssentialIncompleteness.V46.SyntacticDerivation
 
-/-- The nullary tuple is literal zero; positive tuples use the same
-left-associated products as the categorical inference endofunctor. -/
+/-- Zero codes the empty tuple. For positive arities, the tuple predicate
+uses the left-associated products of the inference endofunctor. -/
 def tupleCarrier (F : Carrier) (n : ℕ) : Carrier :=
   rawCarrier F F (SyntaxPolynomial.power .term n)
 

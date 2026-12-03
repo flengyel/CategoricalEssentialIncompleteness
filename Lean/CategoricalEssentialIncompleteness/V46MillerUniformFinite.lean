@@ -8,12 +8,12 @@ module
 public import CategoricalEssentialIncompleteness.V46MillerUniformComputations
 public import CategoricalEssentialIncompleteness.V46MillerFiniteSemidecision
 
-/-! # Positive finite records for the uniform oracle families
+/-! # Uniform semidecision for finite lists of oracle predicates
 
-`Enumerable` already has a proved persistent finite-prefix presentation, obtained from
-the uniform machine graph characterization. Finite conjunction takes the maximum of
-finitely many required prefix lengths. No oracle is selected and the empty record
-needs no coefficient inhabitant.
+A finite list of conditions, each witnessed by a finite oracle prefix,
+has a common witness if the conditions persist under extension of the prefix.
+Take the maximum of the witnessing lengths for a nonempty list and zero for
+the empty list.
 -/
 
 @[expose] public section

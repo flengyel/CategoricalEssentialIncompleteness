@@ -20,8 +20,8 @@ open CategoricalEssentialIncompleteness.V46.SyntacticPredicates
 namespace CategoricalEssentialIncompleteness.V46.NumericalArithmetic.Rules
 open NamedArithmeticSignature Coordinates
 
-/-- The given c.e. Gamma predicate is filtered by the already compared
-PA sentence carrier. Its label is still the original sentence word. -/
+/-- The axiom object consists of the codes in `Γ` that represent
+sentences of the arithmetic language. -/
 def axiomObject (Γ : Carrier) : NumericalTuples.Object :=
   numericalInterpretation.obj (ArithmeticLiteralModel.axiomObject Γ)
 
@@ -36,8 +36,8 @@ theorem axiom_membership (Γ : Carrier) (n : ℕ) :
     (axiomObject Γ).support n ↔ Γ.val.Evalb ![n] ∧ ArithmeticLiteralModel.sentencePredicate.val.Evalb ![n] :=
   SyntacticAxiomPredicates.axiomCarrier_literal 𝗣𝗔 variableSymbols functionSymbols relationSymbols bound ℕ Γ n
 
-/-- The nonlogical nullary conclusion square uses the same Gamma axiom inclusion and the
-proved sentence and formula charts. -/
+/-- The formula isomorphism identifies the numerical inclusion of axiom
+codes into formulas with the interpretation of the original inclusion. -/
 theorem axioms_formula (Γ : Carrier) :
     axioms Γ ≫ numericalSyntax.sentenceInclusion ≫ formulaIso.hom =
       numericalInterpretation.map (ArithmeticLiteralModel.axioms Γ ≫ originalSyntax.sentenceInclusion) := by

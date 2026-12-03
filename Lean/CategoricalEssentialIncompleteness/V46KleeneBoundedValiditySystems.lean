@@ -85,8 +85,8 @@ private theorem partial_rows_exists (A l high : M) (he : equationOK high) (hl : 
       · have lt : c≤k ↔ c<k := ⟨fun h => h.lt_of_ne eq,fun h => h.le⟩
         rw [lt]
 
-/-- Every proposed set of small leaf equations is realized by an actual
-internal equational system having the specified principal letter. -/
+/-- There is a system with the specified principal letter whose equations of code
+at most `log h` are exactly those with codes in `A` in that range. -/
 theorem system_for (A p h : M) (hp : letter 29 p) :
     ∃ z : M, systemOK z ∧ principalFunction z=p ∧ agrees z A h := by
   let high := principalRow p h

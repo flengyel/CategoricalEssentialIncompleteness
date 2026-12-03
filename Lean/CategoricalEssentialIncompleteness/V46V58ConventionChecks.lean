@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46NullaryBooleanValuation
 public import CategoricalEssentialIncompleteness.V46UniformTraceBuilders
 public import CategoricalEssentialIncompleteness.ForkObstruction
 
-/-! # Explicit checks of the conventions clarified in manuscript v58 -/
+/-! # Boolean values, undecidable equality, and composition of program indices -/
 
 @[expose] public section
 noncomputable section

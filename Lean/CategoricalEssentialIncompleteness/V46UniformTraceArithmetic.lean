@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46UniformTracePrimitiveCoding
 public import CategoricalEssentialIncompleteness.V46UniformTraceSpecializers
 public import CategoricalEssentialIncompleteness.V46UniformTraceComparison
 
-/-! # The arithmetized-evaluation package for Lemma 6.1 -/
+/-! # Arithmetized evaluation in Lemma 6.1 -/
 
 @[expose] public section
 
@@ -17,9 +17,9 @@ open FFL FFL.FirstOrder FFL.FirstOrder.Arithmetic FFL.Entailment
 
 namespace CategoricalEssentialIncompleteness.V46.UniformTrace
 
-/-- All named functions and programs in this statement are the concrete
-constructions in the preceding modules. No enumeration, composition,
-specialization or evaluator conclusion is supplied as a hypothesis. -/
+/-- The trace test, the output projection, and the index functions for specialization
+and composition are primitive recursive. PA proves the corresponding graph
+equations and the functionality of the universal computation graph. -/
 theorem arithmetized_evaluation :
     Nat.Primrec (fun n : ℕ =>
       traceCheck n.unpair.1 n.unpair.2.unpair.1 n.unpair.2.unpair.2) ∧

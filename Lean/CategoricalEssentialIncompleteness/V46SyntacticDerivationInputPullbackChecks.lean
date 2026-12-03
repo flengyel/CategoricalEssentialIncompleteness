@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationInputPullback
 
-/-! The literal rule-input guards satisfy the categorical universal property. -/
+/-! The projections from the object of matching rule inputs form a pullback square. -/
 
 @[expose] public section
 noncomputable section

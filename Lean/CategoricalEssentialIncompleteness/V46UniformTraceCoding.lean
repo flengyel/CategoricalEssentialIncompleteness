@@ -36,8 +36,8 @@ def traceFormula : 𝚺₁.Semisentence 3 :=
 section Models
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 
-/-- This is the total fixed-stage evaluator, selected from its proved production graph. No
-totality premise is supplied by a caller. -/
+/-- At stage `s`, the evaluator has a unique value on program `e` and input `x`
+in each model of PA. -/
 noncomputable def stageValue (s e x : M) : M :=
   Classical.choose (eval_codeHistoryEvaluator_exists s e x)
 
@@ -62,7 +62,7 @@ theorem stage_total_unique (s e x : M) :
   intro o ho
   exact (stageFormula_eval o s e x).mp ho
 
-/-- The output reader keeps the literal second coordinate of a trace. -/
+/-- The output of a trace is its second coordinate. -/
 noncomputable def out (t : M) : M := π₂ t
 
 @[simp] theorem traceFormula_eval (e x t : M) :
@@ -71,8 +71,8 @@ noncomputable def out (t : M) : M := π₂ t
         ∀ r < π₁ t, stageValue r e x = 0 := by
   simp [traceFormula, out, eq_comm]
 
-/-- The same three-place production graph has a trace presentation at
-every internal index, input and output, including nonstandard elements. -/
+/-- The computation graph holds of an index, input, and output exactly when some
+first-success trace for that index and input has the specified output. -/
 theorem graph_iff_trace (e x y : M) :
     graph.val.Evalb ![e, x, y] ↔ ∃ t : M,
       traceFormula.val.Evalb ![e, x, t] ∧ out t = y := by
@@ -121,8 +121,8 @@ theorem trace_comparison_PA : 𝗣𝗔 ⊢ traceComparisonSentence := by
   have h := graph_iff_trace (M := M)
   simpa [models_iff, traceComparisonSentence, out, eq_comm] using h
 
-/-- A standard primitive-recursion certificate for the output reader. It is independent of
-the still separate trace-predicate certificate. -/
+/-- The function that reads the output of a trace is primitive recursive
+on the natural numbers. -/
 theorem out_primrec : Primrec (out : ℕ → ℕ) :=
   SyntacticSyntax.NatVectors.pi2_primrec
 

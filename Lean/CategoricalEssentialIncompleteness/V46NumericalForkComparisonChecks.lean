@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46NumericalForkComparison
 
-/-! Exact tuple diagram comparison and the existing componentwise structure. -/
+/-! # Span diagrams of numerical tuples, finite limits, finite coproducts and images -/
 
 @[expose] public section
 noncomputable section

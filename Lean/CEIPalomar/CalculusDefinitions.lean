@@ -20,9 +20,9 @@ namespace CEIPalomar
 
 variable {D : Type u} [Category.{v} D]
 
-/-- A calculus with an atomic-sentence morphism from `X`. For each axiom subobject
-`A`, the derivations form an initial algebra for `inference A`. Its carrier
-in the slice over the formula object is the conclusion morphism. -/
+/-- A calculus with a morphism `atom : X ⟶ sentence` assigning atomic sentences.
+For each axiom subobject `A`, the derivations form an initial `inference A`-algebra
+in the slice over `formula`. The underlying arrow assigns each derivation its concluding formula. -/
 structure Calculus (X : D) where
   formula : D
   sentence : D

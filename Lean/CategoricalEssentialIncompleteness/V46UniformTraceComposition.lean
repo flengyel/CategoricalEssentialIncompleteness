@@ -10,10 +10,10 @@ public import CategoricalEssentialIncompleteness.V46UniformTraceModelHistory
 public import CategoricalEssentialIncompleteness.V46UniformTraceProgram
 public import CategoricalRiceShapiro.Evaluator.CompositionDispatch
 
-/-! # Composition-stage certificates for arbitrary internal component indices
+/-! # Composition at a fixed stage for arbitrary program indices
 
-This is the raw same-stage constructor equation. The later fixed-template
-compiler uses this equation together with fixed-standard-index persistence.
+The computation graph for a composite is the relational composite of the two
+component graphs at the same stage. The stage and both program indices range over the model of PA.
 -/
 
 @[expose] public section
@@ -147,8 +147,8 @@ theorem compIndex_right_lt (f g : M) : g < compIndex f g := by
       rw [add_comm (4 : M) (4 * ⟪f, g⟫), add_assoc]
       norm_num
 
-/-- Both components of a literal composition certificate are read at
-the same stage, with no external natural-number index parameters. -/
+/-- At any stage, a composite returns an output exactly when the inner program returns
+an intermediate value and the outer program returns the output at that same stage. -/
 theorem composition_stage_iff (s f g input output : M) :
     evalnGraphFormula.val.Evalb ![output + 1, s, compIndex f g, input] ↔
       ∃ middle : M, evalnGraphFormula.val.Evalb ![middle + 1, s, g, input] ∧

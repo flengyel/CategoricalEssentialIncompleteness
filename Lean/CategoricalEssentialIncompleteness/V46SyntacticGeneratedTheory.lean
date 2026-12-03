@@ -78,8 +78,8 @@ theorem sentence_theory_pullback {A : PredicateCategory T} (axioms : A ⟶ (S).s
       (Subobject.pullback (S).sentenceInclusion).obj (formulaTheory T V σ π d axioms) :=
   (generated_theory T V σ π d axioms).2.2.2
 
-/-- Nonlogical axioms factor through the image of the sentence-conclusion map, rather than
-merely through the formula image. -/
+/-- The morphism giving the nonlogical axioms factors through the image
+of the projection from sentence proofs to their conclusions. -/
 theorem sentence_axioms_factor {A : PredicateCategory T} (axioms : A ⟶ (S).sentenceObject) :
     ∃ a : A ⟶ image (sentenceConclusion T V σ π d axioms),
       a ≫ image.ι (sentenceConclusion T V σ π d axioms) = axioms := by

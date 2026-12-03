@@ -17,7 +17,7 @@ open CategoricalEssentialIncompleteness.V46.SyntacticPredicates
 namespace CategoricalEssentialIncompleteness.V46.NumericalArithmetic
 open NamedArithmeticSignature ArithmeticNamedAxiomComparison
 
-/-- Inclusion of the chosen, already compared named PA sentence axioms. -/
+/-- Every code of a named PA axiom belongs to `Γ` in the standard model. -/
 def ContainsPA (Γ : Carrier) : Prop :=
   ∀ word : ℕ, ArithmeticIndexedPAEnumeration.axiomCodes.val.Evalb ![word] → Γ.val.Evalb ![word]
 

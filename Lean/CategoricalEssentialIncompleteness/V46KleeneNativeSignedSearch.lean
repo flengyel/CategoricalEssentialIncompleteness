@@ -104,8 +104,8 @@ theorem sentence_morphism (G : 𝚺₁.Semisentence 3) (d : ℕ) (n : ℕ → �
   rw [hv e]
   exact ⟨instanceFormula G d (n e), hw.2, hw.1.symm, hi e hc⟩
 
-/-- Finite derivations from the actual axioms and from the translated family
-have the same named conclusions. -/
+/-- If the two axiom predicates agree on every standard code and the indexed theory is
+consistent, independence of the sentence in the translated theory implies independence in the indexed theory. -/
 private theorem transport_instance (G : 𝚺₁.Semisentence 3) (d e j n : ℕ)
     (hAx : ∀ z : ℕ, (KleeneIndexedTheories.axioms G e).val.Evalb ![z] ↔
       (ArithmeticUniformIndependent.gamma j).val.Evalb ![z])

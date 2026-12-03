@@ -62,8 +62,8 @@ theorem derives_iff (Γ : Carrier) (φ : Formula (Symbols σ) (Symbols π) d) :
       SyntacticNamedHilbert.Derives σ π d Γ φ :=
   SignatureRelabel.derives_iff (coefficient_membership σ) (coefficient_membership π) Γ φ
 
-/-- The arithmetic instance uses the already chosen PA sentence axioms;
-there is no residual admissibility premise. -/
+/-- If `Γ` contains the PA sentence axioms, the numerical Hilbert
+calculus over `Γ` derives the translation of each such axiom. -/
 theorem arithmetic_PA (Γ : Carrier) (hΓ : NumericalArithmetic.ContainsPA Γ)
     (φ : NamedArithmeticSignature.Formula) (hφ : ArithmeticNamedAxiomComparison.PAAxiom φ) :
     SyntacticNamedHilbert.Derives (coefficients NamedArithmeticSignature.functionSymbols)

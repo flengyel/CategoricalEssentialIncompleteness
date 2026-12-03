@@ -10,7 +10,7 @@ public import CategoricalEssentialIncompleteness.V46KleenePrimitiveRecursiveRowS
 
 /-! # PA proves the ground equations computed by the finite program
 
-The derivation relation uses the actual raw Df12 deduction and its root
+The derivation relation uses Kleene’s Df12 deduction and its root
 equation. For a fixed definition the program derives a numerical value if
 and only if its arithmetic value graph gives that value. The equivalence
 is a single PA sentence quantifying over the argument vector and output.

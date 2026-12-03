@@ -199,8 +199,8 @@ def traceCodeGraphSentence (K : 𝚺₀.Semisentence 3) (U : Graph) (P : 𝚺₁
   let R := traceCode K U P
   “∀ e x y, !G.val e x y ↔ ∃ t, !R.val e x t ∧ ∃ h, !P.val t h y”
 
-/-- For every computation test and output graph, a total pairing with unique
-projections packages the two trace coordinates without changing evaluation. -/
+/-- If PA proves that every stage and output have a pair code with unique coordinates,
+then PA proves that projecting the output from a coded trace gives the computation graph. -/
 theorem traceCodeGraph_PA (K : 𝚺₀.Semisentence 3) (U : Graph) (P : 𝚺₁.Semisentence 3)
     (hP : 𝗣𝗔 ⊢ pairingSentence P) : 𝗣𝗔 ⊢ traceCodeGraphSentence K U P := by
   apply complete.{0} 𝗣𝗔

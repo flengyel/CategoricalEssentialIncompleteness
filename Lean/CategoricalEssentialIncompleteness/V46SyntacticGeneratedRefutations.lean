@@ -39,8 +39,8 @@ def refutationConclusion (Γ : Carrier) : @Quiver.Hom (PredicateCategory T) infe
 def refutationCarrier (Γ : Carrier) : Carrier :=
   imageCarrier (chosenGraph T (refutationConclusion T V σ π d Γ)).graph
 
-/-- Both predicates refer to formula words, not the raw codes of the
-chosen sentence pullback. The theorem program is the constructed one. -/
+/-- The refutation predicate is a predicate on sentence words.
+It tests whether the code of the negated formula satisfies the theorem predicate. -/
 def literalRefutationCarrier (Γ : Carrier) : Carrier :=
   let Sent := literalSentenceCarrier T V σ π d
   let Neg := (chosenGraph T (S).negationConstructor).graph
@@ -50,8 +50,8 @@ def literalRefutationCarrier (Γ : Carrier) : Carrier :=
 section Models
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T]
 
-/-- The literal refutation predicate uses the original sentence word and an existential
-negative word linked by the negation graph. -/
+/-- A word satisfies the refutation predicate exactly when it codes a sentence
+and the negation graph relates it to a word satisfying the theorem predicate. -/
 @[simp] theorem literalRefutationCarrier_eval (Γ : Carrier) (word : M) :
     (literalRefutationCarrier T V σ π d Γ).val.Evalb ![word] ↔
       (literalSentenceCarrier T V σ π d).val.Evalb ![word] ∧
@@ -66,16 +66,16 @@ theorem sentence_points (word : M) :
   exact (sentenceCarrier_literal T V σ π d M word).symm.trans
     (imageCarrier_points T M (S).sentenceInclusion word)
 
-/-- The sentence-negation square gives its literal formula coordinate without identifying
-the chosen sentence object's code. -/
+/-- On sentence points, applying negation and then the sentence inclusion gives
+the same formula as applying the inclusion and then the negation constructor. -/
 theorem sentenceNegation_point (s : Obj T M (S).sentenceObject) :
     (F T M).map ((S).sentenceNegation ≫ (S).sentenceInclusion) s =
       (F T M).map (S).negationConstructor ((F T M).map (S).sentenceInclusion s) := by
   have h := congrArg (fun f => (F T M).map f s) (S).sentenceNegation_inclusion
   exact h.trans ((F T M).map_comp_apply (S).sentenceInclusion (S).negationConstructor s)
 
-/-- Generated refutability is the proof image after negation, expressed by the positive
-sentence/theorem predicates. -/
+/-- In every model of `T`, the image of the refutation map agrees with the predicate
+that tests sentencehood and provability of the negation. -/
 theorem refutationCarrier_literal (Γ : Carrier) (word : M) :
     (refutationCarrier T V σ π d Γ).val.Evalb ![word] ↔
       (literalRefutationCarrier T V σ π d Γ).val.Evalb ![word] := by

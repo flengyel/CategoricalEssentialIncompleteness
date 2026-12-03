@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationTupleCompatibility
 public import CategoricalEssentialIncompleteness.V46SyntacticPredicatesExtensive
 
-/-! Isomorphisms between chosen finite powers and literal ordered tuples. -/
+/-! Isomorphisms between chosen finite powers and arithmetically coded tuples. -/
 
 @[expose] public section
 noncomputable section
@@ -25,7 +25,7 @@ variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
 section Models
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T]
 
-/-- The interpreted chosen terminal object has one point. -/
+/-- In a model of `T`, any two points of the interpreted terminal object coincide. -/
 theorem modelTerminal_ext (x y : Obj T M (⊤_ (PredicateCategory T))) : x = y := by
   have ht := isLimitOfPreserves (PredicateInterpretation.functor T M)
     (Limits.terminalIsTerminal (C := PredicateCategory T))

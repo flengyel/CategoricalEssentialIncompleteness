@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46KleeneEquationalRecursion
 public import CategoricalEssentialIncompleteness.V46KleeneSectionMorphisms
 public import CategoricalEssentialIncompleteness.V46ArithmeticUniformSentence
 
-/-! # The sentence morphism from the actual fixed-section program
+/-! # The sentence morphism from the program for specialization
 
 Theorem 8.6 composes the inclusion of the total program for specialization
 with substitution into its chosen diagonal formula. Its two diagonal domains

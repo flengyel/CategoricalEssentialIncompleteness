@@ -11,10 +11,10 @@ public import CategoricalEssentialIncompleteness.ArithmeticEnumerableSupports
 
 /-! # Sentence and finite-proof objects in `Split(Rec)`
 
-For a c.e. theory we use finite LK derivations from its Craig presentation.
-Craig axioms carry finite enumeration witnesses. The proof carrier is kept
-distinct from raw original-theory proof codes; the comparison below identifies
-its conclusion range exactly with the original theory's theorem codes.
+The proof object for a c.e. theory consists of coded pairs of a finite LK derivation
+from its Craig presentation and the code of the sentence it proves. Projection
+to the second coordinate gives the conclusion map. Its range consists of the
+codes of theorems of the original theory.
 -/
 
 @[expose] public section

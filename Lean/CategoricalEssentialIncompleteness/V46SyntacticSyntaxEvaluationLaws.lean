@@ -26,9 +26,9 @@ variable (A : SliceAlgebra T P X Y a b)
 section Models
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔] [M↓[ℒₒᵣ] ⊧* T]
 
-/-- The unguarded whole-word recursion law keeps the raw input and all child/operation
-witnesses existential. Their positive graph conditions supply the source guards,
-including parameter membership. -/
+/-- A word evaluates to a value exactly when it has a constructor decomposition for which
+the polynomial action evaluates the children and the corresponding root operation
+yields that value. -/
 theorem evaluation_iff_root (formula : Bool) (p word value : M) :
     ((A.evaluationFormula formula).val.Evalb ![p, word, value] ↔ ∃ u v : M,
       (constructorGraph formula (if formula then b else a)).val.Evalb ![word, u] ∧
@@ -47,9 +47,9 @@ theorem evaluation_iff_root (formula : Bool) (p word value : M) :
     rw [hw]
     exact A.evaluation_of_mapRaw formula p u v value hm hop
 
-/-- Every graph candidate obeying the constructor equations agrees with the canonical
-evaluator on each accepted literal word. Candidate totality and support are not
-assumed by this comparison. -/
+/-- Whenever a term or formula graph satisfying the root equations assigns a value
+to a word and the evaluator assigns a value to the same word at the same parameter,
+the two values are equal. -/
 theorem evaluation_unique (hT hF : TernaryGraph)
     (hroot : A.RootEquations (M := M) hT hF)
     (formula : Bool) (p word x y : M)

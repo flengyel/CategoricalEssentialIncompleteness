@@ -2,13 +2,13 @@ module
 
 public import CategoricalEssentialIncompleteness
 
-/-! Print the transitive axiom dependencies of the combined interface and all
-nine proved solution declarations, and the diagonal, quotient, Boolean
-presentation, decision, internal-separator, enriched-restriction, global
-comparison, categorical essential-incompleteness, and numerical categorical
-and predicate constructions.
-The verification script rejects any axiom other than `propext`,
-`Classical.choice`, and `Quot.sound`. -/
+/-! The commands below print the transitive axiom dependencies of the retained
+Palomar results and the declarations on diagonalization, Boolean quotients
+and presentations, decisions, internal separators, enriched restriction
+categories, and essential incompleteness. They also cover the numerical
+constructions and the applications of section lifting.
+The verification script accepts `propext`, `Classical.choice`, and
+`Quot.sound` as axioms. -/
 
 @[expose] public section
 

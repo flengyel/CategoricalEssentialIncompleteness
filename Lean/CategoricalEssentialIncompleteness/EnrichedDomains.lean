@@ -13,7 +13,7 @@ public import CategoricalEssentialIncompleteness.InternalRepresentation
 
 The action is constructed as the restriction of composition, lifted to the
 fixed-point equalizer. Its identity, composition, meet, and bound laws are
-proved from the restriction equations. The extra lattice and join-stability
+proved from the restriction equations. The lattice and join-stability
 structure is specified on these equalizers, as in the manuscript.
 -/
 

@@ -26,8 +26,8 @@ namespace CategoricalEssentialIncompleteness.V46.PredicateInterpretation
 variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T]
 
-/-- The existing coding comparison preserves the entire interpreted
-partial graph, including its domain. -/
+/-- The coding equivalences on the source and target identify the graph of
+the interpreted partial morphism with the graph of its action on codes. -/
 theorem mem_recursive_model {Q R : FailureOfComposition.TypedProgramCategory.CodedProgramCategory T}
     (f : Q ⟶ R) (x : SyntacticModel.interpretedType M (objectCode Q))
     (y : SyntacticModel.interpretedType M (objectCode R)) :
@@ -65,8 +65,8 @@ def recursiveDomainFunctor : TotalSplit T ⥤ Type where
     rw [← Category.assoc (recursiveDomainIso T M _).inv,
       Iso.inv_hom_id, Category.id_comp]
 
-/-- The existing gamma coding lifts naturally through all chosen
-idempotent domains, not merely through included source objects. -/
+/-- Restricting the coding equivalences to the domains of idempotents
+gives a natural isomorphism between the two domain functors. -/
 def recursiveDomainComparison : recursiveDomainFunctor T M ≅ canonicalDomainFunctor T M :=
   NatIso.ofComponents (recursiveDomainIso T M) (by
     intro X Y f

@@ -11,7 +11,7 @@ public import PCats.DomTotalEmbedding
 public import Mathlib.CategoryTheory.Adjunction.Limits
 
 /-!
-# Comparison of the numerical total-arrow categories
+# Comparison of the two categories of total numerical morphisms
 
 The restriction induced by the numerical P-category and the original numerical
 restriction have the same total morphisms. The comparison functors preserve the
@@ -42,8 +42,8 @@ def toPCategoryTotal : Total ⥤ RestrictionCategory.TotalSubcategory Numerical 
   map_id _ := rfl
   map_comp _ _ := rfl
 
-/-- The two total-arrow categories are equivalent by functors with unchanged underlying
-morphisms. -/
+/-- The equivalence between the two categories of total morphisms fixes the
+underlying numerical morphisms. -/
 def pcategoryTotalEquivalence : RestrictionCategory.TotalSubcategory Numerical ≌ Total where
   functor := fromPCategoryTotal
   inverse := toPCategoryTotal

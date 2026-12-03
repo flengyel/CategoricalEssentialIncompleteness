@@ -30,7 +30,7 @@ def stage : 𝚺₁.Semisentence 4 := let L := least K
   .mkSigma “e x h o. (o = 0 ∧ ∀ q < h+1, ¬!K.val e x q) ∨
     ∃ q y, q < h+1 ∧ !L.val e x q ∧ !U.val q y ∧ o = y+1”
 
-/-- The two numerical coordinates are the stage and output of a printed trace. -/
+/-- For program `e` and input `x`, the trace records the least accepted computation `h` and its output `y`. -/
 def trace : 𝚺₁.Semisentence 4 := let S := stage K U
   .mkSigma “e x h y. !S.val e x h (y+1) ∧ ∀ s < h, !S.val e x s 0”
 

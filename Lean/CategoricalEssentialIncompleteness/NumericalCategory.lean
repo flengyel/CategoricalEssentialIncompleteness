@@ -41,7 +41,7 @@ theorem supportIdentity_partrec (A : Set ℕ) (hA : REPred (· ∈ A)) :
   exact (hA.map Computable.fst.to₂).of_eq fun n ↦
     Part.ext fun m ↦ by simp [supportIdentity, eq_comm]
 
-/-- The object class of the manuscript's numerical category. -/
+/-- An object of the numerical category is an infinite recursive subset of `ℕ`. -/
 structure Numerical where
   carrier : Set ℕ
   recursive : ComputablePred (· ∈ carrier)

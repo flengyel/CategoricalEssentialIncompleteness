@@ -8,9 +8,9 @@ module
 public import CategoricalEssentialIncompleteness.V46NamedArithmeticFixedSubstitution
 public import CategoricalEssentialIncompleteness.V46NamedArithmeticTranslationFreeVariables
 
-/-! Unary arithmetic formulas specialize the already proved generic
-finite-source numeral-substitution construction. The diagonal index may
-remain opaque inside the source formula throughout this specialization. -/
+/-! Numeral substitution in a unary arithmetic formula is obtained by
+translating the formula into named syntax and substituting for variable 0.
+The construction applies to every unary formula. -/
 
 @[expose] public section
 noncomputable section

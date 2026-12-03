@@ -66,10 +66,10 @@ def nativePayloadCarrier (V : Carrier) (σ π : ℕ → Carrier) (d : ℕ) : Boo
   | false => ConcreteNamedSubstitution.termPayloadCarrier V σ π d
   | true => ConcreteNamedSubstitution.formulaPayloadCarrier V σ π d
 
-/-- The FV metadata is related to the original word by the proved numerical graph. This is
-a positive relation, used only in the forward polynomial chart. Its truth for computed
-leaves will be derived from the two projection Homs, not assumed as an evaluator
-field. -/
+/-- The relation `stateLeaf` holds when the state has the given parameter, its original
+word and result agree with the corresponding fields of the payload, and the list
+in the occurrence field is the list of free variables of the original word. The
+parameter, payload, and state are the three arguments, in that order. -/
 def stateLeaf (formula : Bool) : TernaryGraph :=
   let C := nativePayloadCarrier V σ π d formula
   let Fp := (chosenGraph T (prod.fst : P ⨯ computationState T V σ π d formula ⟶ P)).graph

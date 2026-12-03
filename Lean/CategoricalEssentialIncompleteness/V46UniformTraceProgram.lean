@@ -7,11 +7,11 @@ module
 
 public import CategoricalEssentialIncompleteness.V46UniformTraceFlags
 
-/-! # A literal total arithmetic program for the trace predicate
+/-! # A total arithmetic program for the trace predicate
 
-The program uses the bounded earlier-stage fold and equality of numeric outputs. Its
-PA graph comparison is proved over all models before any standard primitive-recursion
-certificate is used.
+The program tests whether a computation returns the specified output at a given
+stage and fails at all earlier stages. PA proves that the program is total and
+returns one exactly on codes satisfying the trace predicate.
 -/
 
 @[expose] public section

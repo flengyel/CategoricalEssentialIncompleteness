@@ -145,8 +145,8 @@ theorem equal_binder_with_empty_replacement (x body : M) (hx : V.val.Evalb ![x])
   exact ⟨substitutionFreeFor_equal_binder V σ π d x 0 body hx hb,
     tag_on_ill_formed_input V σ π d x 0 _ (Or.inl (empty_is_malformed V σ π d false))⟩
 
-/-- On the genuine formula ∀x (x=x), the existing raw algorithm succeeds with the empty
-replacement and the printed tag is zero. The signature bound is zero. -/
+/-- At signature bound zero, raw substitution into ∀x (x = x) with the
+empty replacement succeeds, although the tag for the printed input is zero. -/
 theorem empty_replacement_counterexample :
     let A := NamedPostfixEncoding.variableCarrier
     let symbols := fun _ : ℕ => A

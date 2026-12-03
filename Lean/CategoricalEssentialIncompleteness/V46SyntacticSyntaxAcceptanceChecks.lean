@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxAcceptance
 
 
-/-! # The plain singleton parser and the same literal-word object -/
+/-! # Equivalence of the two acceptance predicates for postfix words -/
 
 @[expose] public section
 noncomputable section

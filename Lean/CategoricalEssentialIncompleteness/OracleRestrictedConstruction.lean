@@ -53,7 +53,7 @@ def parityIso : N S ≅ coprod (N S) (N S) := (codeIso (coproduct (N S) (N S))).
 theorem parityIso_val : (parityIso S).hom.val=fun (n : ℕ) =>
     Part.some (if n%2=0 then Sum.inl (n/2) else Sum.inr (n/2)) := rfl
 
-/-- A view retaining the exact morphism of the P-category induced idempotent. -/
+/-- A restriction idempotent for the induced restriction has the same underlying morphism for the given restriction. -/
 def fromInduced {X : Restricted S}
     (a : @Idem (Restricted S) inferInstance PCategory.inducedRestriction X) : Idem X :=
   ⟨@Idem.hom _ _ PCategory.inducedRestriction X a,

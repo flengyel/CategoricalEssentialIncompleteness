@@ -33,8 +33,8 @@ def literalSourceSyntax : CategoricalSyntax (D := PredicateCategory 𝗧𝗔) (N
 def literalData := mappedPlainPostfixData 𝗧𝗔 (E)
   (SyntaxPolynomial.termExpression V σ d) (SyntaxPolynomial.formulaExpression V π d)
 
-/-- The word labels are the specified tuple codes. The parameterized
-initiality is the already proved mapped plain-parser initiality. -/
+/-- Numerical syntax with tuple codes as its word labels. Transport of the
+initial postfix algebra gives an initial algebra stable under parameters. -/
 def literalCategoricalSyntax : CategoricalSyntax V σ π d where
   decidableVariables := ConcreteDecidableVariables.numerical V
   algebra := (literalData V σ π d).1
@@ -66,8 +66,8 @@ theorem literalListsEquality : (S₁).lists =
 def literalListIso : (E).functor.obj (S₀).lists.algebra.carrier ≅ (S₁).lists.algebra.carrier :=
   syntaxListIso (E) V σ π d (S₀) (S₁) (literalListsEquality V σ π d)
 
-/-- This is an isomorphism of algebras, with every constructor preserved,
-to the original numerical realization. Neither carrier is replaced silently. -/
+/-- The algebra on tuple codes and the original numerical syntax algebra
+are isomorphic by uniqueness of initial algebras. -/
 def literalOriginalAlgebraIso : (S₁).algebra ≅ (NumericalSyntax.categoricalSyntax V σ π d).algebra :=
   (S₁).initial.uniqueUpToIso (NumericalSyntax.categoricalSyntax V σ π d).initial
 

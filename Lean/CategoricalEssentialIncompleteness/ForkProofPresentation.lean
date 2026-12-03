@@ -165,7 +165,7 @@ theorem proof_presentation (a b : Idem V) (hd : a ⊓ b=⊥) :
       t0 a b ⊓ Idem.pull nu (t0 a b)=⊥ :=
   ⟨positive_inclusion a b,negative_inclusion a b,t0_consistency a b hd⟩
 
-/-- The full numbered proof-presentation statement, including leastness. -/
+/-- The least theory containing the specified signed axioms is consistent when the two axiom domains are disjoint. -/
 theorem fork_proof_presentation (a b : Idem V) (hd : a ⊓ b=⊥) :
     IsLeast {e | IsTheory a b e} (t0 a b) ∧
       a ≤ Idem.pull theta (t0 a b) ∧ b ≤ Idem.pull theta (Idem.pull nu (t0 a b)) ∧

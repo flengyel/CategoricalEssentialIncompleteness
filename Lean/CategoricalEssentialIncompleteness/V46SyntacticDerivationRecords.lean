@@ -21,8 +21,8 @@ namespace Records
 abbrev Transition := 𝚺₁.Semisentence 3
 abbrev Carrier := 𝚺₁.Semisentence 1
 
-/-- An edge stores its input state, the next literal word record, and
-its output state. No witness for transition membership occurs in this code. -/
+/-- An edge encodes the initial state, the input record, and the final state.
+Membership requires that these three entries satisfy the transition relation. -/
 def edgeCarrier (g : Transition) : Carrier := .mkSigma
   “e. ∃ s b r t, !pairDef.val e s b ∧ !pairDef.val b r t ∧ !g.val s r t”
 
@@ -151,8 +151,8 @@ theorem run_functional
 
 end Models
 
-/-- PA itself proves that locally functional transitions give a
-functional finite-record run. No total transition extension is required. -/
+/-- If the transition relation is single-valued, the initial state and the input word
+determine at most one final state. -/
 def functionalitySentence (g : Transition) : ArithmeticSentence :=
   let E := run g
   “(∀ s r y z, !g.val s r y → !g.val s r z → y = z) →

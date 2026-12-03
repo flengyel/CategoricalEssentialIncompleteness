@@ -10,9 +10,9 @@ public import Foundation.FirstOrder.Arithmetic.R0.Representation
 /-!
 # Numeralwise representation of computable predicates
 
-A representing formula proves each true numerical instance and refutes each
-false numerical instance. Consistency makes these implications equivalences,
-and representation persists under extension of the theory.
+For a strong numeralwise representation of a predicate, the theory proves each
+instance whose argument satisfies the predicate and refutes every other instance.
+Consistency gives the converses. Strong representation persists under extension.
 -/
 
 @[expose] public section
@@ -41,8 +41,8 @@ namespace StrongNumeralwise
 
 variable {T T' : ArithmeticTheory} {p : ℕ → Prop} {φ : ArithmeticSemisentence 1}
 
-/-- In a consistent theory, the represented predicate is exactly the set of
-provable numeral instances. -/
+/-- In a consistent theory, a numeral instance of the representing formula is
+provable if and only if its argument satisfies the predicate. -/
 theorem provable_iff [Entailment.Consistent T] (h : StrongNumeralwise T p φ) (n : ℕ) :
     T ⊢ (φ/[(↑n : ArithmeticSemiterm Empty 0)] : ArithmeticSentence) ↔ p n := by
   constructor
@@ -51,8 +51,8 @@ theorem provable_iff [Entailment.Consistent T] (h : StrongNumeralwise T p φ) (n
     exact consistent_not_both T _ ⟨hφ, (h n).2 hp⟩
   · exact (h n).1
 
-/-- In a consistent theory, refutable numeral instances represent the
-complement of the predicate. -/
+/-- In a consistent theory, a numeral instance of the representing formula is
+refutable if and only if its argument fails to satisfy the predicate. -/
 theorem provable_neg_iff [Entailment.Consistent T] (h : StrongNumeralwise T p φ) (n : ℕ) :
     T ⊢ ∼(φ/[(↑n : ArithmeticSemiterm Empty 0)] : ArithmeticSentence) ↔ ¬p n := by
   constructor
@@ -68,8 +68,8 @@ theorem mono (h : StrongNumeralwise T p φ) (hTT' : T ⪯ T') :
 
 end StrongNumeralwise
 
-/-- The formula `codeOfComputablePred` strongly represents every computable
-predicate in each extension of `PA⁻`. -/
+/-- For each computable predicate `p`, the formula `codeOfComputablePred p` strongly
+represents `p` in every extension of `PA⁻`. -/
 theorem codeOfComputablePred_strongNumeralwise (T : ArithmeticTheory) [𝗣𝗔⁻ ⪯ T]
     {p : ℕ → Prop} (hp : ComputablePred p) :
     StrongNumeralwise T p (codeOfComputablePred p) := by
@@ -77,8 +77,8 @@ theorem codeOfComputablePred_strongNumeralwise (T : ArithmeticTheory) [𝗣𝗔�
   intro n
   exact ⟨codeOfComputablePred_provable hp, codeOfComputablePred_provable_neg hp⟩
 
-/-- A computable predicate has a numeralwise representing formula whose
-positive and negative instances are exact in every consistent extension of `T`. -/
+/-- Every computable predicate has a strong numeralwise definition over `PA⁻` whose provable
+and refutable instances in each consistent extension correspond to the predicate and its complement. -/
 theorem computable_has_persistent_representation (T : ArithmeticTheory) [𝗣𝗔⁻ ⪯ T]
     {p : ℕ → Prop} (hp : ComputablePred p) :
     ∃ φ : ArithmeticSemisentence 1, StrongNumeralwise T p φ ∧

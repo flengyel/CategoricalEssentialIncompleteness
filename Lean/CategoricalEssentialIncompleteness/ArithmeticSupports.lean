@@ -63,11 +63,11 @@ theorem supports_disjoint_iff (T : ArithmeticTheory) :
     let := h
     exact supports_disjoint T
 
-/-- Extending a theory increases its theorem support. -/
+/-- The theorem support of a theory is contained in that of every extension. -/
 theorem theoremSupport_mono {T T' : ArithmeticTheory} (h : T ⪯ T') :
     theoremSupport T ⊆ theoremSupport T' := fun _ hn => h.wk hn
 
-/-- Extending a theory increases its refutation support. -/
+/-- The refutation support of a theory is contained in that of every extension. -/
 theorem refutationSupport_mono {T T' : ArithmeticTheory} (h : T ⪯ T') :
     refutationSupport T ⊆ refutationSupport T' := fun _ hn => h.wk hn
 

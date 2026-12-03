@@ -113,8 +113,8 @@ theorem tableStep {n : ℕ} {table : Code n} (ht : PrimitiveTotal table) :
 theorem evaluatorHistory : PrimitiveTotal codeEvaluatorHistory :=
   prec (listNil 0) (tableStep (proj 1))
 
-/-- The closed production interpreter is primitive recursive at each bounded stage. Its
-program index and input remain arbitrary numbers. -/
+/-- The bounded-stage evaluator is primitive recursive as a function
+of the stage, the program index, and the input. -/
 theorem historyEvaluator : PrimitiveTotal codeHistoryEvaluator := by
   have hh : PrimitiveTotal (codeEvaluatorHistory.comp
       ![codeSucc (codePair (Code.proj (0 : Fin 3)) (Code.proj (1 : Fin 3)))]) := by

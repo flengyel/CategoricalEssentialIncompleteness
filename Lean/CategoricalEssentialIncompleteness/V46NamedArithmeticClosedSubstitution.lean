@@ -7,9 +7,9 @@ module
 
 public import CategoricalEssentialIncompleteness.V46ConcreteNamedSubstitutionAlgorithmTyped
 
-/-! Closed numerical terms are free for substitution in every typed
-formula. The positive stack carrier carries the independently computed
-free-for flag; it does not redefine admissibility as success. -/
+/-! A closed term is free for every variable in every well-formed formula.
+The traversal checks that each formula on the stack satisfies the
+free-for predicate. -/
 
 @[expose] public section
 noncomputable section
@@ -112,8 +112,8 @@ private theorem formulaRoot_good (param u : M)
       (quantifierBody_good V σ π d u hu htag)).2
     by_cases hname : π₁ (π₁ u) = π₁ param <;> simp [htag,hname,hc,hb]
 
-/-- The traversal invariant is a closed Sigma-one payload carrier. Its
-run proof is the existing internal PA induction on every prefix length. -/
+/-- In every model of PA, the free-for test returns 1 when the replacement
+codes a closed term and the input codes a formula. -/
 theorem substitutionFreeFor_closed (x replacement word : M)
     (hrep : (Tm).val.Evalb ![replacement])
     (hclosed : freeVariables V σ π d replacement = 0)

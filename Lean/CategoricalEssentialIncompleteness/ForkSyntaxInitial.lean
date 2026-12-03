@@ -51,7 +51,7 @@ theorem fold_unique (A : Algebra Z) (u : S ⟶ Z)
 
 end Algebra
 
-/-- The manuscript's polynomial functor, with the displayed three summands. -/
+/-- The polynomial endofunctor with summands `V`, `Z`, and the restriction product of `Z` with itself. -/
 def polynomial : Object ⥤ Object where
   obj Z := coprod (coprod V Z) (nearProd Z Z)
   map f := coprod_map (coprod_map (𝟙 V) f) (nearProd_map f f)

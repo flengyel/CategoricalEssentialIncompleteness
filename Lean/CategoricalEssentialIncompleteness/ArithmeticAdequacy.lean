@@ -15,8 +15,8 @@ public import CategoricalEssentialIncompleteness.NumericalInseparability
 The two representation equations are equalities of PER subobjects. Pullback of support
 inclusions identifies these equations with positive and negative provability of each
 numeral instance. For a consistent arithmetic theory, existence of a representing
-total numerical morphism is equivalent to strong numeralwise definability. Extensions
-of `PA⁻` represent every complementary pair of numerical restriction domains.
+total numerical morphism is equivalent to strong numeralwise definability. Consistent
+extensions of `PA⁻` represent every complementary pair of numerical restriction domains.
 -/
 
 @[expose] public section
@@ -135,7 +135,7 @@ theorem representsPair_iff (T : ArithmeticTheory)
   exact ⟨fun h x n => ⟨h.1 x n, h.2 x n⟩,
     fun h => ⟨fun x n => (h x n).1, fun x n => (h x n).2⟩⟩
 
-/-- A strong numeralwise definition gives a constant representing parameter morphism. -/
+/-- In a consistent theory, a strong numeralwise definition gives a constant representing morphism. -/
 theorem representsPair_constant (T : ArithmeticTheory) [Entailment.Consistent T]
     (a : ComplementaryPair (Numerical.Domain Numerical.nat))
     (φ : ArithmeticSemisentence 1)
@@ -147,8 +147,8 @@ theorem representsPair_constant (T : ArithmeticTheory) [Entailment.Consistent T]
   rw [Numerical.complementary_support_compl]
   exact ⟨hφ.provable_iff n, hφ.provable_neg_iff n⟩
 
-/-- A complementary pair has a representing parameter morphism exactly when its positive
-support has a strong numeralwise definition. -/
+/-- In a consistent theory, a complementary pair is representable if and only if
+its positive support has a strong numeralwise definition. -/
 theorem exists_representsPair_iff_strongNumeralwise (T : ArithmeticTheory)
     [Entailment.Consistent T] (a : ComplementaryPair (Numerical.Domain Numerical.nat)) :
     (∃ g, RepresentsPair T a g) ↔
@@ -164,7 +164,7 @@ theorem exists_representsPair_iff_strongNumeralwise (T : ArithmeticTheory)
   · rintro ⟨φ, hφ⟩
     exact ⟨_, representsPair_constant T a φ hφ⟩
 
-/-- The representation equivalence stated for a recursive subset of natural numbers. -/
+/-- A consistent theory represents a recursive set and its complement if and only if it strongly defines the set numeralwise. -/
 theorem recursiveSet_adequacy_iff (T : ArithmeticTheory) [Entailment.Consistent T]
     (A : Set ℕ) (hA : ComputablePred (· ∈ A)) :
     (∃ g, RepresentsPair T (Numerical.recursivePair A hA) g) ↔
@@ -172,8 +172,8 @@ theorem recursiveSet_adequacy_iff (T : ArithmeticTheory) [Entailment.Consistent 
         ArithmeticRepresentation.StrongNumeralwise T (· ∈ A) φ := by
   rw [exists_representsPair_iff_strongNumeralwise, Numerical.recursivePair_support]
 
-/-- Representation of all complementary pairs is exactly strong numeralwise
-definability of every recursive set. -/
+/-- In a consistent theory, representation of all complementary pairs is equivalent
+to strong numeralwise definability of every recursive set. -/
 theorem represents_all_pairs_iff (T : ArithmeticTheory) [Entailment.Consistent T] :
     (∀ a : ComplementaryPair (Numerical.Domain Numerical.nat), ∃ g, RepresentsPair T a g) ↔
       ∀ A : Set ℕ, ComputablePred (· ∈ A) →

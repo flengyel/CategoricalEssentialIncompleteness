@@ -7,11 +7,11 @@ module
 
 public import CategoricalEssentialIncompleteness.V46UniformTraceModelSnoc
 
-/-! # History-vector prefix stability with arbitrary internal program indices
+/-! # Stability of earlier rows in the evaluator history
 
-This proof reads the production history as the canonical arithmetic vector that it is.
-The lookup index is a model element throughout. It never replaces an arbitrary
-internal program index by a standard numeral.
+The history is an arithmetically coded vector. Its entries are indexed by pairs
+consisting of a stage and a program index. Both coordinates range over the
+model of PA.
 -/
 
 @[expose] public section
@@ -65,8 +65,8 @@ instance history_definable' (Γ m) : Γ-[m + 1]-Function₁ (history : M → M) 
     (length_value (Code.proj (0 : Fin 1)) (history n) ![history n]
       ((eval_proj_iff _ _ _).mpr rfl))
 
-/-- The history step appends one row. No interpretation of that row or
-computation-certificate persistence is needed here. -/
+/-- The history at the successor of `n` is obtained
+by appending one row to the history at `n`. -/
 theorem history_step (n : M) : ∃ row : M,
     history (n + 1) = concat (history n) row := by
   obtain ⟨prev, hprev, hstep⟩ := eval_codePrec_succ (codeListNil (n := 0))
@@ -107,8 +107,8 @@ private theorem snoc_nth_stable (H : M → M) [𝚺₁-Function₁ H]
         exact ih hnm'
   exact hh m hnm
 
-/-- An arbitrary old row keeps its value at every later internal history
-length. Both indices remain arbitrary elements of the PA model. -/
+/-- For lengths `n ≤ m` and a row index `i < n`, row `i` has the same value
+in the histories of lengths `n` and `m`. -/
 theorem history_nth_stable (n m i : M) (hnm : n ≤ m) (hi : i < n) :
     nth (history m) i = nth (history n) i :=
   snoc_nth_stable history len_history history_step n m i hnm hi
@@ -183,8 +183,8 @@ theorem stageValue_eq_lookup (k q input : M) :
       ((eval_proj_iff _ _ _).mpr rfl) ((eval_proj_iff _ _ _).mpr rfl)
       ((eval_proj_iff _ _ _).mpr rfl))
 
-/-- The missing earlier-row bridge is uniform in `q : M`. It reads a history at an
-arbitrary later internal length. -/
+/-- If row `⟪k, q⟫` occurs in the history of length `N`, looking up an input in that row
+gives the stage evaluator’s encoded value for program `q` at stage `k` on that input. -/
 theorem lookup_history_eq (N k q input : M) (hrow : ⟪k, q⟫ < N) :
     lookup (history N) k q input = stageValue k q input := by
   rw [stageValue_eq_lookup]

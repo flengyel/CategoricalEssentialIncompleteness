@@ -58,7 +58,7 @@ theorem equivalent_cuts :
   ⟨CutDigits.lowerIdem_support a,CutDigits.upperIdem_support a⟩
 
 /-- The source idempotents remain inseparable in the category built from the
-foreign name fiber. Transporting a possible complementary separator back
+fiber of the new decoding map. Transporting a possible complementary separator back
 preserves the same partial identities and both bounding inequalities. -/
 theorem equivalent_cut_inseparability
     (hi : Inseparable (CutDigits.lowerIdem a) (CutDigits.upperIdem a)) :

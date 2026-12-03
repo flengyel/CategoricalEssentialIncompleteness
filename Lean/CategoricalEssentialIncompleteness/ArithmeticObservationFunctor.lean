@@ -117,7 +117,7 @@ theorem le_supportIdem_iff (a : Idem ClassicalPrograms.U) (P : Set ℕ)
     rw [ClassicalPrograms.J.map_comp]
     exact Idem.le_def.mp hm
 
-/-- The identity pair morphism from the categorical diagonal pair. -/
+/-- The identity on indices maps the diagonal pair into the observed pair. -/
 def diagonalToObservation (T : Theory) : diagonalPair ⟶ observedPair T where
   map := 𝟙 ClassicalPrograms.U
   total := rst_id _
@@ -151,8 +151,8 @@ theorem recursiveSupport_complementary (D : Set ℕ) (hD : ComputablePred (· �
     apply PartialFunctions.support_injective
     simp
 
-/-- The parameter observations inherit recursive inseparability from the
-new categorical diagonal construction, under consistency alone. -/
+/-- The positive and negative observations of every consistent c.e. extension of PA
+are recursively inseparable. -/
 theorem observations_recursivelyInseparable (T : ArithmeticTheory)
     [𝗣𝗔 ⪯ T] [T.RE] (hT : Consistent T) :
     Numerical.RecursivelyInseparable (positiveObservations T) (negativeObservations T) := by

@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.ForkProofComputability
 public import CategoricalEssentialIncompleteness.EnumerableWords
 
-/-! # Effective validity of the manuscript's finite proof trees -/
+/-! # Computable enumerability of valid finite Hilbert proof trees -/
 
 @[expose] public section
 

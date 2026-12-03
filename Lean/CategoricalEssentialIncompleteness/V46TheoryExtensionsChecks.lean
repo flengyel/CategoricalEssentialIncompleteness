@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46PartialSliceSpanPullback
 public import CategoricalEssentialIncompleteness.V46PartialSliceTheorySubobjects
 public import CategoricalEssentialIncompleteness.V46PartialSlicePostcomposeProducts
 
-/-! # Intended-statement checks for manuscript v57 Theorem 5.2 -/
+/-! # Postcomposition and reindexing for partial maps in slices -/
 
 @[expose] public section
 noncomputable section

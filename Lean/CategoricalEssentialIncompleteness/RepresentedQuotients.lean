@@ -12,17 +12,17 @@ public import CategoricalEssentialIncompleteness.BooleanDecisions
 /-!
 # Incompleteness of represented Boolean quotients along `J`
 
-The source of `J` is the ordinary total-arrow category of the enriched
+The source of `J` is the category of total global morphisms of the enriched
 restriction structure. Predicates are naturally identified with
 subobjects along `J`, and the representing domains are restriction
 idempotents of the underlying ordinary category. Representation is supplied
 by the internal section.
 
-The proof uses restriction domains, their lattice structure, predicate inverse
-images, and a representation section. These hypotheses suffice for the quotient
-conclusion; no recursion-category structure or Turing indexing is assumed here.
-This module does not establish the manuscript's proposed intrinsic construction
-from recursion categories to the predicates of a theory.
+Suppose the bound fibers of the presentation are the positive and negative
+predicates of the diagonal data and the identity on its object `U`
+differs from zero. Then every consistent quotient whose bound fibers arise
+from restriction domains is incomplete. In particular, the presentation admits
+no Boolean decision represented by complementary restriction domains.
 -/
 
 @[expose] public section

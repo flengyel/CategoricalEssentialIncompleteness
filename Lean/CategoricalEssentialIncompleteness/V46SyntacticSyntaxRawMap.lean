@@ -26,9 +26,9 @@ variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 variable {P C D : PredicateCategory T} {A B : Over P}
 
-/-- Totality of the two slice morphisms extends through the finite polynomial AST. The
-source is guarded by the coefficient and child-word predicates; neither a chosen
-evaluator nor a fold law occurs as a premise. -/
+/-- For each polynomial input in the source predicate and each parameter,
+the polynomial action induced by the two slice morphisms has a value.
+The proof is by induction on the polynomial. -/
 theorem mapRaw_arrow_exists (f : constantFamily P C ⟶ A) (g : constantFamily P D ⟶ B)
     (a : SyntaxPolynomial (PredicateCategory T)) (p : Obj T M P) (u : M)
     (h : (rawCarrier C D a).val.Evalb ![u]) :

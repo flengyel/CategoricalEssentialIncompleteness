@@ -12,9 +12,9 @@ public import Mathlib.Tactic.FinCases
 
 /-! # The derivation universal property in the numerical diagram category
 
-The explicit unary equivalence retains the old scalar proof and formula
-coordinates. The existing generic inference transport constructs the
-premise-pullback and algebra comparisons from the coefficient diagrams.
+The equivalence represents proof and formula codes by one-dimensional tuples.
+Transport of the inference functor gives the comparison isomorphisms for the
+premise pullbacks and the derivation algebra.
 -/
 
 @[expose] public section
@@ -356,8 +356,8 @@ def shapedComparison (a b : Idem EffectiveFork.V) :
   CategoryTheory.Functor.rightUnitor (printedH a b) ≪≫ shapedInferenceIso a b ≪≫
     (CategoryTheory.Functor.leftUnitor (shapedH a b)).symm
 
-/-- Transport changes only the constructor input chart. The conclusion
-and old proof carrier in every component are kept verbatim. -/
+/-- Transport along `shapedComparison` preserves the proof object and conclusion map of
+`printedAlgebra` and reindexes its constructor by the isomorphism of rule inputs. -/
 def shapedAlgebra (a b : Idem EffectiveFork.V) : Endofunctor.Algebra (shapedH a b) :=
   AlgebraTransport.mappedAlgebra (CategoryTheory.Equivalence.refl (C := Over sentences))
     (shapedComparison a b) (printedAlgebra a b)

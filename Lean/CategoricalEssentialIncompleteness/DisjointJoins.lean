@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.LocalLifting
 
-/-! # Disjoint morphism joins supply section lifts -/
+/-! # Lifting sections by taking joins of morphisms with disjoint domains -/
 
 @[expose] public section
 

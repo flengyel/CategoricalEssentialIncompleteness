@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.ForkTopology
 public import Mathlib.CategoryTheory.Limits.Shapes.Pullback.IsPullback.Basic
 
-/-! # Arbitrary open covers and the exact cosheaf gluing property -/
+/-! # Gluing for arbitrary open covers of the three-point space -/
 
 @[expose] public section
 

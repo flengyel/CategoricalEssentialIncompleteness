@@ -7,9 +7,9 @@ module
 
 public import CategoricalEssentialIncompleteness.V46ArithmeticNamedFormulaTranslation
 
-/-! The explicit naming context bounds all free names of a translated
-formula. This is a finite external syntax statement; internal PA numeral
-substitution and sentence-range proofs remain separate. -/
+/-! Every free variable in a translated formula is one of the names in
+the translation context. In the context with the single name 0, only 0
+can occur free. Translating a sentence in the empty context gives a sentence. -/
 
 @[expose] public section
 noncomputable section

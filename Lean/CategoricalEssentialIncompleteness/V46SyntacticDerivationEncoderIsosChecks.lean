@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationEncoderIsos
 
-/-! The original chosen finite powers are isomorphic to literal premise tuples. -/
+/-! The coding map from each chosen finite power to the corresponding object of premise tuples is an isomorphism. -/
 
 @[expose] public section
 noncomputable section

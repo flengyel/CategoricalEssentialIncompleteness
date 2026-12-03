@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.ForkHilbertTrees
 
-/-! # A recursive numerical coding of the exact finite proof-tree data -/
+/-! # Recursive coding of finite Hilbert proof trees -/
 
 @[expose] public section
 

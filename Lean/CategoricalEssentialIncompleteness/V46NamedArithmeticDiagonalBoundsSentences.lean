@@ -8,11 +8,11 @@ module
 public import CategoricalEssentialIncompleteness.V46NamedArithmeticDiagonalBoundsStandard
 public import Foundation.FirstOrder.Tarski.Elementary
 
-/-! # Fixed universal diagonal-bound sentences and elementary transfer
+/-! # Universal diagonal bounds and elementary equivalence
 
-These are standard truth statements, not assertions that PA proves the
-uniform Γ bounds. Elementary equivalence transfers their universal
-closures and hence covers every internal element of the target model.
+If the named calculus derives the translations of the PA axioms, both
+diagonal bounds hold in the standard model of arithmetic. Their universal
+closures therefore hold in every model elementarily equivalent to it.
 -/
 
 @[expose] public section
@@ -61,8 +61,8 @@ section Elementary
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 variable [M ≡ₑ[ℒₒᵣ] ℕ]
 
-/-- The same fixed two arithmetic sentences hold in every elementary
-equivalent code model, without any PA proof of Γ's consistency. -/
+/-- If the named calculus derives the translated PA axioms, both universal
+diagonal bounds hold in every model elementarily equivalent to ℕ. -/
 theorem elementary_sentences_of_axioms_admissible (A : Carrier)
     (hPA : ArithmeticNamedProofTranslation.AxiomsAdmissible A 𝗣𝗔) :
     (M↓[ℒₒᵣ] ⊧ positiveSentence A) ∧ (M↓[ℒₒᵣ] ⊧ negativeSentence A) := by

@@ -103,7 +103,7 @@ def productIso (X Y : Total) :
       (fun k ↦ Part.some (Nat.unpair k).2)
   rw [supportIdentity, Part.assert_pos (show n ∈ (product X.obj Y.obj).carrier from hn.1)]
 
-/-- The image of the numerical product cone has the full PER product property. -/
+/-- The functor to PERs sends the numerical product cone to a product cone. -/
 def productMapIsLimit (X Y : Total) :
     IsLimit (BinaryFan.mk (toPER.map (fst X Y)) (toPER.map (snd X Y))) := by
   let e := productIso X Y

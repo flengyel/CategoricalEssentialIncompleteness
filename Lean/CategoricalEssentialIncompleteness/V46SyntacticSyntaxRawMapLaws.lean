@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxRaw
 
-/-! # Pointwise graph equivalence is retained by the exact raw polynomial -/
+/-! # Polynomial action preserves pointwise equivalence of graphs -/
 
 @[expose] public section
 

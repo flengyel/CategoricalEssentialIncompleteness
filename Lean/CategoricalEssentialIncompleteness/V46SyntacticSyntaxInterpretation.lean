@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxSimulation
 public import CategoricalEssentialIncompleteness.V46SyntacticPredicatesLimits
 
-/-! # Sigma-one evaluation maps on the literal two-sort postfix carriers -/
+/-! # Σ₁ evaluation graphs for postfix terms and formulas -/
 
 @[expose] public section
 
@@ -24,8 +24,8 @@ open Coding Postfix
 variable {T : ArithmeticTheory} {P X Y : Carrier} {a b : RawPolynomial}
 variable (A : SliceAlgebra T P X Y a b)
 
-/-- A literal accepted word is evaluated by its full finite state vector,
-with one final tagged value of the requested sort. -/
+/-- Evaluation of an accepted word is witnessed by a coded sequence of states.
+The final stack contains a single value tagged with the requested sort. -/
 def evaluationFormula (formula : Bool) : 𝚺₁.Semisentence 3 :=
   let C := carrier formula a b
   let E := A.loopEvaluationGraph
@@ -48,8 +48,8 @@ omit [M↓[ℒₒᵣ] ⊧* T] in
           ![p, word, adjoin ⟪value, if formula then 1 else 0⟫ 0 + 1] := by
   cases formula <;> simp [evaluationFormula]
 
-/-- Internal PA record existence plus the parser/value sort simulation produces a value
-for every accepted literal word. -/
+/-- In every common model of PA and `T`, each accepted word has a unique
+value of the specified sort for every parameter in `P`. -/
 theorem evaluation_existsUnique (formula : Bool) (p word : M)
     (hp : P.val.Evalb ![p]) (hw : (carrier formula a b).val.Evalb ![word]) :
     ∃! value : M, (A.evaluationFormula formula).val.Evalb ![p, word, value] := by
@@ -68,8 +68,8 @@ theorem evaluation_existsUnique (formula : Bool) (p word : M)
   simpa using congrArg (pi₁ : M → M) hb
 
 omit [M↓[ℒₒᵣ] ⊧* T] in
-/-- The final state's positive common-fiber assertion supplies the target membership and
-its supplied projection to the parameter. -/
+/-- If the evaluation graph relates a parameter and a word to a value, the word
+has the specified sort and the value lies in the fiber over that parameter. -/
 theorem evaluation_fiber (formula : Bool) (p word value : M)
     (h : (A.evaluationFormula formula).val.Evalb ![p, word, value]) :
     P.val.Evalb ![p] ∧ (carrier formula a b).val.Evalb ![word] ∧
@@ -88,8 +88,8 @@ theorem evaluation_fiber (formula : Bool) (p word value : M)
 
 end Models
 
-/-- The categorical adapter pairs the arbitrary parameter with the
-literal word; the finite record remains an existential graph witness. -/
+/-- The binary evaluation graph takes the code of a parameter–word pair as input
+and relates it to the value given by the ternary evaluation formula. -/
 def evaluationGraph (formula : Bool) : Graph :=
   let E := A.evaluationFormula formula
   .mkSigma “source value. ∃ p word, !pairDef.val source p word ∧ !E.val p word value”

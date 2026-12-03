@@ -18,7 +18,7 @@ open EnumerableCarriers (support)
 
 open EffectiveFork (natCarrier)
 
-/-- Independent c.e. theorem domains at either endpoint omit an atom with both signs. -/
+/-- A c.e. set containing an endpoint theory and disjoint from its preimage under negation omits some atom and its negation. -/
 theorem endpoint_undecided_atom (i : Bool) (t : Idem natCarrier)
     (ht : endpointTheory i categoricalTheory ≤ t)
     (hc : t ⊓ Idem.pull (natArrow negCode negCode_computable) t = ⊥) :
@@ -49,7 +49,7 @@ theorem endpoint_undecided_atom (i : Bool) (t : Idem natCarrier)
     · exact Or.inr ((neg k).mpr (all k hk))
   exact h.no_separator ⟨p, n, ⟨h.disjoint, cover⟩, le_rfl, le_rfl⟩
 
-/-- The signed atom at a component of a compatible family has the same two failures. -/
+/-- If a restriction idempotent consistently extends the fork theory, its support at each endpoint omits some atom and its negation. -/
 theorem exists_undecided_atom (i : Bool) (t : Idem S) (ht : categoricalTheory ≤ t)
     (hc : t ⊓ Idem.pull nu t = ⊥) :
     ∃ k : ℕ, atomCode k ∉ support (endpointTheory i t) ∧
@@ -61,8 +61,8 @@ theorem exists_undecided_atom (i : Bool) (t : Idem S) (ht : categoricalTheory �
 
 open CategoricalEssentialIncompleteness.V46.ForkAxiomClosure
 
-/-- For arbitrary c.e. endpoint axioms, the two missing sentences are literally
-the atom on the selected label and its formal negation. -/
+/-- If the theorems of a consistent c.e. axiom set contain the endpoint theory,
+there is an atom such that neither it nor its negation is derivable from those axioms. -/
 theorem axioms_undecided_atom (i : Bool) (A : Set ℕ) (hA : REPred (· ∈ A))
     (hext : support (endpointTheory i categoricalTheory) ⊆ theoremCodes A)
     (hc : ∀ p : Formula, ¬(Derives A p ∧ Derives A (.neg p))) :

@@ -11,9 +11,9 @@ public import CategoricalEssentialIncompleteness.V46KleeneQuotientIdempotents
 
 /-! # Uniform equality of indices for the trace formula of Section 6
 
-At every pair of printed types, the class of an index for the bounded
-equational trace represents the morphism with that same index. Extension
-of the arithmetic theory preserves its representative.
+For each pair of objects in the normalized program category, the class of
+an equational program index represents the morphism with that index.
+Extension of the arithmetic theory preserves the chosen representative.
 -/
 
 @[expose] public section

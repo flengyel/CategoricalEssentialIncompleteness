@@ -67,8 +67,8 @@ private theorem occurrence_congr (V : Carrier) (σ π : ℕ → Carrier) (d : �
   cases hw
   rfl
 
-/-- The two false-fiber inclusions have the same point image under the already constructed
-name/formula product chart. -/
+/-- The product isomorphism for names and formulas identifies the images
+of the two inclusions of distribution parameters. -/
 theorem image_iff (q : NumericalTuples.Point B) :
     (∃ a, (S).distributionInclusion.toFun a = q) ↔
       ∃ a : NumericalTuples.Point (numericalInterpretation.obj (S₀).distributionParameters),

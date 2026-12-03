@@ -25,13 +25,13 @@ namespace CategoricalEssentialIncompleteness.V46.ArithmeticSentenceInseparabilit
 open NamedArithmeticSignature
 attribute [local irreducible] ArithmeticDiagonalCodes.diagonalIndex
 
-/-- The carrier remains opaque while membership is packaged as a set. -/
+/-- A natural number satisfying the predicate of `C` belongs to the set it defines. -/
 theorem mem_literal_set (C : SyntacticPredicates.Carrier) (w : ℕ)
     (h : C.val.Evalb (M := ℕ) ![w]) :
     w ∈ {z : ℕ | C.val.Evalb (M := ℕ) ![z]} := h
 
-/-- These are the selected conclusion-image programs on sentence words, including the
-constructed negation inverse image. -/
+/-- The set of codes of sentences provable from the axioms represented
+by `A`. -/
 def theoremSet (A : SyntacticPredicates.Carrier) : Set ℕ :=
   {word | (SyntacticGeneratedAxioms.literalTheoremCarrier 𝗣𝗔
     variableSymbols functionSymbols relationSymbols bound A).val.Evalb (M := ℕ) ![word]}
@@ -56,8 +56,8 @@ theorem theta_eq_fixed_function :
   funext n
   exact theta_eq_fixed n
 
-/-- A generic literal-word chart is established before specializing the
-opaque diagonal formula, preserving the selected conclusion program. -/
+/-- If the positive proof predicate for `φ` holds at `n`, the theorem predicate
+holds of the code obtained by substituting the numeral for `n` in `φ`. -/
 theorem positive_literal_eval (A : SyntacticPredicates.Carrier)
     (φ : NamedArithmeticSignature.Formula) (n : ℕ)
     (h : (NamedArithmeticProofSearch.positive A φ).val.Evalb (M := ℕ) ![n]) :
@@ -95,9 +95,9 @@ theorem computable_preimage (R : Set ℕ) (hR : ComputablePred (· ∈ R))
   funext n
   exact congrFun he (f n)
 
-/-- The full separator proof is formula-generic. This keeps the source formula and its
-concrete numerical substitution value distinct until the diagonal formula is supplied
-with its proved bounds. -/
+/-- If numeral substitution in `φ` maps the first diagonal set into the theorems
+and the second into the refutations, the inverse image of a recursive separator
+would separate the two diagonal sets. -/
 theorem no_recursive_separator_of_bounds (A : SyntacticPredicates.Carrier)
     (φ : NamedArithmeticSignature.Formula) (hφ : ∀ y, y ∈ φ.freeVariables → y = 0)
     (hAlpha : ∀ n : ℕ, ArithmeticDiagonalCodes.alpha.val.Evalb (M := ℕ) ![n] →
@@ -119,8 +119,8 @@ theorem no_recursive_separator_of_bounds (A : SyntacticPredicates.Carrier)
     intro n hnC hnBeta
     exact Set.disjoint_left.mp hRefutations hnC (negative_member A φ hφ n (hBeta n hnBeta))
 
-/-- The Gamma theorem and refutation sets have no recursive separator. Both concrete
-bounds are proved from the inclusion of PA in Γ; Θ is identified by theta_eq_fixed. -/
+/-- If every PA axiom is derivable from `A`, no recursive set contains every theorem
+code of `A` and is disjoint from its refutation codes. -/
 theorem no_recursive_separator (A : SyntacticPredicates.Carrier)
     (hPA : ArithmeticNamedAxiomComparison.ExtendsPA A) :
     ¬ ∃ R : Set ℕ, ComputablePred (· ∈ R) ∧ theoremSet A ⊆ R ∧

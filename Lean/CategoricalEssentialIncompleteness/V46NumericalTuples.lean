@@ -416,8 +416,8 @@ instance comparison_isEquivalence : comparison.IsEquivalence := {}
 numerical carriers. -/
 def equivalence : Object ≌ EnumerableCarriers.Total := comparison.asEquivalence
 
-/-- Hence it presents every total object of the classical restriction
-splitting, not only the included numerical base object. -/
+/-- The category of numerical tuples is equivalent to the category of total
+morphisms in the restriction splitting of the classical program category. -/
 def classicalTotalEquivalence :
     Object ≌ WideSubcategory (isTotal (C := SplitObject ClassicalPrograms.Rec)) :=
   equivalence.trans EnumerableCarriers.inclusion_rst.totalEquivalence

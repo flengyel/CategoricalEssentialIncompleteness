@@ -25,8 +25,8 @@ local notation "Tm" => NamedFiniteSyntax.Term (NamedPostfixEncoding.Symbols σ) 
 local notation "Fm" => NamedFiniteSyntax.Formula
   (NamedPostfixEncoding.Symbols σ) (NamedPostfixEncoding.Symbols π) d
 
-/-- A finite proof retains the original variable names and all ordered
-premises. Γ axioms are filtered by literal sentencehood. -/
+/-- Finite derivations preserve variable names and premise order. An enumerated
+formula of `Γ` can serve as an axiom only when it has no free variables. -/
 inductive Derives : Fm → Prop
   | «axiom» (φ : Fm) (enumerated : Γ.val.Evalb ![formulaCode φ])
       (sentence : φ.freeVariables = []) : Derives φ

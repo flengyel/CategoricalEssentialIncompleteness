@@ -12,7 +12,7 @@ public import Mathlib.CategoryTheory.Types.Basic
 /-!
 # The global predicate functor and subobjects along `J`
 
-The global predicate lattice is reindexed onto the total-arrow category.
+The global predicate lattice is indexed by the category of total morphisms.
 A natural family of order isomorphisms with the subobject lattices along `J`
 induces a natural isomorphism of the underlying presheaves. The induced map
 from ordinary restriction domains to subobjects is a natural injective bounded

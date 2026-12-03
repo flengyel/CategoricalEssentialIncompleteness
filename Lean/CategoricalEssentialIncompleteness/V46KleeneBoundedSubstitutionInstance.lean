@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46KleeneBoundedSubstitution
 public import CategoricalEssentialIncompleteness.V46KleeneBoundedTerms
 
-/-! # Bounded Df7 and Df8 at the actual equational expressions -/
+/-! # Bounded formulas for substitution and occurrence in Kleene's equational language (Df7 and Df8) -/
 
 @[expose] public section
 noncomputable section

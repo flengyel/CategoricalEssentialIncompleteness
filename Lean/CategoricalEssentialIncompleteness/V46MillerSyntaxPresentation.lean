@@ -133,8 +133,8 @@ theorem words_support (formula : Bool) (p q : SyntacticSyntax.RawPolynomial) :
     (words P formula p q).support =
       {w : ℕ | (SyntacticSyntax.Postfix.plainCarrier formula p q).val.Evalb (M := ℕ) ![w]} := rfl
 
-/-- The source is the already constructed original plain-postfix algebra.
-Its initiality is not transported to the larger uniform morphism class. -/
+/-- The source algebra is the postfix syntax algebra in the predicate
+category for PA. -/
 abbrev sourceAlgebra (p q : SyntaxPolynomial (PredicateCategory 𝗣𝗔)) :=
   SyntacticSyntax.plainPostfixAlgebra 𝗣𝗔 p q
 

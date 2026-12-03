@@ -47,8 +47,8 @@ def graphPullCarrier {C D : Carrier} (f : GraphMorphism T C D) (E : Carrier) : C
 
 variable [𝗣𝗔 ⪯ T]
 
-/-- This is source-category equality, with no standard-model premise or
-model-disjointness premise. -/
+/-- Pulling the idempotent of a predicate back along a graph morphism
+gives the idempotent of the inverse image of the predicate. -/
 theorem graphPullCarrier_idem {C D : Carrier} (f : GraphMorphism T C D) (E : Carrier) :
     Idem.pull (omegaArrow T f.programClass) (predicateIdem T E) =
       predicateIdem T (graphPullCarrier T f E) := by

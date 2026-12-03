@@ -133,7 +133,7 @@ theorem candidateRelation_rootLaw :
   · exact constructor_factorization f.f.1 f.f.2 true (algebraFormulaOperation B) f.f.2
       (algebraHom_raw_formula_constructor B f) r u value hu hv
 
-/-- Evaluator uniqueness now applies to the graph of every algebra morphism. -/
+/-- On each term or formula in the support, the algebra morphism and the fold give the same value at each parameter. -/
 theorem algebraHom_candidate_fold_value (formula : Bool) (word : ℕ)
     (hw : word∈(uniformWords formula p q).support) (r x y : ℕ)
     (hx : candidateRelation f.f.1 f.f.2 formula r word x)

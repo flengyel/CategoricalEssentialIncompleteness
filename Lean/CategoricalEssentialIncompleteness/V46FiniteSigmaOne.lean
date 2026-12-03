@@ -83,8 +83,8 @@ theorem witnessVector_exists (R : Matrix) (a : M)
 
 end Models
 
-/-- The direct membership assertion is deliberately an ordinary formula;
-the implication from an entry graph is not assumed Sigma-one. -/
+/-- The assertion that every entry of a coded vector satisfies `C`, expressed with the
+length and entry relations. -/
 def allEntriesCondition (C : Carrier) : ArithmeticSemisentence 1 :=
   “a. ∀ l, !lenDef.val l a → ∀ i < l, ∀ x < a,
     !nthDef.val x a i → !C.val x”

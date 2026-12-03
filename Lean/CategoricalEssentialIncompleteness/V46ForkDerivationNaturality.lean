@@ -20,8 +20,8 @@ open CategoryTheory CategoryTheory.Limits
 open CategoricalEssentialIncompleteness.LocalConnectedness
 namespace CategoricalEssentialIncompleteness.V46.ForkDerivation.Naturality
 
-/-- The explicit unary presentation keeps every old carrier value as its dimension-one
-tuple. Its program is the given partial program. -/
+/-- The induced map on one-dimensional tuples acts by the underlying function of
+`f` and is represented by its partial recursive program. -/
 def unaryMap {X Y : EnumerableCarriers.Total} (f : X ⟶ Y) :
     NumericalTuples.unary X ⟶ NumericalTuples.unary Y where
   toFun := EnumerableCarriers.totalFunction f
@@ -410,8 +410,8 @@ theorem fold_mp (D : Endofunctor.Algebra (Component.rules A B hA hB).inference)
   exact (congrArg (fold A B hA hB D).toFun hs.symm).trans
     (hc.trans (congrArg D.str.left.toFun hn))
 
-/-- All six equations are derived from the algebra morphism. The proof labels and ordered
-children are those of the old proof carrier. -/
+/-- The fold evaluates proof trees in the target algebra. Its six equations cover the
+three logical axiom schemes, the positive and negative axioms, and modus ponens. -/
 def foldEvaluation (D : Endofunctor.Algebra (Component.rules A B hA hB).inference) :
     SelectedTrees.Evaluation (targetOperations A B hA hB D) where
   value := foldValue A B hA hB D
@@ -853,8 +853,8 @@ private theorem native_nullary_natural
   exact (congrArg (proofMap hA hB hA' hB' f hf ha hb).toFun hs).trans
     ((proofMap_selected hA hB hA' hB' f hf ha hb t ⟨p,ht⟩).trans hd.symm)
 
-/-- The old proof relabeling itself is an inference-algebra map over
-atom relabeling. Every matched MP input is included in this statement. -/
+/-- Relabeling atoms induces a map of proof algebras. It preserves each axiom
+constructor and commutes with modus ponens on proofs with matching conclusions. -/
 theorem native_algebra_naturality :
     AlgebraNaturality hA hB hA' hB' (Component.algebra A B hA hB)
       (Component.algebra A' B' hA' hB') f hf ha hb

@@ -1883,10 +1883,10 @@ inseparable. `V46SignedFirstOrderIncompleteness` proves the equivalence.
 `V46ArithmeticSignedTheory` gives the diagonal example in the predicate category
 of Peano arithmetic.
 
-The arithmetic development compares derivations of a theory with those of the
-indexed family and constructs a uniform family of independent sentences.
-The Miller sequence construction uses strict rational cuts. The three-point
-space gives an example using cosheaves and finite derivations.
+For each program index `e`, adjoin to the chosen PA axioms all arithmetic sentences
+on whose codes program `e` halts. A total recursive function sends each index for which
+the resulting theory is consistent to the code of a sentence independent of that theory.
+The other examples use strict rational cuts for Miller sequences and cosheaves on a three-point space.
 
 ## Numerical representations
 

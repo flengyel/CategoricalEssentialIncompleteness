@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationRules
 
-/-! The positive literal matching carrier has the pullback universal property. -/
+/-! Pairs with a common image form the pullback of two graph morphisms. -/
 
 @[expose] public section
 noncomputable section
@@ -20,7 +20,7 @@ namespace CategoricalEssentialIncompleteness.V46.SyntacticDerivation.RuleInput
 variable {T : ArithmeticTheory} [𝗣𝗔 ⪯ T] {A B F : Carrier}
 variable (p : GraphMorphism T A F) (q : GraphMorphism T B F)
 
-/-- A matching input is a subobject of the literal ordered product. -/
+/-- The predicate for pairs with a common image implies the product predicate. -/
 theorem toProductProof : T ⊢ inclusionSentence (carrier p q) (productCarrier A B) := by
   apply complete.{0} T
   intro M _ hM
@@ -77,7 +77,7 @@ instance toProduct_mono : Mono (toProduct p q) := by
     obtain ⟨hA, hB, _⟩ := carrier_components p q u hu
     exact ⟨u, ⟨hu, rfl⟩, π₁ u, (pair_unpair u).symm, hA, hB⟩
 
-/-- Both projections jointly determine a morphism into the literal matching carrier. -/
+/-- The projections from the pullback are jointly monic. -/
 theorem hom_ext {X : PredicateCategory T} (f g : X ⟶ (carrier p q : PredicateCategory T))
     (h₁ : f ≫ representedArrow T (label p q) = g ≫ representedArrow T (label p q))
     (h₂ : f ≫ representedArrow T (children p q) = g ≫ representedArrow T (children p q)) :
@@ -108,8 +108,8 @@ variable (b : X ⟶ (B : PredicateCategory T))
 variable (h : a ≫ representedArrow T p = b ≫ representedArrow T q)
 
 include h in
-/-- The existing product lift already has the positive matching property whenever its two
-legs satisfy the given square. -/
+/-- If the given square commutes, the product lift
+takes values in the subobject of pairs with a common image. -/
 theorem lift_support : T ⊢ supportSentence X (carrier p q) (productLift T a b).graph := by
   apply complete.{0} T
   intro M _ hM
@@ -161,8 +161,8 @@ def lift : GraphMorphism T X (carrier p q) where
   rw [← toProduct_children, ← Category.assoc, lift_toProduct]
   exact productLift_snd T a b
 
-/-- The positive matching carrier presents the categorical pullback of the two supplied
-graph morphisms. -/
+/-- The projections from the object of pairs with a common image
+form a pullback square for the graph morphisms `p` and `q`. -/
 theorem isPullback :
     IsPullback (representedArrow T (label p q)) (representedArrow T (children p q))
       (representedArrow T p) (representedArrow T q) := by

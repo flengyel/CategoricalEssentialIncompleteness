@@ -32,7 +32,7 @@ def ruleOperationArrow : @Quiver.Hom (PredicateCategory T) inferInstance
 def ruleOperation : GraphMorphism T (ruleInputCarrier R q i) Q :=
   chosenGraph T (ruleOperationArrow R q α i)
 
-/-- These are derived T-proofs on the positive matching carrier. -/
+/-- The theory `T` proves that the rule operation is total on its domain of matching inputs. -/
 theorem ruleOperation_total :
     T ⊢ totalSentence (ruleInputCarrier R q i) (ruleOperation R q α i).graph :=
   (ruleOperation R q α i).total

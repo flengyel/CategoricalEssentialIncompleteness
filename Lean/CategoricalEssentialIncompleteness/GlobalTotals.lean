@@ -110,7 +110,7 @@ def globalTotalEquivalence : (R.totalHom products).Global ≌ R.GlobalTotal wher
     change (R.toGlobalTotal products).map (𝟙 X) ≫ 𝟙 _ = _
     simp
 
-/-- Binary products exist in the ordinary total-arrow category by the comparison. -/
+/-- The category of total global morphisms has binary products. -/
 theorem globalTotalHasBinaryProducts (products : R.Products) : HasBinaryProducts R.GlobalTotal :=
   Adjunction.hasLimitsOfShape_of_equivalence (R.globalTotalEquivalence products).inverse
 

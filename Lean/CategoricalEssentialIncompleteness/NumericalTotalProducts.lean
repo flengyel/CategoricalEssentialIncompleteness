@@ -31,7 +31,7 @@ theorem partialPair_isTotal {W X Y : Numerical} {f : W ⟶ X} {g : W ⟶ Y}
   rw [restrict_partialPair, show restrict f = 𝟙 W from hf,
     show restrict g = 𝟙 W from hg, Category.id_comp]
 
-/-- Pairing in the original numerical total-arrow category. -/
+/-- Pairing of total numerical morphisms. -/
 def totalPair {W X Y : Total} (f : W ⟶ X) (g : W ⟶ Y) : W ⟶ totalProduct X Y :=
   ⟨partialPair f.hom g.hom, partialPair_isTotal f.property g.property⟩
 
@@ -47,7 +47,7 @@ def totalPair {W X Y : Total} (f : W ⟶ X) (g : W ⟶ Y) : W ⟶ totalProduct X
   change partialPair f.hom g.hom ≫ partialSnd X.obj Y.obj = g.hom
   rw [partialPair_snd, show restrict f.hom = 𝟙 W.obj from f.property, Category.id_comp]
 
-/-- Total partial pairing agrees with the lift of the existing product cone. -/
+/-- Pairing two total morphisms gives the unique morphism to the numerical product with the prescribed projections. -/
 theorem totalPair_eq_lift {W X Y : Total} (f : W ⟶ X) (g : W ⟶ Y) :
     totalPair f g = (productIsLimit X Y).lift (BinaryFan.mk f g) := by
   apply BinaryFan.IsLimit.hom_ext (productIsLimit X Y)

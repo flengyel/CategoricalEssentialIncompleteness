@@ -47,8 +47,8 @@ theorem domain_graph (X : TotalSplit T) (x y : M) :
   · rintro ⟨hx, rfl⟩
     exact hx
 
-/-- This is exactly the domain chosen to split the partial identity
-`F_M(e)`, expressed in the already-existing partial-function interpretation. -/
+/-- The domain of the interpreted partial identity consists of the elements
+it fixes. -/
 abbrev CanonicalDomain (X : TotalSplit T) : Type :=
   {x : SyntacticModel.carrier M (objectCode X.obj.base) //
     x ∈ SyntacticModel.arrow T M X.obj.domain.hom x}

@@ -54,7 +54,7 @@ theorem signed_size_queries (D : Set ℕ) (i : ℕ) :
   exact ⟨⟨fun h => by_contra fun nh => Janiczak.Consequence.compatible hc h (neg nh), pos⟩,
     ⟨fun h hi => Janiczak.Consequence.compatible hc (pos hi) h,neg⟩⟩
 
-/-- The actual signed presentation at D has enumerable axioms precisely when D is recursive. -/
+/-- The axiom codes of the signed theory for `D` and its complement are c.e. if and only if `D` is recursive. -/
 theorem signed_axiom_words_iff_recursive (D : Set ℕ) :
     REPred (fun w => w ∈ encode '' theory (Signed D Dᶜ)) ↔ ComputablePred (· ∈ D) := by
   refine ⟨fun he => recursive_of_size_queries D _ he ?_ ?_, ?_⟩
@@ -132,7 +132,7 @@ private instance : L.LORDefinable where
     · simp
   rel_iff {k c} := by simpa [models_iff] using! @binary_relations k c
 
-/-- Restrict arithmetic proof search to actual codes of sentences in the class-size language. -/
+/-- If the axiom codes are c.e., so are the codes of provable sentences in the class-size language. -/
 theorem theorem_words_enumerable {T : Theory L} (axioms : REPred (· ∈ encode '' T)) :
     REPred (· ∈ TheoremWords T) := by
   let _ : T.RE := ⟨(REPred.comp Computable.encode axioms).of_eq (fun φ => by simp)⟩
@@ -150,7 +150,7 @@ theorem theorem_words_enumerable {T : Theory L} (axioms : REPred (· ∈ encode 
     rw [← Sentence.quote_eq_encode_nat,provable_iff_provable]
     exact (inferInstance : T ⪯ T.craig).wk hp
 
-/-- The deductive closure of the actual signed axioms has c.e. theorem codes iff D is recursive. -/
+/-- The theorem codes of the signed theory for `D` and its complement are c.e. if and only if `D` is recursive. -/
 theorem signed_theorem_words_iff_recursive (D : Set ℕ) :
     REPred (· ∈ TheoremWords (theory (Signed D Dᶜ))) ↔ ComputablePred (· ∈ D) := by
   refine ⟨fun h => recursive_of_size_queries D _ h ?_ ?_,

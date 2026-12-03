@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationTuples
 
-/-! Literal ordered tuple action agrees with the polynomial power map. -/
+/-! Naturality of tuple encoding with respect to maps of finite powers. -/
 
 @[expose] public section
 noncomputable section
@@ -19,7 +19,7 @@ open CategoricalEssentialIncompleteness.V46.SyntacticPredicates
 open CategoricalEssentialIncompleteness.V46.SyntacticSyntax
 namespace CategoricalEssentialIncompleteness.V46.SyntacticDerivation
 variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
-/-- The exact finite powers and maps used by the inference functor. -/
+/-- The finite-power functor used by the inference functor. -/
 def premisePowerFunctor (n : ℕ) : PredicateCategory T ⥤ PredicateCategory T where
   obj F := finitePower (D := PredicateCategory T) F n
   map f := finitePowerMap f n
@@ -33,8 +33,8 @@ def premiseProductFunctor (F G : PredicateCategory T ⥤ PredicateCategory T) :
   map_id X := by simp
   map_comp f g := by rw [F.map_comp, G.map_comp, prod.map_map]
 
-/-- Equality of the entire functors supplies the needed transport
-naturality, including the chosen unit and each binary product. -/
+/-- The finite-power functor equals the composite of the diagonal functor
+with evaluation of the corresponding power polynomial. -/
 theorem premisePowerFunctor_eq (n : ℕ) :
     premisePowerFunctor T n = Functor.diag (PredicateCategory T) ⋙
       (SyntaxPolynomial.power .term n).eval := by
@@ -170,8 +170,8 @@ theorem finitePowerEncoder_relation (F : PredicateCategory T) (n : ℕ) (x u : M
 
 end ModelsForCompatibility
 
-/-- The constructed arithmetic tuple action commutes with the original
-categorical finite-power map and both constructed finite-power encoders. -/
+/-- Encoding a tuple after applying the finite-power map gives the same result
+as first encoding the tuple and then applying the graph morphism componentwise. -/
 theorem tupleMorphism_compatibility {F G : PredicateCategory T}
     (f : GraphMorphism T F G) (n : ℕ) :
     finitePowerMap (representedArrow T f) n ≫ representedArrow T (finitePowerEncoder T G n) =

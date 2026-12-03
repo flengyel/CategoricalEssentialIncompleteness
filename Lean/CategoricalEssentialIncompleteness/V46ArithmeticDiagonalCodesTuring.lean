@@ -28,8 +28,8 @@ open CategoricalEssentialIncompleteness.LocalConnectedness
 
 namespace CategoricalEssentialIncompleteness.V46.ArithmeticDiagonalCodes
 
-/-- This one fixed program presents the old Turing morphism with exponential input
-coordinates. The old parameter remains input data. -/
+/-- On the exponential code of a program index and an argument, this graph gives the
+output of `tauIndex` on the same pair in its own input coding. -/
 def oldTauTemplateGraph : Graph :=
   let E := ExponentialPairing.graph
   let H := tauGraph
@@ -74,8 +74,8 @@ theorem oldTauTemplate_uniform :
     Uniform 𝗣𝗔 (eventualGraph oldTauTemplateIndex) oldTauTemplateGraph :=
   SyntacticSearch.search_uniform_of_functional 𝗣𝗔 oldTauTemplateGraph oldTauTemplateGraph_functional
 
-/-- A program computes q -> s(v,q); its PA totality was constructed in Lemma 6.1 rather
-than supplied as a choice of parameter morphisms. -/
+/-- The index of the program that specializes `oldTauTemplateIndex` to its input
+parameter. PA proves that this program is total. -/
 def adapterIndex : ℕ := UniformTrace.specializerSectionIndex oldTauTemplateIndex
 
 def adapter : omegaObject 𝗣𝗔 ⟶ omegaObject 𝗣𝗔 :=
@@ -96,8 +96,8 @@ theorem adapter_program_graph (q r : M) :
   simp only [numeral_eq_natCast_app] at hs
   exact hs.symm.trans (UniformTrace.specializerSection_eval oldTauTemplateIndex q r)
 
-/-- The selected specialized index simulates precisely the old Turing
-application at all parameters and inputs of an arbitrary PA model. -/
+/-- In every model of PA, the program specialized at `q` has output `y` on `x`
+if and only if `tauIndex` has output `y` on the pair of `q` and `x`. -/
 theorem adapter_application (q x y : M) :
     UniformTrace.graph.val.Evalb
       ![UniformTrace.specialize (oldTauTemplateIndex : M) q,x,y] ↔
@@ -131,8 +131,8 @@ theorem adapter_total : isTotal adapter := by
   exact ⟨CodedObjectMembership.memberFormula_omega_eval q,
     (adapter_program_graph q _).mpr rfl,CodedObjectMembership.memberFormula_omega_eval _⟩
 
-/-- This is the source-category bridge, not an equality of the two Turing morphisms and
-not a standard-model extensionality argument. -/
+/-- Precomposing `sourceTau` with `adapter` on its program coordinate and the identity
+on its argument coordinate gives the Turing morphism `typedTau` over PA. -/
 theorem adapter_factorization :
     CategoryTheory.PCategoryStruct.nearProd_map adapter (𝟙 (omegaObject 𝗣𝗔)) ≫ sourceTau = typedTau 𝗣𝗔 := by
   apply CodedHom.ext

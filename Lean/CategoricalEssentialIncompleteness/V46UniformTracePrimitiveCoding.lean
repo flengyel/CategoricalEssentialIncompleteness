@@ -56,8 +56,8 @@ noncomputable def traceCheck (e x t : ℕ) : ℕ := by
   classical
   exact if traceFormula.val.Evalb ![e, x, t] then 1 else 0
 
-/-- The primitive function comes with its Code.eval proof. The standard model bridge
-identifies it with the chosen trace check. -/
+/-- The function computed by the trace program agrees on the natural numbers
+with the trace test, which is therefore primitive recursive. -/
 theorem traceCheck_primrec :
     Primrec (fun p : ℕ × ℕ × ℕ => traceCheck p.1 p.2.1 p.2.2) := by
   obtain ⟨f, hcf, hpf⟩ := PrimitiveCoding.PrimitiveTotal.traceProgram

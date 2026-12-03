@@ -94,7 +94,7 @@ theorem mem_V_right (x y : ℕ) : y ∈ val V.rightMap x ↔ y=rightCoordinate x
 @[simp] theorem right_quad (k z a b : ℕ) : rightCoordinate (quadCode (k,z,a,b)) = Nat.pair k b := by
   simp [rightCoordinate, quadCode]
 
-/-- These are the component values; no whole-space cosheaf value is used here. -/
+/-- The span on three copies of `ℕ` with legs `leftCoordinate` and `rightCoordinate`. -/
 def universalDiagram : Fork.Diagram := ⟨ℕ, ℕ, ℕ, leftCoordinate, rightCoordinate⟩
 
 theorem universal_no_decidable_equality : ¬ Nonempty (Fork.EqualityDecision universalDiagram) := by

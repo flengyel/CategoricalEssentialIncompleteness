@@ -45,8 +45,8 @@ variable (V : Carrier) (σ π : ℕ → Carrier) (sort : Bool)
 
 abbrev nativeCarrier := Postfix.carrier sort (termShape V σ d) (formulaShape V π d)
 
-/-- Check the literal coefficient conditions on the printed sequence. A scan
-of its constructor records must finish with a singleton stack of the given sort. -/
+/-- A printed sequence is accepted exactly when it satisfies the coefficient predicates
+and its constructor records leave a singleton stack of the requested sort. -/
 def printedCarrier : Carrier := let C := printedCoefficients V σ π d; let E := toWordGraph d
   let P := Postfix.plainCarrier sort (termShape V σ d) (formulaShape V π d)
   .mkSigma “z. !C.val z ∧ ∃ w, !E.val w z ∧ !P.val w”

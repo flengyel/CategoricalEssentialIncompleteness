@@ -63,7 +63,7 @@ theorem image_eq_top_iff_regularEpi [Regular C] {X Y : C} (f : X ⟶ Y) :
     exact ExtremalEpi.subobject_eq_top f
       (by simpa using imageSubobject_factors_comp_self f (𝟙 X))
 
-/-- If a composite is a regular epimorphism, its second morphism is a regular epimorphism. -/
+/-- In a regular category, if `f ≫ g` is a regular epimorphism, so is `g`. -/
 theorem regularEpi_of_comp [Regular C] {X Y Z : C} (f : X ⟶ Y) (g : Y ⟶ Z)
     [IsRegularEpi (f ≫ g)] : IsRegularEpi g := by
   have : ExtremalEpi g := ExtremalEpi.mk_of_hasEqualizers g (by

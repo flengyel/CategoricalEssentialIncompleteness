@@ -54,8 +54,8 @@ theorem map_switch_section (F : RangeFunctor R A) {U : R} (c c' : Idem U)
     rw [← F.toFunctor.map_comp, ← F.toFunctor.map_comp, hℓ.receives]
 
 omit [RestrictionCoproducts R] in
-/-- This sufficient condition is separate from the section-lifting theorem's lifting
-hypothesis. -/
+/-- If the source category satisfies choice, every range functor satisfies the
+section-lifting hypothesis at each source object. -/
 theorem section_lifting_of_choice [CategoryTheory.HasChoice R]
     (F : RangeFunctor R A) (U : R) : SectionLifting F U := by
   intro c c' hc

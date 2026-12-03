@@ -28,8 +28,8 @@ open PrintedObjectCoding
 
 variable (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
 
-/-- The numerical carrier of each printed object has precisely the restriction
-idempotents of the number object. This identification preserves their order. -/
+/-- For each object of the normalized program category, the restriction idempotents
+are order-isomorphic to the restriction idempotents of the number object. -/
 def idempotentOrder (X : NormalizedCategory T) : Idem X ≃o Idem (omegaObject T) where
   toFun a := ⟨a.hom.hom,congrArg (fun f : X ⟶ X => f.hom) a.restriction⟩
   invFun a := ⟨InducedCategory.homMk a.hom,InducedCategory.hom_ext a.restriction⟩

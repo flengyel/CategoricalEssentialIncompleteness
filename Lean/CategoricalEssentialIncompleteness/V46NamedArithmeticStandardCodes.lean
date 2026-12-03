@@ -8,9 +8,9 @@ module
 public import CategoricalEssentialIncompleteness.V46NamedArithmeticSignature
 public import CategoricalEssentialIncompleteness.V46NamedPostfixFreeVariables
 
-/-! Positive Sigma-one graph instances commute with standard numeral
-parameters in every PA model. This is a comparison of arithmetic code
-values; it does not identify old bound-variable syntax with named syntax. -/
+/-! Every Σ₁ formula true of a tuple of natural numbers holds of the
+corresponding numerals in every model of PA. In particular, interpreting
+a standard syntax code preserves pairing, constructors and free-variable lists. -/
 
 @[expose] public section
 noncomputable section

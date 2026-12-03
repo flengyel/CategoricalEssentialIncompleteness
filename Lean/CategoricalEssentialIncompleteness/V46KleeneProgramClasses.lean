@@ -11,9 +11,9 @@ public import CategoricalEssentialIncompleteness.V46PrintedObjectCodingModels
 
 /-! # The quotient of equational program indices in the syntactic category
 
-For any extension of PA the equivalence relation is one uniformly provable
-equality of graphs. The two numerical program translations therefore descend
-to inverse maps on quotient morphisms at each pair of printed object types.
+For an extension `T` of PA, two indices are equivalent if `T` proves that
+their graphs agree on all inputs and outputs. The translations between
+equational programs and computation histories induce inverse maps on the quotients.
 -/
 
 @[expose] public section
@@ -108,7 +108,7 @@ def programEquiv : NativeQuotient T ≃ ProgramQuotient T where
 @[simp] theorem programEquiv_nativeClass (e : ℕ) :
     programEquiv T (nativeClass T e)=classOf T (toHistory e) := rfl
 
-/-- At every source and target the map uses their printed total numerical carriers. -/
+/-- For objects `X` and `Y`, morphisms from `X` to `Y` correspond bijectively to classes of equational program indices. -/
 def homEquiv (X Y : PrintedObjectCoding.NormalizedCategory T) : (X ⟶ Y) ≃ NativeQuotient T :=
   (PrintedObjectCoding.homProgramEquiv T X Y).trans (programEquiv T).symm
 
@@ -127,7 +127,7 @@ theorem arrow_relation (X Y : PrintedObjectCoding.NormalizedCategory T) (e : ℕ
   rw [models_iff,uniformSentence_eval] at h
   exact (h x y).symm
 
-/-- Relational composition of the actual native sections is the category composition. -/
+/-- If `T` proves that the graph of `j` is the relational composite of the graphs of `e` followed by `f`, then `j` represents their composite morphism. -/
 theorem arrow_comp {X Y Z : PrintedObjectCoding.NormalizedCategory T} (e f j : ℕ)
     (h : Uniform T (nativeGraph j) (ProofSearch.comp (nativeGraph f) (nativeGraph e))) :
     arrow T X Y e ≫ arrow T Y Z f=arrow T X Z j := by

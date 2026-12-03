@@ -182,7 +182,7 @@ def logicalAxioms : S.logicalParameters ⟶ S.algebra.a.2 :=
     (coprod.desc (coprod.desc S.hilbertOne S.hilbertTwo) S.hilbertThree)
       S.hilbertInstantiation) S.hilbertDistribution) S.hilbertReflexivity) S.hilbertEquality
 
-/-- The Appendix A.6 presentation, now with its logical scheme map constructed. -/
+/-- The first-order rules of Appendix A.6 for the given family of axioms. -/
 def logicalRules {A : D} (axioms : A ⟶ S.sentenceObject) :
     RulePresentation S.algebra.a.2 2 :=
   firstOrderRules S.logicalAxioms S.sentenceInclusion axioms

@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46KleenePrintedProgramCategory
 public import CategoricalEssentialIncompleteness.V46KleeneIndexedConclusionSearchPA
 public import CategoricalEssentialIncompleteness.RestrictionFunctorEquivalences
 
-/-! # The sentence morphism in the splitting of the printed program category
+/-! # The sentence morphism in the splitting of the normalized program category
 
 The comparison of program morphisms preserves restrictions in both directions.
 Its extension to the total categories of their splittings carries arithmetic
@@ -76,8 +76,8 @@ theorem word_at (q : ArithmeticIndexedAxioms.parameter ⟶ ArithmeticIndexedAxio
   rw [point,domain_natural]
   simp [word]
 
-/-- The total morphism in the printed category preserves the sentence word at
-every point and both proof exclusions at each consistent standard index. -/
+/-- In the normalized presentation the total morphism has the prescribed sentence code
+at every standard index, and the corresponding sentence is independent whenever the indexed theory is consistent. -/
 theorem of_assignment (B : 𝚺₁.Semisentence 3) (d : ℕ) (n : ℕ → ℕ)
     (H : KleeneIndexedTheories.NativeSignedSearch.IndependentSentenceAssignment B d n) :
     ∃ q : parameter ⟶ sentence, (∀ e : ℕ, word (interpretation.map q (point e))=theta B d (n e)) ∧

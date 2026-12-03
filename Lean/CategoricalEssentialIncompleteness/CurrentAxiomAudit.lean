@@ -1666,10 +1666,10 @@ import all CategoricalEssentialIncompleteness.V46KleeneOriginalTrace
 meta import Lean.Util.CollectAxioms
 meta import Lean.Elab.Command
 
-/-! Transitive axiom inspection of every declaration, including generated
-declarations, in every imported production module for the current manuscript.
-The direct `import all` declarations retain private definitions and generated
-proofs in the audit environment after the module-system port. -/
+/-! This audit lists the transitive axiom dependencies of declarations in imported
+modules whose names begin with `CategoricalEssentialIncompleteness.V46`, except
+those ending in `Checks` or `Audit`. Direct `import all` declarations make private
+definitions and generated proofs available for inspection. -/
 
 @[expose] public section
 

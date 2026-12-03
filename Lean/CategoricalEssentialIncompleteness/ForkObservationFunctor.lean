@@ -26,7 +26,7 @@ open EnumerableCarriers (support val)
 def MPClosed (t : Idem natCarrier) : Prop :=
   ∀ p q : Formula,p.encode ∈ support t → (Formula.imp p q).encode ∈ support t → q.encode ∈ support t
 
-/-- Exactly the manuscript's consistent c.e. subfunctor theories extending t0. -/
+/-- Consistent c.e. extensions of `categoricalTheory` closed under modus ponens at each component. -/
 abbrev Theory := {t : Idem S // categoricalTheory ≤ t ∧ t ⊓ Idem.pull nu t=⊥ ∧
   MPClosed (centerIdem t) ∧ MPClosed (leftIdem t) ∧ MPClosed (rightIdem t)}
 

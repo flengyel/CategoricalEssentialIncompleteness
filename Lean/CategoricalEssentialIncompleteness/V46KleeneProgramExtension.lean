@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.V46KleenePrintedProgramCategory
 public import CategoricalEssentialIncompleteness.V46SyntacticExtension
 public import CategoricalEssentialIncompleteness.RestrictionFunctorEquivalences
 
-/-! # Theory extension on the printed program classes
+/-! # Extension of the arithmetic theory on equivalence classes of programs
 
 Appendix D uses the same program index at the source and the target of the
 quotient functor. The two translations between histories and equational

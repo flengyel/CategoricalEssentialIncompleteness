@@ -55,8 +55,8 @@ theorem addWord_standard (s t : Term) :
     addWord (termCode s) (termCode t) = termCode (add s t) := by
   rfl
 
-/-- This equality is about the standard arithmetic code model. The
-internal carrier theorem above independently covers nonstandard n. -/
+/-- For each natural number `n`, the numerical code returned by `numeralCode`
+is the code of the named arithmetic term for `n`. -/
 theorem numeralCode_standard (n : ℕ) : numeralCode n = termCode (numeral n) := by
   induction n with
   | zero => simpa using zeroWord_standard

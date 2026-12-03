@@ -39,8 +39,8 @@ def theoremCarrier (Γ : Carrier) : Carrier :=
   let C := imageCarrier (chosenGraph T (conclusion T V σ π d Γ)).graph
   .mkSigma “word. !Sent.val word ∧ !C.val word”
 
-/-- The literal source program is selected from the conclusion morphism; its functionality
-does not require PA to prove T-totality. -/
+/-- The theorem predicate selects sentence codes in the image of the program
+representing the conclusion map for proofs from `Γ`. -/
 def literalTheoremCarrier (Γ : Carrier) : Carrier :=
   SyntacticGeneratedTheory.literalSentencePredicate T V σ π d
     (SyntacticAxiomPredicates.axioms T V σ π d Γ)

@@ -7,11 +7,11 @@ module
 
 public import CategoricalEssentialIncompleteness.V46UniformTraceHalving
 
-/-! # Program-index decoding on arbitrary internal indices
+/-! # Decoding program indices in models of PA
 
-Division and remainder below are the model's arithmetic operations. Their
-relationship to the literal Code decoder follows from internal halving,
-not from agreement on external standard numerals.
+The arithmetic decoding operations recover the constructor tag and its arguments.
+Their equations use division and remainder in the model and hold for
+nonstandard indices as well.
 -/
 
 @[expose] public section

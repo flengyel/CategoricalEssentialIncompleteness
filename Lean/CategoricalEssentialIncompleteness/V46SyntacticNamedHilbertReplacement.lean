@@ -22,8 +22,8 @@ variable (σ π : ℕ → SyntacticPredicates.Carrier) (d : ℕ)
 variable (Γ Δ : SyntacticPredicates.Carrier)
 local notation "Fm" => NamedFiniteSyntax.Formula (Symbols σ) (Symbols π) d
 
-/-- Replacing each enumerated sentence axiom by a finite Δ-proof transforms every Γ-proof
-into a literal Δ-proof. -/
+/-- If every enumerated sentence axiom of `Γ` has a proof from `Δ`,
+then every formula derivable from `Γ` has a proof from `Δ`. -/
 theorem replace_axioms
     (hAxiom : ∀ ψ : Fm, Γ.val.Evalb ![formulaCode ψ] → ψ.freeVariables = [] →
       Derives σ π d Δ ψ)

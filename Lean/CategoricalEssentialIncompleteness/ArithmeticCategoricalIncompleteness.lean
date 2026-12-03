@@ -50,8 +50,8 @@ theorem separators_complementary (D : Set ℕ) (hD : ComputablePred (· ∈ D)) 
     simp only [Set.mem_union, Set.mem_inter_iff, Set.mem_compl_iff]
     tauto
 
-/-- No recursive predicate on sentence codes separates the theorems from the refutable
-sentences. -/
+/-- In a consistent c.e. extension of PA, the codes of provable sentences and the
+codes of refutable sentences are recursively inseparable. -/
 theorem theorem_refutation_recursivelyInseparable (T : ArithmeticTheory)
     [𝗣𝗔 ⪯ T] [T.RE] (hT : Consistent T) :
     Numerical.RecursivelyInseparable (theoremCodes T) (refutationCodes T) := by
@@ -85,7 +85,7 @@ theorem completeness_covers_domains (T : ArithmeticTheory) [T.RE] [Complete T] :
       rw [negationCode_encode, mem_theoremCodes_encode]
       exact hn
 
-/-- Logical incompleteness is a consequence of the categorical coverage obstruction. -/
+/-- Every consistent c.e. extension of PA is incomplete. -/
 theorem arithmetic_incomplete (T : ArithmeticTheory) [𝗣𝗔 ⪯ T] [T.RE] (hT : Consistent T) :
     Incomplete T := by
   apply not_complete_iff_incomplete.mp
@@ -93,8 +93,8 @@ theorem arithmetic_incomplete (T : ArithmeticTheory) [𝗣𝗔 ⪯ T] [T.RE] (hT
   letI := hc
   exact (categorical_arithmetic T hT).2 (completeness_covers_domains T)
 
-/-- The Turing diagonal and section lifting give essential incompleteness under the
-consistency hypothesis. -/
+/-- In every consistent c.e. extension of PA, the theorem and refutation codes are
+recursively inseparable, and some sentence is neither provable nor refutable. -/
 theorem essential_incompleteness_of_arithmetic (T : ArithmeticTheory)
     [𝗣𝗔 ⪯ T] [T.RE] (hT : Consistent T) :
     Numerical.RecursivelyInseparable (theoremCodes T) (refutationCodes T) ∧ Incomplete T :=

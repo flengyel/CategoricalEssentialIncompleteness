@@ -8,8 +8,8 @@ module
 public import CategoricalEssentialIncompleteness.V46NamedArithmeticClosedSubstitution
 
 /-!
-PA itself proves closed-replacement admissibility for the independent free-for
-algorithm, and existence of its typed option result.
+PA proves that substituting a closed term for a variable in a well-formed
+formula passes the free-for test and yields a well-formed formula.
 -/
 
 @[expose] public section

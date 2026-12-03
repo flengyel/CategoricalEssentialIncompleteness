@@ -198,8 +198,8 @@ theorem fold_constructor (B : Endofunctor.Algebra R.inference) :
 def fold (B : Endofunctor.Algebra R.inference) : algebra R A hA ⟶ B :=
   ⟨foldMap R A hA B, fold_constructor R A hA B⟩
 
-/-- All global target families and all natural algebra morphisms are
-included. The local initiality assumptions are discharged numerically. -/
+/-- If the algebra at each object of the indexing category is initial, then the
+algebra assembled from them is initial among inference algebras over the diagram `F`. -/
 def initial : IsInitial (algebra R A hA) :=
   IsInitial.ofUniqueHom (fold R A hA) (by
     intro B m

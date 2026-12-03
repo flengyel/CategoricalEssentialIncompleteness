@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.OracleRestrictedPCategory
 
-/-! # Exactly the ordinary total recursive functions are total source morphisms -/
+/-! # Total morphisms in the oracle restriction category -/
 
 @[expose] public section
 
@@ -56,8 +56,8 @@ theorem totalValue_computable {X Y : Restricted S} (f : X ⟶ Y) (ht : isTotal f
     Computable (totalValue f ht) :=
   (total_val_partrec f ht).of_eq_tot (fun _ => Part.get_mem _)
 
-/-- This uses an ordinary partial recursive extension and totality on the
-entire formal carrier. No computability of the oracle is assumed. -/
+/-- A source morphism is total if and only if its underlying partial function
+is induced by a computable function between the two carriers. -/
 theorem total_iff_ordinary_total {X Y : Restricted S} (f : X ⟶ Y) :
     isTotal f ↔ ∃ g : carrier S X → carrier S Y,Computable g ∧
       f.val=fun x => Part.some (g x) := by

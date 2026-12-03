@@ -10,10 +10,10 @@ public import CategoricalEssentialIncompleteness.V46SyntacticGeneratedTheory
 
 /-! # Model predicates and soundness of the constructed logical derivations
 
-All proof carriers and conclusion maps here are the constructed arbitrary-rule initial
-algebras and their sentence pullbacks. The predicate wrappers are definitions of the
-displayed graph conditions, used before specializing the syntax algebra to a concrete
-code presentation.
+The initial algebra for the logical rules gives the object of proofs and its
+conclusion map. Pulling back along the inclusion of sentences gives the object of
+proofs with sentence conclusions. In a model, a predicate on formulas induces
+predicates on axioms, proof conclusions, and sentence conclusions.
 -/
 
 @[expose] public section
@@ -128,8 +128,8 @@ end Models
 section Standard
 variable [ℕ↓[ℒₒᵣ] ⊧* T] (Q : Obj T ℕ S.algebra.a.2 → Prop)
 
-/-- Standard rule induction applies to the constructed proof carrier. The only axiom
-hypothesis is the stated predicate on its axiom points. -/
+/-- In the standard model, a predicate that holds of the logical and nonlogical axioms
+and is closed under generalization and modus ponens holds of every proof conclusion. -/
 theorem conclusion_property
     (hlogical : ∀ l : Obj T ℕ S.logicalParameters, Q ((F T ℕ).map S.logicalAxioms l))
     (haxioms : AxiomsProperty T S axioms ℕ Q)
@@ -147,8 +147,8 @@ theorem conclusion_property
 
 end Standard
 
-/-- This is the existing generated-theory algebra, literally, when the
-constructed plain syntax is supplied. Its carrier and constructors agree. -/
+/-- For `plainCategoricalSyntax`, the proof algebra is definitionally equal
+to the proof algebra of the generated theory. -/
 theorem proofAlgebra_plain (V : PredicateCategory T) (σ π : ℕ → PredicateCategory T)
     (d : ℕ) {A : PredicateCategory T}
     (axioms : A ⟶ (SyntacticSyntax.plainCategoricalSyntax T V σ π d).sentenceObject) :

@@ -84,8 +84,8 @@ theorem range_consistency_of_comparison (η : F ≅ H) {P S : C}
 
 end NaturalRanges
 
-/-- The existing plain-presentation comparison is first used with an
-arbitrary interpretation functor, before specializing its chosen domains. -/
+/-- Under any functor from the predicate category to types, the two
+constructions of the sentence conclusion morphism have the same range. -/
 theorem sentence_range_plain (T : ArithmeticTheory) [𝗣𝗔 ⪯ T]
     (H : PredicateCategory T ⥤ Type)
     (V : PredicateCategory T) (σ π : ℕ → PredicateCategory T) (d : ℕ)
@@ -284,8 +284,8 @@ theorem standard_sentence_evidence_disjoint (word : ℕ)
   exact ⟨ht,(literalRefutationCarrier_eval 𝗣𝗔 variableSymbols functionSymbols relationSymbols bound
     ℕ A word).mpr ⟨hs,NamedArithmeticProofSearch.negationWord ℕ word,hg,hn⟩⟩
 
-/-- The exact nonstandard arithmetic-ultrapower endpoint, at every sentence word, with the
-same fixed total Neg extension. -/
+/-- If the named theory is a consistent extension of PA, its theorem predicate
+in any arithmetic ultrapower cannot hold of both a sentence code and its negation code. -/
 theorem ultrapower_sentence_evidence_disjoint {I : Type} (U : Ultrafilter I)
     (word : ArithmeticUltrapower.Model U)
     (hs : (ConcreteNamedComparison.literalSentenceCarrier 𝗣𝗔 variableSymbols

@@ -152,8 +152,8 @@ theorem step_root (a b : RawPolynomial) (record stack word k : M)
       have hsu := (refill_sound b s stack u rest hu).1
       exact Or.inr ⟨hp'.2.symm, u, hraw, by simpa [constructor, hsu] using hp'.1.symm⟩
 
-/-- Every accepted literal word has a last-record root and an ordered polynomial tuple of
-accepted child words. -/
+/-- Each accepted word is constructed from a polynomial input with accepted child words.
+The final record specifies the root. -/
 theorem carrier_decomposition (formula : Bool) (a b : RawPolynomial) (word : M)
     (hw : (carrier formula a b).val.Evalb ![word]) :
     ∃ u : M, (rawCarrier (carrier false a b) (carrier true a b)
@@ -190,8 +190,8 @@ theorem carrier_decomposition (formula : Bool) (a b : RawPolynomial) (word : M)
         · simp at hz
         · exact ⟨u, hu, he⟩
 
-/-- Ordered child words are recovered by running their literal common runPrefix, so equal
-constructor words have equal raw inputs. -/
+/-- Equal constructor words have the same final record and the same prefix of child words.
+Running the parser on this prefix recovers the ordered children. -/
 theorem constructor_injective (formula : Bool) (a b q : RawPolynomial) (u v : M)
     (hu : (rawCarrier (carrier false a b) (carrier true a b) q).val.Evalb ![u])
     (hv : (rawCarrier (carrier false a b) (carrier true a b) q).val.Evalb ![v])
@@ -221,7 +221,7 @@ theorem constructor_sorts_disjoint (a b : RawPolynomial) (u v : M) :
   have hz := congrArg (pi₂ : M → M) hr
   simp at hz
 
-/-- Literal term and formula carriers are disjoint before quotienting. -/
+/-- No word satisfies both the term predicate and the formula predicate. -/
 theorem carrier_sorts_disjoint (a b : RawPolynomial) (word : M)
     (ht : (carrier false a b).val.Evalb ![word])
     (hf : (carrier true a b).val.Evalb ![word]) : False := by

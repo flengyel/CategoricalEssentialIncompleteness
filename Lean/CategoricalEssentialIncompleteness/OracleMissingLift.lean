@@ -177,8 +177,8 @@ theorem specified_switch_has_no_lift : ¬ ∃ l : N K ⟶ coprod (N K) (N K),
     ← missingSection_eq_switchSection]
   exact missingSection_has_no_lift
 
-/-- This is exactly the source-pair lifting premise of the compatible form of the
-section-lifting theorem; the partial source lifts are not required to be total. -/
+/-- Some complementary pair of source idempotents has a switch section in the target
+that is the image of no source morphism, even a partial one. -/
 theorem source_section_lifting_fails : ¬ (∀ (c c' : Idem (N K))
     (hc : Complementary c c'),∃ l : N K ⟶ coprod (N K) (N K),
       (rangeFunctor K).toFunctor.map l=
@@ -237,9 +237,9 @@ theorem no_disjoint_arrow_joins : ¬ DisjointArrowJoins (Restricted K) := by
   obtain ⟨l,h1,h0,_⟩ := h.exists_join branchA branchComplement branch_restrictions_disjoint
   exact branches_have_no_common_upper_bound ⟨l,h1,h0⟩
 
-/-- Appendix C, Proposition `prop:missing-lift`. The instances on the literal
-`Restricted K` category supply the prodominical recursion, coproduct and range
-structure; this theorem records its three claimed failures. -/
+/-- In `Restricted K`, complementary idempotents separate the diagonal pair.
+The section `missingSection` has no lift, and two morphisms with disjoint
+restriction idempotents have no common upper bound in the restriction order. -/
 theorem missing_lift :
     (∃ c c' : Idem (N K),Complementary c c' ∧ pair0 K ≤ c ∧ pair1 K ≤ c') ∧
     (¬ ∃ l : N K ⟶ coprod (N K) (N K),(inclusion K).map l=missingSection) ∧

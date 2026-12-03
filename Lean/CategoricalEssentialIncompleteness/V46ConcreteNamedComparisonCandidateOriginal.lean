@@ -8,7 +8,7 @@ module
 public import CategoricalEssentialIncompleteness.V46ConcreteNamedComparisonResults
 public import CategoricalEssentialIncompleteness.V46ConcreteNamedComparisonOriginal
 
-/-! # The computed state pair preserves originals before the fold comparison -/
+/-! # Projection of the substitution states onto the original terms and formulas -/
 
 @[expose] public section
 
@@ -32,8 +32,8 @@ local notation "K" => SyntaxPolynomial.jointFunctor
   (SyntaxPolynomial.withParameters
     (CategoricalSyntax.substitutionParameters (categoricalSyntax T V σ π d)) (SyntaxPolynomial.formulaExpression V π d))
 
-/-- This is only the pair of typed state morphisms. Its algebra commutation is a separate
-result to be proved from all constructor cases. -/
+/-- The pair of morphisms assigning to each term or formula its original expression
+and the result of substitution. The formula result is optional. -/
 def computedStatePair : (A).a ⟶ (S).substitutionAlgebra.a :=
   (computedTermState T V V σ π d,computedFormulaState T V V σ π d)
 
@@ -59,9 +59,9 @@ theorem computedStatePair_original :
     computedStatePair T V σ π d ≫ (S).substitutionOriginalHom.f = 𝟙 (A).a := by
   rw [computedStatePair_original_projection,originalProjectionPair_eq_id T V V σ π d]
 
-/-- The original components of the required commutation square already commute. This is
-derived from the generic original-projection Hom and the proved metadata identity, not
-from the missing full square. -/
+/-- The two composites in the algebra homomorphism equation for `computedStatePair`
+agree after projection onto the original term and formula. This follows from the
+homomorphism equation for the projection and `computedStatePair_original`. -/
 theorem computedStatePair_original_commutes :
     ((K).map (computedStatePair T V σ π d) ≫ (S).substitutionAlgebra.str) ≫
       (S).substitutionOriginalHom.f =

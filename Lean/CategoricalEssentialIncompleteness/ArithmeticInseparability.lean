@@ -8,12 +8,12 @@ module
 public import CategoricalEssentialIncompleteness.ArithmeticRepresentationSection
 
 /-!
-# Arithmetic recursive inseparability from the internal diagonal theorem
+# Recursive inseparability of the theorem and refutation indices
 
-The representation section makes the internal separator object have no global
-points. A recursive separator of theorem and refutation indices would define
-such a global point. Hence strong numeralwise definability of all recursive
-sets implies recursive inseparability of those two sets of indices.
+For a consistent theory, a representation section rules out a global point of the
+internal separator object. A recursive separator of the theorem and refutation
+indices would give such a point. Hence these sets are recursively inseparable if
+the theory strongly defines every recursive set numeralwise.
 -/
 
 @[expose] public section
@@ -79,8 +79,8 @@ theorem no_separator_of_representationSection (T : ArithmeticTheory)
   exact hEmpty.false ((internalDiagonalData T).liftSeparator (globalDomainPair a)
     ((globalDomainPair_separates_iff T a).mpr ha))
 
-/-- Strong numeralwise definability of all recursive sets implies recursive
-inseparability of theorem and refutation indices. -/
+/-- In a consistent theory that strongly defines every recursive set numeralwise, the
+sets of theorem and refutation indices are recursively inseparable. -/
 theorem supports_recursivelyInseparable_of_definability (T : ArithmeticTheory)
     [Entailment.Consistent T]
     (hdef : ∀ A : Set ℕ, ComputablePred (· ∈ A) →

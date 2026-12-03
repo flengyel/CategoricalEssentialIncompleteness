@@ -12,8 +12,8 @@ public import Mathlib.Data.List.Range
 
 /-! # Finite oracle prefixes and effective relative semidecision certificates
 
-This is an explicit finite-query presentation. The comparison with oracle
-recursive functions is developed separately before it is used for Appendix C.
+An input satisfies the predicate if some finite prefix of the oracle answers passes
+a c.e. test. Acceptance is preserved under extension of the prefix.
 -/
 
 @[expose] public section

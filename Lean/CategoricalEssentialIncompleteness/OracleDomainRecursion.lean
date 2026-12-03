@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.OraclePrefixRecursion
 
-/-! # The finite-query domain enumeration is exactly ordinary oracle enumerability -/
+/-! # Finite oracle queries and domains of partial functions recursive in an oracle -/
 
 @[expose] public section
 
@@ -89,9 +89,9 @@ theorem numberedSemidecision_domain (S : Set ℕ) (c : Code) (x : ℕ) :
     · intro m hm
       simp only [Part.map_some,Part.some_dom]
 
-/-- Exact comparison with the existing minimal oracle-recursion definition.
-Both positive and negative oracle answers are available through the characteristic
-oracle; ordinary finite-query certificates give exactly its c.e. domains. -/
+/-- For an oracle set `S`, a predicate on `ℕ` has a finite-query semidecision procedure
+if and only if its extension is the domain of a partial function recursive in the
+characteristic function of `S`. -/
 theorem finiteOracleRE_iff_recursiveIn_domain (S : Set ℕ) (p : ℕ → Prop) :
     FiniteOracleRE S p ↔ ∃ f : ℕ → Part ℕ,Nat.RecursiveIn (oracleSet S) f ∧
       ∀ x,p x ↔ (f x).Dom := by

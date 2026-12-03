@@ -75,8 +75,8 @@ theorem descent_of_sides {F : Open ⥤ Type} {ι : Type} (C : Cover .whole ι)
         _ = fR := by rw [hm iR]
         _ = _ := hr.symm
 
-/-- This implication treats arbitrary indexed open covers, including the
-empty cover. It does not assume covers have finitely many members. -/
+/-- An initial value on the empty open set and a pushout for the two maximal proper
+open sets imply the cosheaf axiom for every indexed open cover. -/
 theorem cosheaf_of_pushout (F : Open ⥤ Type) (h0 : IsInitial (F.obj .empty))
     (hp : PushoutCondition F) : IsCosheaf F := by
   classical

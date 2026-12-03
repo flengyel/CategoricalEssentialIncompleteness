@@ -12,7 +12,7 @@ public import PCats.DomTotalEmbedding
 /-!
 # Restriction idempotents as an indexed predicate lattice
 
-The order and meet are the existing domain order and composition. Joins and
+The order and meet are the domain order and composition. Joins and
 their stability are additional data, as in the manuscript. Restriction zeros
 are assumed directly; ranges, coproducts, and density hypotheses are unnecessary.
 -/
@@ -47,7 +47,7 @@ theorem domainInverseImage_meet {X Y : C} (f : X ⟶ Y) (a b : DomSemilattice Y)
     _ = rst ((rst (f ≫ a.hom) ≫ f) ≫ b.hom) := by rw [h, Category.assoc]
     _ = _ := by rw [Category.assoc, PCategory.rst_comp_rst']
 
-/-- Binary joins on the existing domain order, with distributivity and stability
+/-- Binary joins on the domain order, with distributivity and stability
 under total inverse image. No complement for an arbitrary domain is specified. -/
 class DomainJoins (C : Type u) [Category.{v} C] [PCategoryStruct C] [PCategory C] where
   join : ∀ {X : C}, DomSemilattice X → DomSemilattice X → DomSemilattice X
@@ -72,12 +72,12 @@ instance domainDistribLattice [DomainJoins C] (X : C) : DistribLattice (DomSemil
     sup_le := DomainJoins.join_le
     le_sup_inf := DomainJoins.distrib }
 
-/-- Restriction zeros are precisely the extra zero law used below. -/
+/-- The restriction of a zero morphism is zero. -/
 class RestrictionZeros (C : Type u) [Category.{v} C] [PCategoryStruct C]
     [HasZeroMorphisms C] : Prop where
   rst_zero : ∀ X Y : C, rst (0 : X ⟶ Y) = 0
 
-/-- The existing prodominical hypothesis implies the required restriction-zero law. -/
+/-- In a prodominical category, the restriction of every zero morphism is zero. -/
 instance [HasZeroMorphisms C] [CategoryTheory.RecursionCategory.Prodominical C] :
     RestrictionZeros C := ⟨DomSemilattice.rst_zero⟩
 
@@ -88,7 +88,7 @@ instance domainBoundedOrder [HasZeroMorphisms C] [RestrictionZeros C] (X : C) :
   bot := ⟨0, RestrictionZeros.rst_zero X X⟩
   bot_le a := by change (0 : X ⟶ X) ≫ a.hom = 0; simp
 
-/-- The existing near-product cone is a categorical product of total morphisms. -/
+/-- The near-product cone is a product in the category of total morphisms. -/
 def totalBinaryProductLimit (X Y : TotalSubcategory C) :
     IsLimit (BinaryFan.mk (TotalSubcategory.binaryProductFst X Y)
       (TotalSubcategory.binaryProductSnd X Y)) :=
@@ -122,7 +122,7 @@ def domainPull {X Y : C} (f : X ⟶ Y) (hf : RestrictionCategory.isTotal f) :
     change rst (f ≫ 0) = 0
     rw [comp_zero, RestrictionZeros.rst_zero]
 
-/-- `E` on the total-arrow category, with `f* e = rst (f ≫ e)`. -/
+/-- Restriction domains form an indexed lattice on total morphisms, with inverse image `f* e = rst (f ≫ e)`. -/
 def restrictionPredicates : PredicateLattice (TotalSubcategory C) where
   obj X := DomSemilattice X.obj
   lattice _ := inferInstance
@@ -137,7 +137,7 @@ def restrictionPredicates : PredicateLattice (TotalSubcategory C) where
     change rst ((f.hom ≫ g.hom) ≫ e.hom) = rst (f.hom ≫ rst (g.hom ≫ e.hom))
     rw [Category.assoc, ← PCategory.rst_comp_rst_right']
 
-/-- The lattice nontriviality premise is exactly the identity/zero distinction. -/
+/-- If the identity of `U` differs from zero, its lattice of restriction domains is nontrivial. -/
 theorem restrictionPredicates_nontrivial (U : TotalSubcategory C)
     (hU : (𝟙 U.obj : U.obj ⟶ U.obj) ≠ 0) :
     (⊥ : (restrictionPredicates (C := C)).obj U) ≠ ⊤ := by

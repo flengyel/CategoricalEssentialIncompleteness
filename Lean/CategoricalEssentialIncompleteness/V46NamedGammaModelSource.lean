@@ -39,9 +39,9 @@ private theorem fromNative {φ : Formula} (h : D φ) : S ⊢ φ :=
   (NamedHilbertPropositional.system_provable_iff
     functionSymbols relationSymbols bound (ArithmeticNamedProofConnectives.system A) φ).mpr h
 
-/-- Ordinary Hilbert consistency is exactly the absence of a derivation of the closed
-arithmetic falsity, independently of the open formula used as the propositional
-system's neutral falsehood. -/
+/-- The named Hilbert system is consistent precisely when it has no derivation
+of ¬(0 = 0). If the system derives this formula, reflexivity and explosion
+give a derivation of every formula. -/
 theorem consistent_iff_no_falsity :
     Entailment.Consistent S ↔ ¬ D ArithmeticNamedTranslation.falsity := by
   constructor
@@ -67,8 +67,8 @@ theorem source_axioms_admissible
     have he := ArithmeticNamedPresentation.sentence_zero_roundtrip A φ hφ
     exact toNative A ((K_right he) ⨀ ha')
 
-/-- Consistency transfers by the finite LK2-to-Hilbert derivation induction. It does not
-follow from standard-model truth of Gamma. -/
+/-- If the named calculus derives the translated PA axioms, its consistency
+implies consistency of the source theory by translation of derivations. -/
 theorem source_consistent
     (hPA : ArithmeticNamedProofTranslation.AxiomsAdmissible A 𝗣𝗔)
     (hc : Entailment.Consistent S) : Entailment.Consistent (sourceTheory A) := by

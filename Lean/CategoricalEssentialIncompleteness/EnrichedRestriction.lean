@@ -11,11 +11,11 @@ public import PCats.Restriction
 /-!
 # Restriction hom-objects and their finite-limit subobjects
 
-The restriction equations are equations at every generalized element. They induce an
-instance of the existing `RestrictionCategory` API at each parameter. The domain
-object is the fixed-point equalizer of restriction; the total-morphism object is its
-pullback along the identity. Their generalized points are proved to be exactly the
-restriction idempotents and total morphisms, respectively.
+At each parameter object, the generalized elements of the hom-objects form the
+morphisms of a restriction category. The domain object is the equalizer of restriction
+and the identity on the endomorphism object. The object of total morphisms is the
+pullback of restriction along the point representing the identity morphism. Their
+generalized elements are restriction idempotents and total morphisms, respectively.
 -/
 
 @[expose] public section

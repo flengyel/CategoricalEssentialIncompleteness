@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationRecords
 
-/-! Exact finite-record constructor equations for partial arithmetic transitions. -/
+/-! Recursion equations for arithmetically coded runs of a partial transition relation. -/
 
 @[expose] public section
 noncomputable section
@@ -18,8 +18,8 @@ namespace CategoricalEssentialIncompleteness.V46.SyntacticDerivation.Records
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 variable (g : Transition)
 
-/-- The first transition and the remaining evaluation record decompose
-positively, independently of whether a transition is defined elsewhere. -/
+/-- A run on a nonempty word consists of a transition on its first record
+and a run on the remaining word starting at the intermediate state. -/
 theorem run_adjoin (record word initial final : M) :
     (run g).val.Evalb ![adjoin record word, initial, final] ↔
       ∃ middle : M, g.val.Evalb ![initial, record, middle] ∧

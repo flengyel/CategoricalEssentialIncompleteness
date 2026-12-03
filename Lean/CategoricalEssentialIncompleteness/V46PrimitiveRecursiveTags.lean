@@ -138,8 +138,8 @@ omit [M↓[ℒₒᵣ] ⊧* 𝗣𝗔] in
       (precBlueprint A B).resultDef.val.Evalb ![y, π₂ x, π₁ x] := by
   simp [precGraph]
 
-/-- This is the instantiation of Foundation's coded primitive recursion construction from
-two already proved child graphs. -/
+/-- Primitive recursion with base function `f` and step function `g`,
+represented by the graphs `A` and `B`, respectively. -/
 def precConstruction (A B : Graph) (f g : M → M)
     (hA : ∀ x y : M, A.val.Evalb ![y, x] ↔ y = f x)
     (hB : ∀ x y : M, B.val.Evalb ![y, x] ↔ y = g x) :
@@ -399,8 +399,8 @@ def primrecTagPi {f : ℕ → ℕ} (hf : _root_.Primrec f) (j : ℕ) : 𝚷₁.S
 @[simp] theorem primrecTagPi_nat {f : ℕ → ℕ} (hf : _root_.Primrec f) (j x : ℕ) :
     (primrecTagPi hf j).val.Evalb ![x] ↔ f x = j := tagPi_nat _ j x
 
-/-- A real finite tag test for an arbitrary primitive-recursive reader, with a PA-total
-interpretation on all nonstandard inputs. -/
+/-- This Σ₁ predicate holds of an input exactly when the interpreted reader
+returns an index in the finite family and the corresponding predicate holds. -/
 def selectedCondition {f : ℕ → ℕ} (hf : Nat.Primrec f) {k : ℕ}
     (C : Fin k → FiniteSigmaOne.Carrier) : FiniteSigmaOne.Carrier :=
   .mkSigma (Finset.udisj (fun j : Fin k => (tagSigma hf j.val).val ⋏ (C j).val)) (by

@@ -10,9 +10,9 @@ public import CategoricalEssentialIncompleteness.V46PartialMapEquivalence
 
 /-! # Monic spans and partial inverses in the total realization
 
-The already proved monic-span comparison is instantiated with the semidecidable
-carrier presentation. Its splitting and weak-choice hypotheses were constructed here;
-none is a new final assumption.
+The partial map category of the total realization is equivalent to the
+restriction splitting at the given point. Both functors preserve restriction.
+Every monomorphism of the total category has a partial inverse in the splitting.
 -/
 
 @[expose] public section
@@ -79,8 +79,8 @@ private theorem conjugate_partial_inverse {C : Type*} [Category C] [RestrictionC
           (rst_comp_of_isTotal (j.inv ≫ b) (iso_total i)).symm
   exact ⟨r, hm, hr⟩
 
-/-- The inverse is a morphism in the original restriction splitting, with the given total
-mono, rather than a change of its carrier. -/
+/-- Every monomorphism of the total category admits a partial inverse between
+the same objects in the restriction splitting. -/
 theorem mono_has_partial_inverse (z : Point) {X Y : CanonicalTotal z}
     (m : X ⟶ Y) [Mono m] :
     ∃ r : Y.obj ⟶ X.obj,m.hom ≫ r = 𝟙 X.obj ∧ r ≫ m.hom = rst r := by

@@ -100,9 +100,9 @@ theorem canonicalValidity_disjoint [Nonempty K] :
   exact Set.disjoint_left.mp (sentence_validity_disjoint σ π d functions relations)
     a.property hneg
 
-/-- The standard factor is constructed above, and the arithmetic
-comparison is the existing proved canonical comparison. No soundness
-factor or comparison is supplied as a new hypothesis. -/
+/-- In the arithmetic ultrapower, the sentence conclusion morphism factors
+through the inclusion of valid sentences. The image of this inclusion
+contains no sentence together with its negation. -/
 theorem canonical_ultrapower_soundness [Nonempty K] {I : Type} (U : Ultrafilter I) :
     Mono (Ultrapower.transportValidity U (ArithmeticUltrapower.canonicalComparison U)
       (canonicalValidityInclusion σ π d functions relations)) ∧

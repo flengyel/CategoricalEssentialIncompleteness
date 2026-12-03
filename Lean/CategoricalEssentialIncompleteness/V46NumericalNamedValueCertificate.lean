@@ -30,8 +30,8 @@ theorem conjugate_operation {K : Type} [Category K]
   simp only [Iso.trans_hom, Iso.symm_hom, Category.assoc, Iso.hom_inv_id_assoc]
   exact h.symm
 
-/-- The code square and the standard source value equation have already
-been proved when this lemma is specialized to a concrete operation. -/
+/-- If a numerical morphism represents a predicate morphism under the
+given isomorphisms, its values satisfy the same equation in the standard model. -/
 theorem predicate_operation_value {C D : PredicateCategory 𝗧𝗔}
     {X Y : NumericalTuples.Object} (f : C ⟶ D) (g : X ⟶ Y)
     (i : X ≅ NumericalCoordinates.predicateObject C)

@@ -9,7 +9,7 @@ public import CategoricalEssentialIncompleteness.RestrictionFunctorEquivalences
 public import CategoricalEssentialIncompleteness.EnumerableCarriers
 public import CategoricalEssentialIncompleteness.ClassicalRecursionCategory
 
-/-! # Numerical c.e. carriers realize the entire classical restriction splitting -/
+/-! # Equivalence of the category of c.e. carriers with the restriction splitting of `Rec` -/
 
 @[expose] public section
 

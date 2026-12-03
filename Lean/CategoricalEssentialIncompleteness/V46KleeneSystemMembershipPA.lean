@@ -11,7 +11,7 @@ public import CategoricalEssentialIncompleteness.V46KleeneTermGrammarPA
 
 Df5 recognizes an equation with two terms as operands. Df6 requires a
 nonempty system whose entries all satisfy Df5. An equation belongs to the
-system when one of its actual prime coordinates equals the equation.
+system when one of its prime coordinates equals the equation.
 -/
 
 @[expose] public section

@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.ForkCosheafCondition
 
-/-! # The cosheaf axiom is exactly the empty value and whole-space pushout -/
+/-! # A pushout criterion for cosheaves on the three-point space -/
 
 @[expose] public section
 
@@ -53,8 +53,8 @@ theorem cosheaf_pushout {F : Open ⥤ Type} (hF : IsCosheaf F) : PushoutConditio
     · exact hr
     · exact hl
 
-/-- All indexed cover coequalizer axioms, with the empty cover, are equivalent
-to precisely the conditions used by the manuscript's construction. -/
+/-- A functor is a cosheaf if and only if its value on the empty open set is initial
+and it sends the cover by the two maximal proper open sets to a pushout. -/
 theorem cosheaf_iff_initial_pushout (F : Open ⥤ Type) :
     IsCosheaf F ↔ Nonempty (IsInitial (F.obj .empty)) ∧ PushoutCondition F := by
   constructor

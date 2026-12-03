@@ -128,7 +128,7 @@ def equalityMorphism (V : PredicateCategory T) :
 section Models
 variable (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T]
 
-/-- The literal true record, with its arithmetic structure obtained from T. -/
+/-- The pair code of `(0, 1)` represents truth in a model of `T`. -/
 def trueValue : M := by
   let : M↓[ℒₒᵣ] ⊧* 𝗣𝗔 := models_of_subtheory (U := T) inferInstance
   exact Arithmetic.pair 0 1

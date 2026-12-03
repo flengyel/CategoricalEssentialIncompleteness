@@ -60,9 +60,9 @@ variable (A : SliceAlgebra T P X Y a b)
 section Models
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 
-/-- Both machines use the same numerical underflow and sort tests. The
-only extra action of the value machine is the given positive operation
-graph; its output payload cannot alter the structural skeleton. -/
+/-- If the parser stack and the value stack have the same sequence of sorts,
+the corresponding parser and evaluation steps succeed or fail together.
+On success, their output stacks have the same sequence of sorts. -/
 theorem stepOutcome_sorts (formula : Bool) (p s parserStack valueStack new : M)
     (hs : sorts parserStack = sorts valueStack)
     (h : A.StepOutcome formula p s valueStack new) :

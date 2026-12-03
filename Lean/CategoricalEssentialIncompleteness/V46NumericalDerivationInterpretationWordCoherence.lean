@@ -198,7 +198,7 @@ def oneSortInputIsoTo (X : PredicateCategory 𝗣𝗔) :
     (SyntaxPolynomial.constructors τ N).eval.mapIso
       ((@Iso.refl NumericalTuples.Object inferInstance (K.obj X)).prod (asIso (terminalComparison K)))
 
-/-- This is mapping of the displayed polynomial algebra only. -/
+/-- Numerical interpretation of the two-sorted algebra after identifying its interpreted constructor polynomial with the target polynomial. -/
 def mappedJointAlgebraTo
     (A : Endofunctor.Algebra (SyntaxPolynomial.jointFunctor (SyntaxPolynomial.constructors σ N) .unit)) :
     Endofunctor.Algebra

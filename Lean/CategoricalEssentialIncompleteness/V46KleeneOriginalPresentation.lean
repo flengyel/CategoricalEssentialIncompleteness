@@ -242,8 +242,8 @@ theorem agreement_of_presentation (C : 𝚺₀.Semisentence 3) (R : 𝚺₀.Semi
     (hp : 𝗣𝗔 ⊢ presentationLaws C R) : 𝗣𝗔 ⊢ ChosenTrace.agreement (presentation C R) :=
   agreement_of_least_presentation C R (least_of_presentation C R hp)
 
-/-- The restricted formula agrees at every standard computation. For its
-actual trace presentation, no index satisfies the PA total-section claim. -/
+/-- A bounded test binumerates `K` on all standard triples, yet for every standard index `i`,
+PA fails to prove that the corresponding section at `i` is total and single-valued. -/
 theorem binumeration_without_section :
     ∃ C : 𝚺₀.Semisentence 3, NumberingRepresentationObstruction.binumerates C K ∧
       ∀ i : ℕ, 𝗣𝗔 ⊬ NumberingRepresentationObstruction.sectionTotal (presentation C U₀) i := by

@@ -15,8 +15,8 @@ public import Mathlib.CategoryTheory.Subobject.Limits
 
 /-! # The concrete fork derivation image and its endpoint extensions
 
-The initial algebra is the constructed algebra on the finite-proof object. Its regular
-image is compared to the existing conclusion range.
+The carrier of the initial algebra is the object of finite proofs. The regular
+image of its conclusion map represents the range of `ForkSyntax.conclusion`.
 -/
 
 @[expose] public section
@@ -39,7 +39,7 @@ local notation "S" => ForkDerivation.sentenceObject
 /-- This is the conclusion of the constructed inference algebra. -/
 abbrev conclusion (a b : Idem V) := (ForkDerivation.inferenceAlgebra a b).a.hom
 
-/-- The old proof object and conclusion are retained by the construction. -/
+/-- The underlying morphism of the conclusion map is `ForkSyntax.conclusion`. -/
 theorem conclusion_hom (a b : Idem V) :
     (conclusion a b).hom = ForkSyntax.conclusion a b := rfl
 

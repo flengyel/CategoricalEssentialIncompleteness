@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.OracleRestrictedPCategory
 
-/-! # Oracle-c.e. subdomains have finite joins and exact inverse images -/
+/-! # Binary joins of domains enumerable relative to the oracle and their stability under inverse image -/
 
 @[expose] public section
 

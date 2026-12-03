@@ -47,9 +47,9 @@ theorem map_bot (hz : ∀ X Y,F.map (0 : X ⟶ Y)=0) {X : C} :
 
 end PreservesRestriction
 
-/-- Section 8's general observation principle. Its functor preserves exactly
-restrictions, zeros and binary idempotent joins. It need not preserve ranges,
-products or coproducts, or be faithful. -/
+/-- If the observed diagonal pair is recursively inseparable, the positive and negative
+observations of each consistent extension are c.e. and recursively inseparable. The
+functor is assumed to preserve restrictions, zero morphisms, and binary joins of restriction idempotents. -/
 theorem general_observed_incompleteness (F : C ⥤ EnumerableCarriers.Carrier)
     (hF : PreservesRestriction F) (hz : ∀ X Y,F.map (0 : X ⟶ Y)=0)
     (_hj : ∀ {X : C} (a b : Idem X),hF.mapIdem (a ⊔ b)=hF.mapIdem a ⊔ hF.mapIdem b)

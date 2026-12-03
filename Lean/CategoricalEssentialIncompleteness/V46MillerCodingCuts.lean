@@ -31,9 +31,9 @@ def MillerAt (E : ℕ → Bits → ℕ → Part ℕ) (b : ℕ × ℕ ≃ ℕ) (q
     (∀ p : Bits, decodeName b p = a → ∀ k : ℕ,
       ∃ j : ℕ, j ∈ E d p k ∧ |(q j : ℝ) - (r : ℝ)| < ((2 : ℝ)^k)⁻¹) → a d = r
 
-/-- The original point's coordinate at the foreign specialization index equals
-the specified separating real. The output conversion chooses equal rational
-values and permits nonunique names for every rational. -/
+/-- A computable map `t` sends each index `e` to a coordinate of the Miller point
+equal to the separating real for `e`. The map depends on the numbering and the
+codings of names and rational numbers and works for every such point. -/
 theorem separating_coordinates {E : ℕ → Bits → ℕ → Part ℕ} (h : AcceptableEnumeration E)
     (b : ℕ × ℕ ≃ ℕ) (hb : Computable b) (q : ℕ → ℚ) (onto : Function.Surjective q)
     (hq : ∃ f : ℕ → ℕ, Computable f ∧ ∀ n, Rationals.q (f n) = q n) :
@@ -69,8 +69,8 @@ private theorem cut_iff {a : Point} {t : ℕ → ℕ} (ht : ∀ e, a (t e) = Cut
   exact ⟨by simpa only [Cut.separatingPoint, and_comm] using hl,
          by simpa only [Cut.separatingPoint, and_comm] using hu⟩
 
-/-- Both foreign unanimity-diagonal inverse images use one computable map
-chosen before the point. -/
+/-- Under one computable map, the preimages of the lower and upper cuts consist of the
+indices with a common even or odd diagonal output, respectively, across all names of the point. -/
 theorem cut_reduction {E : ℕ → Bits → ℕ → Part ℕ} (h : AcceptableEnumeration E)
     (b : ℕ × ℕ ≃ ℕ) (hb : Computable b) (q : ℕ → ℚ) (onto : Function.Surjective q)
     (hq : ∃ f : ℕ → ℕ, Computable f ∧ ∀ n, Rationals.q (f n) = q n) :

@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationTupleCompatibility
 
-/-! Exact compatibility of original inference powers with literal premise tuples. -/
+/-! Naturality of tuple encoding with respect to maps of finite powers. -/
 
 @[expose] public section
 noncomputable section

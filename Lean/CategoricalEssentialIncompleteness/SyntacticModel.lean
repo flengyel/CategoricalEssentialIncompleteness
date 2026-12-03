@@ -120,8 +120,8 @@ def arrow {Q R : CodedProgramCategory T} (f : Q ⟶ R) :
     apply Subtype.ext
     exact programRelation_functional T M f.val x.val _ y.val (Classical.choose_spec hd) h
 
-/-- The covariant interpretation functor on the existing uniform program
-category. -/
+/-- Interpretation in the model `M` maps the category of coded programs over `T`
+to the category of partial functions. -/
 def functor : CodedProgramCategory T ⥤ Pfn where
   obj Q := PartialFun.of (carrier M (objectCode Q))
   map f := arrow T M f
@@ -255,8 +255,8 @@ theorem comparison_eq_sumIso (Q R : CodedProgramCategory T) :
     rw [Part.mem_some_iff]
     exact ⟨fun h => Subtype.ext h.2, fun h => ⟨y.property, congrArg Subtype.val h⟩⟩
 
-/-- The model interpretation preserves the exact structures required in the
-section-lifting theorem, including the canonical coproduct comparison. -/
+/-- Interpretation preserves restrictions, ranges, and zero morphisms, and its
+canonical comparison for binary coproducts is an isomorphism. -/
 def rangeFunctor : RangeFunctor (CodedProgramCategory T) Pfn where
   toFunctor := functor T M
   map_restrict := map_restriction T M
@@ -285,8 +285,8 @@ def productEquiv (Q R : STObjectCode) :
     carrier M Q × carrier M R ≃ carrier M (.product Q R) :=
   Equiv.ofBijective (productCoding T M Q R) (productCoding_bijective T M Q R)
 
-/-- The precise product graph equation, including simultaneous
-definedness, under the canonical arithmetic coding comparison. -/
+/-- After coding pairs, a pair belongs to the output of the restriction product
+if and only if its two coordinates belong to the corresponding outputs. -/
 theorem map_product_graph (Q R S V : STObjectCode) (q r : ℕ)
     (x : carrier M Q) (u : carrier M S) (y : carrier M R) (v : carrier M V) :
     productCoding T M R V (y, v) ∈

@@ -1124,8 +1124,8 @@ public import CategoricalEssentialIncompleteness.V46KleeneOriginalTraceChecks
 
 
 
-/-! Current-manuscript statement audit. Explicit manuscript types are checked in the imported statement modules.
-The consistent-extension statement is also checked independently below. -/
+/-! The imported modules check the types of the manuscript statements. The example below
+checks the domain-incompleteness theorem for a consistent extension. -/
 
 @[expose] public section
 

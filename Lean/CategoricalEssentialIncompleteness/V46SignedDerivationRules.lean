@@ -10,7 +10,7 @@ public import CategoricalEssentialIncompleteness.V46SignedDerivationLeafCodes
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationInitial
 public import CategoricalEssentialIncompleteness.V46FirstOrderTheory
 
-/-! # Literal signed rule labels and the canonical first-order calculus -/
+/-! # Rule labels for positive and negative axioms in the first-order calculus -/
 
 @[expose] public section
 noncomputable section

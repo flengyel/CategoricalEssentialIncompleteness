@@ -83,14 +83,14 @@ local notation "Tm" => NamedFiniteSyntax.Term (Symbols σ) d
 local notation "Fm" => NamedFiniteSyntax.Formula (Symbols σ) (Symbols π) d
 local notation "D" => SyntacticNamedHilbert.Derives σ π d Γ
 
-/-- Self-instantiation is the Hilbert instantiation constructor, with its independently
-proved free-for and substitution equations. -/
+/-- Taking the instantiating term to be the bound variable itself yields
+the Hilbert axiom instance `(∀x φ) → φ`. -/
 theorem all_elim_self (x : ℕ) (φ : Fm) : D (.imp (.all x φ) φ) :=
   .instantiation x φ (.var x) φ (formula_freeFor_self φ x) (formula_substitute_self φ x)
 
-/-- Global implication proofs are mapped by universal quantification. The distribution
-scheme is used with antecedent ∀xφ, whose absence side condition follows from the
-literal FV definition. -/
+/-- A derivation of `φ → ψ` gives a derivation of `(∀x φ) → (∀x ψ)`.
+The distribution axiom applies because `x` does not occur free in the
+antecedent `∀x φ`. -/
 theorem all_mono (x : ℕ) {φ ψ : Fm} (h : D (.imp φ ψ)) :
     D (.imp (.all x φ) (.all x ψ)) := by
   have he : D (.imp (.all x φ) ψ) :=
@@ -128,8 +128,8 @@ theorem all_intro_under (x : ℕ) (δ φ : Fm)
     (hx : x ∉ δ.freeVariables) (h : D (.imp δ φ)) : D (.imp δ (.all x φ)) :=
   .modusPonens (.generalization x h) (.distribution x δ φ hx)
 
-/-- Existential introduction is derived from universal instantiation and the existing
-third propositional scheme. -/
+/-- Universal instantiation and the third propositional axiom scheme
+give existential introduction for every admissible substitution. -/
 theorem exists_intro (x : ℕ) (φ ψ : Fm) (t : Tm)
     (hff : φ.FreeFor x t) (hs : φ.substitute x t = some ψ) :
     D (.imp ψ (.neg (.all x (.neg φ)))) := by

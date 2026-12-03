@@ -19,7 +19,7 @@ refutation supports. Recursive inseparability therefore implies that every
 consistent recursively enumerable extension is incomplete.
 
 The categorical diagonal theorem supplies this inseparability whenever the
-original theory strongly defines every recursive subset of the natural
+original theory is consistent and strongly defines every recursive subset of the natural
 numbers. In particular, it applies to consistent extensions of `PA⁻`.
 -/
 
@@ -105,7 +105,7 @@ theorem essential_undecidability_of_definability
   exact extension_theoremSupport_not_computable_of_recursivelyInseparable T T' hTT'
     (supports_recursivelyInseparable_of_definability T hdef)
 
-/-- Strong numeralwise definability implies arithmetic essential incompleteness. -/
+/-- A consistent theory that strongly defines every recursive set numeralwise is essentially incomplete. -/
 theorem essential_incompleteness_of_definability
     (T : ArithmeticTheory) [Entailment.Consistent T]
     (hdef : ∀ A : Set ℕ, ComputablePred (· ∈ A) →

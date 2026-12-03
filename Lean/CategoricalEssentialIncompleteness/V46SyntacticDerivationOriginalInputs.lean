@@ -42,8 +42,8 @@ theorem original_square :
   rw [← encodedPremises_arrow, ruleInput_square]
   simp only [← finitePowerIso_hom, Iso.inv_hom_id_assoc]
 
-/-- Transport of the proved literal matching pullback gives the inference pullback, with
-each child over its own premise conclusion. -/
+/-- Under the tuple isomorphisms, rule inputs form the pullback of the premise map
+and the map that takes each child to its conclusion. -/
 theorem original_isPullback :
     IsPullback (representedArrow T (ruleInputLabel R q i)) (originalChildren R q i)
       (R.premises i) (finitePowerMap (representedArrow T q) i.val) := by

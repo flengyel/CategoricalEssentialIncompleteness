@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticDerivationTuples
 
-/-! Positive rule-input guards and their root-conclusion graph. -/
+/-! Arithmetic predicates for matching rule inputs and the graph of the conclusion map. -/
 
 @[expose] public section
 noncomputable section
@@ -36,8 +36,8 @@ namespace RuleInput
 variable {T} {A B F : Carrier}
 variable (p : GraphMorphism T A F) (q : GraphMorphism T B F)
 
-/-- A literal input is a pair of a rule label and its ordered children.
-A common tuple output positively certifies the premise match. -/
+/-- A pair belongs to this carrier if the graph morphisms `p` and `q`
+take its first and second coordinates, respectively, to a common value. -/
 def carrier : Carrier := .mkSigma “u. ∃ r d z,
   !pairDef.val u r d ∧ !p.graph.val r z ∧ !q.graph.val d z”
 
@@ -93,8 +93,8 @@ theorem carrier_components (u : M) (hu : (carrier p q).val.Evalb ![u]) :
       (And.intro (q.support_model M d z hq).1 ⟨z, hp, hq⟩)
 
 omit [𝗣𝗔 ⪯ T] in
-/-- On the positive matching domain, both premise computations have the same value, with
-no comparison of Sigma-one nonmembership. -/
+/-- For a pair in the carrier, a value is the image of the first coordinate under `p`
+if and only if it is the image of the second under `q`. -/
 theorem match_iff (u z : M) (hu : (carrier p q).val.Evalb ![u]) :
     p.graph.val.Evalb ![π₁ u, z] ↔ q.graph.val.Evalb ![π₂ u, z] := by
   obtain ⟨hA, hB, w, hp, hq⟩ := carrier_components p q u hu
@@ -166,8 +166,8 @@ theorem square :
     exact ⟨π₁ u, (labelGraph_eval p q u _).mpr ⟨hu, rfl⟩,
       (match_iff p q u z hu).mpr hz⟩
 
-/-- A nullary input has its literal empty tuple; availability depends
-only on the rule label, as in the nullary component of H_R. -/
+/-- A pair belongs to the nullary input carrier exactly when its first coordinate
+is a rule label in `A` and its second coordinate is zero, the empty tuple code. -/
 theorem nullary_carrier {Q F : Carrier} (p : GraphMorphism T A (tupleCarrier F 0))
     (q : GraphMorphism T Q F)
     (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧* T] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔] (r d : M) :
@@ -189,8 +189,8 @@ end RuleInput
 variable {T} {F Q : PredicateCategory T} {N : ℕ}
 variable (R : RulePresentation F N) (q : GraphMorphism T Q F)
 
-/-- Literal source for the n-th inference summand. Each child's own
-conclusion is computed by q; the parent conclusion is not its parameter. -/
+/-- Inputs of arity `i` pair a rule label with an ordered tuple of children
+whose conclusions under `q` are the premises of that rule instance. -/
 def ruleInputCarrier (i : Fin (N + 1)) : Carrier :=
   RuleInput.carrier (encodedPremises T R i) (tupleMorphism q i.val)
 
@@ -202,8 +202,8 @@ def ruleInputChildren (i : Fin (N + 1)) :
     GraphMorphism T (ruleInputCarrier R q i) (tupleCarrier Q i.val) :=
   RuleInput.children (encodedPremises T R i) (tupleMorphism q i.val)
 
-/-- The conclusion is q_n(r), independently of the individual child conclusion indices
-used to certify the premise match. -/
+/-- The conclusion map sends a matching input with rule label `r`
+to the conclusion assigned to `r` by `R.conclusion i`. -/
 def ruleInputConclusion (i : Fin (N + 1)) :
     GraphMorphism T (ruleInputCarrier R q i) F :=
   (ruleInputLabel R q i).composition (encodedConclusion T R i)

@@ -117,7 +117,7 @@ theorem short_insert {S T u v a b : M} (h : short S T u v) (hv : 0<v)
         (add_le_add top top)
     · exact ((old.2 j hm).trans_le top).trans_le (self_le_add _ _)
 
-/-- Each set fits below a polynomial in the actual source and proposed result. -/
+/-- The two set codes are strictly less than `2 × (a × b + 1)²` for positive expression codes `a` and `b`. -/
 theorem masks_bound {S T a b : M} (h : short S T a b) (ha : 0<a) (hb : 0<b) :
     S < (a*b+1)*(a*b+1)*2 ∧ T < (a*b+1)*(a*b+1)*2 := by
   let l := log a+log b

@@ -41,8 +41,8 @@ theorem rawCarrier_iff_data (X Y : Carrier) (q : RawPolynomial) (u : ℕ) :
   | product p q ip iq => simp [rawCarrier_product_eval, RawData, ip, iq]
   | sum p q ip iq => simp [rawCarrier_sum_eval, RawData, ip, iq]
 
-/-- The existing all-model size theorem refines every recursive leaf,
-without changing any coefficient label or sum tag. -/
+/-- If every recursive child has length less than `n`, the data at each
+term and formula leaf satisfy the corresponding length bound. -/
 theorem refine_children {X Y : ℕ → Prop} (q : RawPolynomial) (n u : ℕ)
     (h : RawData X Y q u) (hs : ChildSize q n u) :
     RawData (fun x => X x ∧ len x < n) (fun y => Y y ∧ len y < n) q u := by

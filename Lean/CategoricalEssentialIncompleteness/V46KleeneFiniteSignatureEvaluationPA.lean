@@ -226,8 +226,8 @@ theorem numeral_value (fs : List (Meaning M)) (s n : M) :
     have harg : coordinate 1 u=numeralValue k := application_argument _ _
     rw [operation,ite_eq_left (And.intro rfl rfl),operandValues,ite_eq_left hz,harg,ih]
 
-/-- An actual finite arithmetic interpretation discharges the evaluator input
-to Df12 soundness. The system equations must still hold under this signature. -/
+/-- If an interpretation given by a finite list of function meanings satisfies the system
+equations, it satisfies the conclusion of every Df12 deduction from that system. -/
 theorem finite_deduction_sound (fs : List (Meaning M)) (z : M)
     (haxiom : ∀ c : M, memberAt z c → satisfies (interpretation fs) c)
     (w : M) (hw : derives z w) : satisfies (interpretation fs) (coordinate 0 w) :=
@@ -248,8 +248,8 @@ theorem application_value (fs : List (Meaning M)) (s u : M)
   have hi := (interpretation fs).compound s u hl hc hh.ne'
   exact hi.trans (by simp [interpretation,operation,h23])
 
-/-- Any actual successful raw deduction determines a numerical value of the
-principal application under every assignment satisfying the system equations. -/
+/-- In an interpretation of the finite signature satisfying the system equations, an accepted
+deduction on input `x` with output `y` gives the principal function value `y` at the numeral for `x`. -/
 theorem accepted_value (fs : List (Meaning M)) (z x w y s : M)
     (haxiom : ∀ c : M, memberAt z c → satisfies (interpretation fs) c)
     (hw : accepted z x w) (hy : rawOutputGraph.val.Evalb ![w,y]) :

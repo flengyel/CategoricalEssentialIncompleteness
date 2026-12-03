@@ -66,7 +66,7 @@ theorem regularImage_word_iff (φ : Formula) :
   rw [Total.Subobjects.imageCodes_image_ι]
   exact theorem_word_iff P Γ hΓ φ
 
-/-- This covers every scalar input, not merely already decoded formulas. -/
+/-- The image consists of the codes of closed formulas having a finite proof from `Γ`. -/
 theorem theorem_words : Total.Subobjects.imageCodes (literalConclusion P Γ hΓ)=
     {word | ∃ φ : Formula,formulaCode φ=word ∧ φ.freeVariables=[] ∧
       FiniteAxiomProof σ π d Γ φ} := by

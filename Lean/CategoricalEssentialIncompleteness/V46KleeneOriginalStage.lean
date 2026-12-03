@@ -8,12 +8,12 @@ module
 public import CategoricalEssentialIncompleteness.V46KleeneBoundedRulesComputation
 public import CategoricalEssentialIncompleteness.V46KleeneChosenTraceSentences
 
-/-! # The bounded computation predicate at Kleene's printed stages
+/-! # Computation stages for Kleene's least accepted deduction
 
-At a successful stage the reader is evaluated at that same deduction
-number. This identifies the entire stage graph, both coordinates in
-each paired trace, and the existential evaluation graph in every model
-of PA.
+Let a bounded output formula agree with the equational output relation
+on least accepted deductions in a model of PA. Then the two definitions
+give the same stage values, trace codes, and program input-output
+relation in that model.
 -/
 
 @[expose] public section

@@ -21,7 +21,7 @@ variable [Regular D] [FinitaryExtensive D]
 
 open CategoricalEssentialIncompleteness CategoricalEssentialIncompleteness.V46
 
-/-- The first-order calculus of `F` with propositional atoms specified by `X`. -/
+/-- The first-order calculus of `F` with propositional atoms indexed by `X`. -/
 def ofNullaryPresentation {V : D} (F : NullaryPresentations V) (X : D) : Calculus X where
   formula := (F.syntaxData X).algebra.a.2
   sentence := (F.syntaxData X).sentenceObject
@@ -38,13 +38,13 @@ abbrev ofNative {V : D} (F : NullaryPresentations V) (X : D) : Calculus X :=
   ofNullaryPresentation F X
 
 /-- `P` belongs to a family of first-order presentations with variable object `V`.
-At `X`, the only nonlogical symbols are the propositional atoms specified by `X`. -/
+At `X`, the only nonlogical symbols are the propositional atoms indexed by `X`. -/
 def IsNullaryCalculus {D : Type u} [Category.{v} D] [Regular D] [FinitaryExtensive D]
     (V : D) {X : D} (P : Calculus X) : Prop :=
   ∃ F : NullaryPresentations V, P = ofNullaryPresentation F X
 
-/-- A partition separating `a` and `b` consists of complementary subobjects
-`c` and `d` with `a ≤ c` and `b ≤ d`. -/
+/-- Both `SubobjectInseparable a b` and `inseparable a b` assert disjointness and exclude complementary
+subobjects `c` and `d` with `a ≤ c` and `b ≤ d`. -/
 theorem subobjectInseparable_iff_inseparable {X : D} (a b : Subobject X) :
     SubobjectInseparable a b ↔ inseparable a b := by
   constructor
@@ -60,8 +60,8 @@ theorem subobjectInseparable_iff_inseparable {X : D} (a b : Subobject X) :
 @[inherit_doc subobjectInseparable_iff_inseparable]
 alias native_inseparable_iff := subobjectInseparable_iff_inseparable
 
-/-- The closed extensions of a theory `T` are the sentence subobjects `U`
-with `T ≤ U` and `generated U = U`. -/
+/-- The signed theory of `a` and `b` is essentially incomplete in the calculus associated
+to `F` at `X` if and only if it is essentially incomplete in the presentation `F.presentation X`. -/
 theorem essentiallyIncomplete_signedTheory_iff {V X : D} (F : NullaryPresentations V)
     (a b : Subobject X) :
     (ofNullaryPresentation F X).essentiallyIncomplete
@@ -80,9 +80,9 @@ theorem essentiallyIncomplete_signedTheory_iff {V X : D} (F : NullaryPresentatio
 @[inherit_doc essentiallyIncomplete_signedTheory_iff]
 alias native_essential_iff := essentiallyIncomplete_signedTheory_iff
 
-/-- Let `a` and `b` be disjoint subobjects of `X` whose signed theory is
-consistent. This theory is essentially incomplete if and only if `a` and `b`
-are inseparable. -/
+/-- Let `P` be a calculus satisfying `IsNullaryCalculus V P`, with atoms indexed by `X`.
+If `a` and `b` are disjoint subobjects of `X` and their signed theory is consistent,
+then that theory is essentially incomplete if and only if `a` and `b` are inseparable. -/
 theorem essential_incomplete_iff_inseparable {V X : D}
     (P : Calculus X) (hP : IsNullaryCalculus V P) (a b : Subobject X)
     (hab : a ⊓ b = ⊥) (hc : P.consistent (P.signedTheory a b)) :
@@ -92,9 +92,9 @@ theorem essential_incomplete_iff_inseparable {V X : D}
     ((SignedFirstOrder.essential_incomplete_iff_subobject_inseparable F a b hab hc).trans
       (subobjectInseparable_iff_inseparable a b))
 
-/-- Let `1` be the terminal object. For each `d : X ⟶ 1 ⨿ 1` there is a closed,
-consistent, complete theory `T` containing `P.signedTheory a b` for every pair
-of subobjects `a, b` on which `d` restricts to true and false, respectively.
+/-- For a calculus `P` satisfying `IsNullaryCalculus V P`, let `d : X ⟶ 1 ⨿ 1`, where `1` is terminal.
+There is a deductively closed, consistent, complete theory `T` containing `P.signedTheory a b`
+for every pair of subobjects `a, b` on which `d` restricts to true and false, respectively.
 The right coproduct injection denotes true and the left denotes false. -/
 theorem boolean_assignment {V X : D} (P : Calculus X) (hP : IsNullaryCalculus V P)
     (d : X ⟶ (⊤_ D) ⨿ (⊤_ D)) :
@@ -130,7 +130,7 @@ theorem pa_diagonal_witness :
     (ArithmeticSignedTheoryTruth.signed_theory_consistent F)).mpr hi⟩
 
 /-- In some regular category with disjoint, pullback-stable finite coproducts,
-there is a first-order calculus with propositional atoms specified by an object `X`.
+there is a first-order calculus with propositional atoms indexed by an object `X`.
 An inseparable pair of subobjects of `X` generates an essentially incomplete theory. -/
 theorem exists_inseparable_example :
     ∃ (D : Type) (cat : Category.{0} D), letI := cat

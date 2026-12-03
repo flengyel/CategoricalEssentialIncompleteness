@@ -10,8 +10,8 @@ public import CategoricalEssentialIncompleteness.V46ArithmeticSetModelLaws
 
 /-! # The sentence chart in the canonical split-domain interpretation
 
-These comparisons use the existing natural domain comparisons and the proved
-sentence morphism. No equality with an unproved source projection is needed.
+The natural isomorphism between the two interpretations of a predicate identifies
+the theorem predicate with the image of the interpreted conclusion map.
 -/
 
 @[expose] public section

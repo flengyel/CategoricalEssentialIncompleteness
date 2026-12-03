@@ -10,7 +10,7 @@ public import CategoricalEssentialIncompleteness.NumericalPER
 /-!
 # The numerical functor into PERs
 
-The total-arrow category of the numerical restriction category maps to equality
+The functor sends numerical objects to equality
 PERs. Restricting a representing function to the recursive source support proves fullness;
 extensional equality of canonical partial maps proves faithfulness.
 -/
@@ -38,7 +38,7 @@ def totalRepresentative {X Y : Total} (f : X ⟶ Y) :
     obtain ⟨_, rfl⟩ := h
     exact ⟨f.hom.target ha, Part.mem_unique ha hb⟩
 
-/-- The manuscript's functor J on the numerical total-arrow category. -/
+/-- The functor from total numerical morphisms to partial equivalence relations. -/
 def toPER : Total ⥤ NumericalPER where
   obj X := NumericalPER.discrete X.obj.carrier
   map f := NumericalPER.ofRepresentative (totalRepresentative f)

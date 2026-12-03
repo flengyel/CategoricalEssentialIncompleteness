@@ -96,8 +96,8 @@ theorem formula_empty {n : ℕ} (φ : ArithmeticSemisentence n) :
       intro next bn
       exact congrArg (ArithmeticNamedTranslation.existential next) (ih (next+1) (Matrix.vecCons next bn))
 
-/-- A variable-valued source rewriting has its exact action on every
-arithmetic term. These are local leaf equalities, not proof conclusions. -/
+/-- If translation sends each rewritten variable to its prescribed name, translating
+a rewritten term gives the translation of the original term with those names. -/
 theorem term_rew {ξ : Type u} {ζ : Type v} {n m : ℕ}
     (ω : Rew ℒₒᵣ ξ n ζ m) (bn : Fin m → ℕ) (fn : ζ → ℕ)
     (sb : Fin n → ℕ) (sf : ξ → ℕ)
@@ -147,8 +147,8 @@ theorem term_free {n : ℕ} (bn : Fin n → ℕ) (fn : ℕ → ℕ)
   · intro i
     simp only [Rew.free_fvar,term]
 
-/-- The exact variable-valued rewrite comparison extends through every NNF constructor.
-Quantifiers use the lifted source rewriting q. -/
+/-- If translation sends each rewritten variable to its prescribed name, translating
+a rewritten formula gives the translation of the original formula with those names. -/
 theorem formula_rew {ξ : Type u} {ζ : Type v} {n : ℕ} (φ : Semiformula ℒₒᵣ ξ n) :
     ∀ {m : ℕ} (ω : Rew ℒₒᵣ ξ n ζ m) (next : ℕ)
       (bn : Fin m → ℕ) (fn : ζ → ℕ) (sb : Fin n → ℕ) (sf : ξ → ℕ),

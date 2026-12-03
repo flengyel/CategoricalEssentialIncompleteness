@@ -40,8 +40,8 @@ theorem separator_of_decidable_extension {P N : Set ℕ} {U : Set Formula}
   · intro i hi hn
     exact Consequence.compatible hc ((hspec _).mp hi) (Consequence.of_mem (he (Signed.neg hn)))
 
-/-- Recursive inseparability of the numerical pair precludes a decision algorithm
-in every consistent extension of the actual signed equivalence-relation theory. -/
+/-- If `P` and `N` are recursively inseparable, every consistent extension
+of their signed equivalence-relation theory is undecidable. -/
 theorem essentiallyUndecidable_of_inseparable {P N : Set ℕ}
     (h : CategoricalEssentialIncompleteness.Numerical.RecursivelyInseparable P N) :
     EssentiallyUndecidable (Signed P N) :=

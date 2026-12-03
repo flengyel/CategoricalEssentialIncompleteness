@@ -106,7 +106,7 @@ theorem gluing_of_coverCofork (hc : IsColimit (coverCofork F C))
     exact (ConcreteCategory.congr_hom (hm i) x).trans
       (ConcreteCategory.congr_hom hd ⟨i,x⟩).symm
 
-/-- Exact equivalence with the displayed arbitrary-cover coequalizer axiom. -/
+/-- A functor is a cosheaf if and only if the cofork of each indexed open cover is a coequalizer. -/
 theorem cosheaf_iff_coverCoequalizers :
     IsCosheaf F ↔ ∀ (U : Open) (ι : Type) (C : Cover U ι),Nonempty (IsColimit (coverCofork F C)) := by
   constructor

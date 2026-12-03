@@ -92,7 +92,7 @@ def actualCosheafProperty : ObjectProperty (ActualOpen ⥤ Type) := ActualIsCosh
 
 abbrev ActualCoSh := ObjectProperty.FullSubcategory actualCosheafProperty
 
-/-- Reindexing along the proved order isomorphism preserves the full cover axiom. -/
+/-- Reindexing along the order isomorphism of open sets gives an equivalence of cosheaf categories. -/
 def actualPresentationEquivalence : ActualCoSh ≌ CoSh :=
   Open.actualOrderIso.equivalence.symm.congrLeft.congrFullSubcategory (by
     funext F

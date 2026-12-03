@@ -9,8 +9,8 @@ public import CategoricalEssentialIncompleteness.V46SliceClosedTheories
 
 /-! # Explicit checks of constructed closed-theory transport
 
-The general rule-algebra construction and its ordinary-slice instances
-are checked independently of pending manuscript revisions.
+The examples check transport of closed theories along functors, including the
+constant-family and evaluation functors for slice categories.
 -/
 
 @[expose] public section

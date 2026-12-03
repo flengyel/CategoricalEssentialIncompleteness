@@ -32,8 +32,8 @@ theorem numerical_termSubstitution_result (x : ℕ) (t r : Obj 𝗣𝗔 ℕ X) :
   have h := substitutionResult_termCode π (decodeTerm σ π d r) (decodeTerm σ π d t) x
   simpa only [decodeTerm_code] using h
 
-/-- This is the numerical traversal at arbitrary standard accepted inputs, rather than a
-new encoding of its claimed output. -/
+/-- On codes of terms and formulas in the standard model, numerical substitution
+returns the option code for the result of substitution in the decoded formula. -/
 theorem numerical_substitution_result (x : ℕ) (t : Obj 𝗣𝗔 ℕ X) (φ : Obj 𝗣𝗔 ℕ Y) :
     substitutionResult variableCarrier σ π d x t.val φ.val =
       optionCode ((decodeFormula σ π d φ).substitute x (decodeTerm σ π d t)) := by

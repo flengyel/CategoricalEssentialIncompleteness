@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46SyntacticSyntaxRefill
 
-/-! Typed stack consumption is a PA-total graph, not a parsing interface assumption. -/
+/-! The stack reconstruction graph defines a total function in every model of PA. -/
 
 @[expose] public section
 noncomputable section
