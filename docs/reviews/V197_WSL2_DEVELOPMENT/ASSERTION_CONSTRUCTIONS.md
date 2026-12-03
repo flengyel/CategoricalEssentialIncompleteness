@@ -221,13 +221,13 @@ At the sealed revision the project already contains the mono argument from the i
 
 ### The total category of partial maps
 
-The independent module `AppendixRuleAndTotalMaps` also defined a functor sending a total span to its underlying morphism and proved both composites to be identity functors. The corresponding public proofs belong to `V46PartialMapTotalIsomorphism`. The remaining rule inclusion appears above in `V46ClosedSubobjectInclusions`. [Appendix B, A3532–A3534](../../../manuscript/latex/appendices/b-three-point-cosheaves.tex#L582) · [First reader's total-category isomorphism](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean)
+The independent module `AppendixRuleAndTotalMaps` defined the functor sending a total span to its underlying morphism and proved both composites to be identity functors. The production proofs use the inverse functor and the two identities of `PartialMaps.totalIsomorphism` from v81. The remaining rule inclusion appears above in `V46ClosedSubobjectInclusions`. [Appendix B, A3532–A3534](../../../manuscript/latex/appendices/b-three-point-cosheaves.tex#L582) · [Inverse functor and identities](../../../Lean/CategoricalEssentialIncompleteness/V46StrictPresentationFunctors.lean#L31) · [Isomorphism in Cat](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean#L35)
 
 | Independent declaration in `V46.PartialMaps` | Production declaration in the same namespace |
 |---|---|
-| `fromTotal` | [`fromTotal`](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean#L29) |
-| `toTotal_fromTotal` | [`toTotal_comp_fromTotal`](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean#L41) |
-| `fromTotal_toTotal` | [`fromTotal_comp_toTotal`](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean#L49) |
+| `fromTotal` | [`fromTotal`](../../../Lean/CategoricalEssentialIncompleteness/V46StrictPresentationFunctors.lean#L31) |
+| `toTotal_fromTotal` | [`toTotal_comp_fromTotal`](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean#L28) |
+| `fromTotal_toTotal` | [`fromTotal_comp_toTotal`](../../../Lean/CategoricalEssentialIncompleteness/V46PartialMapTotalIsomorphism.lean#L31) |
 
 ## Scope of verification
 
