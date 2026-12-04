@@ -258,4 +258,23 @@ theorem binumeration_without_section :
     simpa only [presentation_at] using htotal
   simpa [models_iff,NumberingRepresentationObstruction.sectionTotal,numeral_eq_natCast_app] using result
 
+/-- A test can agree with Kleene's predicate at every standard triple while
+PA fails to prove agreement of the least computations, even with the same reader. -/
+theorem binumeration_without_least_laws :
+    ∃ C : 𝚺₀.Semisentence 3, NumberingRepresentationObstruction.binumerates C K ∧
+      𝗣𝗔 ⊬ leastPresentationLaws C U₀ := by
+  obtain ⟨C, numerals, noSection⟩ := binumeration_without_section
+  refine ⟨C, numerals, fun laws => noSection (PrintedEvaluation.sectionIndex 0) ?_⟩
+  have agreement := agreement_of_least_presentation C U₀ laws
+  apply complete.{0} 𝗣𝗔
+  intro M _ _
+  have total (x : M) : ∃! y : M,
+      (presentation C U₀).val.Evalb ![(PrintedEvaluation.sectionIndex 0 : M), x, y] := by
+    have atIndex (y : M) : (presentation C U₀).val.Evalb ![(PrintedEvaluation.sectionIndex 0 : M), x, y] ↔
+        y = EquationalParameters.specialize ((0 : ℕ) : M) x :=
+      (ChosenTrace.agreement_at (presentation C U₀) agreement _ x y).trans
+        (PrintedEvaluation.fixedSection_eval 0 x y)
+    exact ⟨_, (atIndex _).mpr rfl, fun y hy => (atIndex y).mp hy⟩
+  simpa [models_iff, NumberingRepresentationObstruction.sectionTotal, numeral_eq_natCast_app] using total
+
 end CategoricalEssentialIncompleteness.V46.KleeneEquational.PrimeCoordinates.OriginalTrace

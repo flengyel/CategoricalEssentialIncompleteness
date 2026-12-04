@@ -36,7 +36,7 @@ private theorem equation_head_code {d : M} (hd : equationOK d) : coordinate 0 d=
 
 /-- The compound clause of Df7 covers every nonatomic term or equation. -/
 theorem expression_compound {u : M} (hu : term u ∨ equationOK u)
-    (hatom : ¬(u=21 ∨ letter 25 u)) : compoundInput u := by
+    (hatom : ¬(u=23 ∨ letter 25 u)) : compoundInput u := by
   rcases hu with ht | he
   · rcases (term_iff u).mp ht with h0 | hv | ⟨hcanon,hshape⟩
     · exact (hatom (.inl h0)).elim
@@ -66,13 +66,13 @@ theorem expression_compound {u : M} (hu : term u ∨ equationOK u)
 For every proper occurrence, both the variable and its replacement lie
 strictly below the expressions containing them. -/
 theorem occurrence_bounds (x t : M) (hx : letter 25 x) (ht : term t) (u : M) :
-    (term u ∨ equationOK u) → substitutionValue x 21 u≠u →
+    (term u ∨ equationOK u) → substitutionValue x 23 u≠u →
     (u=x ∧ substitutionValue x t u=t) ∨ (x<u ∧ t<substitutionValue x t u) := by
   induction u using ISigma1.pi1_order_induction
   · let T : 𝚺₁.Semiformula M 1 := termGraph.sigma.rew Rew.emb
     let E : 𝚺₁.Semiformula M 1 := equationTest.sigma.rew Rew.emb
     let S : 𝚺₁.Semiformula M 4 := substitutionValueGraph.rew Rew.emb
-    refine ⟨.mkPi “u. (!T.val u ∨ !E.val u) → ∀ z, !S.val z u &x 21 →
+    refine ⟨.mkPi “u. (!T.val u ∨ !E.val u) → ∀ z, !S.val z u &x 23 →
       z≠u → ∀ v, !S.val v u &x &t → (u=&x ∧ v=&t) ∨ (&x<u ∧ &t<v)”,?_⟩
     intro v
     have ht' : (Semiformula.Eval v Empty.elim) termGraph.sigma.val ↔ term (v 0) := by
@@ -84,14 +84,14 @@ theorem occurrence_bounds (x t : M) (hx : letter 25 x) (ht : term t) (u : M) :
     intro hu ho
     by_cases hvar : u=x
     · exact .inl ⟨hvar,by rw [hvar,substitutionValue_self]⟩
-    by_cases ha : u=21 ∨ letter 25 u
-    · exact (ho (substitutionValue_atom x 21 u hvar ha)).elim
+    by_cases ha : u=23 ∨ letter 25 u
+    · exact (ho (substitutionValue_atom x 23 u hvar ha)).elim
     have hc := expression_compound hu ha
-    have hz : term (21 : M) := (term_iff _).mpr (.inl rfl)
-    have hit : ∃ j<length u, j≠0 ∧ substitutionValue x 21 (coordinate j u)≠coordinate j u := by
+    have hz : term (23 : M) := (term_iff _).mpr (.inl rfl)
+    have hit : ∃ j<length u, j≠0 ∧ substitutionValue x 23 (coordinate j u)≠coordinate j u := by
       by_contra hn
       apply ho
-      have hs : substitutes u u 21 x := (substitutes_compound_iff u u 21 x hz hx hc).mpr
+      have hs : substitutes u u 23 x := (substitutes_compound_iff u u 23 x hz hx hc).mpr
         ⟨rfl,rfl,fun j hj h0 => Eq.symm (Classical.byContradiction fun hh => hn ⟨j,hj,h0,hh⟩)⟩
       exact hs.2.2.2.symm
     obtain ⟨j,hj,hj0,hchange⟩ := hit

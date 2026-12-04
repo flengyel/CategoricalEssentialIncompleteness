@@ -54,7 +54,7 @@ def zeroTerm : TermSchema M where
 private theorem successor_cast (v : ℕ) :
     RightWitness.successor (v:M)=((fixedPair successorSymbol v:ℕ):M) := by
   rw [fixedPair_value,Nat.cast_mul]
-  exact congrArg₂ (fun a b : M => a*b) (power_cast 2 23) (power_cast 3 v)
+  exact congrArg₂ (fun a b : M => a*b) (power_cast 2 21) (power_cast 3 v)
 
 def successorTerm (s : TermSchema M) : TermSchema M where
   raw := fixedPair successorSymbol s.raw
@@ -62,8 +62,8 @@ def successorTerm (s : TermSchema M) : TermSchema M where
   isTerm ρ h := RightWitness.successor_term (s.isTerm ρ h)
   atVars := by rw [s.atVars,successor_cast]
   substitute ρ h a t ha ht := by
-    change substitutionValue a t (IdentitySystem.twoFields 23 (s.val ρ))=_
-    rw [IdentitySystem.substitution_twoFields a t 23 _ ha ht (by norm_num) (by norm_num)
+    change substitutionValue a t (IdentitySystem.twoFields 21 (s.val ρ))=_
+    rw [IdentitySystem.substitution_twoFields a t 21 _ ha ht (by norm_num) (by norm_num)
       (term_pos (s.isTerm ρ h)),s.substitute ρ h a t ha ht]
     rfl
 

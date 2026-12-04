@@ -1,10 +1,10 @@
-# LaTeX sources — version 203
+# LaTeX sources — version 204
 
 **Logical consequence and essential incompleteness in recursion categories**,
-3 December 2026.
+4 December 2026.
 
-Companion files: `logical_consequence_and_essential_incompleteness_v203.pdf`
-and `logical_consequence_v203_source.zip`.
+Companion files: `logical_consequence_and_essential_incompleteness_v204.pdf`
+and `logical_consequence_v204_source.zip`.
 
 The directory `latex/` contains the complete source. The order of the
 inputs in `main.tex` is the order of the printed sections.
@@ -50,4 +50,4 @@ The output is `main.pdf`.
 | [appendices/e-reading-lean-proofs.tex](appendices/e-reading-lean-proofs.tex) | Appendix E: Reading the Lean proofs |
 | [bibliography.tex](bibliography.tex) | References |
 
-In Appendix E, the two links to `CEIPalomar/Solution.lean` use the registered v72 source tag `cei-v72-palomar-v3` at `efda31344ec6420142468ab28af9d96deab571e7`. Twenty proof links use the v94 source tag `cei-v94-palomar-v4` at `62fdf74cf37c8ef8126b2a6ea97acc10d76b3f0f`. The link to the range calculation in §E.4 uses the v109 edition branch `cei-manuscript-v109`. The registry links in §§E.2–E.3 cite [Palomar version 3](https://palomar-registry.org/entry?id=PALOMAR-2026-11-22-000009&version=3).
+Appendix E links to the Lean declarations on the manuscript edition branch `cei-manuscript-v204`.

@@ -151,11 +151,11 @@ theorem check_call_value (hgc : g≠c) (s i x y w : M)
 
 private theorem successor_value (s t : M) (ht : term t) :
     (I).value s (RightWitness.successor t)=(I).value s t+1 := by
-  let u := unaryApplicationNumber (23:M) t
+  let u := unaryApplicationNumber (21:M) t
   have hl : length u=2 := application_length (by norm_num) (term_pos ht)
   have hc : primeProduct u (length u)=u := by
     rw [hl,primeProduct_two,application_head,application_argument]
-  have hh : coordinate 0 u=23 := application_head _ _
+  have hh : coordinate 0 u=21 := application_head _ _
   have hop := (I).compound s u (by rw [hl]; norm_num) hc (by rw [hh]; norm_num)
   change (I).value s u=_
   rw [hop]

@@ -44,3 +44,4 @@ end Janiczak.SignedTheoryChecks
 #print axioms Janiczak.SignedTheoryChecks.native_proof_words
 #print axioms Janiczak.SignedTheoryChecks.class_index
 #print axioms Janiczak.SignedTheoryChecks.recursive_axioms
+#print axioms Janiczak.FOL.separator_of_decidable_size_sentences

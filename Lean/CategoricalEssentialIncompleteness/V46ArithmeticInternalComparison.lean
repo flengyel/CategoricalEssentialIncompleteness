@@ -90,6 +90,56 @@ theorem native_instance_negative (A : Carrier) (φ : ArithmeticSemisentence 1) (
     (SyntacticGeneratedAxioms.literalRefutationCarrier 𝗣𝗔 variableSymbols
       functionSymbols relationSymbols bound A).val.Evalb (M := ℕ) ![word]) hw) ht
 
+/-- A total morphism avoiding the theorem and refutation pullbacks of a
+numeral-substitution formula gives an undecidable instance at each input. -/
+theorem undecidable_values (A : Carrier) (B : ArithmeticSemisentence 1)
+    (g : omegaObject 𝗣𝗔 ⟶ omegaObject 𝗣𝗔) (hg : isTotal g)
+    (hpositive : Idem.pull ((SyntacticModel.modelFunctor 𝗣𝗔 ℕ).map g ≫
+      ArithmeticLiteralCoordinates.thetaMap ℕ (NamedArithmeticUnarySubstitution.namedFormula B)
+        (NamedArithmeticUnarySubstitution.namedFormula_freeVariables B)) (ArithmeticLiteralCoordinates.theory ℕ A) = ⊥)
+    (hnegative : Idem.pull ((SyntacticModel.modelFunctor 𝗣𝗔 ℕ).map g ≫
+      ArithmeticLiteralCoordinates.thetaMap ℕ (NamedArithmeticUnarySubstitution.namedFormula B)
+        (NamedArithmeticUnarySubstitution.namedFormula_freeVariables B))
+      (Idem.pull (ArithmeticLiteralCoordinates.negationMap ℕ) (ArithmeticLiteralCoordinates.theory ℕ A)) = ⊥) :
+    ∃ gamma : ℕ → ℕ,
+        (∀ n : ℕ, gamma n ∈ (SyntacticModel.modelFunctor 𝗣𝗔 ℕ).map g n) ∧
+        ∀ n : ℕ,
+          let φ := NamedArithmeticDiagonalBounds.instanceFormula B (gamma n)
+          (NamedArithmeticUnarySubstitution.namedFormula B).substitute 0 (numeral (gamma n)) = some φ ∧
+          φ.freeVariables = [] ∧
+          ¬ SyntacticNamedHilbert.Derives functionSymbols relationSymbols bound A φ ∧
+          ¬ SyntacticNamedHilbert.Derives functionSymbols relationSymbols bound A (.neg φ) := by
+  let ψ := NamedArithmeticUnarySubstitution.namedFormula B
+  have free := NamedArithmeticUnarySubstitution.namedFormula_freeVariables B
+  let f : PartialFun.of ℕ ⟶ PartialFun.of ℕ := (SyntacticModel.modelFunctor 𝗣𝗔 ℕ).map g
+  have hf : isTotal f := (SyntacticModel.modelRangeFunctor 𝗣𝗔 ℕ).map_total g hg
+  let gamma : ℕ → ℕ := ArithmeticSetModelLaws.totalValue f hf
+  have hgamma (n : ℕ) : gamma n ∈ f n := ArithmeticSetModelLaws.totalValue_mem f hf n
+  have hp (n : ℕ) : ¬ (NamedArithmeticProofSearch.positive A ψ).val.Evalb ![gamma n] :=
+    avoid_composite_pull f
+      (ArithmeticLiteralCoordinates.thetaMap ℕ ψ free)
+      (ArithmeticLiteralCoordinates.theory ℕ A)
+      (fun k : ℕ => (NamedArithmeticProofSearch.positive A ψ).val.Evalb ![k])
+      (ArithmeticLiteralCoordinates.theta_theory_pull ℕ A ψ free)
+      hpositive n (gamma n) (hgamma n)
+  have hn (n : ℕ) : ¬ (NamedArithmeticProofSearch.negative A ψ).val.Evalb ![gamma n] :=
+    avoid_composite_pull f
+      (ArithmeticLiteralCoordinates.thetaMap ℕ ψ free)
+      (Idem.pull (ArithmeticLiteralCoordinates.negationMap ℕ) (ArithmeticLiteralCoordinates.theory ℕ A))
+      (fun k : ℕ => (NamedArithmeticProofSearch.negative A ψ).val.Evalb ![k])
+      (ArithmeticLiteralCoordinates.theta_refutation_pull ℕ A ψ free)
+      hnegative n (gamma n) (hgamma n)
+  refine ⟨gamma,hgamma,?_⟩
+  intro n
+  let φ := NamedArithmeticDiagonalBounds.instanceFormula B (gamma n)
+  have hr := NamedArithmeticDiagonalBounds.standard_instance_result B (gamma n)
+  refine ⟨ArithmeticNamedProofTranslation.expanded_instance_substitution B (gamma n),
+    hr.2,?_,?_⟩
+  · intro hd
+    exact hp n (native_instance_positive A B (gamma n) hd)
+  · intro hd
+    exact hn n (native_instance_negative A B (gamma n) hd)
+
 variable (A : Carrier)
 variable (hPA : ArithmeticNamedAxiomComparison.ExtendsPA A)
 variable (hc : Entailment.Consistent (ArithmeticNamedProofConnectives.system A))
@@ -205,43 +255,8 @@ theorem total_undecidable_family :
           φ.freeVariables = [] ∧
           ¬ SyntacticNamedHilbert.Derives functionSymbols relationSymbols bound A φ ∧
           ¬ SyntacticNamedHilbert.Derives functionSymbols relationSymbols bound A (.neg φ) := by
-  obtain ⟨g,hg,hpositive,hnegative,_⟩ := standard_comparison A hPA hc
-  let f : PartialFun.of ℕ ⟶ PartialFun.of ℕ := (SyntacticModel.modelFunctor 𝗣𝗔 ℕ).map g
-  have hf : isTotal f := (SyntacticModel.modelRangeFunctor 𝗣𝗔 ℕ).map_total g hg
-  let gamma : ℕ → ℕ := ArithmeticSetModelLaws.totalValue f hf
-  have hgamma (n : ℕ) : gamma n ∈ f n := ArithmeticSetModelLaws.totalValue_mem f hf n
-  have hp (n : ℕ) : ¬ (NamedArithmeticProofSearch.positive A
-      ArithmeticComparisonTarget.diagonalFormula).val.Evalb ![gamma n] :=
-    avoid_composite_pull f
-      (ArithmeticLiteralCoordinates.thetaMap ℕ ArithmeticComparisonTarget.diagonalFormula
-        ArithmeticComparisonTarget.diagonalFormula_freeVariables)
-      (ArithmeticLiteralCoordinates.theory ℕ A)
-      (fun k : ℕ => (NamedArithmeticProofSearch.positive A
-        ArithmeticComparisonTarget.diagonalFormula).val.Evalb ![k])
-      (ArithmeticLiteralCoordinates.theta_theory_pull ℕ A ArithmeticComparisonTarget.diagonalFormula
-        ArithmeticComparisonTarget.diagonalFormula_freeVariables)
-      hpositive n (gamma n) (hgamma n)
-  have hn (n : ℕ) : ¬ (NamedArithmeticProofSearch.negative A
-      ArithmeticComparisonTarget.diagonalFormula).val.Evalb ![gamma n] :=
-    avoid_composite_pull f
-      (ArithmeticLiteralCoordinates.thetaMap ℕ ArithmeticComparisonTarget.diagonalFormula
-        ArithmeticComparisonTarget.diagonalFormula_freeVariables)
-      (Idem.pull (ArithmeticLiteralCoordinates.negationMap ℕ) (ArithmeticLiteralCoordinates.theory ℕ A))
-      (fun k : ℕ => (NamedArithmeticProofSearch.negative A
-        ArithmeticComparisonTarget.diagonalFormula).val.Evalb ![k])
-      (ArithmeticLiteralCoordinates.theta_refutation_pull ℕ A ArithmeticComparisonTarget.diagonalFormula
-        ArithmeticComparisonTarget.diagonalFormula_freeVariables)
-      hnegative n (gamma n) (hgamma n)
-  refine ⟨g,hg,gamma,hgamma,?_⟩
-  intro n
-  let φ := NamedArithmeticDiagonalBounds.instanceFormula ArithmeticDiagonalCodes.alpha.val (gamma n)
-  have hr := NamedArithmeticDiagonalBounds.standard_instance_result ArithmeticDiagonalCodes.alpha.val (gamma n)
-  refine ⟨ArithmeticNamedProofTranslation.expanded_instance_substitution ArithmeticDiagonalCodes.alpha.val (gamma n),
-    hr.2,?_,?_⟩
-  · intro hd
-    exact hp n (native_instance_positive A ArithmeticDiagonalCodes.alpha.val (gamma n) hd)
-  · intro hd
-    exact hn n (native_instance_negative A ArithmeticDiagonalCodes.alpha.val (gamma n) hd)
+  obtain ⟨g, hg, positive, negative, _⟩ := standard_comparison A hPA hc
+  exact ⟨g, hg, undecidable_values A ArithmeticDiagonalCodes.alpha.val g hg positive negative⟩
 
 /-- Theorem 8.3 gives incompleteness in the source, in its standard interpretation and in
 each arithmetic ultrapower. A total source morphism gives a family of sentences

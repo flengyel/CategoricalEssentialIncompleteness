@@ -31,9 +31,9 @@ section
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 
 example (e x : M) : occurrenceTest.sigma.val.Evalb ![e,x] ↔
-    letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 21 e ≠ e := occurrence_sigma e x
+    letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 23 e ≠ e := occurrence_sigma e x
 
-example (e x : M) : occurs e x ↔ letter 25 x ∧ (term e ∨ equationOK e) ∧ ¬substitutes e e 21 x :=
+example (e x : M) : occurs e x ↔ letter 25 x ∧ (term e ∨ equationOK e) ∧ ¬substitutes e e 23 x :=
   occurs_iff_not_substitutes e x
 
 example (c d : M) : unaryInferenceTest.pi.val.Evalb ![c,d] ↔

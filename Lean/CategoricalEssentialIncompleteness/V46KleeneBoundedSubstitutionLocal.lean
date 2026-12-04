@@ -25,7 +25,7 @@ namespace CategoricalEssentialIncompleteness.V46.KleeneEquational.PrimeCoordinat
 def inputTest (V T E : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 3 := .mkSigma
   “a x t. !T.val t ∧ !V.val x ∧ (!T.val a ∨ !E.val a)”
 
-def atomTest (V : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 1 := .mkSigma “a. a=21 ∨ !V.val a”
+def atomTest (V : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 1 := .mkSigma “a. a=23 ∨ !V.val a”
 
 def mismatchTest (V T E : 𝚺₀.Semisentence 1) (P : 𝚺₀.Semisentence 3) : 𝚺₀.Semisentence 4 :=
   let I := inputTest V T E
@@ -50,7 +50,7 @@ local instance substitutionLocalSigmaOne : M↓[ℒₒᵣ] ⊧* 𝗜𝚺 1 :=
   models_of_subtheory (U := 𝗣𝗔) inferInstance
 
 def input (a x t : M) : Prop := term t ∧ letter 25 x ∧ (term a ∨ equationOK a)
-def atom (a : M) : Prop := a=21 ∨ letter 25 a
+def atom (a : M) : Prop := a=23 ∨ letter 25 a
 
 def mismatch (a b x t : M) : Prop := ¬input a x t ∨ (a=x ∧ b≠t) ∨
   (a≠x ∧ atom a ∧ b≠a) ∨ (a≠x ∧ ¬atom a ∧ ¬header a b)

@@ -30,7 +30,7 @@ def rawCheck (c : ℕ) : ℕ := applyFunction (functionLetter c)
 def rawGuard (h b : ℕ) : ℕ := applyFunction (functionLetter h) [variableLetter 0,variableLetter 1,b,variableLetter 2]
 
 def principalIndex (g h c : ℕ) : ℕ := equation (rawChief g) (rawGuard h (rawCheck c))
-def guardIndex (h : ℕ) : ℕ := equation (rawGuard h (fixedPair 23 (variableLetter 3))) (variableLetter 2)
+def guardIndex (h : ℕ) : ℕ := equation (rawGuard h (fixedPair 21 (variableLetter 3))) (variableLetter 2)
 def systemIndex (d g h c : ℕ) : ℕ := rawAppend (rawAppend d (guardIndex h)) (principalIndex g h c)
 
 theorem rawAppend_primrec : Primrec₂ rawAppend :=
@@ -80,9 +80,9 @@ theorem guard_cast (g h c b : ℕ) (hb : term (b:M)) :
   app_cast (functionLetter h) [variableLetter 0,variableLetter 1,b,variableLetter 2]
     (letter_cast 29 h) (by simp [raw_var_term,hb])
 
-private theorem successor_var_cast (j : ℕ) : successor (var j : M)=(fixedPair 23 (variableLetter j):M) := by
+private theorem successor_var_cast (j : ℕ) : successor (var j : M)=(fixedPair 21 (variableLetter j):M) := by
   rw [fixedPair_value,Nat.cast_mul]
-  exact congrArg₂ (fun a b : M => a*b) (by simpa only [Nat.cast_ofNat] using power_cast (M := M) 2 23)
+  exact congrArg₂ (fun a b : M => a*b) (by simpa only [Nat.cast_ofNat] using power_cast (M := M) 2 21)
     (by simpa only [var,Nat.cast_ofNat] using power_cast (M := M) 3 (variableLetter j))
 
 theorem principalSchema_cast (g h c : ℕ) : principalSchema (standard g h c : Letters M) var=(principalIndex g h c:M) := by
@@ -93,7 +93,7 @@ theorem principalSchema_cast (g h c : ℕ) : principalSchema (standard g h c : L
   rfl
 
 theorem guardSchema_cast (g h c : ℕ) : guardSchema (standard g h c : Letters M) var=(guardIndex h:M) := by
-  have ht : term (fixedPair 23 (variableLetter 3):M) := by
+  have ht : term (fixedPair 21 (variableLetter 3):M) := by
     rw [←successor_var_cast]
     exact successor_term (var_term _)
   rw [guardSchema,guardRow,successor_var_cast,guard_cast g h c _ ht]

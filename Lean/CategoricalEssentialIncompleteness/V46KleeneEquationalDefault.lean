@@ -57,7 +57,7 @@ theorem rawOutput_thirtyTwo : rawOutput 32=1 := by
   rw [rawOutput,h0,h2]
   apply inverseNumeral_default
   rintro ⟨i,_,hi⟩
-  have hlo : 21 ≤ numeral i :=
+  have hlo : 23 ≤ numeral i :=
     (indexedSymbol_increasing zeroSymbol successorSymbol).monotone (Nat.zero_le i)
   omega
 

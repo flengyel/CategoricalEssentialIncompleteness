@@ -64,12 +64,12 @@ private theorem frame_atom (negative : Bool) :
   · simp
   · simp
 
-/-- A covered positive diagonal label gives a true atom at that support. -/
-theorem positive_true (l : Obj 𝗣𝗔 M P) (a : Obj 𝗣𝗔 M ArithmeticDiagonalCodes.alpha)
+/-- Membership of a positive label in the list makes its atom true. -/
+theorem positive_of_member {A : Carrier} (l : Obj 𝗣𝗔 M P) (a : Obj 𝗣𝗔 M A)
     (ha : MemVec a.val l.val) :
     TrueAt 𝗣𝗔 M v l ((F 𝗣𝗔 M).map
-      (numberInclusion ArithmeticDiagonalCodes.alpha ≫ NullaryInterpretation.atomFormula S) a) := by
-  let x := (F 𝗣𝗔 M).map (numberInclusion ArithmeticDiagonalCodes.alpha) a
+      (numberInclusion A ≫ NullaryInterpretation.atomFormula S) a) := by
+  let x := (F 𝗣𝗔 M).map (numberInclusion A) a
   obtain ⟨q, hp, hx⟩ := modelProduct_exists 𝗣𝗔 M P N l x
   have hm : MemVec ((F 𝗣𝗔 M).map (prod.snd : P ⨯ N ⟶ N) q).val
       ((F 𝗣𝗔 M).map (prod.fst : P ⨯ N ⟶ P) q).val := by
@@ -85,22 +85,17 @@ theorem positive_true (l : Obj 𝗣𝗔 M P) (a : Obj 𝗣𝗔 M ArithmeticDiago
   rw [Functor.map_comp_apply, hp, hx] at ht
   simpa only [Functor.map_comp_apply] using ht
 
-/-- PA disjointness discharges every negative diagonal leaf on an
-arbitrary internal alpha-support. -/
-theorem negative_true (l : Obj 𝗣𝗔 M P) (b : Obj 𝗣𝗔 M ArithmeticDiagonalCodes.beta)
-    (hl : (FiniteSigmaOne.allEntriesCondition ArithmeticDiagonalCodes.alpha).Evalb ![l.val]) :
+/-- A negative label absent from the list makes its negated atom true. -/
+theorem negative_of_absence {B : Carrier} (l : Obj 𝗣𝗔 M P) (b : Obj 𝗣𝗔 M B)
+    (absent : ¬ MemVec b.val l.val) :
     TrueAt 𝗣𝗔 M v l ((F 𝗣𝗔 M).map
-      (numberInclusion ArithmeticDiagonalCodes.beta ≫ NullaryInterpretation.atomFormula S ≫
+      (numberInclusion B ≫ NullaryInterpretation.atomFormula S ≫
         S.negationConstructor) b) := by
-  let x := (F 𝗣𝗔 M).map (numberInclusion ArithmeticDiagonalCodes.beta) b
+  let x := (F 𝗣𝗔 M).map (numberInclusion B) b
   obtain ⟨q, hp, hx⟩ := modelProduct_exists 𝗣𝗔 M P N l x
-  have hs : (FiniteSigmaOne.allEntriesCondition ArithmeticDiagonalCodes.alpha).Evalb
-      ![((F 𝗣𝗔 M).map (prod.fst : P ⨯ N ⟶ P) q).val] := by rw [hp]; exact hl
-  have hn : ArithmeticDiagonalCodes.beta.val.Evalb
-      ![((F 𝗣𝗔 M).map (prod.snd : P ⨯ N ⟶ N) q).val] := by
-    rw [hx]
-    exact (numberInclusion_value M _ b).symm ▸ b.property
-  have h := SignedFiniteFormulaValuation.diagonal_negative_axiom 𝗣𝗔 S q hs hn
+  have h := SignedFiniteFormulaValuation.negative_axiom 𝗣𝗔 S q (by
+    rw [hp,hx,numberInclusion_value]
+    exact absent)
   have ht : TrueAt 𝗣𝗔 M v ((F 𝗣𝗔 M).map (prod.fst : P ⨯ N ⟶ P) q)
       ((F 𝗣𝗔 M).map (prod.snd ≫
         (NullaryInterpretation.atomFormula S ≫ S.negationConstructor)) q) := by
@@ -111,5 +106,24 @@ theorem negative_true (l : Obj 𝗣𝗔 M P) (b : Obj 𝗣𝗔 M ArithmeticDiago
     exact h
   rw [Functor.map_comp_apply, hp, hx] at ht
   simpa only [Functor.map_comp_apply] using ht
+
+/-- A covered positive diagonal label gives a true atom at that support. -/
+theorem positive_true (l : Obj 𝗣𝗔 M P) (a : Obj 𝗣𝗔 M ArithmeticDiagonalCodes.alpha)
+    (ha : MemVec a.val l.val) :
+    TrueAt 𝗣𝗔 M v l ((F 𝗣𝗔 M).map
+      (numberInclusion ArithmeticDiagonalCodes.alpha ≫ NullaryInterpretation.atomFormula S) a) :=
+  positive_of_member M S l a ha
+
+/-- PA disjointness discharges every negative diagonal leaf on an
+arbitrary internal alpha-support. -/
+theorem negative_true (l : Obj 𝗣𝗔 M P) (b : Obj 𝗣𝗔 M ArithmeticDiagonalCodes.beta)
+    (hl : (FiniteSigmaOne.allEntriesCondition ArithmeticDiagonalCodes.alpha).Evalb ![l.val]) :
+    TrueAt 𝗣𝗔 M v l ((F 𝗣𝗔 M).map
+      (numberInclusion ArithmeticDiagonalCodes.beta ≫ NullaryInterpretation.atomFormula S ≫
+        S.negationConstructor) b) := by
+  apply negative_of_absence M S l b
+  intro hm
+  exact ArithmeticDiagonalCodes.output_disjoint b.val
+    ⟨(ArithmeticSignedFiniteSupport.all_entries_iff _ _).mp hl _ hm,b.property⟩
 
 end CategoricalEssentialIncompleteness.V46.ArithmeticSignedAtoms

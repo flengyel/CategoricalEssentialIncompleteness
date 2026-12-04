@@ -84,25 +84,32 @@ theorem extension_guard_top :
 
 open ArithmeticDiagonalCodes
 local notation "g" => predicateIdem 𝗣𝗔 guard
-local notation "Q" => SyntacticExtension.rangeFunctor 𝗣𝗔 guardExtension
 local notation "N" => SyntacticModel.modelRangeFunctor 𝗣𝗔 ℕ
 
-/-- A complementary separator would descend to a separator of the diagonal pair. -/
-theorem guarded_inseparable : Inseparable (g ⊓ a0) (g ⊓ a1) := by
-  have hi := SyntacticExtension.extension_arbitrary_pair_inseparable_v46 𝗣𝗔 guardExtension
-    guardExtension_consistent sourceTau sourceTau_isTuring (FailureOfComposition.TypedRecursionCategory.omegaCoprodIso 𝗣𝗔).symm
-  change Inseparable ((Q).mapIdem a0) ((Q).mapIdem a1) at hi
+/-- When the guard becomes the identity, a separator of the guarded pair
+would give a separator of the quotient pair. -/
+theorem guard_meet_inseparable (U : ArithmeticTheory) [𝗣𝗔 ⪯ U] (a b : Idem (omegaObject 𝗣𝗔))
+    (hd : a ⊓ b = ⊥) (hg : (SyntacticExtension.rangeFunctor 𝗣𝗔 U).mapIdem g = ⊤)
+    (hi : Inseparable ((SyntacticExtension.rangeFunctor 𝗣𝗔 U).mapIdem a)
+      ((SyntacticExtension.rangeFunctor 𝗣𝗔 U).mapIdem b)) : Inseparable (g ⊓ a) (g ⊓ b) := by
+  let F := SyntacticExtension.rangeFunctor 𝗣𝗔 U
   constructor
   · apply bot_unique
     calc
-      (g ⊓ a0) ⊓ (g ⊓ a1) ≤ a0 ⊓ a1 := inf_le_inf inf_le_right inf_le_right
-      _ = ⊥ := source_pair_inseparable.disjoint
+      (g ⊓ a) ⊓ (g ⊓ b) ≤ a ⊓ b := inf_le_inf inf_le_right inf_le_right
+      _ = ⊥ := hd
   · rintro ⟨c, c', hc, h0, h1⟩
-    have m0 := (Q).map_mono h0
-    have m1 := (Q).map_mono h1
-    rw [(Q).map_inf, extension_guard_top, top_inf_eq] at m0 m1
-    exact hi.no_separator ⟨_,_,(Q).map_complementary hc,m0,m1⟩
+    have m0 := F.map_mono h0
+    have m1 := F.map_mono h1
+    rw [F.map_inf, hg, top_inf_eq] at m0 m1
+    exact hi.no_separator ⟨_, _, F.map_complementary hc, m0, m1⟩
 
+/-- A complementary separator would descend to a separator of the diagonal pair. -/
+theorem guarded_inseparable : Inseparable (g ⊓ a0) (g ⊓ a1) :=
+  guard_meet_inseparable guardExtension a0 a1 source_pair_inseparable.disjoint extension_guard_top
+    (SyntacticExtension.extension_arbitrary_pair_inseparable_v46 𝗣𝗔 guardExtension
+      guardExtension_consistent sourceTau sourceTau_isTuring
+      (FailureOfComposition.TypedRecursionCategory.omegaCoprodIso 𝗣𝗔).symm)
 
 /-- Both interpreted partial identities are empty. -/
 theorem empty_image_inseparable : ∃ a b : Idem (omegaObject 𝗣𝗔),
@@ -177,15 +184,16 @@ theorem guard_reflexive_disjoint_iff_absence :
   intro M _ _
   simp [models_iff, disjointSentence, guard, reflexivePredicate, proofExists]
 
+theorem nonproof_iff_consistency : 𝗣𝗔 ⊢ ∼proofExists.val 🡘 𝗣𝗔.consistent.val := by
+  apply complete.{0} 𝗣𝗔
+  intro M _ _
+  have h := consequence_iff.mp (Theory.Proof.sound (proofBot_consistency_bridge 𝗣𝗔)) M inferInstance
+  simpa [models_iff, proofExists] using h
+
 theorem guard_reflexive_disjoint_unprovable :
     𝗣𝗔 ⊬ disjointSentence guard reflexivePredicate := by
-  have hcon : 𝗣𝗔 ⊢ ∼proofExists.val 🡘 𝗣𝗔.consistent.val := by
-    apply complete.{0} 𝗣𝗔
-    intro M _ _
-    have h := consequence_iff.mp (Theory.Proof.sound (proofBot_consistency_bridge 𝗣𝗔)) M inferInstance
-    simpa [models_iff, proofExists] using h
   intro h
   apply consistent_unprovable 𝗣𝗔
-  cl_prover [h, guard_reflexive_disjoint_iff_absence, hcon]
+  cl_prover [h, guard_reflexive_disjoint_iff_absence, nonproof_iff_consistency]
 
 end CategoricalEssentialIncompleteness.V46.StandardSeparability

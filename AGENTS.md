@@ -64,6 +64,8 @@ not determine the manuscript version.
 Use `morphism` and `Turing morphism`. Define notation before use, state morphism
 types, and remove empty modifiers, repeated definitions, and defensive asides.
 Preserve mathematical hypotheses and substantive counterexamples.
+Keep editorial and process remarks out of the mathematical exposition. Link
+each CEI proof in Appendix E to the edition selected by the manifest.
 
 In categorical proofs, interpret generalized elements over an arbitrary parameter object. Express subobject and image assertions by their categorical universal properties. Distinguish the rules for deriving a formula from its truth under a specified valuation. Identify the model or numerical setting when an example or metatheoretic argument uses ordinary sets.
 

@@ -40,7 +40,7 @@ def standard (g h c : ℕ) : Letters M :=
 def chiefCall (L : Letters M) (i x : M) : M := app L.chief [i,x]
 def guardCall (L : Letters M) (i x b y : M) : M := app L.guard [i,x,b,y]
 def checkCall (L : Letters M) (i x y w : M) : M := app L.checker [i,x,y,w]
-def successor (t : M) : M := unaryApplicationNumber 23 t
+def successor (t : M) : M := unaryApplicationNumber 21 t
 
 def principalRow (L : Letters M) (i x y w : M) : M :=
   equationNumber (chiefCall L i x) (guardCall L i x (checkCall L i x y w) y)
@@ -62,13 +62,13 @@ theorem check_term (L : Letters M) {i x y w : M} (hi : term i) (hx : term x) (hy
     term (checkCall L i x y w) := app_term L.checker_letter _ (by simp [hi,hx,hy,hw])
 
 theorem successor_term {t : M} (ht : term t) : term (successor t) := by
-  let z := unaryApplicationNumber (23:M) t
+  let z := unaryApplicationNumber (21:M) t
   have hl : length z=2 := application_length (by norm_num) (term_pos ht)
   have hcanon : primeProduct z (length z)=z := by
     rw [hl,primeProduct_two,application_head,application_argument]
   apply (term_iff z).mpr
   refine .inr (.inr ⟨hcanon,.inl ⟨hl,application_head _ _,coordinate_lt (unaryApplicationNumber_pos _ _) 1,?_⟩⟩)
-  change term (coordinate 1 (unaryApplicationNumber (23:M) t))
+  change term (coordinate 1 (unaryApplicationNumber (21:M) t))
   rwa [application_argument]
 
 theorem principal_ok (L : Letters M) {i x y w : M} (hi : term i) (hx : term x) (hy : term y) (hw : term w) :
@@ -125,7 +125,7 @@ private theorem substitute_guardSchema (L : Letters M) (u : ℕ → M) (hu : ∀
     (v t : M) (hv : letter 25 v) (ht : term t) :
     substitutionValue v t (guardSchema L u)=guardSchema L (fun j => substitutionValue v t (u j)) := by
   have hsu : substitutionValue v t (successor (u 3))=successor (substitutionValue v t (u 3)) :=
-    IdentitySystem.substitution_twoFields v t 23 _ hv ht (by norm_num) (by norm_num) (term_pos (hu 3))
+    IdentitySystem.substitution_twoFields v t 21 _ hv ht (by norm_num) (by norm_num) (term_pos (hu 3))
   rw [guardSchema,guardRow,substitution_equation v t _ _ hv ht
     (guard_term L (hu 0) (hu 1) (successor_term (hu 3)) (hu 2)) (hu 2),
     substitute_guard L hv ht (hu 0) (hu 1) (successor_term (hu 3)) (hu 2),hsu]

@@ -43,24 +43,7 @@ def consistencySentence : ArithmeticSentence :=
   simp [consistencySentence]
 
 /-- PA proves consistency for all internal codes of the signed calculus. -/
-theorem consistency_PA : 𝗣𝗔 ⊢ consistencySentence S := by
-  apply complete.{0} 𝗣𝗔
-  intro M _ _
-  rw [models_iff, consistencySentence_eval]
-  intro p q f n hp hq hf hn hg
-  let pp : Obj 𝗣𝗔 M (Q).a.left := ⟨p, hp⟩
-  let qq : Obj 𝗣𝗔 M (Q).a.left := ⟨q, hq⟩
-  let ff : Obj 𝗣𝗔 M S.algebra.a.2 :=
-    ⟨f, ((chosenGraph 𝗣𝗔 (Q).a.hom).support_model M p f hf).2⟩
-  let nn : Obj 𝗣𝗔 M S.algebra.a.2 :=
-    ⟨n, ((chosenGraph 𝗣𝗔 (Q).a.hom).support_model M q n hn).2⟩
-  have hpf : (F 𝗣𝗔 M).map (Q).a.hom pp = ff :=
-    (chosenGraph_map_iff 𝗣𝗔 M (Q).a.hom pp ff).mp hf
-  have hqn : (F 𝗣𝗔 M).map (Q).a.hom qq = nn :=
-    (chosenGraph_map_iff 𝗣𝗔 M (Q).a.hom qq nn).mp hn
-  have hfn : (F 𝗣𝗔 M).map S.negationConstructor ff = nn :=
-    (chosenGraph_map_iff 𝗣𝗔 M S.negationConstructor ff nn).mp hg
-  apply no_contradictory_derivations S M pp qq
-  exact hqn.trans (hfn.symm.trans (congrArg ((F 𝗣𝗔 M).map S.negationConstructor) hpf.symm))
+theorem consistency_PA : 𝗣𝗔 ⊢ consistencySentence S :=
+  SignedPredicateConsistency.consistency_PA ArithmeticDiagonalCodes.alpha ArithmeticDiagonalCodes.beta S ArithmeticDiagonalCodes.disjoint_PA
 
 end CategoricalEssentialIncompleteness.V46.ArithmeticSignedTheoryTruth

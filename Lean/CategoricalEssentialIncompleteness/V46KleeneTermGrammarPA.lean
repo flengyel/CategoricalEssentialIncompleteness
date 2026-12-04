@@ -38,13 +38,13 @@ def fields : 𝚺₁.Semisentence 5 := fieldFormula lengthGraph prefixGraph comp
 def termRules (V F : 𝚫₁.Semisentence 1) (D : 𝚺₁.Semisentence 5) (A : 𝚺₁.Semisentence 3) :
     Fixpoint.Blueprint 0 where
   core := .mkDelta
-    (.mkSigma “z C. z=21 ∨ !V.sigma.val z ∨
+    (.mkSigma “z C. z=23 ∨ !V.sigma.val z ∨
       ∃ l p h a, !D.val l p h a z ∧ p=z ∧
-      ((l=2 ∧ h=23 ∧ a<z ∧ a∈C) ∨ (0<l ∧ !F.sigma.val h ∧
+      ((l=2 ∧ h=21 ∧ a<z ∧ a∈C) ∨ (0<l ∧ !F.sigma.val h ∧
         ∀ i<l, i=0 ∨ ∃ d, !A.val d i z ∧ d<z ∧ d∈C))”)
-    (.mkPi “z C. z=21 ∨ !V.pi.val z ∨
+    (.mkPi “z C. z=23 ∨ !V.pi.val z ∨
       ∀ l p h a, !D.val l p h a z → p=z ∧
-      ((l=2 ∧ h=23 ∧ a<z ∧ a∈C) ∨ (0<l ∧ !F.pi.val h ∧
+      ((l=2 ∧ h=21 ∧ a<z ∧ a∈C) ∨ (0<l ∧ !F.pi.val h ∧
         ∀ i<l, i=0 ∨ ∀ d, !A.val d i z → d<z ∧ d∈C))”)
 
 def termBlueprint : Fixpoint.Blueprint 0 := termRules (letterDef 25) (letterDef 29) fields componentGraph
@@ -85,24 +85,24 @@ theorem fields_eval (l p h a z : M) : fields.val.Evalb ![l,p,h,a,z] ↔ l=length
   simp only [lengthGraph_eval,prefixGraph_eval,componentGraph_eval]
 
 def termRule (C : Set M) (z : M) : Prop :=
-  z=21 ∨ letter 25 z ∨ (primeProduct z (length z)=z ∧
-    ((length z=2 ∧ coordinate 0 z=23 ∧ coordinate 1 z<z ∧ coordinate 1 z∈C) ∨
+  z=23 ∨ letter 25 z ∨ (primeProduct z (length z)=z ∧
+    ((length z=2 ∧ coordinate 0 z=21 ∧ coordinate 1 z<z ∧ coordinate 1 z∈C) ∨
     (0<length z ∧ letter 29 (coordinate 0 z) ∧
       ∀ i<length z, i=0 ∨ (coordinate i z<z ∧ coordinate i z∈C))))
 
 private theorem ruleSigma_eval (V F : 𝚫₁.Semisentence 1) (D : 𝚺₁.Semisentence 5)
     (A : 𝚺₁.Semisentence 3) (z C : M) :
-    (termRules V F D A).core.sigma.val.Evalb ![z,C] ↔ z=21 ∨ V.sigma.val.Evalb ![z] ∨
+    (termRules V F D A).core.sigma.val.Evalb ![z,C] ↔ z=23 ∨ V.sigma.val.Evalb ![z] ∨
       ∃ l p h a : M, D.val.Evalb ![l,p,h,a,z] ∧ p=z ∧
-        ((l=2 ∧ h=23 ∧ a<z ∧ a∈C) ∨ (0<l ∧ F.sigma.val.Evalb ![h] ∧
+        ((l=2 ∧ h=21 ∧ a<z ∧ a∈C) ∨ (0<l ∧ F.sigma.val.Evalb ![h] ∧
           ∀ i<l, i=0 ∨ ∃ d : M, A.val.Evalb ![d,i,z] ∧ d<z ∧ d∈C)) := by
   simp [termRules,Matrix.comp_vecCons'',numeral_eq_natCast_app]
 
 private theorem rulePi_eval (V F : 𝚫₁.Semisentence 1) (D : 𝚺₁.Semisentence 5)
     (A : 𝚺₁.Semisentence 3) (z C : M) :
-    (termRules V F D A).core.pi.val.Evalb ![z,C] ↔ z=21 ∨ V.pi.val.Evalb ![z] ∨
+    (termRules V F D A).core.pi.val.Evalb ![z,C] ↔ z=23 ∨ V.pi.val.Evalb ![z] ∨
       ∀ l p h a : M, D.val.Evalb ![l,p,h,a,z] → p=z ∧
-        ((l=2 ∧ h=23 ∧ a<z ∧ a∈C) ∨ (0<l ∧ F.pi.val.Evalb ![h] ∧
+        ((l=2 ∧ h=21 ∧ a<z ∧ a∈C) ∨ (0<l ∧ F.pi.val.Evalb ![h] ∧
           ∀ i<l, i=0 ∨ ∀ d : M, A.val.Evalb ![d,i,z] → d<z ∧ d∈C)) := by
   simp [termRules,Matrix.comp_vecCons'',numeral_eq_natCast_app]
 

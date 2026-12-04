@@ -39,9 +39,9 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v203/manuscript/logical_consequence_and_essential_incompleteness_v203.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/manuscript/logical_consequence_and_essential_incompleteness_v204.pdf
     location: >-
-      Version 203, 3 December 2026. Theorem 4.7 (statement, including the
+      Version 204, 4 December 2026. Theorem 4.7 (statement, including the
       initiality clause, p. 26, proof pp. 26–27).
       Corollary 4.8 (statement p. 27, construction of the complete extension
       from a Boolean assignment pp. 27–28). Lemma 8.9 (p. 70).
@@ -105,10 +105,11 @@ fidelity:
     hypothesis (CEIPalomar.IsNullaryCalculus). The family supplies the syntax
     and initial derivation algebras. Appendix A.1 constructs these algebras
     from the parameterized lists of a regular locos.
-    CEIPalomar.ManuscriptChecks.isNullaryCalculus_of_data constructs the Lean
-    hypothesis from the syntax and derivation algebras. The v197 development
-    constructs syntax from parameterized lists. For the converse, fix a variable
-    object and let 1 denote the terminal object. If each object A admits
+    TwoSortedSyntaxRules.nullaryFromLists constructs the family from these
+    lists for a variable object with decidable equality.
+    CEIPalomar.ManuscriptChecks.isNullaryCalculus_of_data proves that the
+    resulting calculus satisfies the predicate. For the converse, fix
+    the variable object and let 1 denote the terminal object. If each object A admits
     parameter-stable syntax with atom object 1 + A, then every A has a
     parameterized list object.
     For Proposition 4.9 the development proves soundness by induction on
@@ -120,19 +121,20 @@ review:
   notes: >-
     For version 3 of the Palomar entry, Comparator checked the three theorems
     listed under alignment and the definition CEIPalomar.IsNullaryCalculus at
-    commit efda31344ec6420142468ab28af9d96deab571e7. The four source files in
-    Lean/CEIPalomar differ from that revision only in comments. The Comparator
-    configuration is the same. The axiom list and placeholder counts refer to
-    CEIPalomar.Solution. The last full WSL2 replay tested the Lean sources for
-    manuscript v197 at commit dd149268c7c417fe7f9cfb5382d332972a610bd7.
-    The v203 correspondence table links 79 numbered results and three numbered
-    definitions to that evidence. A full replay and two independent whole-paper
-    reviews of v203 are pending.
+    commit efda31344ec6420142468ab28af9d96deab571e7. The configured theorem
+    statements and definition retain their names and types. The axiom list and
+    placeholder counts refer to CEIPalomar.Solution. The v202 WSL2 receipt
+    records a full replay at 0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2.
+    The decompressed native receipt has SHA-256
+    898888c77de5ba0e0a68b0f1ab320135f01f69bb475d3c94687f8e5a6dfaf4f7.
+    FORMALIZATION_STATUS_V204.md identifies the Lean proofs for the revised
+    passages and links the inventory of numbered and unnumbered assertions.
+    Each kernel receipt and independent whole-paper report names its tested revision.
 
 alignment:
   namespace: CEIPalomar
   statements:
-    - source: Corollary 4.8 of manuscript v203 (p. 27), subobject formulation
+    - source: Corollary 4.8 of manuscript v204 (p. 27), subobject formulation
       lean: CEIPalomar.essential_incomplete_iff_inseparable
       module: CEIPalomar.Solution
       note: >-
@@ -141,18 +143,22 @@ alignment:
         CEIPalomar.ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains
         uses this isomorphism to express inseparability in terms of restriction
         idempotents.
-    - source: Proof of Corollary 4.8 of manuscript v203 (pp. 27–28), Boolean assignment
+    - source: Proof of Corollary 4.8 of manuscript v204 (pp. 27–28), Boolean assignment
       lean: CEIPalomar.boolean_assignment
       module: CEIPalomar.Solution
       note: >-
         For each Boolean assignment there is a closed, consistent, complete
         theory containing the signed theory of every pair on whose first
         subobject the assignment is true and on whose second it is false.
-    - source: Existential consequence of Lemma 8.9 of manuscript v203 (p. 70)
+    - source: Existential consequence of Lemma 8.9 of manuscript v204 (p. 70)
       lean: CEIPalomar.exists_inseparable_example
       module: CEIPalomar.Solution
       note: >-
         Lemma 8.9 assumes that Peano arithmetic is consistent. The selected
         theorem quantifies existentially over the category, the variable and
         atom objects, the calculus, and the two subobjects. Its proof takes
-        the diagonal pair in the predicate category of Peano arithmetic.
+        the two diagonal subobjects defined by UniformTrace.graph in the
+        predicate category of Peano arithmetic.
+        CEIPalomar.ManuscriptChecks.equational_diagonal_witness gives the
+        result on the split even and odd domains of the evaluator used in
+        the manuscript, under the printed consistency hypothesis.

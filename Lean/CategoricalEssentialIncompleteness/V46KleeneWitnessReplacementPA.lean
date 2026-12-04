@@ -58,27 +58,27 @@ theorem proves_binary {z c d e : M} (hd : provesNumber z d) (he : provesNumber z
   obtain ⟨t,ht,htr⟩ := he
   exact ⟨_,RightSideReplacement.derive_binary hs ht (by rwa [hsr,htr]),deductionNumber_root c s t⟩
 
-def closedTerm (t : M) : Prop := term t ∧ ∀ v, letter 25 v → substitutionValue v 21 t=t
+def closedTerm (t : M) : Prop := term t ∧ ∀ v, letter 25 v → substitutionValue v 23 t=t
 
 theorem closed_numeral (n : M) : closedTerm (numeralValue n) :=
-  ⟨GroundSection.numeral_term n, fun v hv => IdentitySystem.substitution_numeral v 21 n hv ((term_iff _).mpr (.inl rfl))⟩
+  ⟨GroundSection.numeral_term n, fun v hv => IdentitySystem.substitution_numeral v 23 n hv ((term_iff _).mpr (.inl rfl))⟩
 
 theorem closed_app {f : M} (hf : letter 29 f) (args : List M) (hx : ∀ t∈args, closedTerm t) :
     closedTerm (app f args) := by
   have ha (t : M) (h : t∈args) := (hx t h).1
   refine ⟨app_term hf args ha,?_⟩
   intro v hv
-  rw [substitution_app v 21 f args hv ((term_iff _).mpr (.inl rfl)) hf ha]
+  rw [substitution_app v 23 f args hv ((term_iff _).mpr (.inl rfl)) hf ha]
   apply congrArg (app f)
   calc
-    args.map (substitutionValue v 21) = args.map id := List.map_congr_left fun a h => (hx a h).2 v hv
+    args.map (substitutionValue v 23) = args.map id := List.map_congr_left fun a h => (hx a h).2 v hv
     _ = args := List.map_id _
 
 theorem closed_equation {l r : M} (hl : closedTerm l) (hr : closedTerm r) : closedEq (equationNumber l r) := by
   refine ⟨equation_ok hl.1 hr.1,?_⟩
   intro v _ ho
   apply ho.2.2
-  rw [substitution_equation v 21 l r ho.1 ((term_iff _).mpr (.inl rfl)) hl.1 hr.1,hl.2 v ho.1,hr.2 v ho.1]
+  rw [substitution_equation v 23 l r ho.1 ((term_iff _).mpr (.inl rfl)) hl.1 hr.1,hl.2 v ho.1,hr.2 v ho.1]
 
 theorem numeral_is_code (n : M) : numeralCode (numeralValue n) :=
   ⟨n,FFL.FirstOrder.Arithmetic.lt_succ_iff_le.mpr (numeral_lower n),rfl⟩

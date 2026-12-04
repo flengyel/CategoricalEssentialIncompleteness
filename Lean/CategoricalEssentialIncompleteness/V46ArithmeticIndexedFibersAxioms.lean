@@ -36,7 +36,7 @@ private theorem map_terminal (hA : IsTerminal A) (a : E.functor.obj A ≅ ⊤_ D
 
 /-- A single generic equation carries the terminal, numeral, and product
 comparisons before any concrete coded morphism is substituted. -/
-private theorem raw_pair_realization (hA : IsTerminal A)
+theorem raw_pair_realization (hA : IsTerminal A)
     (a : E.functor.obj A ≅ ⊤_ D) (w : W ≅ E.functor.obj V)
     (f : A ⟶ V) (g : B ⟶ V) (d : TransportedSplitData E a w f g)
     (k : ProductSplitData d.left d.right (E.functor.obj S))

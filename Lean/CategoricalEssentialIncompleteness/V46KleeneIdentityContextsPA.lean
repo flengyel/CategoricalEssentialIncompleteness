@@ -43,12 +43,12 @@ private theorem twoFields_of_length_two {e : M} (hl : length e = 2)
   rw [hl] at hc
   exact hc.symm.trans (primeProduct_two e)
 
-private theorem zeroSymbol_head : coordinate 0 (21 : M) = 0 := by
-  apply (exponent_existsUnique (2 : M) 21 (by norm_num)).unique
-  · simpa only [prime_zero] using coordinate_spec (0 : M) (21 : M)
+private theorem zeroSymbol_head : coordinate 0 (23 : M) = 0 := by
+  apply (exponent_existsUnique (2 : M) 23 (by norm_num)).unique
+  · simpa only [prime_zero] using coordinate_spec (0 : M) (23 : M)
   · apply (exponentGraph_eval _ _ _).mpr
-    refine .inr ⟨by norm_num, 21, by rw [power_zero, one_mul], ?_⟩
-    exact fun h => (by decide : ¬(2 : ℕ) ∣ 21) ((dvd_natCast 21 2 (by decide)).mp h)
+    refine .inr ⟨by norm_num, 23, by rw [power_zero, one_mul], ?_⟩
+    exact fun h => (by decide : ¬(2 : ℕ) ∣ 23) ((dvd_natCast 23 2 (by decide)).mp h)
 
 theorem letter_base_or_gt_subscript {b : ℕ} {t : M} (ht : letter b t) :
     t = (b : M) ∨ 27 < t := by
@@ -67,11 +67,11 @@ private theorem functionLetter_gt {t : M} (ht : letter 29 t) : 27 < t := by
     norm_num
   · exact ht
 
-theorem numeral_succ_two (k : M) : numeralValue (k + 1) = twoFields 23 (numeralValue k) :=
+theorem numeral_succ_two (k : M) : numeralValue (k + 1) = twoFields 21 (numeralValue k) :=
   numeral_succ k
 
 theorem numeral_head (k : M) : coordinate 0 (numeralValue k) = 0 ∨
-    coordinate 0 (numeralValue k) = 23 := by
+    coordinate 0 (numeralValue k) = 21 := by
   rcases FFL.FirstOrder.Arithmetic.zero_or_succ k with rfl | ⟨j, rfl⟩
   · exact .inl (by rw [numeral_zero, zeroSymbol_head])
   · exact .inr (by rw [numeral_succ_two, application_head])
@@ -93,7 +93,7 @@ theorem substitution_twoFields (x t h q : M) (hx : letter 25 x) (ht : term t)
     intro he
     apply hnvar
     rwa [he]
-  have hnatom : ¬(twoFields h q = 21 ∨ letter 25 (twoFields h q)) := by
+  have hnatom : ¬(twoFields h q = 23 ∨ letter 25 (twoFields h q)) := by
     rintro (he | hv)
     · exact hp.ne' ((application_head h q).symm.trans
         ((congrArg (coordinate 0) he).trans zeroSymbol_head))
@@ -125,25 +125,25 @@ theorem substitution_numeral (x t k : M) (hx : letter 25 x) (ht : term t) :
     intro he
     rcases letter_base_or_gt_subscript hx with h | h <;> rw [← he] at h <;> norm_num at h
   case succ k ih =>
-    rw [numeral_succ_two, substitution_twoFields x t 23 (numeralValue k) hx ht
+    rw [numeral_succ_two, substitution_twoFields x t 21 (numeralValue k) hx ht
       (by norm_num) (by norm_num) (numeralValue_pos k), ih]
 
 private theorem substitution_term_cases (x t u : M) (hx : letter 25 x) (ht : term t)
     (hu : term u) :
     u = x ∨ substitutionValue x t u = u ∨
-      (∃ q, term q ∧ u = twoFields 23 q ∧
-        substitutionValue x t u = twoFields 23 (substitutionValue x t q)) ∨
+      (∃ q, term q ∧ u = twoFields 21 q ∧
+        substitutionValue x t u = twoFields 21 (substitutionValue x t q)) ∨
       27 < coordinate 0 (substitutionValue x t u) := by
   by_cases hux : u = x
   · exact .inl hux
   rcases (term_iff u).mp hu with h0 | hv | ⟨hc, ⟨hl, hh, _, hq⟩ | ⟨hl, hf, _⟩⟩
   · exact .inr (.inl (substitutionValue_atom _ _ _ hux (.inl h0)))
   · exact .inr (.inl (substitutionValue_atom _ _ _ hux (.inr hv)))
-  · have he : u = twoFields 23 (coordinate 1 u) := by
+  · have he : u = twoFields 21 (coordinate 1 u) := by
       simpa only [hh] using twoFields_of_length_two hl hc
     refine .inr (.inr (.inl ⟨_, hq, he, ?_⟩))
     exact (congrArg (substitutionValue x t) he).trans
-      (substitution_twoFields x t 23 _ hx ht (by norm_num) (by norm_num) (term_pos hq))
+      (substitution_twoFields x t 21 _ hx ht (by norm_num) (by norm_num) (term_pos hq))
   · have hh := functionLetter_gt hf
     have hi : compoundInput u := ⟨.inl hu, hl, hc, hh.ne'⟩
     have hs : substitutes (substitutionValue x t u) u t x := ⟨ht, hx, .inl hu, rfl⟩
@@ -180,7 +180,7 @@ theorem numeral_preimage_of_substitution (x a k : M) (hx : letter 25 x) (ha : te
     · exact h.symm.trans hvalue
     · have hd := congrArg (coordinate 1) ((hh.symm.trans hvalue).trans (numeral_succ_two k))
       have hq' := ih q hq (by simpa only [application_argument] using hd)
-      exact he.trans ((congrArg (twoFields 23) hq').trans (numeral_succ_two k).symm)
+      exact he.trans ((congrArg (twoFields 21) hq').trans (numeral_succ_two k).symm)
     · rw [hvalue, numeral_succ_two, application_head] at h
       norm_num at h
 
@@ -191,9 +191,9 @@ theorem no_numeral_application_context (d k j r b : M) :
   rintro ⟨u, _, hu, ho, hs, _⟩
   have he := numeral_preimage_of_substitution 25 (twoFields 29 (numeralValue j)) k
     ho.1 hs.1 (application_ne_numeral (numeralValue j)) u hu hs.2.2.2.symm
-  have hzero : term (21 : M) := (term_iff _).mpr (.inl rfl)
+  have hzero : term (23 : M) := (term_iff _).mpr (.inl rfl)
   apply ho.2.2
-  rw [he, substitution_numeral 25 21 k ho.1 hzero]
+  rw [he, substitution_numeral 25 23 k ho.1 hzero]
 
 end IdentitySystem
 end CategoricalEssentialIncompleteness.V46.KleeneEquational.PrimeCoordinates

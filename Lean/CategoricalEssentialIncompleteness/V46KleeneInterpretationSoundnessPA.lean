@@ -97,12 +97,12 @@ structure TermInterpretation (M : Type) [ORingStructure M] [M↓[ℒₒᵣ] ⊧*
   graph : ArithmeticSemiformula M 3
   defined : ∀ o s u : M, graph.Eval ![o,s,u] id ↔ o=value s u
   operation : M → M → (M → M) → M
-  zero : ∀ s, value s 21=0
+  zero : ∀ s, value s 23=0
   variable_value : ∀ s x, letter 25 x → value s x=assigned s x
   compound : ∀ s u, 0<length u → primeProduct u (length u)=u → coordinate 0 u≠27 →
     value s u=operation (coordinate 0 u) (length u) (operandValues value s u)
 
-private theorem atom_zero : term (21 : M) := (term_iff _).mpr (.inl rfl)
+private theorem atom_zero : term (23 : M) := (term_iff _).mpr (.inl rfl)
 
 private theorem function_gt_subscript {p : M} (hp : letter 29 p) : 27<p := by
   rcases IdentitySystem.letter_base_or_gt_subscript hp with h | h
@@ -111,7 +111,7 @@ private theorem function_gt_subscript {p : M} (hp : letter 29 p) : 27<p := by
 
 private theorem substitution_compound_value (I : TermInterpretation M) (s v t u : M)
     (ht : term t) (hu : term u) (hne : u≠v)
-    (hat : ¬(u=21 ∨ letter 25 u)) (hl : 0<length u)
+    (hat : ¬(u=23 ∨ letter 25 u)) (hl : 0<length u)
     (hc : primeProduct u (length u)=u) (hh : coordinate 0 u≠27)
     (ih : ∀ q<u, term q →
       I.value s (substitutionValue v t q)=I.value (override s v (I.value s t)) q) :
@@ -153,7 +153,7 @@ theorem substitution_value (I : TermInterpretation M) (s v t : M)
   · subst q
     rw [substitutionValue_self,I.variable_value s' v hv, show s'=override s v (I.value s t) from rfl,
       assigned_override, ite_eq_left rfl]
-  by_cases hat : q=21 ∨ letter 25 q
+  by_cases hat : q=23 ∨ letter 25 q
   · rw [substitutionValue_atom v t q he hat]
     rcases hat with rfl | hvar
     · rw [I.zero, I.zero]

@@ -78,7 +78,7 @@ theorem term_le_substitution (x t : M) (ht : term t) (hxt : x≤t) (u : M) :
     by_cases he : u=x
     · rw [he,substitutionValue_self]
       exact hxt
-    by_cases hatom : u=21 ∨ letter 25 u
+    by_cases hatom : u=23 ∨ letter 25 u
     · exact (substitutionValue_atom x t u he hatom).symm.le
     rcases (term_iff u).mp hu with h0 | hv | ⟨hcanon,hshape⟩
     · exact (hatom (.inl h0)).elim

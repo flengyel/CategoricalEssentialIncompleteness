@@ -39,7 +39,7 @@ theorem tauRec_isTuring : RecursionCategory.IsTuringMorphism tauRec := by
 def aRec : Idem ClassicalPrograms.U := diagonal0 tauRec ClassicalPrograms.parityIso
 def bRec : Idem ClassicalPrograms.U := diagonal1 tauRec ClassicalPrograms.parityIso
 
-private theorem quotient_summand0 :
+theorem quotient_summand0 :
     ClassicalPrograms.quotientRangeFunctor.mapIdem
       (summand0 (omegaObject 𝗣𝗔) (omegaObject 𝗣𝗔)) =
       summand0 ClassicalPrograms.U ClassicalPrograms.U := by
@@ -51,7 +51,7 @@ private theorem quotient_summand0 :
       (summand0 ClassicalPrograms.U ClassicalPrograms.U)).hom
   exact congrArg Idem.hom ((ArithmeticDiagonalCodes.model_summand0 ℕ).trans ClassicalPrograms.J_summand0.symm)
 
-private theorem quotient_summand1 :
+theorem quotient_summand1 :
     ClassicalPrograms.quotientRangeFunctor.mapIdem
       (summand1 (omegaObject 𝗣𝗔) (omegaObject 𝗣𝗔)) =
       summand1 ClassicalPrograms.U ClassicalPrograms.U := by

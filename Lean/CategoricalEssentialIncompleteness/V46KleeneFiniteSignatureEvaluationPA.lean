@@ -123,17 +123,17 @@ theorem dispatchFormula_eval (fs : List (Meaning M)) (o h l u b : M) :
         Matrix.comp_vecCons'',ih,hh,hl]
 
 def operation (fs : List (Meaning M)) (h l : M) (args : M → M) : M :=
-  if h=23 ∧ l=2 then args 1+1 else dispatch fs h l args
+  if h=21 ∧ l=2 then args 1+1 else dispatch fs h l args
 
 def operationFormula (fs : List (Meaning M)) : ArithmeticSemiformula M 5 :=
   let A := argumentFormula (M := M)
   let F := dispatchFormula fs
-  “o h l u b. ((h=23 ∧ l=2) ∧ ∃ a, !A a 1 u b ∧ o=a+1) ∨
-    (¬(h=23 ∧ l=2) ∧ !F o h l u b)”
+  “o h l u b. ((h=21 ∧ l=2) ∧ ∃ a, !A a 1 u b ∧ o=a+1) ∨
+    (¬(h=21 ∧ l=2) ∧ !F o h l u b)”
 
 theorem operationFormula_eval (fs : List (Meaning M)) (o h l u b : M) :
     (operationFormula fs).Eval ![o,h,l,u,b] id ↔ o=operation fs h l (fun j => argument j u b) := by
-  by_cases hh : h=23 <;> by_cases hl : l=2 <;>
+  by_cases hh : h=21 <;> by_cases hl : l=2 <;>
     simp [operationFormula,operation,numeral_eq_natCast_app,argumentFormula_eval,Matrix.comp_vecCons'',
       dispatchFormula_eval,hh,hl]
 
@@ -143,7 +143,7 @@ private theorem lookup_eval (o s v : M) :
     (lookupConstruction (M := M)).eval_resultDef ![o,s,v]
 
 def cell (fs : List (Meaning M)) (s u b : M) : M :=
-  if u=21 then 0 else if letter 25 u then assigned s u
+  if u=23 then 0 else if letter 25 u then assigned s u
   else operation fs (coordinate 0 u) (length u) (fun j => argument j u b)
 
 def cellFormula (fs : List (Meaning M)) : ArithmeticSemiformula M 4 :=
@@ -152,12 +152,12 @@ def cellFormula (fs : List (Meaning M)) : ArithmeticSemiformula M 4 :=
   let L : 𝚺₁.Semiformula M 2 := lengthGraph.rew Rew.emb
   let B : 𝚺₁.Semiformula M 3 := lookupBlueprint.resultDef.rew Rew.emb
   let O := operationFormula fs
-  “o s u b. (u=21 ∧ o=0) ∨ (u≠21 ∧
+  “o s u b. (u=23 ∧ o=0) ∨ (u≠23 ∧
     ((!V.val u ∧ !B.val o s u) ∨ (¬!V.val u ∧ ∃ h l, !A.val h 0 u ∧ !L.val l u ∧ !O o h l u b)))”
 
 theorem cellFormula_eval (fs : List (Meaning M)) (o s u b : M) :
     (cellFormula fs).Eval ![o,s,u,b] id ↔ o=cell fs s u b := by
-  by_cases h0 : u=21
+  by_cases h0 : u=23
   · simp [cellFormula,cell,h0,numeral_eq_natCast_app]
   · by_cases hv : letter 25 u <;>
       simp [cellFormula,cell,h0,hv,numeral_eq_natCast_app,lookup_eval,Matrix.comp_vecCons'',operationFormula_eval]
@@ -167,12 +167,12 @@ def step (fs : List (Meaning M)) : ValueTables.Step M where
   graph := cellFormula fs
   defined := cellFormula_eval fs
 
-private theorem zero_head : coordinate 0 (21 : M)=0 := by
-  apply (exponent_existsUnique (2:M) 21 (by norm_num)).unique
-  · simpa only [prime_zero] using coordinate_spec (0:M) (21:M)
+private theorem zero_head : coordinate 0 (23 : M)=0 := by
+  apply (exponent_existsUnique (2:M) 23 (by norm_num)).unique
+  · simpa only [prime_zero] using coordinate_spec (0:M) (23:M)
   · apply (exponentGraph_eval _ _ _).mpr
-    refine .inr ⟨by norm_num,21,by rw [power_zero,one_mul],?_⟩
-    exact fun h => (by decide : ¬(2:ℕ)∣21) ((dvd_natCast 21 2 (by decide)).mp h)
+    refine .inr ⟨by norm_num,23,by rw [power_zero,one_mul],?_⟩
+    exact fun h => (by decide : ¬(2:ℕ)∣23) ((dvd_natCast 23 2 (by decide)).mp h)
 
 def interpretation (fs : List (Meaning M)) : TermInterpretation M where
   value := ValueTables.value (step fs)
@@ -181,7 +181,7 @@ def interpretation (fs : List (Meaning M)) : TermInterpretation M where
   operation := operation fs
   zero s := by simp [ValueTables.value,step,cell]
   variable_value s x hv := by
-    have hx : x≠21 := by
+    have hx : x≠23 := by
       intro he
       rcases IdentitySystem.letter_base_or_gt_subscript hv with h | h <;>
         rw [he] at h <;> norm_num at h
@@ -189,7 +189,7 @@ def interpretation (fs : List (Meaning M)) : TermInterpretation M where
   compound s u hl hc hh := by
     have hu : 0<u := (prefix_pos u _).trans_eq hc
     have hd := coordinate_ne_zero_of_tuple hc hl
-    have h0 : u≠21 := by intro he; exact hd ((congrArg (coordinate 0) he).trans zero_head)
+    have h0 : u≠23 := by intro he; exact hd ((congrArg (coordinate 0) he).trans zero_head)
     have hv : ¬letter 25 u := fun h => (variable_head h).elim hd hh
     change cell fs s u (ValueTables.table (step fs) s u)=_
     rw [cell,ite_eq_right h0,ite_eq_right hv]
@@ -211,11 +211,11 @@ theorem numeral_value (fs : List (Meaning M)) (s n : M) :
   · rw [numeral_zero]; exact I.zero s
   · intro k ih
     let t := numeralValue k
-    let u := unaryApplicationNumber (23:M) t
+    let u := unaryApplicationNumber (21:M) t
     have hl : length u=2 := application_length (by norm_num) (numeralValue_pos k)
     have hc : primeProduct u (length u)=u := by
       rw [hl,primeProduct_two,application_head,application_argument]
-    have hhead : coordinate 0 u=23 := application_head _ _
+    have hhead : coordinate 0 u=21 := application_head _ _
     have hop := I.compound s u (by rw [hl]; norm_num) hc (by rw [hhead]; norm_num)
     rw [IdentitySystem.numeral_succ_two]
     change I.value s u=k+1
@@ -244,9 +244,9 @@ theorem application_value (fs : List (Meaning M)) (s u : M)
     rcases IdentitySystem.letter_base_or_gt_subscript hf with he | he
     · rw [he]; norm_num
     · exact he
-  have h23 : coordinate 0 u ≠ 23 := fun h => (by rw [h] at hh; norm_num at hh)
+  have head_ne_successor : coordinate 0 u ≠ 21 := fun h => (by rw [h] at hh; norm_num at hh)
   have hi := (interpretation fs).compound s u hl hc hh.ne'
-  exact hi.trans (by simp [interpretation,operation,h23])
+  exact hi.trans (by simp [interpretation,operation,head_ne_successor])
 
 /-- In an interpretation of the finite signature satisfying the system equations, an accepted
 deduction on input `x` with output `y` gives the principal function value `y` at the numeral for `x`. -/

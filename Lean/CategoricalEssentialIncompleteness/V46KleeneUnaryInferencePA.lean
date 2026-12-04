@@ -35,8 +35,8 @@ def substitutionTest : 𝚫₁.Semisentence 4 :=
   substitutionFormula termGraph (letterDef 25) equationTest substitutionValueGraph
 
 def occurrenceFormula (V T E : 𝚫₁.Semisentence 1) (S : 𝚺₁.Semisentence 4) : 𝚫₁.Semisentence 2 := .mkDelta
-  (.mkSigma “e x. !V.sigma.val x ∧ (!T.sigma.val e ∨ !E.sigma.val e) ∧ ∃ y, !S.val y e x 21 ∧ y≠e”)
-  (.mkPi “e x. !V.pi.val x ∧ (!T.pi.val e ∨ !E.pi.val e) ∧ ∀ y, !S.val y e x 21 → y≠e”)
+  (.mkSigma “e x. !V.sigma.val x ∧ (!T.sigma.val e ∨ !E.sigma.val e) ∧ ∃ y, !S.val y e x 23 ∧ y≠e”)
+  (.mkPi “e x. !V.pi.val x ∧ (!T.pi.val e ∨ !E.pi.val e) ∧ ∀ y, !S.val y e x 23 → y≠e”)
 
 def occurrenceTest : 𝚫₁.Semisentence 2 := occurrenceFormula (letterDef 25) termGraph equationTest substitutionValueGraph
 
@@ -70,7 +70,7 @@ def substitutes (d e t x : M) : Prop :=
   term t ∧ letter 25 x ∧ (term e ∨ equationOK e) ∧ d=substitutionValue x t e
 
 def occurs (e x : M) : Prop :=
-  letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 21 e ≠ e
+  letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 23 e ≠ e
 
 def numeralCode (c : M) : Prop := ∃ i<c+1, c=numeralValue i
 
@@ -179,8 +179,8 @@ private theorem unaryInferenceSentence_eval (E : 𝚫₁.Semisentence 1) (O U : 
   simp [models_iff,unaryInferenceSentence,he,ho,hus,hup,hn,hs,unaryStep]
 
 theorem occurs_iff_not_substitutes (e x : M) :
-    occurs e x ↔ letter 25 x ∧ (term e ∨ equationOK e) ∧ ¬substitutes e e 21 x := by
-  have hzero : term (21:M) := (term_iff _).mpr (Or.inl rfl)
+    occurs e x ↔ letter 25 x ∧ (term e ∨ equationOK e) ∧ ¬substitutes e e 23 x := by
+  have hzero : term (23:M) := (term_iff _).mpr (Or.inl rfl)
   unfold occurs substitutes
   constructor
   · rintro ⟨hx,he,hn⟩

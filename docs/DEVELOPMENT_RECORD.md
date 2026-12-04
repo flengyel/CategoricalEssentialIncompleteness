@@ -1,9 +1,10 @@
 # Development of the manuscript
 
-The current manuscript is v203. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
+The current manuscript is v204. The table records changes to the comparison theorem, the free-theory adjunction, the arithmetic of syntax, and their antecedents. The two changes to the companion note were made while v94 was current. [Manuscript archive](../manuscript/archive/README.md) · [Edition and source manifest](../MANUSCRIPT_CURRENT.json)
 
 | Edition or note | Change and reason | Source |
 |---|---|---|
+| v204 | Section 6 uses Kleene’s codes 23 for zero and 21 for the successor symbol. Proposition D.3 cites the first-order arithmetic instance of Gödel’s second incompleteness theorem. Appendix E links each argument to the current Lean sources, including the signed theory of the equational diagonal and the specialization of the independent-sentence search. | [Edition and proof citations](CODEX_MANUSCRIPT_V204_HANDOFF.md) |
 | v203 | Section 1.5.3 gives the locations of Downey’s statement and construction for a signed propositional theory with principal c.e. extensions. | [Citation and edition checks](CODEX_MANUSCRIPT_V203_HANDOFF.md) |
 | v202 | Version 202 names Cockett and Lack’s construction of the Karoubi envelope and corrects the account of three proof obligations in Appendix E. | [Manuscript changes](reviews/V202_REVISED_PASSAGES/manuscript.diff) |
 | v201 | Identifies the category of the signed arithmetic theory, specifies the set of sizes to which Martin and Pour-El assign signs, gives the bound for selective replacement in Kleene’s second rule, and verifies Pour-El’s numerical negation convention. | [Manuscript changes](reviews/V201_REVISED_PASSAGES/manuscript.diff) |

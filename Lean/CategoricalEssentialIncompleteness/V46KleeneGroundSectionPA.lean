@@ -49,15 +49,15 @@ theorem least_leaf_of_singleton {c w : M} (hw : derives (power 2 c) w) : power 2
 private theorem base_letter (b : ℕ) : letter b (b : M) :=
   ⟨0, FFL.FirstOrder.Arithmetic.zero_le _, (Rules.symbolValue_zero _ _).symm⟩
 
-private theorem succ_term {a : M} (ha : term a) : term (unaryApplicationNumber 23 a) := by
-  let z := unaryApplicationNumber (23 : M) a
+private theorem succ_term {a : M} (ha : term a) : term (unaryApplicationNumber 21 a) := by
+  let z := unaryApplicationNumber (21 : M) a
   have hl : length z = 2 := application_length (by norm_num) (term_pos ha)
   have hp : primeProduct z (length z) = z := by
     rw [hl, primeProduct_two, application_head, application_argument]
   apply (term_iff z).mpr
   refine .inr (.inr ⟨hp, .inl ⟨hl, application_head _ _, ?_, ?_⟩⟩)
   · exact coordinate_lt (unaryApplicationNumber_pos _ _) 1
-  · change term (coordinate 1 (unaryApplicationNumber (23 : M) a))
+  · change term (coordinate 1 (unaryApplicationNumber (21 : M) a))
     rw [application_argument]
     exact ha
 
@@ -66,7 +66,7 @@ theorem numeral_term (x : M) : term (numeralValue x) := by
   · let N : 𝚺₁.Semiformula M 2 := numeralGraph.rew Rew.emb
     let T : 𝚺₁.Semiformula M 1 := termGraph.sigma.rew Rew.emb
     exact ⟨.mkSigma “x. ∃ n, !N.val n x ∧ !T.val n”, by intro v; simp [N,T]⟩
-  case zero => simpa only [numeral_zero] using (term_iff (21 : M)).mpr (.inl rfl)
+  case zero => simpa only [numeral_zero] using (term_iff (23 : M)).mpr (.inl rfl)
   case succ x ih => simpa only [numeral_succ, unaryApplicationNumber] using succ_term ih
 
 private theorem function_term {a : M} (ha : term a) : term (unaryApplicationNumber 29 a) := by

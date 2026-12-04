@@ -67,7 +67,7 @@ private theorem equation_fixed (b r t v : M) (ht : term t) (hv : letter 25 v) :
 
 private theorem no_step_unary (c b r : M) : ¬unaryStep c (equation b r) := by
   rintro ⟨_,v,_,_,_,ho,_,_⟩
-  exact ho.2.2 (equation_fixed b r 21 v ((term_iff _).mpr (.inl rfl)) ho.1)
+  exact ho.2.2 (equation_fixed b r 23 v ((term_iff _).mpr (.inl rfl)) ho.1)
 
 private theorem no_step_binary (c b r u s : M) : ¬binaryStep c (equation b r) (equation u s) := by
   intro h

@@ -107,7 +107,7 @@ theorem variable_head {e : M} (h : letter 25 e) : coordinate 0 e=0 ∨ coordinat
     rw [ha,hb,add_zero]
 
 theorem substitutionValue_iff_fields (d x t e : M) (ht : term t) (he : 0<e) (hl : 0<length e)
-    (hh : 0<coordinate 0 e) (hx : e≠x) (hc : ¬(e=21 ∨ letter 25 e)) :
+    (hh : 0<coordinate 0 e) (hx : e≠x) (hc : ¬(e=23 ∨ letter 25 e)) :
     d=substitutionValue x t e ↔ length d=length e ∧ coordinate 0 d=coordinate 0 e ∧
       ∀ i<length e, i≠0 → coordinate i d=substitutionValue x t (coordinate i e) := by
   rw [substitutionValue_iff_tuple_fields d x t e ht he hl hh hx hc]
@@ -136,9 +136,9 @@ theorem substitutes_compound_iff (d e t x : M) (ht : term t) (hx : letter 25 x) 
   have hhead : 0<coordinate 0 e := pos_iff_ne_zero.mpr (coordinate_ne_zero_of_tuple hcanon hl)
   have hnvar : ¬letter 25 e := fun h => (variable_head h).elim hhead.ne' hsub
   have hne : e≠x := fun h => hnvar (h.symm ▸ hx)
-  have hn : ¬(e=21 ∨ letter 25 e) := by
+  have hn : ¬(e=23 ∨ letter 25 e) := by
     rintro (h | h)
-    · exact hhead.ne' (by rw [h]; exact odd_symbol_zero 21 (by decide) (by decide))
+    · exact hhead.ne' (by rw [h]; exact odd_symbol_zero 23 (by decide) (by decide))
     · exact hnvar h
   have hs : substitutes d e t x ↔ d=substitutionValue x t e :=
     ⟨fun h => h.2.2.2,fun h => ⟨ht,hx,htype,h⟩⟩
@@ -191,7 +191,7 @@ theorem compound_operand_term {e : M} (hc : compoundInput e) {i : M} (hi : i<len
   have hhead := coordinate_ne_zero_of_tuple hcanon hl
   rcases htype with ht | hq
   · rcases (term_iff _).mp ht with he | he | ⟨_,⟨hlen,_,_,ha⟩ | ⟨_,_,ha⟩⟩
-    · exact (hhead (by rw [he]; exact odd_symbol_zero 21 (by decide) (by decide))).elim
+    · exact (hhead (by rw [he]; exact odd_symbol_zero 23 (by decide) (by decide))).elim
     · exact ((variable_head he).elim hhead hsub).elim
     · rw [hlen] at hi
       have hle : i≤1 := FFL.FirstOrder.Arithmetic.lt_succ_iff_le.mp (by simpa only [one_add_one_eq_two] using hi)

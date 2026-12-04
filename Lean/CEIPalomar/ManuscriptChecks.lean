@@ -4,10 +4,11 @@ public import CEIPalomar.Solution
 import all CEIPalomar.Solution
 import all CEIPalomar.CalculusDefinitions
 public import CategoricalEssentialIncompleteness.V46RestrictionSubobjectInseparability
+public import CategoricalEssentialIncompleteness.V46EquationalSignedTheory
 import Lean.Util.CollectAxioms
 import Lean.Elab.Command
 
-/-! # Corollary 4.8 in the total category -/
+/-! # Corollary 4.8 and the split diagonal subobjects of Lemma 8.9 -/
 
 @[expose] public section
 noncomputable section
@@ -79,6 +80,31 @@ theorem complete_extension_of_separator {V X : D} (F : NullaryPresentations V)
   obtain ⟨T, closed, consistent, complete, extendsPair⟩ := CEIPalomar.boolean_assignment
     (ofNullaryPresentation F X) hP d
   exact ⟨⟨T, closed⟩, extendsPair a b ha hb, consistent, complete⟩
+
+open FFL FFL.FirstOrder FFL.FirstOrder.Arithmetic EquationalSignedTheory in
+/-- Lemma 8.9 in the interface of the selected theorems. Its two subobjects
+split the even and odd domains of the equational evaluator on the diagonal. -/
+theorem equational_diagonal_witness (hPA : Entailment.Consistent 𝗣𝗔) :
+    let P := ofNullaryPresentation presentation number
+    let a := splitSubobject evenDomain
+    let b := splitSubobject oddDomain
+    IsNullaryCalculus number P ∧ CEIPalomar.inseparable a b ∧
+      P.consistent (P.signedTheory a b) ∧ P.essentiallyIncomplete (P.signedTheory a b) := by
+  have h := EquationalSignedTheory.signed_theory hPA
+  exact ⟨⟨presentation, rfl⟩,
+    (subobjectInseparable_iff_inseparable _ _).mp (split_inseparable hPA), h.2.1,
+    (essentiallyIncomplete_signedTheory_iff presentation _ _).mpr h.2.2⟩
+
+open FFL FFL.FirstOrder FFL.FirstOrder.Arithmetic EquationalSignedTheory in
+example (hPA : Entailment.Consistent 𝗣𝗔) :
+    ∃ (D : Type) (cat : Category.{0} D), letI := cat
+      ∃ (reg : Regular D) (ext : FinitaryExtensive D), letI := reg; letI := ext
+        ∃ (V X : D) (P : Calculus X) (a b : Subobject X),
+          IsNullaryCalculus V P ∧ CEIPalomar.inseparable a b ∧ P.essentiallyIncomplete (P.signedTheory a b) := by
+  obtain ⟨calculus, pair, _, incomplete⟩ := equational_diagonal_witness hPA
+  exact ⟨SyntacticPredicates.TotalSplit 𝗣𝗔, inferInstance, inferInstance, inferInstance,
+    number, number, ofNullaryPresentation presentation number, splitSubobject evenDomain,
+    splitSubobject oddDomain, calculus, pair, incomplete⟩
 
 example : ∃ (D : Type) (cat : Category.{0} D), letI := cat
     ∃ (reg : Regular D) (ext : FinitaryExtensive D), letI := reg; letI := ext

@@ -32,7 +32,7 @@ example (hV : ∀ i : M, V.val.Evalb ![i] ↔ letter 25 i)
     (hT : ∀ i : M, T.val.Evalb ![i] ↔ term i)
     (hE : ∀ i : M, E.val.Evalb ![i] ↔ equationOK i) (e x : M) :
     (df8 V T E).val.Evalb ![e,x] ↔
-      letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 21 e≠e :=
+      letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 23 e≠e :=
   df8_eval hV hT hE e x
 
 example : 𝗣𝗔 ⊢ BoundedSubstitution.comparison V T E := comparison_PA V T E
@@ -45,7 +45,7 @@ example (z : M) : BoundedTerm.canonicalTest.val.Evalb ![z] ↔ primeProduct z (l
   BoundedTerm.canonical_eval z
 
 example (e x : M) : BoundedSubstitution.occurrenceTest.val.Evalb ![e,x] ↔
-    letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 21 e≠e :=
+    letter 25 x ∧ (term e ∨ equationOK e) ∧ substitutionValue x 23 e≠e :=
   occurrenceTest_eval e x
 
 example : 𝗣𝗔 ⊢ BoundedSubstitution.instanceLaws := substitution_PA

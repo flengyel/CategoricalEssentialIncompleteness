@@ -42,6 +42,12 @@ if [[ ${1-} == --in-scope ]]; then
   if [[ -r $group/memory.peak ]]; then
     printf 'memory.peak=%s\n' "$(<"$group/memory.peak")" >&2
   fi
+  if [[ -r $group/memory.swap.current ]]; then
+    printf 'memory.swap.current=%s\n' "$(<"$group/memory.swap.current")" >&2
+  fi
+  if [[ -r $group/memory.swap.peak ]]; then
+    printf 'memory.swap.peak=%s\n' "$(<"$group/memory.swap.peak")" >&2
+  fi
   if [[ -r $group/memory.events ]]; then
     printf 'memory.events\n' >&2
     cat "$group/memory.events" >&2

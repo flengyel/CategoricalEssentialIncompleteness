@@ -56,9 +56,9 @@ theorem numeral_cast (i : ℕ) : numeralValue (i:M)=(numeral i:M) := by
   induction i with
   | zero => simp [numeral,indexedSymbol]
   | succ i ih =>
-    change numeralValue ((i+1:ℕ):M)=(fixedPair 23 (numeral i):M)
+    change numeralValue ((i+1:ℕ):M)=(fixedPair 21 (numeral i):M)
     rw [Nat.cast_succ,numeral_succ,ih,fixedPair_value,Nat.cast_mul]
-    exact congrArg₂ (fun a b : M => a*b) (by simpa only [Nat.cast_ofNat] using power_cast (M := M) 2 23)
+    exact congrArg₂ (fun a b : M => a*b) (by simpa only [Nat.cast_ofNat] using power_cast (M := M) 2 21)
       (by simpa only [Nat.cast_ofNat] using power_cast (M := M) 3 (numeral i))
 
 theorem left_cast (f : ℕ) : app (functionLetter f:M) [var 0]=(unaryLeft f:M) :=

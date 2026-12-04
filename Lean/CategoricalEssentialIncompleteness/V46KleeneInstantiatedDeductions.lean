@@ -45,7 +45,7 @@ theorem substituted_term (x t : M) (ht : term t) (u : M) :
     intro hu
     by_cases hvar : u=x
     · simpa only [hvar,substitutionValue_self] using ht
-    by_cases ha : u=21 ∨ letter 25 u
+    by_cases ha : u=23 ∨ letter 25 u
     · simpa only [substitutionValue_atom x t u hvar ha] using hu
     have hc := expression_compound (.inl hu) ha
     have hhpos : 0<coordinate 0 u := pos_iff_ne_zero.mpr (coordinate_ne_zero_of_tuple hc.2.2.1 hc.2.1)
@@ -104,7 +104,7 @@ theorem derived_equation {z p : M} (hp : derives z p) : equationOK (coordinate 0
     · rw [hs.2.2.2]
       exact ht
 
-private theorem variable_ne_zero {x : M} (hx : letter 25 x) : x≠21 := by
+private theorem variable_ne_zero {x : M} (hx : letter 25 x) : x≠23 := by
   rcases IdentitySystem.letter_base_or_gt_subscript hx with h | h
   · rw [h]
     norm_num
@@ -115,12 +115,12 @@ private theorem variable_ne_zero {x : M} (hx : letter 25 x) : x≠21 := by
 /-- Substitution of zero detects precisely the expressions fixed by all substitutions
 for that variable. The replacement can be any term in the model. -/
 theorem substitution_of_fixed_zero (x t : M) (hx : letter 25 x) (ht : term t) (u : M) :
-    (term u ∨ equationOK u) → substitutionValue x 21 u=u → substitutionValue x t u=u := by
+    (term u ∨ equationOK u) → substitutionValue x 23 u=u → substitutionValue x t u=u := by
   induction u using ISigma1.pi1_order_induction
   · let T : 𝚺₁.Semiformula M 1 := termGraph.sigma.rew Rew.emb
     let E : 𝚺₁.Semiformula M 1 := equationTest.sigma.rew Rew.emb
     let S : 𝚺₁.Semiformula M 4 := substitutionValueGraph.rew Rew.emb
-    refine ⟨.mkPi “u. (!T.val u ∨ !E.val u) → !S.val u u &x 21 →
+    refine ⟨.mkPi “u. (!T.val u ∨ !E.val u) → !S.val u u &x 23 →
               ∀ v, !S.val v u &x &t → v=u”,?_⟩
     intro v
     have hT : (Semiformula.Eval v Empty.elim) termGraph.sigma.val ↔ term (v 0) := by
@@ -133,12 +133,12 @@ theorem substitution_of_fixed_zero (x t : M) (hx : letter 25 x) (ht : term t) (u
     by_cases hvar : u=x
     · rw [hvar,substitutionValue_self] at hfixed
       exact ((variable_ne_zero hx) hfixed.symm).elim
-    by_cases ha : u=21 ∨ letter 25 u
+    by_cases ha : u=23 ∨ letter 25 u
     · exact substitutionValue_atom x t u hvar ha
     have hc := expression_compound hu ha
-    have hz : term (21 : M) := (term_iff _).mpr (.inl rfl)
-    have fs : substitutes u u 21 x := ⟨hz,hx,hu,hfixed.symm⟩
-    have fixArg := ((substitutes_compound_iff u u 21 x hz hx hc).mp fs).2.2
+    have hz : term (23 : M) := (term_iff _).mpr (.inl rfl)
+    have fs : substitutes u u 23 x := ⟨hz,hx,hu,hfixed.symm⟩
+    have fixArg := ((substitutes_compound_iff u u 23 x hz hx hc).mp fs).2.2
     have upos : 0<u := (prefix_pos u _).trans_eq hc.2.2.1
     have fs' : substitutes u u t x := (substitutes_compound_iff u u t x ht hx hc).mpr
       ⟨rfl,rfl,fun j hj hj0 => (ih _ (coordinate_lt upos j) (.inl (compound_operand_term hc hj hj0))
@@ -158,7 +158,7 @@ theorem instantiateProof_correct {z p x : M} (hp : derives z p) (hx : letter 25 
   by_cases ho : occurs (coordinate 0 p) x
   · rw [instantiateProof,ite_eq_left ho]
     exact ⟨derive_instance hp hd ho n,application_head _ _⟩
-  · have hfix : substitutionValue x 21 (coordinate 0 p)=coordinate 0 p :=
+  · have hfix : substitutionValue x 23 (coordinate 0 p)=coordinate 0 p :=
       Classical.byContradiction fun h => ho ⟨hx,.inr hd,h⟩
     rw [instantiateProof,ite_eq_right ho]
     exact ⟨hp,(substitution_of_fixed_zero x _ hx (GroundSection.numeral_term n) _ (.inr hd) hfix).symm⟩

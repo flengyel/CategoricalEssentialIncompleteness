@@ -61,6 +61,15 @@ private theorem historyIndex_eval (B : 𝚺₁.Semisentence 3) (hf : 𝗣𝗔 �
     UniformTrace.graph.val.Evalb ![historyIndex B e,x,y] ↔ B.val.Evalb ![e,x,y] :=
   (UniformTrace.template_search_graph (pairedInput B) hf e x y).trans (pairedInput_eval B e x y)
 
+/-- The compiled program at parameter `e` takes exactly the inputs of the
+given functional family, including after a change in the coding of inputs. -/
+theorem historyIndex_fiber (B : 𝚺₁.Semisentence 3)
+    (hf : ∀ {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔] {e x y v : M},
+      B.val.Evalb ![e,x,y] → B.val.Evalb ![e,x,v] → y = v)
+    {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔] (e x y : M) :
+    UniformTrace.graph.val.Evalb ![historyIndex B e,x,y] ↔ B.val.Evalb ![e,x,y] :=
+  historyIndex_eval B (pairedInput_functional B hf) e x y
+
 def compilationSentence (C : 𝚺₁.Semisentence 2) (B : 𝚺₁.Semisentence 3) : ArithmeticSentence := let H := UniformTrace.graph
   “(∀ e, ∃! i, !C.val i e) ∧ ∀ e i x y, !C.val i e → (!H.val i x y ↔ !B.val e x y)”
 

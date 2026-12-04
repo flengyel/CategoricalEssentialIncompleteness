@@ -121,7 +121,7 @@ theorem support_of_tuple {a : M} (hc : primeProduct a (length a)=a) (i : M) :
   exact h ((congrArg (coordinate i) hc.symm).trans ((coordinate_primeProduct i a _).trans (ite_eq_right hn)))
 
 theorem header_of_substitution {a b x t : M} (hc : compoundInput a) (hx : a≠x)
-    (hna : ¬(a=21 ∨ letter 25 a)) (h : substitutes b a t x) : header a b := by
+    (hna : ¬(a=23 ∨ letter 25 a)) (h : substitutes b a t x) : header a b := by
   rcases h with ⟨ht,_,_,rfl⟩
   have ha := (prefix_pos a _).trans_eq hc.2.2.1
   have hh := pos_iff_ne_zero.mpr (coordinate_ne_zero_of_tuple hc.2.2.1 hc.2.1)

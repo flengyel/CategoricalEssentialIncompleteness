@@ -40,7 +40,7 @@ private theorem marked_guard (L : Letters M) (i x y : M) :
     occurs (guardCall L (numeralValue i) (numeralValue x) 25 (numeralValue y)) 25 := by
   have hv : letter 25 (25:M) := ⟨0,FFL.FirstOrder.Arithmetic.zero_le _,(Rules.symbolValue_zero _ _).symm⟩
   have hvar : term (25:M) := (term_iff _).mpr (.inr (.inl hv))
-  have hz : term (21:M) := (term_iff _).mpr (.inl rfl)
+  have hz : term (23:M) := (term_iff _).mpr (.inl rfl)
   have arg (b : M) (hb : term b) :
       coordinate 3 (guardCall L (numeralValue i) (numeralValue x) b (numeralValue y))=b := by
     let args : List M := [numeralValue i,numeralValue x,b,numeralValue y]
@@ -51,9 +51,9 @@ private theorem marked_guard (L : Letters M) (i x y : M) :
     simpa only [show (2+1 : ℕ)=3 by decide, Nat.cast_ofNat, guardCall, args] using he
   refine ⟨hv,.inl (guard_term L (GroundSection.numeral_term i) (GroundSection.numeral_term x) hvar
     (GroundSection.numeral_term y)),?_⟩
-  rw [plug_guard L i x y 21 hz]
+  rw [plug_guard L i x y 23 hz]
   intro h
-  have he : (21:M)=25 := (arg 21 hz).symm.trans ((congrArg (coordinate 3) h).trans (arg 25 hvar))
+  have he : (23:M)=25 := (arg 23 hz).symm.trans ((congrArg (coordinate 3) h).trans (arg 25 hvar))
   norm_num at he
 
 theorem successful_deduction (L : Letters M) {d : M} (hd : systemOK d) (i x y w : M)

@@ -26,7 +26,7 @@ namespace CategoricalEssentialIncompleteness.V46.KleeneEquational.PrimeCoordinat
 
 def substitutionStepFormula (V : 𝚫₁.Semisentence 1) (C : 𝚺₁.Semisentence 3) : 𝚺₁.Semisentence 5 :=
   .mkSigma “y e s x t. (e=x ∧ y=t) ∨
-    (e≠x ∧ (((e=21 ∨ !V.sigma.val e) ∧ y=e) ∨ (e≠21 ∧ ¬!V.pi.val e ∧ !C.val y e s)))”
+    (e≠x ∧ (((e=23 ∨ !V.sigma.val e) ∧ y=e) ∨ (e≠23 ∧ ¬!V.pi.val e ∧ !C.val y e s)))”
 
 def substitutionStepGraph : 𝚺₁.Semisentence 5 := substitutionStepFormula (letterDef 25) compoundGraph
 
@@ -52,7 +52,7 @@ local instance : M↓[ℒₒᵣ] ⊧* 𝗜𝚺 1 := models_of_subtheory (U := �
 local instance : M↓[ℒₒᵣ] ⊧* 𝗣𝗔⁻ := models_of_subtheory (U := 𝗣𝗔) inferInstance
 
 def stepValue (x t e s : M) : M :=
-  if e=x then t else if e=21 ∨ letter 25 e then e else compoundValue e s
+  if e=x then t else if e=23 ∨ letter 25 e then e else compoundValue e s
 
 private theorem substitutionStepFormula_eval (V : 𝚫₁.Semisentence 1) (C : 𝚺₁.Semisentence 3)
     (hs : ∀ e : M, V.sigma.val.Evalb ![e] ↔ letter 25 e)
@@ -60,14 +60,14 @@ private theorem substitutionStepFormula_eval (V : 𝚫₁.Semisentence 1) (C : �
     (hc : ∀ y e s : M, C.val.Evalb ![y,e,s] ↔ y=compoundValue e s) (y e s x t : M) :
     (substitutionStepFormula V C).val.Evalb ![y,e,s,x,t] ↔ y=stepValue x t e s := by
   have hf : (substitutionStepFormula V C).val.Evalb ![y,e,s,x,t] ↔
-      (e=x ∧ y=t) ∨ (e≠x ∧ (((e=21 ∨ letter 25 e) ∧ y=e) ∨
-        (e≠21 ∧ ¬letter 25 e ∧ y=compoundValue e s))) := by
+      (e=x ∧ y=t) ∨ (e≠x ∧ (((e=23 ∨ letter 25 e) ∧ y=e) ∨
+        (e≠23 ∧ ¬letter 25 e ∧ y=compoundValue e s))) := by
     simp [substitutionStepFormula,hs,hp,hc,numeral_eq_natCast_app]
   rw [hf]
   by_cases hx : e=x
   · simp [hx,stepValue]
   · rw [stepValue,ite_eq_right hx]
-    by_cases h : e=21 ∨ letter 25 e
+    by_cases h : e=23 ∨ letter 25 e
     · rw [ite_eq_left h]
       constructor
       · rintro (⟨he,_⟩ | ⟨_,ha | hb⟩)
@@ -156,10 +156,10 @@ theorem valueTable_entry (x t a e : M) (ha : a<e) : nth (valueTable x t e) a = s
 
 theorem substitutionValue_self (x t : M) : substitutionValue x t x = t := by simp [substitutionValue,stepValue]
 
-theorem substitutionValue_atom (x t e : M) (hx : e≠x) (ha : e=21 ∨ letter 25 e) :
+theorem substitutionValue_atom (x t e : M) (hx : e≠x) (ha : e=23 ∨ letter 25 e) :
     substitutionValue x t e = e := by simp [substitutionValue,stepValue,hx,ha]
 
-theorem substitutionValue_compound (x t e : M) (hx : e≠x) (ha : ¬(e=21 ∨ letter 25 e)) :
+theorem substitutionValue_compound (x t e : M) (hx : e≠x) (ha : ¬(e=23 ∨ letter 25 e)) :
     substitutionValue x t e = compoundValue e (valueTable x t e) := by simp [substitutionValue,stepValue,hx,ha]
 
 theorem substituted_operand (x t e i : M) (he : 0<e) :

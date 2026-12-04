@@ -36,9 +36,43 @@ theorem closed_numeral (n : M) : ClosedTerm (numeralValue n) :=
 theorem equation_closed {l r : M} (hl : ClosedTerm l) (hr : ClosedTerm r) : closedEq (equationNumber l r) := by
   refine ⟨equation_ok hl.1 hr.1,?_⟩
   intro x _ ho
-  have hz : term (21 : M) := (term_iff _).mpr (.inl rfl)
+  have hz : term (23 : M) := (term_iff _).mpr (.inl rfl)
   apply ho.2.2
-  rw [substitution_equation x 21 l r ho.1 hz hl.1 hr.1,hl.2 x 21 ho.1 hz,hr.2 x 21 ho.1 hz]
+  rw [substitution_equation x 23 l r ho.1 hz hl.1 hr.1,hl.2 x 23 ho.1 hz,hr.2 x 23 ho.1 hz]
+
+/-- In Df10 the context marked with the first variable is strictly smaller
+than the old right side of the closed equation. -/
+theorem context_lt_right {d e u : M} (hd : closedEq d) (he : numericalEq e)
+    (hu : term u) (marked : occurs u 25)
+    (plug : substitutionValue 25 (coordinate 1 e) u = coordinate 2 d) :
+    u < coordinate 2 d := by
+  have le := term_le_substitution 25 (coordinate 1 e) he.1.2.1
+    (application_gt_variable he.2.1 he.1.2.1).le u hu
+  rw [plug] at le
+  apply lt_of_le_of_ne le
+  intro eq
+  rw [eq] at marked
+  have zeroTerm : term (23 : M) := (term_iff _).mpr (.inl rfl)
+  have inEquation : occurs d 25 := by
+    refine ⟨marked.1, .inr hd.1, ?_⟩
+    intro fixed
+    have both := substitution_equation 25 23 (coordinate 1 d) (coordinate 2 d)
+      marked.1 zeroTerm hd.1.2.1 hd.1.2.2
+    rw [hd.1.1, fixed] at both
+    exact marked.2.2 (by simpa only [equation_right] using congrArg (coordinate 2) both.symm)
+  exact hd.2 25 (NumeralInstantiation.equation_occurrence_bounds hd.1 inEquation zeroTerm).1 inEquation
+
+theorem binaryStep_iff_marked_right (c d e : M) : binaryStep c d e ↔
+    numericalEq e ∧ closedEq d ∧ c = equationNumber (coordinate 1 d) (coordinate 2 c) ∧
+      ∃ u < coordinate 2 d, term u ∧ occurs u 25 ∧
+        substitutionValue 25 (coordinate 1 e) u = coordinate 2 d ∧
+        substitutionValue 25 (coordinate 2 e) u = coordinate 2 c := by
+  rw [binaryStep_iff]
+  constructor
+  · rintro ⟨he, hd, hc, u, hu, hm, old, new⟩
+    exact ⟨he, hd, hc, u, context_lt_right hd he hu hm old, hu, hm, old, new⟩
+  · rintro ⟨he, hd, hc, u, _, hu, hm, old, new⟩
+    exact ⟨he, hd, hc, u, hu, hm, old, new⟩
 
 theorem substitute {z l r x : M} (h : Derivable z l r) (hx : letter 25 x) (n : M) :
     Derivable z (substitutionValue x (numeralValue n) l) (substitutionValue x (numeralValue n) r) := by

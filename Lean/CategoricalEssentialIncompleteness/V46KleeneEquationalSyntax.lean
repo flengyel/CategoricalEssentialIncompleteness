@@ -9,7 +9,8 @@ public import CategoricalEssentialIncompleteness.V46KleeneEquationalTuples
 
 /-! # Tuples, numerals and conclusion equations in Kleene's equational calculus
 
-The six atomic symbols in §56 have codes 15, 21, 23, 25, 27 and 29.
+In Kleene's §56, equality, successor, zero, the first variable, the subscript
+symbol and the first function letter have codes 15, 21, 23, 25, 27 and 29.
 An application and an equation are prime-power tuples in the displayed
 order of their constituents. Section 56 Df15 obtains the numeral on the
 right of the conclusion from the sequence of projections 0, 2.
@@ -42,8 +43,8 @@ theorem tuple_primrec : Primrec tuple := by
   exact (Primrec.snd.comp h).of_eq fun xs => by simp [tuple,tuple_fold]
 
 abbrev eqSymbol : ℕ := 15
-abbrev zeroSymbol : ℕ := 21
-abbrev successorSymbol : ℕ := 23
+abbrev zeroSymbol : ℕ := 23
+abbrev successorSymbol : ℕ := 21
 abbrev variableSymbol : ℕ := 25
 abbrev subscriptSymbol : ℕ := 27
 abbrev functionSymbol : ℕ := 29

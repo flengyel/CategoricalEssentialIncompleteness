@@ -1,11 +1,11 @@
 {
   "repository": "flengyel/CategoricalEssentialIncompleteness",
-  "version": 203,
-  "date": "2026-12-03",
+  "version": 204,
+  "date": "2026-12-04",
   "entry_point": "manuscript/latex/main.tex",
-  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v203.pdf",
-  "source_archive": "manuscript/logical_consequence_v203_source.zip",
-  "correspondence": "FORMALIZATION_STATUS_V203.md",
+  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
+  "source_archive": "manuscript/logical_consequence_v204_source.zip",
+  "correspondence": "FORMALIZATION_STATUS_V204.md",
   "statement_audit": "CategoricalEssentialIncompleteness.CurrentStatementAudit",
   "axiom_audit": "CategoricalEssentialIncompleteness.CurrentAxiomAudit",
   "production_prefix": "CategoricalEssentialIncompleteness.V46",
@@ -37,15 +37,15 @@
     },
     {
       "path": "manuscript/latex/appendices/d-faithful-family.tex",
-      "git_blob": "a98595264f9104df2b4f0e804281f39e33283139",
-      "sha256": "831934748d63dfbecee85f9fb691d27be80908f24f0c8402b7b06249f0ea3df7",
-      "size": 12198
+      "git_blob": "e66aa0537fa34c270c863b134de623f0f8c0d035",
+      "sha256": "b4201ca4ac55de48216533dbdebd22be12607953e456134da544f32a7c283b3b",
+      "size": 12235
     },
     {
       "path": "manuscript/latex/appendices/e-reading-lean-proofs.tex",
-      "git_blob": "cb0e5ad5fb7fe6f57970270c5545bec184d3ac76",
-      "sha256": "ab5a69acec4de86e5bf43d07f274b1a1d236290f4efb77409ae25b8f6b7e8687",
-      "size": 19885
+      "git_blob": "76e1bd26918dc4768ee1610f60cb63066aa905a8",
+      "sha256": "91430479e6d77624810f1b17e42afd677317de34604f8cd1527cf284f9f1e2d2",
+      "size": 20322
     },
     {
       "path": "manuscript/latex/bibliography.tex",
@@ -55,9 +55,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "7e0d9c0136f4741a155a3263b81dc225e34486a0",
-      "sha256": "f5f3849f1e4422918f6a518e384bea32f2a286528fab363e19501ab1f83f847c",
-      "size": 1271796
+      "git_blob": "f486f5fa7231558341a791db93d68eec52272d08",
+      "sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+      "size": 1274512
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -67,8 +67,8 @@
     },
     {
       "path": "manuscript/latex/preamble.tex",
-      "git_blob": "868445f84302514280ca7a78f192cbc9e253e5f9",
-      "sha256": "8edd275cafc2d32d1a05a6b24bd652b423805d1d14e8c1ccf971fe8b7599ead8",
+      "git_blob": "acc1b0288f01b4139fc842c41cf04776295c3abf",
+      "sha256": "7fceba28912b69c8431f8d950a00ca2c793bb17bdf9ebe5079b80cb6b6f1a42a",
       "size": 1741
     },
     {
@@ -121,8 +121,8 @@
     },
     {
       "path": "manuscript/latex/sections/05-syntactic-recursion-category.tex",
-      "git_blob": "50d10341b0fbb98012db385e6bf6603b5a13b213",
-      "sha256": "6e2912def4b4a9a5cbfb30ea15f39a41a80c9457632ecdd837ef95bd84e9a9d1",
+      "git_blob": "1d7d4075e791fc750ee8ca9f9e6a51a33ec600d4",
+      "sha256": "1e650faa985c9743a30b32e4621831e20f94452989bc9cfdbd09b058b69b3851",
       "size": 19115
     },
     {
@@ -174,16 +174,16 @@
       "size": 43979
     },
     {
-      "path": "manuscript/logical_consequence_and_essential_incompleteness_v203.pdf",
-      "git_blob": "7e0d9c0136f4741a155a3263b81dc225e34486a0",
-      "sha256": "f5f3849f1e4422918f6a518e384bea32f2a286528fab363e19501ab1f83f847c",
-      "size": 1271796
+      "path": "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
+      "git_blob": "f486f5fa7231558341a791db93d68eec52272d08",
+      "sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+      "size": 1274512
     },
     {
-      "path": "manuscript/logical_consequence_v203_source.zip",
-      "git_blob": "17c6597d96a34f2d355f75a47b744470e541ba58",
-      "sha256": "d123a2e81402282bed8337dcf500978be3c55d56fd555e08e270bb87caca8d5c",
-      "size": 177634
+      "path": "manuscript/logical_consequence_v204_source.zip",
+      "git_blob": "95c57c2fff66f56879adb04cc7e735fdb0ca2c8b",
+      "sha256": "47442c57f7b73e3985c967558830f71792fc80bd7dffa6bc40b480e84d1d3b37",
+      "size": 177503
     }
   ]
 }

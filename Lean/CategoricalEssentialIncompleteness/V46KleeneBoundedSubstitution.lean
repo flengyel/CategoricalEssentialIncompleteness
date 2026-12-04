@@ -28,7 +28,7 @@ def df7 (V T E : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 4 :=
 
 def df8 (V T E : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 2 :=
   let S := df7 V T E
-  .mkSigma “e x. !V.val x ∧ (!T.val e ∨ !E.val e) ∧ ¬!S.val e e 21 x”
+  .mkSigma “e x. !V.val x ∧ (!T.val e ∨ !E.val e) ∧ ¬!S.val e e 23 x”
 
 def comparisonSentence (V T E : 𝚺₀.Semisentence 1) (S : 𝚺₀.Semisentence 4) (O : 𝚺₀.Semisentence 2)
     (V' T' E' : 𝚫₁.Semisentence 1) (S' : 𝚫₁.Semisentence 4) (O' : 𝚫₁.Semisentence 2) : ArithmeticSentence :=
@@ -56,7 +56,7 @@ theorem df8_eval (hV : ∀ i : M, V.val.Evalb ![i] ↔ letter 25 i)
     (hT : ∀ i : M, T.val.Evalb ![i] ↔ term i)
     (hE : ∀ i : M, E.val.Evalb ![i] ↔ equationOK i) (e x : M) :
     (df8 V T E).val.Evalb ![e,x] ↔ occurs e x := by
-  have hz : term (21:M) := (term_iff _).mpr (.inl rfl)
+  have hz : term (23:M) := (term_iff _).mpr (.inl rfl)
   unfold df8
   simp [hV,hT,hE,df7_eval hV hT hE,occurs,substitutes,hz,numeral_eq_natCast_app,eq_comm]
   tauto

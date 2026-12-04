@@ -6,6 +6,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
+from urllib.parse import parse_qs, urlsplit
 import zipfile
 
 
@@ -37,6 +38,58 @@ def manuscript_paths(root: Path, target: dict) -> list[Path]:
     names = ["MANUSCRIPT_CURRENT.json", target["correspondence"],
              *(record["path"] for record in target["files"])]
     return [repository_path(root, name) for name in sorted(set(names))]
+
+
+def appendix_proof_links(root: Path, source_root: Path, target: dict) -> list[str]:
+    text = (source_root / "appendices/e-reading-lean-proofs.tex").read_text()
+    text = re.sub(r"(?<!\\)%[^\n]*", "", text)
+    repository = f"https://github.com/{target['repository']}/"
+    raw_repository = f"https://raw.githubusercontent.com/{target['repository']}/"
+    edition = repository + f"blob/cei-manuscript-v{target['version']}/"
+    lean = edition + "Lean/"
+    selected_artifacts = {target["pdf"], target["source_archive"], "manuscript/latex/main.pdf"}
+    urls = re.findall(r"\\(?:href|url)\{(https?://[^}]+)\}", text)
+    proof_urls = []
+    for citation in urls:
+        parsed = urlsplit(citation.replace(r"\&", "&"))
+        if (parsed.hostname in {"palomar-registry.org", "www.palomar-registry.org"}
+                and parsed.path.rstrip("/") == "/entry"
+                and "PALOMAR-2026-11-22-000009" in parse_qs(parsed.query).get("id", [])):
+            raise RuntimeError("Appendix E links to the CEI registration record: " + citation)
+        url = parsed._replace(scheme="https").geturl()
+        if url.startswith(repository + "raw/"):
+            url = raw_repository + url.removeprefix(repository + "raw/")
+        if url.startswith(raw_repository):
+            path = url.removeprefix(raw_repository).removeprefix("refs/heads/")
+            url = repository + "blob/" + path
+        if url.startswith(repository) and not url.startswith(edition):
+            raise RuntimeError("Appendix E cites a source outside the selected edition: " + citation)
+        if url.startswith(edition + "manuscript/"):
+            path = urlsplit(url.removeprefix(edition).replace(r"\#", "#")).path
+            other_edition = path.endswith((".pdf", ".zip")) and path not in selected_artifacts
+            if path.startswith("manuscript/archive/") or other_edition:
+                raise RuntimeError("Appendix E cites an archived manuscript: " + url)
+        if url.startswith(lean):
+            proof_urls.append(url)
+    calls = re.findall(r"\\CEIproof\{([^{}]+)\}\{([^{}]+)\}", text)
+    if calls and lean + r"#1.lean\##2" not in proof_urls:
+        raise RuntimeError("Appendix E's proof-link template does not resolve to the selected edition")
+    destinations = [url.replace(r"\#", "#") for url in proof_urls if "#1" not in url]
+    destinations.extend(lean + module + ".lean#" + anchor for module, anchor in calls)
+    for url in destinations:
+        reference = urlsplit(url.removeprefix(lean))
+        source = repository_path(root / "Lean", reference.path)
+        if source.suffix != ".lean" or not source.is_file():
+            raise RuntimeError("Appendix E proof source is missing: " + reference.path)
+        if reference.fragment:
+            match = re.fullmatch(r"L(\d+)(?:-L(\d+))?", reference.fragment)
+            if not match:
+                raise RuntimeError("Appendix E proof line range is invalid: " + url)
+            first = int(match[1])
+            last = int(match[2] or match[1])
+            if not 1 <= first <= last <= len(source.read_bytes().splitlines()):
+                raise RuntimeError("Appendix E proof line range is invalid: " + url)
+    return destinations
 
 
 def check_manuscript(root: Path) -> dict:
@@ -125,9 +178,12 @@ def check_manuscript(root: Path) -> dict:
                         target["production_prefix"]):
         raise RuntimeError("Invalid current production-module prefix")
 
-    return {"version": version, "entry_point": target["entry_point"],
+    report = {"version": version, "entry_point": target["entry_point"],
             "correspondence": target["correspondence"],
             "files_verified": sorted(records), "tex_files": len(reachable),
             "source_archive_matches": True, "pdf_copy_matches": True,
             "sha256": {str(path.relative_to(root)): hashlib.sha256(path.read_bytes()).hexdigest()
                        for path in manuscript_paths(root, target)}}
+    if version >= 204:
+        report["appendix_proof_links"] = appendix_proof_links(root, source_root, target)
+    return report

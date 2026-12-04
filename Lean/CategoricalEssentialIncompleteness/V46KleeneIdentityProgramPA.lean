@@ -50,16 +50,16 @@ private theorem eq_substitution (v t l r : M) (hv : letter 25 v) (ht : term t)
     rcases variable_head h with h | h <;> rw [equation_head] at h <;> norm_num at h
   have hn : equationNumber l r ≠ v := by
     intro h; apply hnvar; rwa [h]
-  have hzero : equationNumber l r ≠ (21 : M) := by
+  have hzero : equationNumber l r ≠ (23 : M) := by
     intro h
     have hh := congrArg (coordinate 0) h
-    have hc : coordinate 0 (21 : M)=0 ∨ coordinate 0 (21 : M)=23 := by
+    have hc : coordinate 0 (23 : M)=0 ∨ coordinate 0 (23 : M)=21 := by
       simpa only [numeral_zero] using numeral_head (0 : M)
     rw [equation_head] at hh
     rcases hc with h0 | h23
     · rw [h0] at hh; norm_num at hh
     · rw [h23] at hh; norm_num at hh
-  have hna : ¬(equationNumber l r = 21 ∨ letter 25 (equationNumber l r)) := fun h => h.elim hzero hnvar
+  have hna : ¬(equationNumber l r = 23 ∨ letter 25 (equationNumber l r)) := fun h => h.elim hzero hnvar
   have hlen : 0 < length (equationNumber l r) := by rw [he]; norm_num
   have hh : 0 < coordinate 0 (equationNumber l r) := by rw [equation_head]; norm_num
   symm
@@ -90,7 +90,7 @@ private theorem numeralCode_iff (t : M) : numeralCode t ↔ ∃ k : M, t=numeral
   · rintro ⟨k, rfl⟩
     exact ⟨k, FFL.FirstOrder.Arithmetic.lt_succ_iff_le.mpr (numeral_lower k), rfl⟩
 
-private theorem term_two_fields (h t : M) (ht : term t) (hh : h=23 ∨ letter 29 h) :
+private theorem term_two_fields (h t : M) (ht : term t) (hh : h=21 ∨ letter 29 h) :
     term (twoFields h t) := by
   have hpos : 0<h := hh.elim (fun e => by rw [e]; norm_num) (letter_pos (by decide : 0<29))
   have hlen := application_length hpos (term_pos ht)
@@ -122,7 +122,7 @@ private theorem term_numeral (k : M) : term (numeralValue k) := by
 
 private theorem term_var : term (25 : M) := (term_iff _).mpr (.inr (.inl (base_letter 25)))
 
-private theorem term_zero : term (21 : M) := (term_iff _).mpr (.inl rfl)
+private theorem term_zero : term (23 : M) := (term_iff _).mpr (.inl rfl)
 
 /-- The equation with code (15,(29,t),t). -/
 def row (t : M) : M := equationNumber (twoFields 29 t) t
@@ -150,11 +150,11 @@ private theorem occurs_open_row (v : M) : occurs (row 25) v ↔ v=25 := by
   · intro h
     by_contra hne
     apply h.2.2
-    rw [subst_row v 21 25 h.1 term_zero (by norm_num),
-      substitutionValue_atom v 21 25 (Ne.symm hne) (.inr (base_letter 25))]
+    rw [subst_row v 23 25 h.1 term_zero (by norm_num),
+      substitutionValue_atom v 23 25 (Ne.symm hne) (.inr (base_letter 25))]
   · rintro rfl
     refine ⟨base_letter 25, .inr (row_ok term_var), ?_⟩
-    rw [subst_row 25 21 25 (base_letter 25) term_zero (by norm_num), substitutionValue_self]
+    rw [subst_row 25 23 25 (base_letter 25) term_zero (by norm_num), substitutionValue_self]
     intro he
     have hh := congrArg (coordinate 2) he
     simp only [row_right] at hh
@@ -164,7 +164,7 @@ private theorem closed_row (k : M) : closedEq (row (numeralValue k)) := by
   refine ⟨row_ok (term_numeral k), ?_⟩
   intro v _ h
   apply h.2.2
-  rw [subst_row v 21 _ h.1 term_zero (numeralValue_pos k), substitution_numeral v 21 k h.1 term_zero]
+  rw [subst_row v 23 _ h.1 term_zero (numeralValue_pos k), substitution_numeral v 23 k h.1 term_zero]
 
 theorem unary_open_row (c : M) : unaryStep c (row 25) ↔ ∃ k : M, c=row (numeralValue k) := by
   constructor

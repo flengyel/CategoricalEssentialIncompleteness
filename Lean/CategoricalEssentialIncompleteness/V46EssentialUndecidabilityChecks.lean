@@ -7,7 +7,7 @@ module
 
 public import CategoricalEssentialIncompleteness.V46EssentialUndecidability
 
-/-! # The extension quantifier in Visser's Lemma 23 -/
+/-! # Effective instance maps and the extension quantifier in Visser's Lemma 23 -/
 
 @[expose] public section
 
@@ -16,6 +16,9 @@ set_option autoImplicit false
 open FFL FFL.FirstOrder
 
 namespace CategoricalEssentialIncompleteness.V46.EssentialUndecidabilityChecks
+
+theorem instance_diagonal_computable (s : ℕ → ℕ → ℕ) (hs : Computable₂ s) :
+    Computable fun i => s i i := hs.comp Computable.id Computable.id
 
 theorem every_consistent_extension {L : Language} [Encodable (Sentence L)]
     {T : Theory L} {P N : Set ℕ} (pair : Numerical.RecursivelyInseparable P N)

@@ -30,12 +30,12 @@ variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
 local instance boundedValiditySystemSigmaOne : M↓[ℒₒᵣ] ⊧* 𝗜𝚺 1 :=
   models_of_subtheory (U := 𝗣𝗔) inferInstance
 
-def principalRow (p h : M) : M := equationNumber (FunctionTerms.app p [21]) (numeralValue (h+1))
+def principalRow (p h : M) : M := equationNumber (FunctionTerms.app p [23]) (numeralValue (h+1))
 
 theorem principalRow_facts {p : M} (hp : letter 29 p) (h : M) :
     equationOK (principalRow p h) ∧ h<principalRow p h ∧ coordinate 0 (coordinate 1 (principalRow p h))=p := by
-  have zero : term (21:M) := (term_iff _).mpr (.inl rfl)
-  have arg : ∀ t∈([21]:List M), term t := by simpa using zero
+  have zero : term (23:M) := (term_iff _).mpr (.inl rfl)
+  have arg : ∀ t∈([23]:List M), term t := by simpa using zero
   have lhs := FunctionTerms.app_term hp _ arg
   have eq : equationOK (principalRow p h) := FunctionTerms.equation_ok lhs (GroundSection.numeral_term _)
   have right : coordinate 2 (principalRow p h)=numeralValue (h+1) := equation_right _ _

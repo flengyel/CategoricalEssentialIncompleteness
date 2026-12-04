@@ -8,11 +8,11 @@ module
 public import CategoricalEssentialIncompleteness.V46KleeneEquationalSyntax
 public import CategoricalEssentialIncompleteness.V46PrimitiveRecursiveTags
 
-/-! # The historical numeral and its inverse inside PA
+/-! # Kleene's numeral code and its inverse in PA
 
-Kleene's Df1 and Df11 use the atom numbered 21 and the successor constructor
-with symbol 23. Under the prime-power coding the successor operation sends a
-code `c` to `2^23 * 3^c`. We define both recursions inside every PA model.
+Kleene's Df1 and Df11 use the atom numbered 23 and the successor constructor
+with symbol 21. Under the prime-power coding the successor operation sends a
+code `c` to `2^21 * 3^c`. We define both recursions inside every PA model.
 The inverse from Df14 returns the argument when the argument is not a numeral.
 -/
 
@@ -31,8 +31,8 @@ def powerBlueprint : PR.Blueprint 1 where
 def powerGraph : 𝚺₁.Semisentence 3 := powerBlueprint.resultDef
 
 def numeralBlueprint : PR.Blueprint 0 where
-  zero := .mkSigma “y. y = 21”
-  succ := .mkSigma “y old i. ∃ a b, !powerGraph.val a 23 2 ∧ !powerGraph.val b old 3 ∧ y = a*b”
+  zero := .mkSigma “y. y = 23”
+  succ := .mkSigma “y old i. ∃ a b, !powerGraph.val a 21 2 ∧ !powerGraph.val b old 3 ∧ y = a*b”
 
 def numeralGraph : 𝚺₁.Semisentence 2 := numeralBlueprint.resultDef
 
@@ -86,8 +86,8 @@ theorem lt_power (b n : M) (hp : 1 < b) : n < power b n := by
     exact lt_of_le_of_lt h1 h2
 
 def numeralConstruction : PR.Construction M numeralBlueprint where
-  zero _ := 21
-  succ _ _ old := power 2 23 * power 3 old
+  zero _ := 23
+  succ _ _ old := power 2 21 * power 3 old
   zero_defined := .mk fun v => by simp [numeralBlueprint, numeral_eq_natCast_app]
   succ_defined := .mk fun v => by simp [numeralBlueprint,numeral_eq_natCast_app,Fin.isValue]
 
@@ -103,15 +103,15 @@ instance : 𝚺₁-Function₁ (numeralValue : M → M) via numeralGraph :=
     simpa only [← Matrix.fun_eq_vec_two v] using numeralGraph_eval (v 0) (v 1)
 instance : 𝚺₁-Function₁ (numeralValue : M → M) := HierarchySymbol.Defined.to_definable numeralGraph inferInstance
 
-@[simp] theorem numeral_zero : numeralValue (0 : M) = 21 := by simp [numeralValue,numeralConstruction]
+@[simp] theorem numeral_zero : numeralValue (0 : M) = 23 := by simp [numeralValue,numeralConstruction]
 @[simp] theorem numeral_succ (n : M) :
-    numeralValue (n+1) = power 2 23 * power 3 (numeralValue n) := by simp [numeralValue,numeralConstruction]
+    numeralValue (n+1) = power 2 21 * power 3 (numeralValue n) := by simp [numeralValue,numeralConstruction]
 
 theorem numeral_lt_succ (n : M) : numeralValue n < numeralValue (n+1) := by
   rw [numeral_succ]
   exact (lt_power 3 (numeralValue n) (by norm_num)).trans_le
     (le_mul_of_one_le_left (by positivity) (FFL.FirstOrder.Arithmetic.pos_iff_one_le.mp
-      (power_pos (2 : M) 23 (by norm_num))))
+      (power_pos (2 : M) 21 (by norm_num))))
 
 theorem numeral_strictMono : StrictMono (numeralValue : M → M) := by
   intro i j hij

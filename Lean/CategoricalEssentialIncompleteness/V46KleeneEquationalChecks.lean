@@ -14,6 +14,10 @@ noncomputable section
 open FFL FFL.FirstOrder FFL.FirstOrder.Arithmetic FFL.Entailment
 namespace CategoricalEssentialIncompleteness.V46.KleeneEquational
 
+example : numeral 0 = 23 := rfl
+example (n : ℕ) : numeral (n + 1) = 2 ^ 21 * 3 ^ numeral n :=
+  fixedPair_value 21 (numeral n)
+
 example (i : ℕ) (xs : List ℕ) : component i (tuple xs) = xs[i]?.getD 0 := component_literal i xs
 example : PrimrecPred isTerm := isTerm_primrec
 example : PrimrecRel systemMember := systemMember_primrec
@@ -29,6 +33,11 @@ example (x y : ℕ) : 𝗣𝗔 ⊢ (Arithmetization.factSentence x y).val := Ari
 
 section Models
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
+
+example : Arithmetic.numeralValue (0 : M) = 23 := Arithmetic.numeral_zero
+example (n : M) : Arithmetic.numeralValue (n + 1) =
+    Arithmetic.power 2 21 * Arithmetic.power 3 (Arithmetic.numeralValue n) :=
+  Arithmetic.numeral_succ n
 
 example (z w : M) : Rules.derives z w ↔ Rules.isLeaf z w ∨
     (Rules.isUnary w ∧ Rules.derives z (Rules.left w)) ∨

@@ -201,7 +201,7 @@ theorem primeProduct_congr {a b l : M} (h : ∀ i<l, coordinate i a=coordinate i
   exact hh l (le_refl _)
 
 theorem substitutionValue_fields (x t e : M) (ht : term t) (he : 0<e) (hl : 0<length e)
-    (hh : 0<coordinate 0 e) (hx : e≠x) (hc : ¬(e=21 ∨ letter 25 e)) :
+    (hh : 0<coordinate 0 e) (hx : e≠x) (hc : ¬(e=23 ∨ letter 25 e)) :
     let d := substitutionValue x t e
     primeProduct d (length d)=d ∧ length d=length e ∧ coordinate 0 d=coordinate 0 e ∧
       ∀ i<length e, i≠0 → coordinate i d=substitutionValue x t (coordinate i e) := by
@@ -218,7 +218,7 @@ theorem substitutionValue_fields (x t e : M) (ht : term t) (he : 0<e) (hl : 0<le
     exact substituted_operand x t e i he
 
 theorem substitutionValue_iff_tuple_fields (d x t e : M) (ht : term t) (he : 0<e) (hl : 0<length e)
-    (hh : 0<coordinate 0 e) (hx : e≠x) (hc : ¬(e=21 ∨ letter 25 e)) :
+    (hh : 0<coordinate 0 e) (hx : e≠x) (hc : ¬(e=23 ∨ letter 25 e)) :
     d=substitutionValue x t e ↔ primeProduct d (length d)=d ∧ length d=length e ∧
       coordinate 0 d=coordinate 0 e ∧ ∀ i<length e, i≠0 → coordinate i d=substitutionValue x t (coordinate i e) := by
   obtain ⟨hp,hlen,hhead,hargs⟩ := substitutionValue_fields x t e ht he hl hh hx hc

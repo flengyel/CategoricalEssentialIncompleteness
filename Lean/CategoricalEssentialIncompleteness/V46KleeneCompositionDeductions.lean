@@ -94,14 +94,14 @@ theorem reduce_argument {z l f call : M} {before after : List M} (hf : letter 29
     have len : before.length<(before++t::after).length := by simp
     have he := app_argument hf (before++t::after) (terms t ht) before.length len
     simpa only [List.getElem_append_right (le_refl before.length),Nat.sub_self,List.getElem_cons_zero] using he
-  have hz : term (21 : M) := (term_iff _).mpr (.inl rfl)
+  have hz : term (23 : M) := (term_iff _).mpr (.inl rfl)
   have occ : occurs marked 25 := by
     refine ⟨marker_letter,.inl mt,?_⟩
     intro he
-    rw [fill 21 hz] at he
+    rw [fill 23 hz] at he
     have hbad := congrArg (coordinate ((before.length+1:ℕ):M)) he
-    change coordinate _ (app f (before++(21:M)::after))=coordinate _ (app f (before++(25:M)::after)) at hbad
-    rw [at_position 21 hz,at_position 25 marker_term] at hbad
+    change coordinate _ (app f (before++(23:M)::after))=coordinate _ (app f (before++(25:M)::after)) at hbad
+    rw [at_position 23 hz,at_position 25 marker_term] at hbad
     norm_num at hbad
   exact replace h hcall (equation_closed hl (closed_application hf _ (splice_property hb hc ha)))
     (numerical_equation hc.1 hn v) mt occ (fill call hc.1) (fill _ (GroundSection.numeral_term v))

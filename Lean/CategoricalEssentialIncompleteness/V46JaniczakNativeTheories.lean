@@ -32,6 +32,24 @@ theorem theorem_word (U : Theory L) (φ : Sentence L) :
     exact Encodable.encode_inj.mp h ▸ hψ
   · exact fun h => ⟨φ,rfl,h⟩
 
+/-- The code of the sentence asserting the existence of a class of size `n + 1` is computable from its index. -/
+theorem size_sentence_computable : Computable (fun n => encode (sentence (Janiczak.Formula.sizeSentence n))) :=
+  (Coding.forward_primrec.to_comp.comp Janiczak.Formula.primrec_sizeSentence.to_comp).of_eq
+    (fun n => Coding.forward_code (Janiczak.Formula.sizeSentence n))
+
+/-- In a consistent decidable theory, the provable class-size sentences separate
+the indices whose sentences are proved from those whose negations are proved. -/
+theorem separator_of_decidable_size_sentences {P N : Set ℕ} (U : Theory L)
+    (positive : ∀ i ∈ P, U ⊢ sentence (Janiczak.Formula.sizeSentence i))
+    (negative : ∀ i ∈ N, U ⊢ ∼(sentence (Janiczak.Formula.sizeSentence i)))
+    (hc : Entailment.Consistent U) (decideU : ComputablePred (· ∈ TheoremWords U)) :
+    let D := {i : ℕ | U ⊢ sentence (Janiczak.Formula.sizeSentence i)}
+    ComputablePred (· ∈ D) ∧ P ⊆ D ∧ Disjoint D N := by
+  refine ⟨ComputablePred.computable_of_manyOneReducible
+    ⟨_, size_sentence_computable, fun _ => (theorem_word U _).symm⟩ decideU, fun _ hi => positive _ hi, ?_⟩
+  exact Set.disjoint_left.mpr (fun i hi hn =>
+    (consistent_iff_unprovable_bot.mp hc) (neg_mdp (negative i hn) hi))
+
 private theorem incompatible {T : Set Janiczak.Formula} {U : Theory L}
     (incl : theory T ⊆ U) (hc : Entailment.Consistent U)
     (p : Janiczak.Formula) (hp : U ⊢ sentence p) (hn : U ⊢ sentence p.neg) : False := by
@@ -51,11 +69,8 @@ theorem essentiallyUndecidable_of_inseparable {P N : Set ℕ}
   intro U incl hc decideU
   let A := Formula.sizeSentence
   let D : Set ℕ := {i | U ⊢ sentence (A i)}
-  have effective : Computable (fun i => encode (sentence (A i))) :=
-    (Coding.forward_primrec.to_comp.comp Formula.primrec_sizeSentence.to_comp).of_eq
-      (fun i => Coding.forward_code (A i))
   apply h.2
-  refine ⟨D, ComputablePred.computable_of_manyOneReducible ⟨_,effective,fun i => (theorem_word U _).symm⟩ decideU, ?_, ?_⟩
+  refine ⟨D, ComputablePred.computable_of_manyOneReducible ⟨_,size_sentence_computable,fun i => (theorem_word U _).symm⟩ decideU, ?_, ?_⟩
   · intro i hi
     exact by_axm (incl (Or.inr ⟨A i,.pos hi,rfl⟩))
   · apply Set.disjoint_left.mpr

@@ -42,7 +42,7 @@ def symbolTest : 𝚺₀.Semisentence 4 := .mkSigma
 def letterTest (base : ℕ) : 𝚺₀.Semisentence 1 :=
   .mkSigma “z. ∃ i <⁺ z, !symbolTest.val z i !!base 27”
 
-def numeralTest : 𝚺₀.Semisentence 2 := .mkSigma “z n. !symbolTest.val z n 21 23”
+def numeralTest : 𝚺₀.Semisentence 2 := .mkSigma “z n. !symbolTest.val z n 23 21”
 
 section Models
 variable {M : Type} [ORingStructure M] [M↓[ℒₒᵣ] ⊧* 𝗣𝗔]
@@ -129,17 +129,17 @@ theorem letter_eval (base : ℕ) (hb : 0<base) (z : M) :
   have h (i : M) := symbol_eval z i (base:M) 27 hb'
   simp [letterTest, letter, numeral_eq_natCast_app, h]
 
-private theorem numeral_symbol (n : M) : symbolValue (21:M) 23 n = numeralValue n := by
+private theorem numeral_symbol (n : M) : symbolValue (23:M) 21 n = numeralValue n := by
   induction n using ISigma1.sigma1_succ_induction
   · let S : 𝚺₁.Semiformula M 4 := symbolGraph.rew Rew.emb
     let N : 𝚺₁.Semiformula M 2 := numeralGraph.rew Rew.emb
-    exact ⟨.mkSigma “n. ∃ v, !S.val v n 21 23 ∧ !N.val v n”,
+    exact ⟨.mkSigma “n. ∃ v, !S.val v n 23 21 ∧ !N.val v n”,
       by intro v; simp [S,N,numeral_eq_natCast_app]⟩
   case zero => simp
   case succ n ih => simp only [symbolValue_succ,numeral_succ,ih]
 
 theorem numeral_eval (z n : M) : numeralTest.val.Evalb ![z,n] ↔ z=numeralValue n := by
-  have h := symbol_eval z n (21:M) 23 (by norm_num)
+  have h := symbol_eval z n (23:M) 21 (by norm_num)
   simpa [numeralTest,numeral_eq_natCast_app,numeral_symbol] using h
 
 end Models

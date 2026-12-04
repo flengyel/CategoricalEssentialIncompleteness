@@ -1,10 +1,10 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v203 · 3 December 2026
+**Florian Lengyel** · Manuscript v204 · 4 December 2026
 
-[Read the PDF](logical_consequence_and_essential_incompleteness_v203.pdf) · [Download the complete LaTeX source](logical_consequence_v203_source.zip)
+[Read the PDF](logical_consequence_and_essential_incompleteness_v204.pdf) · [Download the complete LaTeX source](logical_consequence_v204_source.zip)
 
-The paper has ten sections and five appendices. Appendix E follows seven arguments into their Lean proofs. The correspondence table covers 79 numbered results and three numbered definitions and links each to its proof evidence. [Appendix E](latex/appendices/e-reading-lean-proofs.tex) · [Lean correspondence](../FORMALIZATION_STATUS_V203.md#numbered-statements)
+The paper has ten sections and five appendices. Appendix E follows seven arguments into their Lean proofs. The correspondence table covers 79 numbered results and three numbered definitions and links each to its proof evidence. [Appendix E](latex/appendices/e-reading-lean-proofs.tex) · [Lean correspondence](../FORMALIZATION_STATUS_V204.md#numbered-statements)
 
 ## Build the PDF
 

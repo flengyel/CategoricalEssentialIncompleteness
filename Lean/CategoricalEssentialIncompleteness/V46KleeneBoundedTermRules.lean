@@ -27,7 +27,7 @@ def argumentTest : 𝚺₀.Semisentence 2 :=
 
 def successorRule : 𝚺₀.Semisentence 2 :=
   let V := BoundedPrimePower.valuation
-  .mkSigma “z C. !finalPrimeTest.val 3 z ∧ !V.val 23 2 z ∧ ∃ a<z, !V.val a 3 z ∧ a∈C”
+  .mkSigma “z C. !finalPrimeTest.val 3 z ∧ !V.val 21 2 z ∧ ∃ a<z, !V.val a 3 z ∧ a∈C”
 
 def functionRule (F : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 2 :=
   let V := BoundedPrimePower.valuation
@@ -35,7 +35,7 @@ def functionRule (F : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 2 :=
 
 def rule (V F : 𝚺₀.Semisentence 1) : 𝚺₀.Semisentence 2 :=
   let A := functionRule F
-  .mkSigma “z C. z=21 ∨ !V.val z ∨
+  .mkSigma “z C. z=23 ∨ !V.val z ∨
     (!canonicalTest.val z ∧ (!successorRule.val z C ∨ !A.val z C))”
 
 section Models
@@ -95,7 +95,7 @@ theorem rule_eval {V F : 𝚺₀.Semisentence 1} (hV : ∀ z : M, V.val.Evalb ![
   · have hz := (prefix_pos z _).trans_eq hc
     have tail : finalPrimeTest.val.Evalb ![3,z] ↔ length z=2 := by
       simpa only [primeAt_one,one_add_one_eq_two,eq_comm] using finalPrime_at hc (1:M)
-    have succ : successorRule.val.Evalb ![z,C] ↔ length z=2 ∧ coordinate 0 z=23 ∧
+    have succ : successorRule.val.Evalb ![z,C] ↔ length z=2 ∧ coordinate 0 z=21 ∧
         coordinate 1 z<z ∧ coordinate 1 z∈C := by
       simp [successorRule,tail,val_two,val_three,coordinate_lt hz,numeral_eq_natCast_app,eq_comm]
     have fn : (functionRule F).val.Evalb ![z,C] ↔
