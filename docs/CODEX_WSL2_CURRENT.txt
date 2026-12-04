@@ -1,4 +1,16 @@
+CEI v203 (3 December 2026)
+
+Florian Lengyel authorized the correction of the Downey citation in §1.5.3 and selected v203 for the next revision of PALOMAR-2026-11-22-000009. The resumption covers Lean proof development, focused builds, full WSL2 replay, independent whole-paper readings and Comparator preflight. The manuscript handoff is docs/CODEX_MANUSCRIPT_V203_HANDOFF.md. Retain the approved 205-word abstract and preface. Request separate author approval before intake and before public registration.
+
+The clean v202 baseline is 0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2. Its running native replay, guard probe and separate worktree are documented below. Finish the v202 checks as evidence for that SHA. The v203 manuscript and proof work use .codex-work/v202-verification-repairs. Use one guarded Lean job at a time. Run the serial driver on the final v203 SHA reachable from origin/main and run the four focused Lean checks in its replay worktree. Obtain two independent whole-paper reports on that SHA. The PDF reference for v203 is cei-manuscript-v203. Check its fast-forward ancestry and PDF identity before pointing it to the final tested SHA. Preserve the v202 edition branch and all existing release tags.
+
 CEI v202 (3 December 2026)
+
+Florian Lengyel resumed proof development, focused builds, kernel replay, the two independent manuscript readings and Comparator preflight for v202 under PALOMAR-2026-11-22-000009. Intake and public registration each require a separate author decision. Keep the approved abstract, preface and manuscript fixed. Report manuscript findings to the author.
+
+The starting source on origin/main is 0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2. The interrupted main checkout and its untracked files are preserved. Work from its clean detached candidate in .codex-work/v202-0774dbc8-candidate. The candidate’s pinned verification driver creates its own detached replay worktree. The serial coordinator, probe, command logs and status are in .codex-work/v202-wsl2-0774dbc8. The initial edition replay uses .codex-work/CEI-verify-0774dbc805bf-Oz2qY2. Proof repairs are in .codex-work/v202-verification-repairs on proof/v202-verification.
+
+On a restart inspect git status, git worktree list, the coordinator’s logs/run-state.json and the host user service cei-v202-replay-0774dbc805bf before running a second job. The successful user-scope probe recorded memory.max 5999996928, memory.swap.max 0, LEAN_NUM_THREADS 1, oom_kill 0 and exit 0. Use the same launcher for every Lean command. Bind each receipt and independent report to its full tested SHA. Keep the edition branch and release tags in place until the final tested candidate meets the release conditions.
 
 MANUSCRIPT_CURRENT.json selects v202. Version 202 names Cockett and Lack’s construction of the Karoubi envelope and corrects the account of three proof obligations in Appendix E. See docs/reviews/V202_REVISED_PASSAGES/manuscript.diff and FORMALIZATION_STATUS_V202.md.
 

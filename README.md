@@ -1,14 +1,14 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v202 · 3 December 2026
+**Florian Lengyel** · Manuscript v203 · 3 December 2026
 
-[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v202.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v202_source.zip)
+[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v203.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v203_source.zip)
 
-[Manuscript handoff](docs/CODEX_MANUSCRIPT_V202_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
+[Manuscript handoff](docs/CODEX_MANUSCRIPT_V203_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
 
-Appendix E follows seven arguments into their Lean proofs. The correspondence table indexes all 79 numbered results and three numbered definitions. The WSL2 replay of the v197 proof sources passed all 2,644 commands. Version 202 names Cockett and Lack’s construction of the Karoubi envelope and corrects the account of three proof obligations in Appendix E. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence](FORMALIZATION_STATUS_V202.md) · [Review of the revised passages](docs/reviews/V202_REVISED_PASSAGES/README.md)
+Appendix E follows seven arguments into their Lean proofs. The correspondence table indexes all 79 numbered results and three numbered definitions. The WSL2 replay of the v197 proof sources passed all 2,644 commands. Version 203 corrects the citation for Downey’s propositional result in §1.5.3. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence](FORMALIZATION_STATUS_V203.md) · [Review of the revised passages](docs/CODEX_MANUSCRIPT_V203_HANDOFF.md)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
@@ -18,7 +18,7 @@ In their 1987 paper *Dominical categories: recursion theory without elements*, R
 
 ## Build and verify
 
-The latest complete kernel receipt is for v197 at `dd149268`. The v202 handoff records the manuscript checks and the evidence required for whole-paper sign-off. [Verification record](docs/CODEX_MANUSCRIPT_V202_HANDOFF.md)
+The latest complete kernel receipt is for v197 at `dd149268`. The v203 handoff records the manuscript checks and the evidence required for whole-paper sign-off. [Verification record](docs/CODEX_MANUSCRIPT_V203_HANDOFF.md)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. The manuscript-only check runs from the repository root.
 

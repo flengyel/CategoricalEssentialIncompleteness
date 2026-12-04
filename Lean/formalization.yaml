@@ -39,9 +39,9 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v202/manuscript/logical_consequence_and_essential_incompleteness_v202.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v203/manuscript/logical_consequence_and_essential_incompleteness_v203.pdf
     location: >-
-      Version 202, 3 December 2026. Theorem 4.7 (statement, including the
+      Version 203, 3 December 2026. Theorem 4.7 (statement, including the
       initiality clause, p. 26, proof pp. 26–27).
       Corollary 4.8 (statement p. 27, construction of the complete extension
       from a Boolean assignment pp. 27–28). Lemma 8.9 (p. 70).
@@ -125,14 +125,14 @@ review:
     configuration is the same. The axiom list and placeholder counts refer to
     CEIPalomar.Solution. The last full WSL2 replay tested the Lean sources for
     manuscript v197 at commit dd149268c7c417fe7f9cfb5382d332972a610bd7.
-    The v202 correspondence table links 79 numbered results and three numbered
+    The v203 correspondence table links 79 numbered results and three numbered
     definitions to that evidence. A full replay and two independent whole-paper
-    reviews of v202 are pending.
+    reviews of v203 are pending.
 
 alignment:
   namespace: CEIPalomar
   statements:
-    - source: Corollary 4.8 of manuscript v202 (p. 27), subobject formulation
+    - source: Corollary 4.8 of manuscript v203 (p. 27), subobject formulation
       lean: CEIPalomar.essential_incomplete_iff_inseparable
       module: CEIPalomar.Solution
       note: >-
@@ -141,14 +141,14 @@ alignment:
         CEIPalomar.ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains
         uses this isomorphism to express inseparability in terms of restriction
         idempotents.
-    - source: Proof of Corollary 4.8 of manuscript v202 (pp. 27–28), Boolean assignment
+    - source: Proof of Corollary 4.8 of manuscript v203 (pp. 27–28), Boolean assignment
       lean: CEIPalomar.boolean_assignment
       module: CEIPalomar.Solution
       note: >-
         For each Boolean assignment there is a closed, consistent, complete
         theory containing the signed theory of every pair on whose first
         subobject the assignment is true and on whose second it is false.
-    - source: Existential consequence of Lemma 8.9 of manuscript v202 (p. 70)
+    - source: Existential consequence of Lemma 8.9 of manuscript v203 (p. 70)
       lean: CEIPalomar.exists_inseparable_example
       module: CEIPalomar.Solution
       note: >-

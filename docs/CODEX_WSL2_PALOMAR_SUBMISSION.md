@@ -1,6 +1,6 @@
 # WSL2 Codex prompt for a synchronized Palomar release
 
-The manuscript source and metadata now refer to v202 and its edition branch `cei-manuscript-v202`. The latest full WSL2 replay covers v197 at `dd149268`. The release procedure below requires the author’s separate intake approval. [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
+The manuscript source and metadata now refer to v203 and its edition branch `cei-manuscript-v203`. The latest full WSL2 replay covers v197 at `dd149268`. The release procedure below requires the author’s separate intake approval. [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
 
 ## Reusable prompt
 
@@ -35,7 +35,7 @@ Preserve the names in `Lean/comparator.json`.
 | `exists_inseparable_example` | The existence consequence of Lemma 8.9. The proof uses the PA diagonal pair as witness. |
 | `IsNullaryCalculus` | Auxiliary definition identifying the first-order calculus with propositional atoms specified by an object and the stipulated deduction data. |
 
-Use the correspondence selected by `MANUSCRIPT_CURRENT.json` for the candidate edition. In v202 it covers 79 numbered results and three numbered definitions. Theorem 4.7 supplies the adjunction used in Corollary 4.8. Submit the three configured theorems together in one entry. Preserve the account of automation and authorship. Check how the candidate manuscript states Corollary 4.8. The Comparator theorem uses subobjects, and `ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains` transports it to restriction idempotents.
+Use the correspondence selected by `MANUSCRIPT_CURRENT.json` for the candidate edition. In v203 it covers 79 numbered results and three numbered definitions. Theorem 4.7 supplies the adjunction used in Corollary 4.8. Submit the three configured theorems together in one entry. Preserve the account of automation and authorship. Check how the candidate manuscript states Corollary 4.8. The Comparator theorem uses subobjects, and `ManuscriptChecks.essentiallyIncomplete_iff_inseparable_domains` transports it to restriction idempotents.
 
 ### 2. Fix the public repository, tag and commit
 

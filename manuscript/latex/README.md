@@ -1,10 +1,10 @@
-# LaTeX sources — version 202
+# LaTeX sources — version 203
 
 **Logical consequence and essential incompleteness in recursion categories**,
 3 December 2026.
 
-Companion files: `logical_consequence_and_essential_incompleteness_v202.pdf`
-and `logical_consequence_v202_source.zip`.
+Companion files: `logical_consequence_and_essential_incompleteness_v203.pdf`
+and `logical_consequence_v203_source.zip`.
 
 The directory `latex/` contains the complete source. The order of the
 inputs in `main.tex` is the order of the printed sections.
