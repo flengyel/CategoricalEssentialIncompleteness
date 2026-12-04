@@ -35,7 +35,7 @@ abbrev proofExtension : ArithmeticTheory := insert proofExists.val 𝗣𝗔
 instance : 𝗣𝗔 ⪯ proofExtension := WeakerThan.ofSubset (Set.subset_insert _ _)
 
 theorem extension_consistent (hPA : Entailment.Consistent 𝗣𝗔) : Entailment.Consistent proofExtension := by
-  letI : Entailment.Consistent 𝗣𝗔 := hPA
+  let : Entailment.Consistent 𝗣𝗔 := hPA
   apply Entailment.Consistent.of_unprovable (φ := (⊥ : ArithmeticSentence))
   intro h
   have implication : 𝗣𝗔 ⊢ proofExists.val 🡒 ⊥ := deduction! h
