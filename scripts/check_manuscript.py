@@ -25,10 +25,18 @@ def read_target(root: Path) -> dict:
     target = json.loads((root / "MANUSCRIPT_CURRENT.json").read_text())
     if type(target.get("version")) is not int or target["version"] < 1:
         raise RuntimeError("Current manuscript version must be a positive integer")
-    for key in ("entry_point", "pdf", "source_archive", "correspondence",
+    for key in ("entry_point", "pdf", "correspondence",
                 "statement_audit", "axiom_audit", "production_prefix", "audit_marker"):
         if not isinstance(target.get(key), str) or not target[key]:
             raise RuntimeError("Missing current manuscript field: " + key)
+    layout = target.get("artifact_layout", "archived")
+    if layout == "pdf-and-tex":
+        if "source_archive" in target:
+            raise RuntimeError("A PDF-and-TeX edition must list the TeX inputs directly")
+    elif layout != "archived":
+        raise RuntimeError("Unknown manuscript artifact layout: " + str(layout))
+    elif not isinstance(target.get("source_archive"), str) or not target["source_archive"]:
+        raise RuntimeError("Missing current manuscript field: source_archive")
     if not isinstance(target.get("files"), list) or not target["files"]:
         raise RuntimeError("Current manuscript file manifest is empty")
     return target
@@ -47,7 +55,9 @@ def appendix_proof_links(root: Path, source_root: Path, target: dict) -> list[st
     raw_repository = f"https://raw.githubusercontent.com/{target['repository']}/"
     edition = repository + f"blob/cei-manuscript-v{target['version']}/"
     lean = edition + "Lean/"
-    selected_artifacts = {target["pdf"], target["source_archive"], "manuscript/latex/main.pdf"}
+    selected_artifacts = {target["pdf"]}
+    if "source_archive" in target:
+        selected_artifacts.update((target["source_archive"], "manuscript/latex/main.pdf"))
     urls = re.findall(r"\\(?:href|url)\{(https?://[^}]+)\}", text)
     proof_urls = []
     for citation in urls:
@@ -92,6 +102,30 @@ def appendix_proof_links(root: Path, source_root: Path, target: dict) -> list[st
     return destinations
 
 
+def check_archived_sources(root: Path, source_root: Path, target: dict, records: dict, reachable: set[str]) -> None:
+    pdf = repository_path(root, target["pdf"])
+    archive = repository_path(root, target["source_archive"])
+    built_pdf = source_root / "main.pdf"
+    for path in (pdf, archive, built_pdf):
+        if str(path.relative_to(root)) not in records:
+            raise RuntimeError("Current artifact is absent from the manifest: " + str(path))
+    if built_pdf.read_bytes() != pdf.read_bytes():
+        raise RuntimeError("Built PDF differs from the current versioned PDF")
+
+    expected_members = {"latex/" + str(repository_path(root, name).relative_to(source_root)): name
+                        for name in reachable}
+    with zipfile.ZipFile(archive) as package:
+        names = package.namelist()
+        if len(names) != len(set(names)):
+            raise RuntimeError("Duplicate source archive member")
+        archived_tex = {name for name in names if name.endswith(".tex")}
+        if archived_tex != set(expected_members):
+            raise RuntimeError("Current source archive has a different TeX inventory")
+        for member, name in expected_members.items():
+            if package.read(member) != repository_path(root, name).read_bytes():
+                raise RuntimeError("Current source archive differs from TeX source: " + name)
+
+
 def check_manuscript(root: Path) -> dict:
     root = root.resolve()
     target = read_target(root)
@@ -109,7 +143,7 @@ def check_manuscript(root: Path) -> dict:
         raise RuntimeError("Current correspondence table targets a different manuscript version")
     if not target["pdf"].endswith(f"_v{version}.pdf"):
         raise RuntimeError("Current PDF filename does not identify the target version")
-    if not target["source_archive"].endswith(f"_v{version}_source.zip"):
+    if "source_archive" in target and not target["source_archive"].endswith(f"_v{version}_source.zip"):
         raise RuntimeError("Current source archive filename does not identify the target version")
 
     records = {}
@@ -146,27 +180,20 @@ def check_manuscript(root: Path) -> dict:
         raise RuntimeError("Current TeX input closure, manifest, and source directory differ: " +
                            repr(sorted((reachable ^ recorded_tex) | (reachable ^ physical_tex))))
 
-    pdf = repository_path(root, target["pdf"])
-    archive = repository_path(root, target["source_archive"])
-    built_pdf = source_root / "main.pdf"
-    for path in (pdf, archive, built_pdf):
-        if str(path.relative_to(root)) not in records:
-            raise RuntimeError("Current artifact is absent from the manifest: " + str(path))
-    if built_pdf.read_bytes() != pdf.read_bytes():
-        raise RuntimeError("Built PDF differs from the current versioned PDF")
-
-    expected_members = {"latex/" + str(repository_path(root, name).relative_to(source_root)): name
-                        for name in reachable}
-    with zipfile.ZipFile(archive) as package:
-        names = package.namelist()
-        if len(names) != len(set(names)):
-            raise RuntimeError("Duplicate source archive member")
-        archived_tex = {name for name in names if name.endswith(".tex")}
-        if archived_tex != set(expected_members):
-            raise RuntimeError("Current source archive has a different TeX inventory")
-        for member, name in expected_members.items():
-            if package.read(member) != repository_path(root, name).read_bytes():
-                raise RuntimeError("Current source archive differs from TeX source: " + name)
+    artifacts = {}
+    if "source_archive" in target:
+        check_archived_sources(root, source_root, target, records, reachable)
+        artifacts = {"source_archive_matches": True, "pdf_copy_matches": True}
+    else:
+        if set(records) != reachable | {target["pdf"]}:
+            raise RuntimeError("The distribution manifest must contain exactly the current PDF and its TeX inputs")
+        manuscript_dir = repository_path(root, target["pdf"]).parent
+        published = {str(path.relative_to(root)) for path in manuscript_dir.rglob("*")
+                     if path.is_file() and path.suffix.lower() in {".tex", ".pdf", ".zip"}}
+        if published != set(records):
+            raise RuntimeError("Unlisted manuscript files in the PDF-and-TeX distribution: " +
+                               repr(sorted(published ^ set(records))))
+        artifacts = {"artifact_layout": "pdf-and-tex"}
 
     for key in ("statement_audit", "axiom_audit"):
         name = target[key]
@@ -181,7 +208,7 @@ def check_manuscript(root: Path) -> dict:
     report = {"version": version, "entry_point": target["entry_point"],
             "correspondence": target["correspondence"],
             "files_verified": sorted(records), "tex_files": len(reachable),
-            "source_archive_matches": True, "pdf_copy_matches": True,
+            **artifacts,
             "sha256": {str(path.relative_to(root)): hashlib.sha256(path.read_bytes()).hexdigest()
                        for path in manuscript_paths(root, target)}}
     if version >= 204:

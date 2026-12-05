@@ -1,6 +1,6 @@
 # WSL2 Codex prompt for a synchronized Palomar release
 
-The manuscript source and metadata refer to v204 and its edition branch `cei-manuscript-v204`. A full WSL2 replay and six follow-up checks passed for v202 at `0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2`. The author approves intake and public registration separately. [V202 replay receipt](reviews/V202_WSL2_REPLAY/0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2/) · [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
+The v204 publication ref `cei-manuscript-v204-palomar` belongs to the author's CEI repository. It contains the selected PDF, its 26 recursive TeX inputs, the Lean project and its verification materials. The metadata links directly to the PDF on this ref. Appendix E links to the same proof files on `cei-manuscript-v204`. The complete edition history and its source archives are maintained on `main`. The author approves intake and public registration separately. [Manuscript permission](../manuscript/NOTICE.md) · [Current WSL2 instructions](CODEX_WSL2_CURRENT.txt)
 
 ## Reusable prompt
 

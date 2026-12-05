@@ -4,6 +4,8 @@
 
 [Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v204.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v204_source.zip)
 
+The Palomar publication in this repository includes the v204 PDF and its 26 TeX sources. [Publication tree](https://github.com/flengyel/CategoricalEssentialIncompleteness/tree/cei-manuscript-v204-palomar) · [Manuscript permission](manuscript/NOTICE.md)
+
 [Manuscript handoff](docs/CODEX_MANUSCRIPT_V204_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
@@ -18,7 +20,7 @@ In their 1987 paper *Dominical categories: recursion theory without elements*, R
 
 ## Build and verify
 
-The full guarded replay and six follow-up checks passed for v202 at `0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2`. The v204 handoff records its manuscript checks and the outstanding kernel and correspondence checks. [V202 replay](docs/reviews/V202_WSL2_REPLAY/0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2/) · [V204 verification record](docs/CODEX_MANUSCRIPT_V204_HANDOFF.md)
+The full guarded replay and six follow-up checks passed for v204 at `75d232cc374a9e8119348685464c75feb37c5bde`. Both independent whole-paper audits at that commit found no outstanding mathematical or formalization issues. [V204 replay](docs/reviews/V204_WSL2_REPLAY/75d232cc374a9e8119348685464c75feb37c5bde/) · [Independent audits](docs/reviews/V204_WSL2_AUDITS/75d232cc374a9e8119348685464c75feb37c5bde/)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. The manuscript-only check runs from the repository root.
 

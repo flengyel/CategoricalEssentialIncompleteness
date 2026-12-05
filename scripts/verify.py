@@ -1419,7 +1419,7 @@ def main() -> int:
         if args.manuscript_only:
             report["success"] = True
             save()
-            print(f"PASS: manuscript v{target['version']} source, archive, PDF, and target correspondence checks.")
+            print(f"PASS: manuscript v{target['version']} sources, publication artifacts and target correspondence.")
             return 0
         starting_source = source_snapshot()
         if any(starting_source.get(path) != digest

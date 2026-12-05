@@ -31,7 +31,9 @@ from pathlib import Path
 manifest = json.loads(Path('MANUSCRIPT_CURRENT.json').read_text())
 records = {row['path']: row for row in manifest['files']}
 print(f"Manuscript v{manifest['version']}")
-for path in (manifest['pdf'], manifest['source_archive']):
-    print(records[path]['sha256'], path)
+for key in ('pdf', 'source_archive'):
+    if key in manifest:
+        path = manifest[key]
+        print(records[path]['sha256'], path)
 PY
 exec bash scripts/setup-wsl.sh

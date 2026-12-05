@@ -39,13 +39,18 @@ sources:
     authors: [Florian Lengyel]
     type: manuscript
     relationship: formalizes
-    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/manuscript/logical_consequence_and_essential_incompleteness_v204.pdf
+    id: https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204-palomar/manuscript/logical_consequence_and_essential_incompleteness_v204.pdf
     location: >-
       Version 204, 4 December 2026. Theorem 4.7 (statement, including the
       initiality clause, p. 26, proof pp. 26–27).
       Corollary 4.8 (statement p. 27, construction of the complete extension
       from a Boolean assignment pp. 27–28). Lemma 8.9 (p. 70).
     author_endorsement: participated
+    note: >-
+      Apache-2.0 is the software license. Florian Lengyel grants the Palomar
+      Registry permission to copy, publicly archive and redistribute the v204
+      PDF and its 26 TeX source files for its noncommercial registry.
+      manuscript/NOTICE.md identifies the permitted files and their hashes.
   - title: There are no minimal essentially undecidable theories
     authors: [Juvenal Murwanashyaka, Fedor Pakhomov, Albert Visser]
     type: paper
