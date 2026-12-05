@@ -1,0 +1,22 @@
+{
+  "tested_commit": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "scope": "independent manuscript-to-source comparisons",
+  "packets": [
+    {
+      "archive": "reader-1-source.zip",
+      "archive_sha256": "4ddd624ad4e209341af45ae7775375b6c6d8a8759aa7d3820e71df1a819b385c",
+      "files": 51,
+      "source_report": "whole-paper-source-review.md",
+      "seal": "source-review.SHA256SUMS",
+      "seal_sha256": "408b62bbb1edc5be7dc8e9cd29474d9dc50c014dd18a5fd3b74542d4837c15a0"
+    },
+    {
+      "archive": "reader-2-source.zip",
+      "archive_sha256": "6cd92ab20d5d2d0f7d0e78cdc7076c81794eab0e8576c7dade4dd4cdeeb8f36d",
+      "files": 12,
+      "source_report": "source-comparison.md",
+      "seal": "source-comparison.sha256",
+      "seal_sha256": "fb5028db6fb23a530f59650d8dc4ed4a25b6f3ab3a2dd7777b103c42207b6891"
+    }
+  ]
+}

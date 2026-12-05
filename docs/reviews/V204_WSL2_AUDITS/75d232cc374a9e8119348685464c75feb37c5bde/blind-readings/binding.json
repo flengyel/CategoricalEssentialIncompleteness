@@ -1,0 +1,25 @@
+{
+  "tested_commit": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "manuscript_version": 204,
+  "manuscript_inventory_sha256": "70f7c256f602e46405999517ddfac13efa8cc5ac3d63602853d2689d9db736aa",
+  "source_archive_sha256": "47442c57f7b73e3985c967558830f71792fc80bd7dffa6bc40b480e84d1d3b37",
+  "pdf_sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+  "correspondence_sha256": "35a673a54096dee5f09817857fab22f32982e3eba4b08be75ca7d9cc1b7aded0",
+  "assertion_ledger_sha256": "7d95ff2b27f02928de18e9db3fc50a26a6906a7b78a016f59de322cc3ab86e17",
+  "readers": [
+    {
+      "seal": "reconstruction.SHA256SUMS",
+      "seal_sha256": "16ecd37b26b878714b417add1ea80dec3ed25744507d10f54f36dae730955b90",
+      "items": 11,
+      "archive_sha256": "35418347e42a489555498abbaa2ea4b9f3957d7f7f390fef0129b70f058ea019"
+    },
+    {
+      "seal": "reconstruction.sha256",
+      "seal_sha256": "e434945ecc4d681943eae95742a2a489b50934977fd82ff344bb159da764655c",
+      "items": 8,
+      "archive_sha256": "c5feaa6dd4d8ed922c32ce72bc2fc7d1d5dd5210e9249f1283eec1d58fe0ceac"
+    }
+  ],
+  "native_receipt_sha256": "0f0fa2dd8763c8619e1fd1f76c7e4c6df52453a1c7836234420a64cdd1e3ff25",
+  "replay_summary_sha256": "2026067d7459ab04e3b329b53c94bcf1abd3c7fc8322283b641cad9464324d52"
+}
