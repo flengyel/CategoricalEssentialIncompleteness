@@ -1,0 +1,38 @@
+module
+
+public import CategoricalRiceShapiro.ArithmeticCode.Arithmetic
+public import CategoricalRiceShapiro.ArithmeticCode.Basic
+public import CategoricalRiceShapiro.ArithmeticCode.BetaCoding
+public import CategoricalRiceShapiro.ArithmeticCode.Conditional
+public import CategoricalRiceShapiro.ArithmeticCode.EncodedList
+public import CategoricalRiceShapiro.ArithmeticCode.EncodedListEvaluation
+public import CategoricalRiceShapiro.ArithmeticCode.Evaluation
+public import CategoricalRiceShapiro.ArithmeticCode.EvaluationCongruence
+public import CategoricalRiceShapiro.ArithmeticCode.FoundationCompat
+public import CategoricalRiceShapiro.ArithmeticCode.Minimization
+public import CategoricalRiceShapiro.ArithmeticCode.NumeralEvaluation
+public import CategoricalRiceShapiro.ArithmeticCode.Pairing
+public import CategoricalRiceShapiro.ArithmeticCode.PartialRecursive
+public import CategoricalRiceShapiro.ArithmeticCode.PartialRecursiveEvaluation
+public import CategoricalRiceShapiro.ArithmeticCode.Recursion
+public import CategoricalRiceShapiro.ArithmeticCode.RecursionEvaluation
+public import CategoricalRiceShapiro.Evaluator.Cell
+public import CategoricalRiceShapiro.Evaluator.CellCongruence
+public import CategoricalRiceShapiro.Evaluator.CellEvaluation
+public import CategoricalRiceShapiro.Evaluator.Certificate
+public import CategoricalRiceShapiro.Evaluator.CompositionDispatch
+public import CategoricalRiceShapiro.Evaluator.CompositionPersistence
+public import CategoricalRiceShapiro.Evaluator.History
+public import CategoricalRiceShapiro.Evaluator.HistoryEvaluation
+public import CategoricalRiceShapiro.Evaluator.PairPersistence
+public import CategoricalRiceShapiro.Evaluator.PersistenceInduction
+public import CategoricalRiceShapiro.Evaluator.PrimitiveRecursionPersistence
+public import CategoricalRiceShapiro.Evaluator.PrimitiveRecursionStructuralBridges
+public import CategoricalRiceShapiro.Evaluator.TableLookup
+public import CategoricalRiceShapiro.Evaluator.TableLookupEvaluation
+public import CategoricalRiceShapiro.PartialRecursive.CanonicalComposition
+
+
+/-! # Arithmetic coding and the categorical Rice–Shapiro theorem -/
+
+@[expose] public section

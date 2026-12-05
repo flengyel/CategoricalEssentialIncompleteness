@@ -1,0 +1,14 @@
+module
+
+public import CategoricalEssentialIncompleteness.V46ReindexedRuleInitiality
+
+/-! # Axiom checks for arbitrary changes of parameter in Appendix A.1 -/
+
+#print axioms CategoricalEssentialIncompleteness.V46.ListAlgebra.FunctorComparison.pullbackLists
+#print axioms CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.pathsIso
+#print axioms CategoricalEssentialIncompleteness.V46.InternalGraphPaths.FunctorComparison.mapCompose
+#print axioms CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.proofFamilyIso
+#print axioms CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.mapPrefix
+#print axioms CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.algebraIso
+#print axioms CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.constantInitial
+#print axioms CategoricalEssentialIncompleteness.V46.RuleStackBaseChange.pullbackInitial
