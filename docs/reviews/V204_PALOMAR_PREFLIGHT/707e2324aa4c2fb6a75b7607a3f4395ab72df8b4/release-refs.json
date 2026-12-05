@@ -1,0 +1,15 @@
+{
+  "repository": "flengyel/CategoricalEssentialIncompleteness",
+  "tested_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "checked_at": "2026-12-05 23:20:32 UTC",
+  "refs": {
+    "refs/heads/cei-manuscript-v204": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/heads/cei-manuscript-v204-palomar": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/heads/main": "de2c20df142c4ce5ae48d38084739a00db0abcda",
+    "refs/tags/cei-v204-palomar-v4": "33e9e770533dd97f5c06a0340142843ca9bb5da3",
+    "refs/tags/cei-v204-palomar-v4^{}": "75d232cc374a9e8119348685464c75feb37c5bde",
+    "refs/tags/cei-v204-palomar-v4-r2": "4f3579fa390e2a312a8de4ce50f669c2920d9b97",
+    "refs/tags/cei-v204-palomar-v4-r2^{}": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/tags/cei-v72-palomar-v3": "efda31344ec6420142468ab28af9d96deab571e7"
+  }
+}

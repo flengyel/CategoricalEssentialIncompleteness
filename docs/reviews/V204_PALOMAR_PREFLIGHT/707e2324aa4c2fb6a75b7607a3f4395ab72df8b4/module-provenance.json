@@ -1,0 +1,135 @@
+{
+  "tested_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "checked_at": "2026-12-05T22:45:15.566784+00:00",
+  "tagged_workflow_pin": "c24b5f1d249c7ada417b13c4875b126a40b693eb",
+  "upstream_head_on_release_check": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+  "pipeline_comparison": {
+    "ahead_by": 2,
+    "base": "c24b5f1d249c7ada417b13c4875b126a40b693eb",
+    "behind_by": 0,
+    "commits": [
+      {
+        "sha": "01e3bc9986b788e7c71ff70c188b65bc11036f24",
+        "title": "doc: take security reports through github private vulnerability reporting (#230)"
+      },
+      {
+        "sha": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+        "title": "feat: make con-ron the mandatory second kernel with con-leche fallback (#231)"
+      }
+    ],
+    "files": [
+      "README.md",
+      "SECURITY.md",
+      "checker-revisions.json",
+      "docs/launch-security-review.md",
+      "scripts/checker_updates.py",
+      "scripts/kernel_outcomes.py",
+      "scripts/smoke_trusted_challenge.py",
+      "scripts/verify_submission.py",
+      "tests/test_checker_updates.py",
+      "tests/test_kernel_outcomes.py",
+      "tests/test_sandbox_integration.py",
+      "tests/test_verify_submission.py"
+    ],
+    "head": "e54accd4d2753bddebc7a485cad6f6ca73ec6df5",
+    "merge_base": "c24b5f1d249c7ada417b13c4875b126a40b693eb",
+    "status": "ahead",
+    "pinned_workflow_blob": "8469b00e587212798a271640439a41ca333253f1",
+    "upstream_workflow_blob": "8469b00e587212798a271640439a41ca333253f1",
+    "compare_url": "https://github.com/PalomarRegistry/PalomarSubmission/compare/c24b5f1d249c7ada417b13c4875b126a40b693eb...e54accd4d2753bddebc7a485cad6f6ca73ec6df5"
+  },
+  "project_modules": {
+    "challenge": {
+      "module": "CEIPalomar.Challenge",
+      "path": "Lean/CEIPalomar/Challenge.lean",
+      "sha256": "f5864e3fb1d49b90aadf02e1c8dae472a06130010beac5077469c0191d0e7d52"
+    },
+    "solution": {
+      "module": "CEIPalomar.Solution",
+      "path": "Lean/CEIPalomar/Solution.lean",
+      "sha256": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31"
+    }
+  },
+  "dependency_checks": [
+    {
+      "name": "Foundation",
+      "commit": "01f617fbe240a84aaf1c45b31b9d65e0a2e21c1d",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "mathlib",
+      "commit": "065356127b1dc0016f66b7283ce0ce2c4055aa55",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "Forgive",
+      "commit": "f20b5646a391cf3b1231d67415b44ed4a2ff3055",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "doc-gen4",
+      "commit": "d736b237948ab1bdf316407a575f0d3c7f6ba772",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "plausible",
+      "commit": "e50948299c4dc4a4c21b1c34b6a6a4fddc19f912",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "LeanSearchClient",
+      "commit": "95e037bfdc31d3916ac615446847fb01960e2719",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "importGraph",
+      "commit": "10930f8138f0462dbd744a91fc03a16fae0e046f",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "proofwidgets",
+      "commit": "4c70ac059693669e5756e32a7a94b57ee1e99dc5",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "aesop",
+      "commit": "75d936c7af167cc93fac0d31237682fc2204591d",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "Qq",
+      "commit": "786b7acdca7eb4e9c76c5d1d5bd810e7e5c56334",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "batteries",
+      "commit": "ed9b316aabe389fec1ef43c3326ab48c7e59be42",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "Cli",
+      "commit": "2842b9871b04862f944c032e34052cb9448ccb71",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "leansqlite",
+      "commit": "0d36e6d34f6861ed37185646b2e5d7a9eff46281",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "UnicodeBasic",
+      "commit": "1daff5db5b332b2aa094cecd6b6fea657ef9ced4",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "BibtexQuery",
+      "commit": "d73123f5b70ae67d3650bfea3b74faf4eaee2cfc",
+      "CEIPalomar_namespace_matches": 0
+    },
+    {
+      "name": "MD4Lean",
+      "commit": "31907cc18f48a95384f99cee5582c00fb39e0f67",
+      "CEIPalomar_namespace_matches": 0
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "scope": "manuscript artifacts, citation metadata and approved text",
+  "source": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "edition_branch": "cei-manuscript-v204-palomar",
+  "edition_branch_head": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "version": 204,
+  "approved_text_baseline": "0774dbc805bf7f8fa62a9cff0d297b9cea68a8f2",
+  "metadata_pdf": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204-palomar/manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
+  "author_and_responsible_maintainer": "Florian Lengyel",
+  "manifest_file_count": 27,
+  "tex_files": 26,
+  "abstract_words": 205,
+  "abstract_normalization": "single spaces and straight apostrophe, no final newline",
+  "abstract_normalized_sha256": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+  "abstract_file_sha256": "40087437648c7c0583fff10c4173ce837da2ccedd512486fdf65726c03b801cd",
+  "preface_sha256": "58dcd698606b0e8de4145302038b30a9fe92d1e860767debb49aba3a540687b8",
+  "pdf_sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+  "manuscript_materials": "one v204 PDF and its 26 recursive TeX files",
+  "archive_in_publication": false,
+  "author_archive_sha256": "47442c57f7b73e3985c967558830f71792fc80bd7dffa6bc40b480e84d1d3b37",
+  "author_archive_commit": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "author_archive_path": "manuscript/logical_consequence_v204_source.zip",
+  "metadata_sha256": "0cc8231e50ce432761e4c174fe942ebb75a18e40f61a1c8ef41f1d40e4827234",
+  "description_sources": [
+    "approved plaintext",
+    "LaTeX",
+    "PDF page 1",
+    "formalization.yaml"
+  ],
+  "alignment_pdf_pages": {
+    "CEIPalomar.essential_incomplete_iff_inseparable": [
+      27
+    ],
+    "CEIPalomar.boolean_assignment": [
+      27,
+      28
+    ],
+    "CEIPalomar.exists_inseparable_example": [
+      70
+    ]
+  },
+  "verified": true
+}

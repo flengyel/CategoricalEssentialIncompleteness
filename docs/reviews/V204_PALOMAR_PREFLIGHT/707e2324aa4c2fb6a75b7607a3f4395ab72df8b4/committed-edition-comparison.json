@@ -1,0 +1,19 @@
+{
+  "release_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "canonical_main_at_check": "1f4d8aa21fe19bc3c71785dc9a1c982cc279ed20",
+  "release_commit_is_on_main": true,
+  "manuscript_version": 204,
+  "matching_manuscript_files": 27,
+  "pdf_sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+  "matching_lean_sources": 3277,
+  "matching_configuration": {
+    "Lean/formalization.yaml": true,
+    "Lean/comparator.json": true,
+    "Lean/lake-manifest.json": true,
+    "Lean/lean-toolchain": true,
+    "docs/PALOMAR_ABSTRACT.txt": true,
+    "manuscript/NOTICE.md": true
+  },
+  "public_version_before_intake": 3,
+  "public_commit_before_intake": "efda31344ec6420142468ab28af9d96deab571e7"
+}
