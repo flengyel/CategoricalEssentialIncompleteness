@@ -1,0 +1,26 @@
+{
+  "tested_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "scope": "individual manuscript-to-source comparisons preceding the native receipt",
+  "packets": [
+    {
+      "reader": 1,
+      "archive": "reader-1-source.zip",
+      "archive_sha256": "f74216b8bc9cc4f305040d3a69b4fd424140f1983daba72e7b2987cd3218cbe6",
+      "files": 21,
+      "source_report": "mathematical-review.md",
+      "source_report_sha256": "361d141fe87bc6c79b61e308d8d5859a70be2cde650df2240be3ad622ab9e82f",
+      "seal": "SOURCE-COMPARISON.sha256",
+      "seal_sha256": "8f1d21752cf62348ddcfa83d097ccbc7030bc4ae56d14a0994ecfdd03cbf8292"
+    },
+    {
+      "reader": 2,
+      "archive": "reader-2-source.zip",
+      "archive_sha256": "4a647d8b1849c7d29d711e87176add3cbceb80e78baeb351e879d8d2d6a7ed08",
+      "files": 18,
+      "source_report": "source-comparison.md",
+      "source_report_sha256": "3da4beabe4383993edb8276f67a3d896b58b82f1a12edff2b79879ab40ae61d2",
+      "seal": "SOURCE-COMPARISON.SHA256SUMS",
+      "seal_sha256": "952c8b8d4afb1bf0e08ad6679f657942b5be63996333fd583463b1ecbebca39c"
+    }
+  ]
+}

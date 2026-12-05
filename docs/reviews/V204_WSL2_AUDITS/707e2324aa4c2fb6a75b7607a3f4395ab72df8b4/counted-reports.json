@@ -1,0 +1,30 @@
+{
+  "tested_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "receipt_commit": "dd8d871238b33dc6300aca95f1597bfc8802d6fa",
+  "edition_ref_evidence_commit": "dd8d871238b33dc6300aca95f1597bfc8802d6fa",
+  "native_receipt_sha256": "1a3b0f25bf97a06dc06a580c66133607b1e59fd420c2897c05eb259accfd58bd",
+  "reports": [
+    {
+      "reader": 1,
+      "report_sha256": "3b17e8c866d55807ffa9345ff73ae5ef37a1a9a954211e192bdfb9302e46fda5",
+      "reader_seal_sha256": "cd404dbdab83d473df028f46b6a9c4eaba79a1d9c6305d1df06b85edb2aa76a6",
+      "packet_sha256": "a0de9e3b8caf1d030a1bf2465c8c014c8cb23b2ca0dcc18eb5544e7dad002520",
+      "mathematical_errors": 0,
+      "ambiguities": 0,
+      "lean_omissions": 0,
+      "proof_gaps": 0,
+      "unchecked_passages": 0
+    },
+    {
+      "reader": 2,
+      "report_sha256": "f5aecc8dba182ccb94f6c143f08655420cf05e3d21640a572254ef319801d195",
+      "reader_seal_sha256": "3a5c6ace6f083269a63590cfc2851044d8528711309eb766989753ede1f89843",
+      "packet_sha256": "c0dfc9e35c6e92bb1b1d3502cfd8a600162b376618047a103bab9ce327d1266e",
+      "mathematical_errors": 0,
+      "ambiguities": 0,
+      "lean_omissions": 0,
+      "proof_gaps": 0,
+      "unchecked_passages": 0
+    }
+  ]
+}

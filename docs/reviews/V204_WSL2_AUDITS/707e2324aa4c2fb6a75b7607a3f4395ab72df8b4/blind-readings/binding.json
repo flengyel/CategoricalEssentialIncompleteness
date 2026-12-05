@@ -1,0 +1,70 @@
+{
+  "tested_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "manuscript_version": 204,
+  "manuscript_packet_seal_sha256": "70f7c256f602e46405999517ddfac13efa8cc5ac3d63602853d2689d9db736aa",
+  "manuscript_file_sha256": {
+    "manuscript/latex/abstract.tex": "0f384114812f468826b1bd1c181924a08b73bd7b57dc43f5aba4db41f8c3d91e",
+    "manuscript/latex/appendices/a-syntax-and-theories.tex": "ce8515a5532b3b119571738313bfe97f400d55ca0d1a19ee486fd4d29ff00592",
+    "manuscript/latex/appendices/b-three-point-cosheaves.tex": "3d1fee250ec00cf6a33be70dd3d7db412028c7b59e3854765fcb23d464bfbd4b",
+    "manuscript/latex/appendices/c-section-lifting.tex": "a28c72ef0d8c0419585bc28641f08a377698d5c1e040cb42179ca00254b320a2",
+    "manuscript/latex/appendices/d-faithful-family.tex": "b4201ca4ac55de48216533dbdebd22be12607953e456134da544f32a7c283b3b",
+    "manuscript/latex/appendices/e-reading-lean-proofs.tex": "91430479e6d77624810f1b17e42afd677317de34604f8cd1527cf284f9f1e2d2",
+    "manuscript/latex/bibliography.tex": "ae29eed2d05382ea35f25c539ba9d8020a9e9b75f9616ac52a3a6cb1a8c33351",
+    "manuscript/latex/main.tex": "da8729cb8fa7b8ba41d64ee2b50fb4af73f3d05b1ba39b090e42abda6e5e854a",
+    "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+    "manuscript/latex/preamble.tex": "7fceba28912b69c8431f8d950a00ca2c793bb17bdf9ebe5079b80cb6b6f1a42a",
+    "manuscript/latex/preface.tex": "58dcd698606b0e8de4145302038b30a9fe92d1e860767debb49aba3a540687b8",
+    "manuscript/latex/sections/01-introduction.tex": "f0ce15670862dc4a8e25a760651aa832a9a65a567c5c0aff0c4910ecf0205e38",
+    "manuscript/latex/sections/02-categorical-preliminaries.tex": "0fcfb023de6232480cdcc7c0b99700108e56b50596766f74500f14bb3ad2ab2f",
+    "manuscript/latex/sections/03-sections-and-inseparability.tex": "e491e074b9707c82ad2b6598aba8ae2280d77060dd9bcce617a64757ad6e593d",
+    "manuscript/latex/sections/03a-internal-theories.tex": "709a5cbcc033952d0cd13109af16377b65e002dbe8db5ad9d29b23fd76412e43",
+    "manuscript/latex/sections/03b-internal-adjunctions.tex": "3aa2e36632d39cffaf2ad786c94067820d7ab034ea27dd142ef4dcf036ace757",
+    "manuscript/latex/sections/04-miller-sequences.tex": "670d18665e1eac9b2925f7e6f26ed49df5371e8e0b183034289298ecae504a2b",
+    "manuscript/latex/sections/04-theory-extensions.tex": "2228431e0ca8671f1eff6644c2e808fd97489cacfd60ef616247f21cb7455dab",
+    "manuscript/latex/sections/05-syntactic-recursion-category.tex": "1e650faa985c9743a30b32e4621831e20f94452989bc9cfdbd09b058b69b3851",
+    "manuscript/latex/sections/05a-internal-syntax.tex": "03777142ceadada0fd82789de5b516b17abae19271ed6bd8a41c344ffccef1a0",
+    "manuscript/latex/sections/06-interpretation-in-models.tex": "ab67b9d7814fa0eb4b5099822532fc60148fbbe11e3e02f79cba09e9e2bffaaa",
+    "manuscript/latex/sections/08-essential-incompleteness-of-arithmetic.tex": "6bb0450da0cc5df6363533a73e0540bc0c4c29d02e36ab0b33a330229a1648c5",
+    "manuscript/latex/sections/08a-uniform-theories.tex": "06d33e08575a6b90bd99bb8c454c45d5ed8eb2859c9b10530706437b4d5f8f4e",
+    "manuscript/latex/sections/08b-uniform-independent-sentences.tex": "fa62db157e6e7a125ac4b832839b7434865f2679c1ae79e3998f28aae206ecc7",
+    "manuscript/latex/sections/08c-numerical-realization.tex": "e450dbc5921385ed20046e95c3bebc63fb935b896edd6d890385f54413716070",
+    "manuscript/latex/sections/08d-numerical-incompleteness.tex": "36cdba2f1569a9bea8574ee74057e32e649ae3a65a425188f3bf079a9ac0ecab",
+    "manuscript/latex/sections/09-three-point-space.tex": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe"
+  },
+  "readers": [
+    {
+      "number": 1,
+      "file": "reader-1.zip",
+      "sha256": "a366ed4f96de936b3c52833a258fa5b42bffd2e08e5b4134698387d8017b850d",
+      "reader_seal": "MANUSCRIPT-FIRST.sha256",
+      "reader_seal_sha256": "9bc274cff7204254524c31cd867e29babb3bd6c730e71795e776864e519376f0",
+      "included_file_sha256": {
+        "reconstruction.md": "fe260b7568947c06b3710130be6911414ed7bbccea152344314adb8ec9da9c92",
+        "input-order.txt": "027690d398bd4d818c7d496bc675620aa80a6f0b7fcdb766b6f8c4e5686f4c8d",
+        "passages.tsv": "697665075bea759473767fd3895087938fd2b23f75292175fe4b2705bb4f3a55",
+        "numbered-statements.tsv": "3ca12063cefae07d5f3b72a46ae6c461de01ec4b2e2f43f89befb4cee155578d",
+        "citation-occurrences.tsv": "1b26d96b57473117b8331ecd2f49cbb12909ff5377d154c6e92438251354692b",
+        "build-manuscript-index.py": "87f98b92b5e54b78ce5f12cafa0941c07ef749d2f3b15961388513b36c5bc3f5"
+      }
+    },
+    {
+      "number": 2,
+      "file": "reader-2.zip",
+      "sha256": "55a6b574a1642c5c30c0d0bbc7aef22f0ddc3085d7d9ebaa78537933b32ffa0f",
+      "reader_seal": "RECONSTRUCTION.SHA256SUMS",
+      "reader_seal_sha256": "c6ade187551f2519f14d3badc16d35e2ef075ced8c79e9ae2e858c16ad4efdb3",
+      "included_file_sha256": {
+        "reconstruction.md": "e8f53912b45918943be531cd89c9837d1364fe1d88a3a5ceb611603fede8dab8",
+        "input-order.txt": "027690d398bd4d818c7d496bc675620aa80a6f0b7fcdb766b6f8c4e5686f4c8d",
+        "numbered-items.tsv": "a84ec4479289dc3bb97a4c776cd11b7044c8bc153131ae6de81055fa1d4f0330",
+        "source-blocks.jsonl": "7d341f7ceae63924b4879a0b49b478a49f821593fa6a434164d5e0ee6c0eb691",
+        "pdf-layout.txt": "3218f83d1f7e69b93bf6227c6736ede8e3bb0607898edb088304fe0e3335828d"
+      }
+    }
+  ],
+  "native_receipt_sha256": "1a3b0f25bf97a06dc06a580c66133607b1e59fd420c2897c05eb259accfd58bd",
+  "replay_summary_sha256": "2d9f7a46b6fa010717a0ecc14d5eb8734bfe96d4c89137002edc955512ffd035",
+  "native_input_snapshot_sha256": "533c4f16b46f04b55c79f7991122fba25b79fa5b00600734d16935757f777384",
+  "correspondence_sha256": "d92bc135865c77939e3c8aa0ccd8374855a184d3a646c9f6233446f35c081ca4",
+  "assertion_ledger_sha256": "7d95ff2b27f02928de18e9db3fc50a26a6906a7b78a016f59de322cc3ab86e17"
+}
