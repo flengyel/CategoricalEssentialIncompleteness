@@ -1,0 +1,42 @@
+{
+  "scope": "repository sources and registered interface",
+  "mode": "commit",
+  "head": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "registered_commit": "efda31344ec6420142468ab28af9d96deab571e7",
+  "scanned_source_files": 3312,
+  "source_inventory_sha256": "13ab7f6f0244182b20411963fe0b6d90c86b16f2a24a21b0f8d415acb3394a5d",
+  "largest": {
+    "path": "Lean/FailureOfComposition/Verification/CheckTypes.lean",
+    "lines": 6444,
+    "bytes": 384079,
+    "sha256": "6f008dc6e01e373e74e076af5a277657ad62bb7c119ecb5f32d62b8c568e16c4"
+  },
+  "challenge": {
+    "lines": 168,
+    "bytes": 8158,
+    "sha256": "f5864e3fb1d49b90aadf02e1c8dae472a06130010beac5077469c0191d0e7d52"
+  },
+  "interface": {
+    "Lean/CEIPalomar/Challenge.lean": {
+      "v3_sha256": "422fa953ff598edf2fe21a2450b81e0808b7ff8c8aa936cd865c574671f41423",
+      "candidate_sha256": "f5864e3fb1d49b90aadf02e1c8dae472a06130010beac5077469c0191d0e7d52",
+      "same_tokens": true
+    },
+    "Lean/CEIPalomar/Solution.lean": {
+      "v3_sha256": "3e2ed05061b608306fb524100f431ba706ad5cd211f3f912b8937a7bbf97dc05",
+      "candidate_sha256": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31",
+      "same_tokens": true
+    },
+    "Lean/CEIPalomar/CalculusDefinitions.lean": {
+      "v3_sha256": "4e4e333352031f55597b1dc9474bbf40561cc849b71778f87a46d43a7aa2d76b",
+      "candidate_sha256": "356cf1524f18c15cc9ccc4c142cc6a519fe704c4013e5c68eda25489b6fd686b",
+      "same_tokens": true
+    }
+  },
+  "unchanged_configuration_and_pins": {
+    "Lean/lean-toolchain": "8dc8d6f560141069d9073e370611716ef77ada0da8ffa37e2149f44b2e63ac7a",
+    "Lean/lakefile.toml": "8d7e5a0cb07b1ae2038529d2ec9ca395a49d6853f7f3da0d63eab8e2f4d5af4e",
+    "Lean/lake-manifest.json": "dd5f7f867d71fe154419da53bf44efc1b981c7f395ad2eb899bca923d27626a3",
+    "Lean/comparator.json": "cee99107b7a92992bf83ecccb21be6dbad1a7050b57e8eb83c4e4934eb68c19a"
+  }
+}

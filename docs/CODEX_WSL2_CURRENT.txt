@@ -1,3 +1,14 @@
+CEI v204 release evidence (5 December 2026 UTC)
+
+The tested source is 75d232cc374a9e8119348685464c75feb37c5bde. The WSL2 verifier passed all 2,675 commands. All six follow-up checks passed, including the separate kernel replay of V46ForkEndpointStrictness. The two consecutive independent whole-paper audits at this SHA each report zero mathematical errors, ambiguities, Lean omissions, proof gaps and unchecked passages.
+
+The replay receipt and command logs are indexed in docs/reviews/V204_WSL2_REPLAY/75d232cc374a9e8119348685464c75feb37c5bde/README.md at evidence commit 70c66f1bbc4d66d3e59c1fba3546e0f0736e449d.
+Both independent reports are indexed in docs/reviews/V204_WSL2_AUDITS/75d232cc374a9e8119348685464c75feb37c5bde/README.md at evidence commit 1f11212ce375edbbdbf4921f037b506d367916b8.
+
+The official full Comparator preflight passed on the same source with zero errors and zero warnings. The run is https://github.com/flengyel/CategoricalEssentialIncompleteness/actions/runs/47479797000. Its mechanical report has SHA-256 d3fcd43cc4f271e549629051afe5585b2ffd024b7aaa094ded9f095a7d6e8503. The public report and its source checks are in docs/reviews/V204_PALOMAR_PREFLIGHT/75d232cc374a9e8119348685464c75feb37c5bde/.
+
+The permanent tag cei-v204-palomar-v4 and the edition branch cei-manuscript-v204 resolve to the tested source. Before submitting this revision under PALOMAR-2026-11-22-000009, obtain Florian Lengyel’s approval for private intake with project Lean, configuration Lean/comparator.json, metadata Lean/formalization.yaml and authorization relationship maintainer. After intake, present the private review and its review_sha256 to Florian for his separate registration decision.
+
 CEI v204 (4 December 2026)
 
 Florian Lengyel authorized v204 and directed that every CEI proof link in Appendix E point to the current manuscript edition. Use cei-manuscript-v204 for the PDF and the Lean links. Keep revision history, verification records and registration details outside the mathematical exposition. The approved abstract and preface carry over verbatim.

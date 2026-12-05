@@ -1,0 +1,209 @@
+{
+  "commit": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "edition_branch": "cei-manuscript-v204",
+  "public_blobs": [
+    {
+      "path": "Lean/CEIPalomar/Solution.lean",
+      "sha": "8aec2b1ac4d22e5deaa11e2b859dd18042511f83",
+      "size": 7169,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/OracleMissingLift.lean",
+      "sha": "61362cb8911479e09b5fd7953f450a64d0740ea4",
+      "size": 11292,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean",
+      "sha": "032305dd8b848dc4c3790075af09b5588c05f54a",
+      "size": 12608,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSentences.lean",
+      "sha": "b559973a7b2ff3167d28a5437995f6b1273d980d",
+      "size": 7695,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean",
+      "sha": "ef648998873ea28d94c657ab91f160d8de79864a",
+      "size": 5790,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46Comparison.lean",
+      "sha": "b0fdd99a04e52979c94f3016a082a4b3d6aded87",
+      "size": 13214,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46DerivationInternalInduction.lean",
+      "sha": "169ec778dd0125779f6dac83810cd7221cdd0af9",
+      "size": 3477,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46DerivationTreeComparison.lean",
+      "sha": "2cb223d3998c4359f7dc48d3e7f22bf46d8c61ea",
+      "size": 7637,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46DerivationTupleCoding.lean",
+      "sha": "f7ecd9349522f8cb69ac0a72a874781166d8ec44",
+      "size": 9932,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean",
+      "sha": "4d6e65d6e50da09130c5dbeb52b31321bf98c99f",
+      "size": 11963,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46FiniteSupportDerivation.lean",
+      "sha": "6542047a137a7dc583af2df71220caba4af9aa6b",
+      "size": 10863,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean",
+      "sha": "7236247590411462f6f4c020edd2e89e3f03db84",
+      "size": 18460,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalProofComparison.lean",
+      "sha": "26604c477922892aac8f81612d9480f764430443",
+      "size": 15294,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean",
+      "sha": "12b4458a4d62d4c0b0d60b7e4de30a741d09d4e4",
+      "size": 7936,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46MillerTheoryDomainApplication.lean",
+      "sha": "8b8ee7c575d1666bb44cc41f6b51274b922560a0",
+      "size": 17625,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46NullaryPresentationAdjunction.lean",
+      "sha": "ed329bca2c3393ba33a54de8fc1e64c99b284e90",
+      "size": 4857,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46OracleSeparatorLift.lean",
+      "sha": "077fb84a003d5c030c7c0be7ae6219399c78fc63",
+      "size": 8516,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterion.lean",
+      "sha": "91a5ef36950ca5fc2473b6a1ea343ec9870546c1",
+      "size": 1248,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46SignedBooleanExtension.lean",
+      "sha": "27e9add0bc3020a00c69273459355d3352b4cdf0",
+      "size": 3480,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromLists.lean",
+      "sha": "c86e8a55ec62dcef3cf991fde0e399578cb3a4f9",
+      "size": 5726,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean",
+      "sha": "4f9d092140d506be9b26c11e58e58656d0de8df0",
+      "size": 4015,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean",
+      "sha": "08595335710e577ef4f3cee0735489eaef40ac28",
+      "size": 14361,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46SignedSubobjectIncompleteness.lean",
+      "sha": "ed6df1806538d2325a89c83f25eccd5e03080bdb",
+      "size": 3372,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedLists.lean",
+      "sha": "3a9d804b2ce31e21909b8e80a428a729db52ba60",
+      "size": 3180,
+      "type": "blob"
+    },
+    {
+      "path": "Lean/formalization.yaml",
+      "sha": "e88394ff8398043feeebc7c85bd2fdbfd0b3ab8c",
+      "size": 9015,
+      "type": "blob"
+    },
+    {
+      "path": "MANUSCRIPT_CURRENT.json",
+      "sha": "daa0d33d5431dc30f67c0b0baed4141f878e5f3d",
+      "size": 7764,
+      "type": "blob"
+    },
+    {
+      "path": "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
+      "sha": "f486f5fa7231558341a791db93d68eec52272d08",
+      "size": 1274512,
+      "type": "blob"
+    },
+    {
+      "path": "manuscript/logical_consequence_v204_source.zip",
+      "sha": "95c57c2fff66f56879adb04cc7e735fdb0ca2c8b",
+      "size": 177503,
+      "type": "blob"
+    }
+  ],
+  "sha256": {
+    "Lean/CEIPalomar/Solution.lean": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31",
+    "Lean/CategoricalEssentialIncompleteness/OracleMissingLift.lean": "0824a7417b9ae33cb3fd1c0ebfc781e27dfef7749c803c2670b83f60de84ab12",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean": "ba7f6144f7571cd275beaf32e7a324817c37d1f7e3428e79905bbc54795cc69d",
+    "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSentences.lean": "a26ba9b770970a6839767f77c2c8f95755857f5380acf3928360c89c19f0432e",
+    "Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean": "88ae2f593d0371a43ccb76da7d0b88e01750bffe980c8acdf949acc13c3c382d",
+    "Lean/CategoricalEssentialIncompleteness/V46Comparison.lean": "064ef737266d9ff68e55fc1e99373f2dbee2e4128602719fa926b760373572fc",
+    "Lean/CategoricalEssentialIncompleteness/V46DerivationInternalInduction.lean": "a0b6e35c64651c9db6f91752c1d6cc9affb9806423ae59262238948fd327ae2f",
+    "Lean/CategoricalEssentialIncompleteness/V46DerivationTreeComparison.lean": "90c6360af7bd72acbbb14a478045c5bf8977857065c5dd96d2ca708ab640bad4",
+    "Lean/CategoricalEssentialIncompleteness/V46DerivationTupleCoding.lean": "57057dcf06583d7b098cef56f42c9a7a011e90c5047e603a041ab5b0707707c3",
+    "Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean": "77c1b53f02b8603b09cf3f9cfd198f18d49b161d01272a305e0232590fbd64e2",
+    "Lean/CategoricalEssentialIncompleteness/V46FiniteSupportDerivation.lean": "699b847b59cc6f8188d4c3bcd3545f7044e0965489025b9f378ad2d4e495ec54",
+    "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean": "3df3c8ef10b07977db536c2e74d50b62b2b1a81968a9fe13b5237e250c39d747",
+    "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalProofComparison.lean": "807d9d3b558ec4e5e31910b66d4315e8bdf99ba5f4121fea409d4c8ec5663e9d",
+    "Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean": "daf17fd11c1940be0b329d99a118f8f8ce3035758f149dfdf002bb7773aefbb2",
+    "Lean/CategoricalEssentialIncompleteness/V46MillerTheoryDomainApplication.lean": "23502335d7b8eca93e95aeaa0009ce4313def2fd748bde021a2b7c0695529f21",
+    "Lean/CategoricalEssentialIncompleteness/V46NullaryPresentationAdjunction.lean": "83809fdd8fced9fe1ac918b2de6af56b6ae3d9caf39379afaac3a200c8b7ad90",
+    "Lean/CategoricalEssentialIncompleteness/V46OracleSeparatorLift.lean": "a7a19f40b27a9a185fafd166c6845a52ed58b69417ffb6de8d5d900453b5e1c5",
+    "Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterion.lean": "3b81ef909e3b197ebda569a27dd8a238565a051f9abb94c30aa495bf85f6a353",
+    "Lean/CategoricalEssentialIncompleteness/V46SignedBooleanExtension.lean": "46c924a7cd8d1c616a1f595b33aa90c8a6208baab092899f09494019d90f4a6e",
+    "Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromLists.lean": "3df576aaceb32d025dff21fac1c0fac75ac29a07a9920338a00b4dd1ec4f79ff",
+    "Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean": "b12eff38f11bf0c900aec7214911c9119fba2009fdf3ad22f0fab2f942c5b45d",
+    "Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean": "1f0002fcb955dddc8a5b2924f11ce24d69afa35e4fc6139d16341524fccbd65b",
+    "Lean/CategoricalEssentialIncompleteness/V46SignedSubobjectIncompleteness.lean": "fbd9d2e767845e7062af51c976fa745cfcd1315784443d571ed013e986e17d63",
+    "Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedLists.lean": "ec00a9b7f4fae53b949880e1a5cb387365fd56b35ab6726951420e6696df2c9e",
+    "Lean/formalization.yaml": "999debefe1debf616ac2a498aeec837b7716d39ce6bf90ed1dfc7114f3830cb4",
+    "MANUSCRIPT_CURRENT.json": "1f2d496b1b15988ecabfee06a54db21aaa33a8bf5fc0f60b552df628dafcfb47",
+    "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+    "manuscript/logical_consequence_v204_source.zip": "47442c57f7b73e3985c967558830f71792fc80bd7dffa6bc40b480e84d1d3b37"
+  },
+  "proof_citations": 34,
+  "pdf_annotations": 38,
+  "approved_abstract_words": 205,
+  "downloaded_public_blobs": 28,
+  "verified_source_ranges": 34
+}

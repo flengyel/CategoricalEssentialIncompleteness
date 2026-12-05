@@ -1,0 +1,17 @@
+{
+  "repository": "flengyel/CategoricalEssentialIncompleteness",
+  "tested_commit": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "workflow_ref": "cei-v204-palomar-v4",
+  "run_id": 47479797000,
+  "workflow_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/actions/runs/47479797000",
+  "conclusion": "success",
+  "started": "2026-12-05T04:39:23Z",
+  "finished": "2026-12-05T05:04:00Z",
+  "run_attempt": 1,
+  "artifact_id": 15916527394,
+  "artifact_name": "mechanical-report-preflight001",
+  "zip_sha256": "aa1a72be5cb0906fa06cd8123126b81d074beec52b7cc02a134a7eab450cb578",
+  "mechanical_report_sha256": "d3fcd43cc4f271e549629051afe5585b2ffd024b7aaa094ded9f095a7d6e8503",
+  "stage": "complete",
+  "status": "pass"
+}

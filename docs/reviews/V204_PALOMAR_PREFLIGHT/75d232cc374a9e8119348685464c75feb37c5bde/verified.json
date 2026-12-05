@@ -1,0 +1,49 @@
+{
+  "repository": "flengyel/CategoricalEssentialIncompleteness",
+  "tested_commit": "75d232cc374a9e8119348685464c75feb37c5bde",
+  "run_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/actions/runs/47479797000",
+  "mechanical_report_sha256": "d3fcd43cc4f271e549629051afe5585b2ffd024b7aaa094ded9f095a7d6e8503",
+  "status": "pass",
+  "project": "Lean",
+  "toolchain": "leanprover/lean4:v4.35.0-rc2",
+  "source_hashes": {
+    "Lean/CEIPalomar/Challenge.lean": "f5864e3fb1d49b90aadf02e1c8dae472a06130010beac5077469c0191d0e7d52",
+    "Lean/CEIPalomar/Solution.lean": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31",
+    "Lean/comparator.json": "cee99107b7a92992bf83ecccb21be6dbad1a7050b57e8eb83c4e4934eb68c19a",
+    "Lean/formalization.yaml": "999debefe1debf616ac2a498aeec837b7716d39ce6bf90ed1dfc7114f3830cb4"
+  },
+  "configuration": {
+    "challenge_module": "CEIPalomar.Challenge",
+    "solution_module": "CEIPalomar.Solution",
+    "theorem_names": [
+      "CEIPalomar.essential_incomplete_iff_inseparable",
+      "CEIPalomar.boolean_assignment",
+      "CEIPalomar.exists_inseparable_example"
+    ],
+    "definition_names": [
+      "CEIPalomar.IsNullaryCalculus"
+    ],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "comparator_result": "Running nanoda kernel on solution\nnanoda kernel accepts the solution\nRunning Lean default kernel on solution\nLean default kernel accepts the solution\nYour solution is okay!",
+  "warnings": [],
+  "kernel_attempts": [
+    {
+      "argv": [
+        "/home/runner/work/_temp/palomar/trusted-checker-update/con-ron",
+        "--jobs=2",
+        "--verified"
+      ],
+      "budget_seconds": 1800,
+      "detail": "con-ron: accepted 24255 declarations (--verified)\n\ncon-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)",
+      "exit_code": 0,
+      "name": "con-ron",
+      "reason": "complete",
+      "status": "accepted"
+    }
+  ]
+}
