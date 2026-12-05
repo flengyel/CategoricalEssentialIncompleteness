@@ -1,6 +1,6 @@
 # Manuscript v204
 
-All 34 proof citations in Appendix E address the Lean sources on `cei-manuscript-v204`. The links in E.3 identify the positive and negative split domains of the equational diagonal and consistency of its signed theory. Those in E.6 identify the specialization morphism, its value on every standard index and independence at each consistent index. The Palomar metadata names the PDF on the same edition branch. [Appendix E](../manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Metadata](../Lean/formalization.yaml)
+All 34 proof citations in Appendix E address the Lean sources on `cei-manuscript-v204`. The links in E.3 identify the positive and negative split domains of the equational diagonal and consistency of its signed theory. Those in E.6 identify the specialization morphism, its value on every standard index and independence at each consistent index. The Palomar metadata names the PDF on `cei-manuscript-v204-palomar`. Verify that this PDF ref and the Appendix E ref both resolve to the exact tested commit selected for registration. [Appendix E](../manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Metadata](../Lean/formalization.yaml)
 
 The manuscript-only check resolves the source file and line range of each proof citation. The regression tests include the v72 and v94 proof links, the v3 registration link and an older PDF served from the current branch. Run `python3 -m unittest discover -s scripts` at the repository root. [Proof-link tests](../scripts/test_manuscript_proof_links.py)
 
