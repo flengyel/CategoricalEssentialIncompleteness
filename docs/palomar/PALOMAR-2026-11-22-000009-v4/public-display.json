@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-06T02:35:57.020498+00:00",
+  "registered_source": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "permalink": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000009&version=4",
+  "selected_version": "Version 4",
+  "visible_title": "Logical consequence and essential incompleteness in recursion categories",
+  "displayed_abstract_words": 205,
+  "displayed_abstract_paragraphs": 1,
+  "abstract_normalized_sha256": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+  "manuscript_link_in_rendered_entry": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204-palomar/manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
+  "rendered_dom_sha256": "4cf59a2fd4c419005d2e35d62ff95fc02256a8e8749007bb20acff829adda329"
+}

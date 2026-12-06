@@ -1,0 +1,620 @@
+{
+  "registered_entry": "PALOMAR-2026-11-22-000009",
+  "registered_version": 4,
+  "registered_source": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+  "checked_at": "2026-12-06T02:02:56.213981+00:00",
+  "submission_id": "97b5l9vq0kux",
+  "registry_record": "https://data.palomar-registry.org/entries/PALOMAR-2026-11-22-000009-v4.json",
+  "public_record_sha256": "92d9b2a02196a014a3c08563c6e670c44e1abe6341213c19437cfc6a58a1c872",
+  "public_preservation_receipt_sha256": "cbfc9be36264e0aee390c184bcab9f198b7e9b9c193b9c9b6943e2a2763f18f1",
+  "manuscript_version": 204,
+  "public_refs_before": {
+    "refs/heads/cei-manuscript-v204": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/heads/cei-manuscript-v204-palomar": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/heads/main": "b1982505a953870a46bc200ac2ac38ff2814322c"
+  },
+  "public_refs_after": {
+    "refs/heads/cei-manuscript-v204": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/heads/cei-manuscript-v204-palomar": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4",
+    "refs/heads/main": "b1982505a953870a46bc200ac2ac38ff2814322c"
+  },
+  "pdf_branch": "cei-manuscript-v204-palomar",
+  "proof_branch": "cei-manuscript-v204",
+  "pdf_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204-palomar/manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
+  "pdf_pages": 121,
+  "pdf_bytes": 1274512,
+  "pdf_sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
+  "published_abstract_words": 205,
+  "abstract_normalization": "single spaces and straight apostrophe, no final newline",
+  "abstract_normalized_sha256": "713b86b3b5157094c441a700f9d49d04018a5269f2371408b743fc8f7bc310c8",
+  "metadata_sha256": "0cc8231e50ce432761e4c174fe942ebb75a18e40f61a1c8ef41f1d40e4827234",
+  "abstract_matches": [
+    "public registry record",
+    "registered PDF page 1",
+    "submitted formalization.yaml",
+    "approved plaintext"
+  ],
+  "matched_proof_ranges": 34,
+  "distinct_lean_files": 24,
+  "pdf_link_annotations": 38,
+  "cited_passages": [
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46NullaryPresentationAdjunction.lean#L27-L31",
+      "pdf_pages": [
+        114
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46NullaryPresentationAdjunction.lean",
+      "first": 27,
+      "last": 31,
+      "declarations": [
+        "NullaryPresentations"
+      ],
+      "file_sha256": "83809fdd8fced9fe1ac918b2de6af56b6ae3d9caf39379afaac3a200c8b7ad90",
+      "passage_sha256": "a4a06333ba67db370cb0d698e4fc3334b898ba55d6aab19b29396ff08f885e8a",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46NullaryPresentationAdjunction.lean#L27-L31",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedLists.lean#L44-L53",
+      "pdf_pages": [
+        114
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedLists.lean",
+      "first": 44,
+      "last": 53,
+      "declarations": [
+        "nullaryFromLists"
+      ],
+      "file_sha256": "ec00a9b7f4fae53b949880e1a5cb387365fd56b35ab6726951420e6696df2c9e",
+      "passage_sha256": "fbb1ad441ead0921280d9c83b155ae3a7fbe4c80f658f5664a3fe2dc870c430c",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SyntaxFromParameterizedLists.lean#L44-L53",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterion.lean#L18-L29",
+      "pdf_pages": [
+        114
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterion.lean",
+      "first": 18,
+      "last": 29,
+      "declarations": [
+        "parameterizedLists_iff_nullarySyntax"
+      ],
+      "file_sha256": "3b81ef909e3b197ebda569a27dd8a238565a051f9abb94c30aa495bf85f6a353",
+      "passage_sha256": "ffaf542e1109178ca71c0a7a3cf6bbabbca057a890e44f48ee802490f8f3dba0",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46ParameterizedListCriterion.lean#L18-L29",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean#L27-L56",
+      "pdf_pages": [
+        114
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean",
+      "first": 27,
+      "last": 56,
+      "declarations": [
+        "restrict",
+        "extend",
+        "homEquiv"
+      ],
+      "file_sha256": "b12eff38f11bf0c900aec7214911c9119fba2009fdf3ad22f0fab2f942c5b45d",
+      "passage_sha256": "638ab751e69de27285aa4f1cd1bea9ab7c1bfd27c5daf16d03cd923810f319d8",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean#L27-L56",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean#L58-L91",
+      "pdf_pages": [
+        114
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean",
+      "first": 58,
+      "last": 91,
+      "declarations": [
+        "adjunction",
+        "unit_arrow",
+        "counit_translation"
+      ],
+      "file_sha256": "b12eff38f11bf0c900aec7214911c9119fba2009fdf3ad22f0fab2f942c5b45d",
+      "passage_sha256": "f5695b1a21bd61dc2349b81c197ebd7ec636952808180dd9026e33802378169d",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedFirstOrderAdjunction.lean#L58-L91",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedSubobjectIncompleteness.lean#L43-L75",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedSubobjectIncompleteness.lean",
+      "first": 43,
+      "last": 75,
+      "declarations": [
+        "essential_incomplete_of_subobject_inseparable",
+        "no_subobject_separator_of_essential_incomplete",
+        "essential_incomplete_iff_subobject_inseparable"
+      ],
+      "file_sha256": "fbd9d2e767845e7062af51c976fa745cfcd1315784443d571ed013e986e17d63",
+      "passage_sha256": "0a4a57653f78990f0d0ec1dd566a80a524f70eceb261ef5b111ff8b352d5fd62",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedSubobjectIncompleteness.lean#L43-L75",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedBooleanExtension.lean#L28-L74",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedBooleanExtension.lean",
+      "first": 28,
+      "last": 74,
+      "declarations": [
+        "booleanTheory",
+        "booleanTheory_consistent",
+        "booleanTheory_complete",
+        "booleanTheory_extends"
+      ],
+      "file_sha256": "46c924a7cd8d1c616a1f595b33aa90c8a6208baab092899f09494019d90f4a6e",
+      "passage_sha256": "ab83421afe837345aeb37aca76cd0e02e644457e34fc442284b89057af9d2d33",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedBooleanExtension.lean#L28-L74",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CEIPalomar/Solution.lean#L86-L93",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CEIPalomar/Solution.lean",
+      "first": 86,
+      "last": 93,
+      "declarations": [
+        "essential_incomplete_iff_inseparable"
+      ],
+      "file_sha256": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31",
+      "passage_sha256": "079851a7130023717d1d4ad8c3b6fd96d0d7e54449c01503cdfa555ccfc20429",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CEIPalomar/Solution.lean#L86-L93",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CEIPalomar/Solution.lean#L99-L110",
+      "pdf_pages": [
+        115,
+        115
+      ],
+      "file": "Lean/CEIPalomar/Solution.lean",
+      "first": 99,
+      "last": 110,
+      "declarations": [
+        "boolean_assignment"
+      ],
+      "file_sha256": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31",
+      "passage_sha256": "db2614d48b4434776fdf445d5098710a1eef6eaffb8a5b83901e089cbd2f08f2",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CEIPalomar/Solution.lean#L99-L110",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46FiniteSupportDerivation.lean#L163-L170",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46FiniteSupportDerivation.lean",
+      "first": 163,
+      "last": 170,
+      "declarations": [
+        "SupportSound"
+      ],
+      "file_sha256": "699b847b59cc6f8188d4c3bcd3545f7044e0965489025b9f378ad2d4e495ec54",
+      "passage_sha256": "d50b21336a6059c0390456e70ab18b749792f6295501eb151f05b178eb324b37",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46FiniteSupportDerivation.lean#L163-L170",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromLists.lean#L30-L40",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromLists.lean",
+      "first": 30,
+      "last": 40,
+      "declarations": [
+        "initialOverLists",
+        "supportSoundFromLists"
+      ],
+      "file_sha256": "3df576aaceb32d025dff21fac1c0fac75ac29a07a9920338a00b4dd1ec4f79ff",
+      "passage_sha256": "1f1145f70df36b5d933a1fea830f8b2d9373ba2fb3af86741a3047d3e1cd8620",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedConsistencyFromLists.lean#L30-L40",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46DerivationTupleCoding.lean#L251-L256",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46DerivationTupleCoding.lean",
+      "first": 251,
+      "last": 256,
+      "declarations": [
+        "conversion_inverse_PA"
+      ],
+      "file_sha256": "57057dcf06583d7b098cef56f42c9a7a011e90c5047e603a041ab5b0707707c3",
+      "passage_sha256": "295c3b36aac5ea2a815751c3d6abce14b5cdc9dd84494a1ca7b3ff9ecc146efd",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46DerivationTupleCoding.lean#L251-L256",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46DerivationTreeComparison.lean#L154-L164",
+      "pdf_pages": [
+        115
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46DerivationTreeComparison.lean",
+      "first": 154,
+      "last": 164,
+      "declarations": [
+        "overIso",
+        "algebraIso"
+      ],
+      "file_sha256": "90c6360af7bd72acbbb14a478045c5bf8977857065c5dd96d2ca708ab640bad4",
+      "passage_sha256": "04b7b454461708c3dbaf811b2bb1926f5ffb2fc156ead05bdbfc4e1f6ee819ea",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46DerivationTreeComparison.lean#L154-L164",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean#L149-L172",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean",
+      "first": 149,
+      "last": 172,
+      "declarations": [
+        "jointSupport",
+        "jointSupport_positive",
+        "joint_left_truth",
+        "joint_right_truth"
+      ],
+      "file_sha256": "1f0002fcb955dddc8a5b2924f11ce24d69afa35e4fc6139d16341524fccbd65b",
+      "passage_sha256": "408d3b66ca18d1fb61d43a36ab68135fdcdfcb67366164b066e28f8e18364003",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean#L149-L172",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46DerivationInternalInduction.lean#L33-L80",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46DerivationInternalInduction.lean",
+      "first": 33,
+      "last": 80,
+      "declarations": [
+        "model_rule_induction_below",
+        "model_rule_induction"
+      ],
+      "file_sha256": "a0b6e35c64651c9db6f91752c1d6cc9affb9806423ae59262238948fd327ae2f",
+      "passage_sha256": "25822aff1241e64857d50457a008d6b1339d8bc8ad4a972b4e5099c08087d9f2",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46DerivationInternalInduction.lean#L33-L80",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean#L202-L208",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean",
+      "first": 202,
+      "last": 208,
+      "declarations": [
+        "no_contradictory_derivations"
+      ],
+      "file_sha256": "1f0002fcb955dddc8a5b2924f11ce24d69afa35e4fc6139d16341524fccbd65b",
+      "passage_sha256": "fc37b538707bbc3b2f40a5633affece3d9d24aca783c9e902d53f9038bfea96d",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46SignedPredicateConsistency.lean#L202-L208",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean#L177-L179",
+      "pdf_pages": [
+        116,
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean",
+      "first": 177,
+      "last": 179,
+      "declarations": [
+        "consistency_PA"
+      ],
+      "file_sha256": "77c1b53f02b8603b09cf3f9cfd198f18d49b161d01272a305e0232590fbd64e2",
+      "passage_sha256": "610c5cf39e27c89d4781d7cbf8872fca0968ea1e4c67dfcf5ebbd5da090e79f8",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean#L177-L179",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean#L98-L106",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean",
+      "first": 98,
+      "last": 106,
+      "declarations": [
+        "signed_theory"
+      ],
+      "file_sha256": "77c1b53f02b8603b09cf3f9cfd198f18d49b161d01272a305e0232590fbd64e2",
+      "passage_sha256": "1859971d386a8870c5790148ec715e1eba51c7d8480272ff223facc2304b55f0",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46EquationalSignedTheory.lean#L98-L106",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CEIPalomar/Solution.lean#L116-L145",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CEIPalomar/Solution.lean",
+      "first": 116,
+      "last": 145,
+      "declarations": [
+        "pa_diagonal_witness",
+        "exists_inseparable_example"
+      ],
+      "file_sha256": "4fe19fe92078feae09e81b1508a861c8b1934d3f96f8c89ca145fb491f7d5f31",
+      "passage_sha256": "995fc8ca5e053d663bfeacb2bee6426f7e9978bc0d64dd4e4ccf2f92e71306af",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CEIPalomar/Solution.lean#L116-L145",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46Comparison.lean#L86-L139",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46Comparison.lean",
+      "first": 86,
+      "last": 139,
+      "declarations": [
+        "comparison_zero_inverse_images"
+      ],
+      "file_sha256": "064ef737266d9ff68e55fc1e99373f2dbee2e4128602719fa926b760373572fc",
+      "passage_sha256": "95ad7ce787a95dba123eaeeaa8cda6f6325eeb25ab1e8b5fd862ae923e4c6b60",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46Comparison.lean#L86-L139",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46Comparison.lean#L32-L70",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46Comparison.lean",
+      "first": 32,
+      "last": 70,
+      "declarations": [
+        "range_inf_sup_of_empty_preimages",
+        "noncoverage_of_empty_preimages"
+      ],
+      "file_sha256": "064ef737266d9ff68e55fc1e99373f2dbee2e4128602719fa926b760373572fc",
+      "passage_sha256": "b4577e50d75482760ddeb0a0200ea71d728782c278a50a424231fdb14f40ec27",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46Comparison.lean#L32-L70",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/OracleMissingLift.lean#L89-L103",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/OracleMissingLift.lean",
+      "first": 89,
+      "last": 103,
+      "declarations": [
+        "missingSection_has_no_lift"
+      ],
+      "file_sha256": "0824a7417b9ae33cb3fd1c0ebfc781e27dfef7749c803c2670b83f60de84ab12",
+      "passage_sha256": "7943807d99585b415d2c3b87d50b3322e0d71087357a65b230290195219b9995",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/OracleMissingLift.lean#L89-L103",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46OracleSeparatorLift.lean#L88-L157",
+      "pdf_pages": [
+        116
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46OracleSeparatorLift.lean",
+      "first": 88,
+      "last": 157,
+      "declarations": [
+        "no_lift_of_output_summands",
+        "total_and_noncomputable_of_output_summands"
+      ],
+      "file_sha256": "a7a19f40b27a9a185fafd166c6845a52ed58b69417ffb6de8d5d900453b5e1c5",
+      "passage_sha256": "49160b07fbcc896dd402a4d2c886ac2560141c56cb6252c1d432a79c93e5b680",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46OracleSeparatorLift.lean#L88-L157",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean#L81-L117",
+      "pdf_pages": [
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean",
+      "first": 81,
+      "last": 117,
+      "declarations": [
+        "evaluate_closed",
+        "evaluationTheory",
+        "essential_incomplete_iff"
+      ],
+      "file_sha256": "88ae2f593d0371a43ccb76da7d0b88e01750bffe980c8acdf949acc13c3c382d",
+      "passage_sha256": "60cc90fdfe056926f2ef3e6c4c43f4564a6c7e75f40502d37ddf3541fdd6114b",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean#L81-L117",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean#L68-L76",
+      "pdf_pages": [
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean",
+      "first": 68,
+      "last": 76,
+      "declarations": [
+        "essential_incomplete_of_constant"
+      ],
+      "file_sha256": "88ae2f593d0371a43ccb76da7d0b88e01750bffe980c8acdf949acc13c3c382d",
+      "passage_sha256": "2df98daf72f1fe44cd34c2ea2c7541a858442ae54bd902e8a521f19ee14aa2e2",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46AssociatedClosedTheories.lean#L68-L76",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSentences.lean#L126-L144",
+      "pdf_pages": [
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSentences.lean",
+      "first": 126,
+      "last": 144,
+      "declarations": [
+        "selector",
+        "selector_composite",
+        "selector_value"
+      ],
+      "file_sha256": "a26ba9b770970a6839767f77c2c8f95755857f5380acf3928360c89c19f0432e",
+      "passage_sha256": "ca6cc4e1085437831ae3d4632a2f9fd527a1650b2104c63ff6290d7177b568c9",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSentences.lean#L126-L144",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean#L123-L141",
+      "pdf_pages": [
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean",
+      "first": 123,
+      "last": 141,
+      "declarations": [
+        "interpreted_fiber"
+      ],
+      "file_sha256": "ba7f6144f7571cd275beaf32e7a324817c37d1f7e3428e79905bbc54795cc69d",
+      "passage_sha256": "72045164cad7b5c4e3610736c91f1dc5b60ed9741d3e3ee560c2ba34f0a6d27c",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean#L123-L141",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean#L183-L201",
+      "pdf_pages": [
+        117,
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean",
+      "first": 183,
+      "last": 201,
+      "declarations": [
+        "uniform_independent_sentences",
+        "original_assignment"
+      ],
+      "file_sha256": "ba7f6144f7571cd275beaf32e7a324817c37d1f7e3428e79905bbc54795cc69d",
+      "passage_sha256": "a84d8cb57f0af9a033468da6a1ac3e54df430da63801f234c44501be481bd288",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46ArithmeticWordSearch.lean#L183-L201",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean#L97-L126",
+      "pdf_pages": [
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean",
+      "first": 97,
+      "last": 126,
+      "declarations": [
+        "printedFold_conclusion",
+        "printedFold_constructor",
+        "printedFold_unique"
+      ],
+      "file_sha256": "daf17fd11c1940be0b329d99a118f8f8ce3035758f149dfdf002bb7773aefbb2",
+      "passage_sha256": "4e6057e4d20349ed5b8438b43b558421da4bc11ab3e3a9ba1ba7fa46d02232f0",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean#L97-L126",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean#L130-L151",
+      "pdf_pages": [
+        117
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean",
+      "first": 130,
+      "last": 151,
+      "declarations": [
+        "printedStatement"
+      ],
+      "file_sha256": "daf17fd11c1940be0b329d99a118f8f8ce3035758f149dfdf002bb7773aefbb2",
+      "passage_sha256": "3721a17a7096d86be46b51c802c1d33fe2bef12b1cd708d6895e445eac8b1f91",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46MillerParameterizedDeduction.lean#L130-L151",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalProofComparison.lean#L155-L178",
+      "pdf_pages": [
+        118
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalProofComparison.lean",
+      "first": 155,
+      "last": 178,
+      "declarations": [
+        "proofIso_conclusion",
+        "inverse_proofIso_conclusion",
+        "proof_constructor"
+      ],
+      "file_sha256": "807d9d3b558ec4e5e31910b66d4315e8bdf99ba5f4121fea409d4c8ec5663e9d",
+      "passage_sha256": "699467bbe3830e51f7abcf5cec7a6f955e0be649d4171b93bfce3dfc504bf786",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalProofComparison.lean#L155-L178",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46MillerTheoryDomainApplication.lean#L59-L98",
+      "pdf_pages": [
+        118
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46MillerTheoryDomainApplication.lean",
+      "first": 59,
+      "last": 98,
+      "declarations": [
+        "literal_theorem_mem",
+        "theorem_mem"
+      ],
+      "file_sha256": "23502335d7b8eca93e95aeaa0009ce4313def2fd748bde021a2b7c0695529f21",
+      "passage_sha256": "a4f24288591e70b26eac7ef3b817da40e87a7338712816d30338ecf67e0e8137",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46MillerTheoryDomainApplication.lean#L59-L98",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean#L139-L192",
+      "pdf_pages": [
+        118,
+        118
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean",
+      "first": 139,
+      "last": 192,
+      "declarations": [
+        "axiom_subobject_recovery",
+        "sentence_image_recovery"
+      ],
+      "file_sha256": "3df3c8ef10b07977db536c2e74d50b62b2b1a81968a9fe13b5237e250c39d747",
+      "passage_sha256": "eded8cf0475de3a41affe31284ad4413c1b50acefd32add2142098431416127a",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean#L139-L192",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    },
+    {
+      "url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/cei-manuscript-v204/Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean#L327-L342",
+      "pdf_pages": [
+        118
+      ],
+      "file": "Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean",
+      "first": 327,
+      "last": 342,
+      "declarations": [
+        "printed_essential_incompleteness_of_consistent",
+        "printed_native_incomplete_of_consistent"
+      ],
+      "file_sha256": "3df3c8ef10b07977db536c2e74d50b62b2b1a81968a9fe13b5237e250c39d747",
+      "passage_sha256": "7ebaf9295c55460d65e0e585b004c92e88d474e197fabbc02c04ff3cadc980a8",
+      "immutable_url": "https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CategoricalEssentialIncompleteness/V46MillerCanonicalAxiomIncompleteness.lean#L327-L342",
+      "resolved_commit": "707e2324aa4c2fb6a75b7607a3f4395ab72df8b4"
+    }
+  ]
+}

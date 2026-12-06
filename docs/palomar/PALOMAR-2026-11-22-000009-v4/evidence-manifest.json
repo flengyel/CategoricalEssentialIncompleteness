@@ -1,0 +1,26 @@
+{
+  "evidence_tree_sha256": "8b2a413e30804f432a6efaea17a39bed7c8d26ce567508bdcea550c6ecd13738",
+  "files": [
+    {
+      "bytes": 131813,
+      "path": "mechanical-report.json",
+      "sha256": "da302ffddcd7fe29c694685cb997b61d907d68eaa59875c8e51516caf6b12ee7"
+    },
+    {
+      "bytes": 18979,
+      "path": "review.json",
+      "sha256": "5546af25f4851a48dcce7d1c13fe073a317cfb394670b1df5ac84e800416b545"
+    },
+    {
+      "bytes": 5621,
+      "path": "source-archive.json",
+      "sha256": "cbfc9be36264e0aee390c184bcab9f198b7e9b9c193b9c9b6943e2a2763f18f1"
+    },
+    {
+      "bytes": 948,
+      "path": "workflow-run.json",
+      "sha256": "442420b8f9464061c9e7749cc4ef1f4c1279bc3e9e384145fbf7407b4ad17e85"
+    }
+  ],
+  "schema_version": 1
+}

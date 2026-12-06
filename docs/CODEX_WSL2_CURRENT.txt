@@ -1,12 +1,14 @@
-CEI v204 official preflight passed (5 December 2026 UTC)
+CEI v204 registered as PALOMAR-2026-11-22-000009 version 4 (6 December 2026 UTC)
 
-The v204 release candidate for PALOMAR-2026-11-22-000009 is 707e2324aa4c2fb6a75b7607a3f4395ab72df8b4. Its permanent tag cei-v204-palomar-v4-r2 peels to this commit on origin. Both cei-manuscript-v204-palomar (the metadata PDF) and cei-manuscript-v204 (Appendix E) resolve to the same commit. The evidence records the file, line range and excerpt digest for each of the 34 distinct proof citations in the PDF.
+The registered v204 source for PALOMAR-2026-11-22-000009 version 4 is 707e2324aa4c2fb6a75b7607a3f4395ab72df8b4. Palomar recorded submission 97b5l9vq0kux. Its permanent entry is https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000009&version=4. The author’s tag cei-v204-palomar-v4-r2 and Palomar’s source-preservation tag both resolve to the registered commit.
 
 The WSL2 replay passed all 2,675 native commands and six follow-up checks. The uncompressed verification.json has SHA-256 1a3b0f25bf97a06dc06a580c66133607b1e59fd420c2897c05eb259accfd58bd. The receipt and command archive are in docs/reviews/V204_WSL2_REPLAY/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/ at dd8d871238b33dc6300aca95f1597bfc8802d6fa. The two independent whole-paper reports in docs/reviews/V204_WSL2_AUDITS/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/ at de2c20df142c4ce5ae48d38084739a00db0abcda give a consecutive clean count of 2/2.
 
 The official full preflight https://github.com/flengyel/CategoricalEssentialIncompleteness/actions/runs/47581907259 passed on its first attempt with zero errors and zero warnings. The mechanical report has SHA-256 9dd88c2677cd8071f8fa97d6d8580b3b179538dda58b0a03c54a53f210cd5b10. The report, its GitHub artifact and the source comparisons are in docs/reviews/V204_PALOMAR_PREFLIGHT/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/.
 
-Private intake for this candidate awaits Florian Lengyel’s explicit approval for flengyel/CategoricalEssentialIncompleteness, project Lean, configuration Lean/comparator.json, metadata Lean/formalization.yaml, and the maintainer relationship. The public entry at preflight lists v3 as its latest registration. After separately authorized intake, present the complete private review and review_sha256 for the author’s registration decision. After registration, open the PDF linked by the public record and verify both edition refs and all 34 citations against the source commit in that record.
+Florian Lengyel approved registration for review_sha256 997e6a9d0fad92f519c430efb81e07479a88e0d6282ea3cc86a4434987e413f4. The official verification https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/47584148849 passed with zero errors and zero warnings. The public source-preservation receipt has SHA-256 cbfc9be36264e0aee390c184bcab9f198b7e9b9c193b9c9b6943e2a2763f18f1.
+
+The PDF opened from the public entry agrees byte for byte with the registered source. Its 205-word abstract matches the public display and the submitted metadata. Both cei-manuscript-v204-palomar (the PDF) and cei-manuscript-v204 (Appendix E) resolved to 707e2324aa4c2fb6a75b7607a3f4395ab72df8b4 before and after checking all 34 cited Lean ranges. The public record, preservation receipt, mechanical report, browser readback and citation digests are in docs/palomar/PALOMAR-2026-11-22-000009-v4/.
 
 CEI v204 publication with current manuscript sources (5 December 2026 UTC)
 
