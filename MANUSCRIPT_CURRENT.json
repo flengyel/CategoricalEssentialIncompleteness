@@ -1,15 +1,16 @@
 {
   "repository": "flengyel/CategoricalEssentialIncompleteness",
-  "version": 204,
-  "date": "2026-12-04",
+  "version": 205,
+  "date": "2026-12-08",
   "entry_point": "manuscript/latex/main.tex",
-  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
-  "source_archive": "manuscript/logical_consequence_v204_source.zip",
-  "correspondence": "FORMALIZATION_STATUS_V204.md",
+  "pdf": "manuscript/logical_consequence_and_essential_incompleteness_v205.pdf",
+  "source_archive": "manuscript/logical_consequence_v205_source.zip",
+  "correspondence": "FORMALIZATION_STATUS_V205.md",
   "statement_audit": "CategoricalEssentialIncompleteness.CurrentStatementAudit",
   "axiom_audit": "CategoricalEssentialIncompleteness.CurrentAxiomAudit",
   "production_prefix": "CategoricalEssentialIncompleteness.V46",
   "audit_marker": "Current module: ",
+  "registered_proof_record": "docs/palomar/PALOMAR-2026-11-22-000009-v4/registered-entry.json",
   "files": [
     {
       "path": "manuscript/latex/abstract.tex",
@@ -43,9 +44,9 @@
     },
     {
       "path": "manuscript/latex/appendices/e-reading-lean-proofs.tex",
-      "git_blob": "76e1bd26918dc4768ee1610f60cb63066aa905a8",
-      "sha256": "91430479e6d77624810f1b17e42afd677317de34604f8cd1527cf284f9f1e2d2",
-      "size": 20322
+      "git_blob": "fe7c5e703c49a8d89ff47cb8664913f23ba79aa3",
+      "sha256": "f005e481488eb26a765343d27d25f9bbc77e5d67912a70bbe82d7d5c6b3c908c",
+      "size": 20343
     },
     {
       "path": "manuscript/latex/bibliography.tex",
@@ -55,9 +56,9 @@
     },
     {
       "path": "manuscript/latex/main.pdf",
-      "git_blob": "f486f5fa7231558341a791db93d68eec52272d08",
-      "sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
-      "size": 1274512
+      "git_blob": "2c0b239140ab0e82063d094d6a76ea229bac31e5",
+      "sha256": "d1a176074f6c00a7272a6286294a807c32dc49cca54b703c0a8ec09e45916c10",
+      "size": 1275320
     },
     {
       "path": "manuscript/latex/main.tex",
@@ -67,8 +68,8 @@
     },
     {
       "path": "manuscript/latex/preamble.tex",
-      "git_blob": "acc1b0288f01b4139fc842c41cf04776295c3abf",
-      "sha256": "7fceba28912b69c8431f8d950a00ca2c793bb17bdf9ebe5079b80cb6b6f1a42a",
+      "git_blob": "0e807bd3e0871860b58341131f83130c380887f4",
+      "sha256": "49c20def3dad49a2dff2a4b6fa94ecaba0c63a650bfe4a536b1ce926683d6f86",
       "size": 1741
     },
     {
@@ -85,9 +86,9 @@
     },
     {
       "path": "manuscript/latex/sections/02-categorical-preliminaries.tex",
-      "git_blob": "3968060071b8a4d22c6ca01565d8f14f4162e203",
-      "sha256": "0fcfb023de6232480cdcc7c0b99700108e56b50596766f74500f14bb3ad2ab2f",
-      "size": 12461
+      "git_blob": "6cc4241443f1c227a9b7b4c4aee5583350f9eff4",
+      "sha256": "b34c291a069111579337cf31d335b5a145f424a8cc786a5d679f1ad34b03c247",
+      "size": 12545
     },
     {
       "path": "manuscript/latex/sections/03-sections-and-inseparability.tex",
@@ -169,21 +170,21 @@
     },
     {
       "path": "manuscript/latex/sections/09-three-point-space.tex",
-      "git_blob": "66ac25fc9a0df719162231b5b80cc705792c92fc",
-      "sha256": "115d3c29fc11b425e6daf56f1d74b3e74d114e1972461a8960134888b69be3fe",
-      "size": 43979
+      "git_blob": "1caaf07269dff54e09eeefc01a17fac923c4e396",
+      "sha256": "137b0b7d70dd14bc3ce275496586f5e227a9e689bbaff6b1c3670bc7cf1b4660",
+      "size": 44014
     },
     {
-      "path": "manuscript/logical_consequence_and_essential_incompleteness_v204.pdf",
-      "git_blob": "f486f5fa7231558341a791db93d68eec52272d08",
-      "sha256": "39fdf483944eb0aebba0887101949440a5b50b4bd43848f4d0af3574a09c4f3b",
-      "size": 1274512
+      "path": "manuscript/logical_consequence_and_essential_incompleteness_v205.pdf",
+      "git_blob": "2c0b239140ab0e82063d094d6a76ea229bac31e5",
+      "sha256": "d1a176074f6c00a7272a6286294a807c32dc49cca54b703c0a8ec09e45916c10",
+      "size": 1275320
     },
     {
-      "path": "manuscript/logical_consequence_v204_source.zip",
-      "git_blob": "95c57c2fff66f56879adb04cc7e735fdb0ca2c8b",
-      "sha256": "47442c57f7b73e3985c967558830f71792fc80bd7dffa6bc40b480e84d1d3b37",
-      "size": 177503
+      "path": "manuscript/logical_consequence_v205_source.zip",
+      "git_blob": "36d648dd8ca87c46e9fc7666617fe59be60d69d9",
+      "sha256": "161feeb10e77971f6847976231e61792c11495d894e69d9e9a1da57a4d700c29",
+      "size": 177642
     }
   ]
 }

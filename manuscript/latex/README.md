@@ -1,10 +1,10 @@
-# LaTeX sources — version 204
+# LaTeX sources — version 205
 
 **Logical consequence and essential incompleteness in recursion categories**,
-4 December 2026.
+8 December 2026.
 
-Companion files: `logical_consequence_and_essential_incompleteness_v204.pdf`
-and `logical_consequence_v204_source.zip`.
+Companion files: `logical_consequence_and_essential_incompleteness_v205.pdf`
+and `logical_consequence_v205_source.zip`.
 
 The directory `latex/` contains the complete source. The order of the
 inputs in `main.tex` is the order of the printed sections.
@@ -50,4 +50,4 @@ The output is `main.pdf`.
 | [appendices/e-reading-lean-proofs.tex](appendices/e-reading-lean-proofs.tex) | Appendix E: Reading the Lean proofs |
 | [bibliography.tex](bibliography.tex) | References |
 
-Appendix E links to the Lean declarations on the manuscript edition branch `cei-manuscript-v204`.
+Appendix E links to the Lean declarations at the [registered v204 commit](https://github.com/flengyel/CategoricalEssentialIncompleteness/tree/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean).

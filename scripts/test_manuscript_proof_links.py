@@ -1,5 +1,6 @@
 """Exercise the edition and line references used in Appendix E."""
 
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -37,6 +38,21 @@ class AppendixProofLinksTest(unittest.TestCase):
 
     def test_selected_source(self):
         self.assertEqual(self.links(), [self.edition + "Lean/CEIPalomar/Solution.lean#L1-L2"])
+
+    def test_registered_commit(self):
+        commit = "a" * 40
+        self.target.update(version=205, registered_proof_record="entry.json")
+        source = {"repository": self.target["repository"], "commit": commit}
+        (self.root / "entry.json").write_text(json.dumps({"status": "registered", "source": source}))
+        with self.assertRaisesRegex(RuntimeError, "outside the selected edition"):
+            self.links()
+        self.template = self.template.replace("cei-manuscript-v204", commit)
+        self.assertEqual(self.links(), [self.repository + commit + "/Lean/CEIPalomar/Solution.lean#L1-L2"])
+        with self.assertRaisesRegex(RuntimeError, "manuscript at its registered proof source"):
+            self.links(r"\url{" + self.repository + commit + "/" + self.target["pdf"] + "}")
+        self.template = self.template.replace(commit, "b" * 40)
+        with self.assertRaisesRegex(RuntimeError, "outside the selected edition"):
+            self.links()
 
     def test_raw_source_on_edition_branch(self):
         path = "Lean/CEIPalomar/Solution.lean?plain=1#L2"

@@ -45,6 +45,8 @@ def read_target(root: Path) -> dict:
 def manuscript_paths(root: Path, target: dict) -> list[Path]:
     names = ["MANUSCRIPT_CURRENT.json", target["correspondence"],
              *(record["path"] for record in target["files"])]
+    if "registered_proof_record" in target:
+        names.append(target["registered_proof_record"])
     return [repository_path(root, name) for name in sorted(set(names))]
 
 
@@ -53,7 +55,15 @@ def appendix_proof_links(root: Path, source_root: Path, target: dict) -> list[st
     text = re.sub(r"(?<!\\)%[^\n]*", "", text)
     repository = f"https://github.com/{target['repository']}/"
     raw_repository = f"https://raw.githubusercontent.com/{target['repository']}/"
-    edition = repository + f"blob/cei-manuscript-v{target['version']}/"
+    proof_ref = f"cei-manuscript-v{target['version']}"
+    if "registered_proof_record" in target:
+        record = json.loads(repository_path(root, target["registered_proof_record"]).read_text())
+        source = record["source"]
+        if (record["status"] != "registered" or source["repository"] != target["repository"]
+                or not re.fullmatch(r"[0-9a-f]{40}", source["commit"])):
+            raise RuntimeError("Invalid registered proof source for this manuscript")
+        proof_ref = source["commit"]
+    edition = repository + f"blob/{proof_ref}/"
     lean = edition + "Lean/"
     selected_artifacts = {target["pdf"]}
     if "source_archive" in target:
@@ -75,6 +85,8 @@ def appendix_proof_links(root: Path, source_root: Path, target: dict) -> list[st
         if url.startswith(repository) and not url.startswith(edition):
             raise RuntimeError("Appendix E cites a source outside the selected edition: " + citation)
         if url.startswith(edition + "manuscript/"):
+            if "registered_proof_record" in target:
+                raise RuntimeError("Appendix E cites a manuscript at its registered proof source: " + url)
             path = urlsplit(url.removeprefix(edition).replace(r"\#", "#")).path
             other_edition = path.endswith((".pdf", ".zip")) and path not in selected_artifacts
             if path.startswith("manuscript/archive/") or other_edition:

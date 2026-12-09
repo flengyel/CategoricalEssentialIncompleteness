@@ -1,16 +1,18 @@
 # Logical consequence and essential incompleteness in recursion categories
 
-**Florian Lengyel** · Manuscript v204 · 4 December 2026
+**Florian Lengyel** · Manuscript v205 · 8 December 2026
 
-[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v204.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v204_source.zip)
+[Read the paper (PDF)](manuscript/logical_consequence_and_essential_incompleteness_v205.pdf) · [Download the LaTeX source (ZIP)](manuscript/logical_consequence_v205_source.zip)
 
 The Palomar publication in this repository includes the v204 PDF and its 26 TeX sources. [Publication tree](https://github.com/flengyel/CategoricalEssentialIncompleteness/tree/cei-manuscript-v204-palomar) · [Manuscript permission](manuscript/NOTICE.md)
 
-[Manuscript handoff](docs/CODEX_MANUSCRIPT_V204_HANDOFF.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
+[Changes in v205](FORMALIZATION_STATUS_V205.md) · [Current WSL2 instructions](docs/CODEX_WSL2_CURRENT.txt)
 
 ## Reading the Lean proofs
 
-Appendix E follows seven arguments into their Lean proofs. The correspondence table indexes all 79 numbered results and three numbered definitions. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence](FORMALIZATION_STATUS_V204.md) · [Review of the revised passages](docs/CODEX_MANUSCRIPT_V204_HANDOFF.md)
+Appendix E follows seven arguments into their Lean proofs. The correspondence table indexes all 79 numbered results and three numbered definitions. [Appendix E](manuscript/latex/appendices/e-reading-lean-proofs.tex) · [Correspondence](FORMALIZATION_STATUS_V205.md)
+
+The registered challenge uses `IsNullaryCalculus` as a hypothesis. Its definition appears in the solution. [Challenge](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CEIPalomar/Challenge.lean) · [Definition in the solution](https://github.com/flengyel/CategoricalEssentialIncompleteness/blob/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/Lean/CEIPalomar/Solution.lean#L42-L44)
 
 [Development of the manuscript](docs/DEVELOPMENT_RECORD.md)
 
@@ -20,7 +22,7 @@ In their 1987 paper *Dominical categories: recursion theory without elements*, R
 
 ## Build and verify
 
-The full guarded replay and six follow-up checks passed for v204 at `75d232cc374a9e8119348685464c75feb37c5bde`. Both independent whole-paper audits at that commit found no outstanding mathematical or formalization issues. [V204 replay](docs/reviews/V204_WSL2_REPLAY/75d232cc374a9e8119348685464c75feb37c5bde/) · [Independent audits](docs/reviews/V204_WSL2_AUDITS/75d232cc374a9e8119348685464c75feb37c5bde/)
+The full guarded replay and six follow-up checks passed for v204 at `707e2324aa4c2fb6a75b7607a3f4395ab72df8b4`. Both independent whole-paper audits at that commit found no outstanding mathematical or formalization issues. [V204 replay](docs/reviews/V204_WSL2_REPLAY/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/) · [Independent audits](docs/reviews/V204_WSL2_AUDITS/707e2324aa4c2fb6a75b7607a3f4395ab72df8b4/)
 
 The Lean project is in `Lean/`. Elan selects the pinned toolchain. The manuscript-only check runs from the repository root.
 
